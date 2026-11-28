@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-28T20:46:32.745Z",
- "data_updated": "2026-11-28T20:46:32.611Z",
+ "generated": "2026-11-28T21:22:43.571Z",
+ "data_updated": "2026-11-28T21:22:41.869Z",
  "upload_log_updated": "2026-11-28 09:47 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543038,
-  "views": 20642693,
-  "videos": 12197,
-  "videos_this_week": 553,
-  "videos_scheduled": 4
+  "views": 20642698,
+  "videos": 12199,
+  "videos_this_week": 555,
+  "videos_scheduled": 3
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 618,
-   "views": 47925,
+   "views": 47927,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5590,
+   "views": 5593,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 22,
    "views": 3808,
-   "videos": 24,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -1041,8 +1041,8 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 32,
    "views": 9522,
-   "videos": 44,
-   "videos_this_week": 5,
+   "videos": 45,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
