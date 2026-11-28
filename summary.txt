@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-11-28T13:01:41.748Z   Numbers refreshed: 2026-11-28T13:01:41.616Z   Upload log: 2026-11-28 09:47 Accra
+Generated: 2026-11-28T20:46:32.745Z   Numbers refreshed: 2026-11-28T20:46:32.611Z   Upload log: 2026-11-28 09:47 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
-  Subscribers/followers: 543,020
-  Views: 20,637,392
-  Videos on YouTube: 12,178
-  Videos posted in the last 7 days: 573
-  Videos scheduled (go-live time still ahead): 69
+  Subscribers/followers: 543,038
+  Views: 20,642,693
+  Videos on YouTube: 12,197
+  Videos posted in the last 7 days: 553
+  Videos scheduled (go-live time still ahead): 4
 
 SECTIONS
   Official YouTube channels: 8 channels, 488,630 subscribers, 18,877,356 views, 15 videos this week
   Alternative Platforms: 19 channels, 2,303 subscribers, 88,529 views, 0 videos this week
-  Fan channels: 145 channels, 48,830 subscribers, 1,527,980 views, 346 videos this week
-  Men of God channels: 12 channels, 139 subscribers, 40,605 views, 30 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,025 subscribers, 55,484 views, 28 videos this week
-  Camps channels: 40 channels, 28 subscribers, 4,787 views, 12 videos this week
-  Lovely Diamond channels: 3 channels, 4 subscribers, 267 views, 46 videos this week
-  Christian Gist channels: 12 channels, 51 subscribers, 37,127 views, 43 videos this week
-  People channels: 14 channels, 10 subscribers, 5,257 views, 53 videos this week
+  Fan channels: 145 channels, 48,845 subscribers, 1,532,629 views, 324 videos this week
+  Men of God channels: 12 channels, 141 subscribers, 40,901 views, 26 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,025 subscribers, 55,677 views, 27 videos this week
+  Camps channels: 40 channels, 29 subscribers, 4,799 views, 11 videos this week
+  Lovely Diamond channels: 3 channels, 4 subscribers, 277 views, 49 videos this week
+  Christian Gist channels: 12 channels, 51 subscribers, 37,150 views, 43 videos this week
+  People channels: 14 channels, 10 subscribers, 5,375 views, 58 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -37,25 +37,25 @@ TOP 10 BY VIEWS
   1. Dag Heward-Mills (Official YouTube channels): 16,238,418
   2. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,708,709
   3. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 541,488
-  4. Dag Heward-Mills Church Channel (Fan channels): 229,212
+  4. Dag Heward-Mills Church Channel (Fan channels): 229,364
   5. Dag Heward-Mills Nations Channel (Official YouTube channels): 149,716
-  6. Quiet Fire (Fan channels): 134,414
-  7. Glorious Impartation (Fan channels): 126,795
+  6. Quiet Fire (Fan channels): 134,580
+  7. Glorious Impartation (Fan channels): 127,106
   8. Dag Heward-Mills Crusades (Official YouTube channels): 110,218
-  9. Pastors and Leaders Channel (Fan channels): 75,472
+  9. Pastors and Leaders Channel (Fan channels): 75,533
   10. Dag Heward-Mills Books Channel (Official YouTube channels): 73,285
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
-  1. Lovely Diamond (Lovely Diamond channels): 27
+  1. Lovely Diamond (Lovely Diamond channels): 30
   2. Lovely Diamond Camps (Lovely Diamond channels): 19
   3. Dag Heward-Mills (Official YouTube channels): 15
-  4. Hidden Manna (FLOW Prayer Meeting channels): 9
-  5. WorldScope News (Christian Gist channels): 9
-  6. God & Me (Fan channels): 8
-  7. Kingdom Spotlight (Fan channels): 7
-  8. Kingdom Notes (Fan channels): 7
-  9. Letters to the Church (Fan channels): 7
-  10. Fatima Bello (People channels): 7
+  4. WorldScope News (Christian Gist channels): 9
+  5. Fatima Bello (People channels): 8
+  6. Hidden Manna (FLOW Prayer Meeting channels): 7
+  7. Daily Bread Word (Fan channels): 6
+  8. God & Me (Fan channels): 6
+  9. Kingdom Spotlight (Fan channels): 6
+  10. Love, God's Way (Fan channels): 6
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
