@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-28T21:22:41.869Z";
+window.UPDATED = "2026-11-28T21:58:12.474Z";
 window.LOG_UPDATED = "2026-11-28 09:47 Accra";
 window.CHANNELS = [
  {
@@ -1868,10 +1868,10 @@ window.CHANNELS = [
   "name": "Faithful Servant",
   "url": "https://www.youtube.com/@FaithfulServant-w8q",
   "icon": "https://yt3.googleusercontent.com/Ly267kf0vpzJwSxOp5Zu7-P-FRR4P-HCHFpYRi24viu1dcqggpPG-yGv0KbvXb0w9NUv0Nhp8h8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 44,
+  "videos": 45,
   "views": 5068,
   "subs": 10,
-  "week": 4,
+  "week": 5,
   "added": 64,
   "scheduled": [
    "2 Nov 06:49, Short 2 Nov 06:51",
@@ -2723,10 +2723,10 @@ window.CHANNELS = [
   "name": "Pillars of Faith",
   "url": "https://www.youtube.com/@PillarsofFaith-d1k",
   "icon": "https://yt3.googleusercontent.com/rn5EQkqQhHlzWXCmdipaGqJ4xqvpDBIVng_tS4DtZLKR7SBqE7GeprgwbHqq8qC8qOuM0RRR_LY=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 43,
+  "videos": 44,
   "views": 3937,
   "subs": 10,
-  "week": 3,
+  "week": 4,
   "added": 92,
   "scheduled": [
    "8 Nov 04:52",
@@ -3705,10 +3705,10 @@ window.CHANNELS = [
   "name": "The Shepherd's Staff",
   "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
   "icon": "https://yt3.googleusercontent.com/m0WWJd-MQKSvdoL0FDl2svBTBWTufgUNxtcgcOX3xTQfPaKWPm3cbC0IQ0yIvqr2wFeR7uI71Tk=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 49,
+  "videos": 50,
   "views": 6678,
   "subs": 38,
-  "week": 3,
+  "week": 4,
   "added": 121,
   "scheduled": [
    "1 Nov 04:56, Short 1 Nov 04:59",

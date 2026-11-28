@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-28T21:22:43.571Z",
- "data_updated": "2026-11-28T21:22:41.869Z",
+ "generated": "2026-11-28T21:58:14.799Z",
+ "data_updated": "2026-11-28T21:58:12.474Z",
  "upload_log_updated": "2026-11-28 09:47 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543038,
   "views": 20642698,
-  "videos": 12199,
-  "videos_this_week": 555,
-  "videos_scheduled": 3
+  "videos": 12202,
+  "videos_this_week": 558,
+  "videos_scheduled": 0
  },
  "channels": [
   {
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 10,
    "views": 5068,
-   "videos": 44,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 45,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1449,9 +1449,9 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 10,
    "views": 3937,
-   "videos": 43,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 44,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 38,
    "views": 6678,
-   "videos": 49,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 50,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
