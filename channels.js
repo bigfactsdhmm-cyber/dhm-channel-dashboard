@@ -4,8 +4,8 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T06:03:29.853Z";
-window.LOG_UPDATED = "2026-11-28 09:47 Accra";
+window.UPDATED = "2026-11-29T06:36:38.811Z";
+window.LOG_UPDATED = "2026-11-29 06:06 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -234,10 +234,10 @@ window.CHANNELS = [
   "name": "Global Faith TV",
   "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
   "icon": "https://yt3.googleusercontent.com/fyfPm8AB1aCGmPH3rq00fyvHBVq0UFNReRsBOStVP2E6zk0ERnwqZfBFMtRGRn_2q9hxff6lDg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 14,
+  "videos": 15,
   "views": 6237,
   "subs": 28,
-  "week": 0,
+  "week": 1,
   "added": 7,
   "scheduled": [
    "3 Oct 18:15",
@@ -273,6 +273,7 @@ window.CHANNELS = [
    "18 Nov 14:40, Short 18 Nov 17:40",
    "24 Nov 18:30, Short 24 Nov 21:30",
    "28 Nov 07:00, Short 28 Nov 10:00",
+   "29 Nov 10:15, Short 29 Nov 13:15",
    "Short 13 Oct 12:30",
    "Short 11 Oct 12:30",
    "Short 10 Oct 12:30",
@@ -2407,7 +2408,7 @@ window.CHANNELS = [
   "videos": 18,
   "views": 1087,
   "subs": 1,
-  "week": 6,
+  "week": 5,
   "added": 81,
   "scheduled": [
    "29 Sep 17:35, Short 29 Sep 12:35",
@@ -4640,7 +4641,7 @@ window.CHANNELS = [
   "name": "Stir It Up Official",
   "url": "https://www.youtube.com/@StirItUp123",
   "icon": "https://yt3.googleusercontent.com/jcS4Dpl7LxBj3zDAMai5sxiuwd_Pg-Q2E-calYz5xiW2yr322kfqJ_QsFCR1kYVA_6YSpD7WeA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 149,
+  "videos": 150,
   "views": 18784,
   "subs": 1400,
   "week": 3,
@@ -4662,10 +4663,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@StirItUpEU",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mhpdt52gf-ewuMICMSpf58jqqKXetktX-rAgmJkXZktJrVu4vDkBYngfAtIfmb6uJy3w=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 4,
+  "videos": 5,
   "views": 146,
   "subs": 3,
-  "week": 0,
+  "week": 1,
   "added": 153,
   "scheduled": [
    "12 Oct 18:20",
@@ -5411,10 +5412,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@Predestinationus",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kQb66_r-tkBEn2iZDFhJ2GG4iHBNhSUfLuMmYXH4kfLpzB1eRO46tXEjwegiB59Ph2gg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 1,
+  "videos": 2,
   "views": 12,
   "subs": 0,
-  "week": 0,
+  "week": 1,
   "added": 189,
   "scheduled": [
    "Short 20 Nov 13:00"
@@ -5426,10 +5427,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@SweetInfluenceOfTheHolySpirit",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_n-ipYGNyWfz12ONyTS5rSab8KjOyO2zchxWqeHFrPUeLIIa2HS4OmlreGaAFKDd_6j1g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 1,
+  "videos": 2,
   "views": 150,
   "subs": 2,
-  "week": 0,
+  "week": 1,
   "added": 190,
   "scheduled": [
    "Short 20 Nov 13:30"
@@ -5547,10 +5548,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@FightTheGoodFightgh",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mMRF-rcRa9b_yXNV-hvxnhOm6TnYsgR_H4o8INMq8xI4X1RzG0FqBQ7ldbX62yXqGQeA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 1,
+  "videos": 2,
   "views": 40,
   "subs": 1,
-  "week": 0,
+  "week": 1,
   "added": 198,
   "scheduled": [
    "Short 20 Nov 21:30"
@@ -5863,10 +5864,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@AminaHassanAli-z6j",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_lqybv1ymmQZzV-g7nROuYqYvRtqWJrzgIBL02smStPjjYqrzc547dVBcr4Ak5lP7MDAg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 119,
   "subs": 0,
-  "week": 2,
+  "week": 3,
   "added": 218,
   "scheduled": [
    "22 Nov 13:50, Short 22 Nov 16:50"

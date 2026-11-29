@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T06:03:29.996Z",
- "data_updated": "2026-11-29T06:03:29.853Z",
- "upload_log_updated": "2026-11-28 09:47 Accra",
+ "generated": "2026-11-29T06:36:38.935Z",
+ "data_updated": "2026-11-29T06:36:38.811Z",
+ "upload_log_updated": "2026-11-29 06:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543068,
   "views": 20673217,
-  "videos": 12215,
-  "videos_this_week": 567,
-  "videos_scheduled": 17
+  "videos": 12222,
+  "videos_this_week": 572,
+  "videos_scheduled": 18
  },
  "channels": [
   {
@@ -429,8 +429,8 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 28,
    "views": 6237,
-   "videos": 14,
-   "videos_this_week": 0,
+   "videos": 15,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -443,7 +443,7 @@
    "views": 127248,
    "videos": 77,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "subscribers": 1,
    "views": 1087,
    "videos": 18,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1400,
    "views": 18784,
-   "videos": 149,
+   "videos": 150,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2181,8 +2181,8 @@
    "url": "https://www.youtube.com/@StirItUpEU",
    "subscribers": 3,
    "views": 146,
-   "videos": 4,
-   "videos_this_week": 0,
+   "videos": 5,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2601,8 +2601,8 @@
    "url": "https://www.youtube.com/@Predestinationus",
    "subscribers": 0,
    "views": 12,
-   "videos": 1,
-   "videos_this_week": 0,
+   "videos": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2613,8 +2613,8 @@
    "url": "https://www.youtube.com/@SweetInfluenceOfTheHolySpirit",
    "subscribers": 2,
    "views": 150,
-   "videos": 1,
-   "videos_this_week": 0,
+   "videos": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2709,8 +2709,8 @@
    "url": "https://www.youtube.com/@FightTheGoodFightgh",
    "subscribers": 1,
    "views": 40,
-   "videos": 1,
-   "videos_this_week": 0,
+   "videos": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2949,8 +2949,8 @@
    "url": "https://www.youtube.com/@AminaHassanAli-z6j",
    "subscribers": 0,
    "views": 119,
-   "videos": 2,
-   "videos_this_week": 2,
+   "videos": 3,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
