@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T00:09:21.370Z",
- "data_updated": "2026-11-29T00:09:21.262Z",
+ "generated": "2026-11-29T00:42:24.979Z",
+ "data_updated": "2026-11-29T00:42:24.869Z",
  "upload_log_updated": "2026-11-28 09:47 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543038,
-  "views": 20642699,
-  "videos": 12201,
-  "videos_this_week": 557,
+  "views": 20642700,
+  "videos": 12202,
+  "videos_this_week": 558,
   "videos_scheduled": 0
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5593,
+   "views": 5594,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1113,8 +1113,8 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 10,
    "views": 5068,
-   "videos": 44,
-   "videos_this_week": 4,
+   "videos": 45,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
