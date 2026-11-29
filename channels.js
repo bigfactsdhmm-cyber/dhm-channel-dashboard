@@ -4,8 +4,8 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T06:36:38.811Z";
-window.LOG_UPDATED = "2026-11-29 06:06 Accra";
+window.UPDATED = "2026-11-29T07:09:31.333Z";
+window.LOG_UPDATED = "2026-11-29 06:59 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -155,7 +155,7 @@ window.CHANNELS = [
   "name": "Fire Power Network",
   "url": "https://www.youtube.com/@FirePowerNetwork",
   "icon": "https://yt3.googleusercontent.com/y1pEd3irz49tqsOLbzghI53SwxUGPT-lASs00Y2-T9y3zNyvIlsk6gsIJsIyfpWOeVE11E74mA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 56,
+  "videos": 57,
   "views": 8973,
   "subs": 1270,
   "week": 3,
@@ -212,10 +212,10 @@ window.CHANNELS = [
   "name": "Global Buzz",
   "url": "https://www.youtube.com/@GlobalBuzz-k3o",
   "icon": "https://yt3.googleusercontent.com/-Sw_FOZoH0R2ItXgkaihIJSvT-F88uwlZxLedrXWMmGCqLNQt2nbYfYCCdPDwgNjdx1s8H9JuB8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 14,
+  "videos": 15,
   "views": 1008,
   "subs": 2,
-  "week": 2,
+  "week": 3,
   "added": 6,
   "scheduled": [
    "29 Sep 17:05, Short 29 Sep 12:05",
@@ -224,6 +224,7 @@ window.CHANNELS = [
    "5 Oct 17:05",
    "20 Nov 13:10, Short 20 Nov 16:10",
    "22 Nov 14:40, Short 22 Nov 17:40",
+   "29 Nov 12:00, Short 29 Nov 15:00",
    "Short 13 Oct 12:05",
    "Short 6 Oct 12:05",
    "Short 5 Oct 12:05"
@@ -246,6 +247,7 @@ window.CHANNELS = [
    "Short 21 Oct 13:15",
    "13 Oct 17:40",
    "18 Nov 14:30, Short 18 Nov 17:30",
+   "29 Nov 10:30, Short 29 Nov 13:30",
    "Short 19 Oct 13:48",
    "Short 13 Oct 12:40"
   ]
@@ -1288,10 +1290,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@WorldConnect-m9q",
   "icon": "https://yt3.googleusercontent.com/q8p6XK6aNQZMElI-tBbrAlR-OTesFFpDuRUyqay76hXru00VsmW0Iu4qTXY9qm5cgTsx-oMbCg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 14,
+  "videos": 15,
   "views": 1302,
   "subs": 6,
-  "week": 1,
+  "week": 2,
   "added": 45,
   "scheduled": [
    "29 Sep 17:20",
@@ -1303,6 +1305,7 @@ window.CHANNELS = [
    "5 Oct 17:20",
    "1 Oct 06:28, Short 1 Oct 06:29",
    "22 Nov 14:00",
+   "29 Nov 12:45, Short 29 Nov 15:45",
    "Short 14 Oct 12:20",
    "Short 9 Oct 12:20",
    "Short 5 Oct 12:20"
@@ -1338,10 +1341,10 @@ window.CHANNELS = [
   "name": "After the Service",
   "url": "https://www.youtube.com/@AftertheService-h7h",
   "icon": "https://yt3.googleusercontent.com/QQHg3uo8sb0cp3a5VkktSxHS7lDMEYrmahwQKpAx-hbzJ60P9p22Ivoaab839h4u0B__ANsyVtg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 17,
+  "videos": 18,
   "views": 1659,
   "subs": 1,
-  "week": 4,
+  "week": 5,
   "added": 47,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -2372,7 +2375,7 @@ window.CHANNELS = [
   "videos": 30,
   "views": 1050,
   "subs": 7,
-  "week": 6,
+  "week": 5,
   "added": 80,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -3787,10 +3790,10 @@ window.CHANNELS = [
   "name": "The Vine and Branches",
   "url": "https://www.youtube.com/@TheVineandBranches-f6s",
   "icon": "https://yt3.googleusercontent.com/Xi_PG2h3IirmfqmNWUZ7gqlGXqMro8DRy9ixqizHdBzr0RocMfD3_CgoY3IZ3P3qew95-iBF4OE=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 41,
+  "videos": 42,
   "views": 4128,
   "subs": 11,
-  "week": 2,
+  "week": 3,
   "added": 123,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -3811,6 +3814,7 @@ window.CHANNELS = [
    "18 Nov 11:15, Short 18 Nov 14:15",
    "20 Nov 17:30, Short 20 Nov 20:30",
    "22 Nov 17:00, Short 22 Nov 20:00",
+   "29 Nov 12:30, Short 29 Nov 15:30",
    "Short 18 Oct 13:29",
    "Short 11 Oct 12:30",
    "Short 8 Oct 12:00",
@@ -4678,6 +4682,7 @@ window.CHANNELS = [
    "3 Oct 18:20",
    "29 Sep 17:55",
    "20 Nov 13:21, Short 20 Nov 16:21",
+   "29 Nov 11:15, Short 29 Nov 14:15",
    "Short 12 Oct 12:20",
    "Short 11 Oct 12:20",
    "Short 7 Oct 12:20",
@@ -5418,7 +5423,8 @@ window.CHANNELS = [
   "week": 1,
   "added": 189,
   "scheduled": [
-   "Short 20 Nov 13:00"
+   "Short 20 Nov 13:00",
+   "29 Nov 11:00, Short 29 Nov 14:00"
   ]
  },
  {
@@ -5433,7 +5439,8 @@ window.CHANNELS = [
   "week": 1,
   "added": 190,
   "scheduled": [
-   "Short 20 Nov 13:30"
+   "Short 20 Nov 13:30",
+   "29 Nov 11:30, Short 29 Nov 14:30"
   ]
  },
  {
@@ -5554,7 +5561,8 @@ window.CHANNELS = [
   "week": 1,
   "added": 198,
   "scheduled": [
-   "Short 20 Nov 21:30"
+   "Short 20 Nov 21:30",
+   "29 Nov 10:45, Short 29 Nov 13:45"
   ]
  },
  {
@@ -5718,13 +5726,14 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@KofiAsante-g2o",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kedlxAby9tBfPJkXZ8EQhn6bmlgHTDhb0RGpWJWrn_Xk7rZowkOmPXdaOCOCTpsF7fXg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 349,
   "subs": 0,
-  "week": 2,
+  "week": 3,
   "added": 209,
   "scheduled": [
-   "22 Nov 11:30, Short 22 Nov 14:30"
+   "22 Nov 11:30, Short 22 Nov 14:30",
+   "29 Nov 12:15, Short 29 Nov 15:15"
   ]
  },
  {
@@ -5816,10 +5825,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nLOZiVoOnOY9sRG6PEfbeJQZgNEc94Ld_-R0YhapW-QHpFlNNHtQIwpPu8VJKX5wVYKg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 4,
+  "videos": 5,
   "views": 2891,
   "subs": 7,
-  "week": 4,
+  "week": 5,
   "added": 215,
   "scheduled": [
    "22 Nov 13:20, Short 22 Nov 16:20",
@@ -5870,7 +5879,8 @@ window.CHANNELS = [
   "week": 3,
   "added": 218,
   "scheduled": [
-   "22 Nov 13:50, Short 22 Nov 16:50"
+   "22 Nov 13:50, Short 22 Nov 16:50",
+   "29 Nov 11:45, Short 29 Nov 14:45"
   ]
  },
  {

@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T06:36:38.935Z",
- "data_updated": "2026-11-29T06:36:38.811Z",
- "upload_log_updated": "2026-11-29 06:06 Accra",
+ "generated": "2026-11-29T07:09:31.455Z",
+ "data_updated": "2026-11-29T07:09:31.333Z",
+ "upload_log_updated": "2026-11-29 06:59 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543068,
   "views": 20673217,
-  "videos": 12222,
-  "videos_this_week": 572,
-  "videos_scheduled": 18
+  "videos": 12229,
+  "videos_this_week": 577,
+  "videos_scheduled": 37
  },
  "channels": [
   {
@@ -393,9 +393,9 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1270,
    "views": 8973,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1008,
-   "videos": 14,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 15,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -431,7 +431,7 @@
    "views": 6237,
    "videos": 15,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 6,
    "views": 1302,
-   "videos": 14,
-   "videos_this_week": 1,
-   "scheduled": 0,
+   "videos": 15,
+   "videos_this_week": 2,
+   "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 1659,
-   "videos": 17,
-   "videos_this_week": 4,
+   "videos": 18,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1306,7 +1306,7 @@
    "subscribers": 7,
    "views": 1050,
    "videos": 30,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1821,9 +1821,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 11,
    "views": 4128,
-   "videos": 41,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 42,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2183,7 +2183,7 @@
    "views": 146,
    "videos": 5,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2603,7 +2603,7 @@
    "views": 12,
    "videos": 2,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2615,7 +2615,7 @@
    "views": 150,
    "videos": 2,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2711,7 +2711,7 @@
    "views": 40,
    "videos": 2,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2841,9 +2841,9 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 0,
    "views": 349,
-   "videos": 2,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 3,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2913,8 +2913,8 @@
    "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
    "subscribers": 7,
    "views": 2891,
-   "videos": 4,
-   "videos_this_week": 4,
+   "videos": 5,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2951,7 +2951,7 @@
    "views": 119,
    "videos": 3,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
