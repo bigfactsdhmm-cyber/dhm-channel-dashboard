@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-28T23:05:39.282Z",
- "data_updated": "2026-11-28T23:05:39.173Z",
+ "generated": "2026-11-29T00:09:21.370Z",
+ "data_updated": "2026-11-29T00:09:21.262Z",
  "upload_log_updated": "2026-11-28 09:47 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543038,
-  "views": 20642698,
-  "videos": 12202,
-  "videos_this_week": 558,
+  "views": 20642699,
+  "videos": 12201,
+  "videos_this_week": 557,
   "videos_scheduled": 0
  },
  "channels": [
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 618,
-   "views": 47927,
+   "views": 47928,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1113,8 +1113,8 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 10,
    "views": 5068,
-   "videos": 45,
-   "videos_this_week": 5,
+   "videos": 44,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
