@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T05:30:17.070Z",
- "data_updated": "2026-11-29T05:30:16.911Z",
+ "generated": "2026-11-29T06:03:29.996Z",
+ "data_updated": "2026-11-29T06:03:29.853Z",
  "upload_log_updated": "2026-11-28 09:47 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543068,
   "views": 20673217,
-  "videos": 12209,
-  "videos_this_week": 563,
-  "videos_scheduled": 0
+  "videos": 12215,
+  "videos_this_week": 567,
+  "videos_scheduled": 17
  },
  "channels": [
   {
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 3923,
-   "videos": 36,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 37,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -395,7 +395,7 @@
    "views": 8973,
    "videos": 56,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 127248,
-   "videos": 76,
-   "videos_this_week": 4,
+   "videos": 77,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -526,7 +526,7 @@
    "subscribers": 3,
    "views": 1537,
    "videos": 22,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3512,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1130,
    "views": 6922,
-   "videos": 89,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 90,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 10282,
-   "videos": 139,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 140,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2111,7 +2111,7 @@
    "views": 11473,
    "videos": 143,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 31620,
    "videos": 88,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 229487,
-   "videos": 339,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 340,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2171,7 +2171,7 @@
    "views": 18784,
    "videos": 149,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {

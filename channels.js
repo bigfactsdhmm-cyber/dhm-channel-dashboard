@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T05:30:16.911Z";
+window.UPDATED = "2026-11-29T06:03:29.853Z";
 window.LOG_UPDATED = "2026-11-28 09:47 Accra";
 window.CHANNELS = [
  {
@@ -75,10 +75,10 @@ window.CHANNELS = [
   "name": "Evangelism By Fire",
   "url": "https://www.youtube.com/@EvangelismByFire123",
   "icon": "https://yt3.googleusercontent.com/zR6ntyPY5V8hz-eKBZ2wJ6AF_oaA6to2z7WKjw9dNEzjx7BwpYH5-Y-NukJtNIOwyH5s1JiPmw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 36,
+  "videos": 37,
   "views": 3923,
   "subs": 1130,
-  "week": 4,
+  "week": 5,
   "added": 2,
   "scheduled": [
    "29 Sep 18:40",
@@ -95,6 +95,7 @@ window.CHANNELS = [
    "4 Oct 18:40",
    "20 Nov 13:02, Short 20 Nov 16:02",
    "24 Nov 19:00, Short 24 Nov 22:00",
+   "29 Nov 08:30, Short 29 Nov 11:30",
    "Short 13 Oct 12:40",
    "Short 12 Oct 12:40",
    "Short 11 Oct 12:40",
@@ -169,6 +170,7 @@ window.CHANNELS = [
    "4 Oct 18:50, Short 4 Oct 12:50",
    "18 Nov 14:20, Short 18 Nov 17:20",
    "22 Nov 10:00, Short 22 Nov 13:00",
+   "29 Nov 07:00, Short 29 Nov 10:00",
    "Short 19 Oct 13:40",
    "Short 14 Oct 12:50",
    "Short 6 Oct 12:50",
@@ -253,10 +255,10 @@ window.CHANNELS = [
   "name": "Glorious Impartation",
   "url": "https://www.youtube.com/@GloriousImpartation",
   "icon": "https://yt3.googleusercontent.com/wMmheTde_PDxGLiALvG9nIoNAvyFpuQ6Mg7EcydAWaqQa0K_ik82zzAMal_Hx4xLvaEiD5LuNQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 76,
+  "videos": 77,
   "views": 127248,
   "subs": 7740,
-  "week": 4,
+  "week": 5,
   "added": 8,
   "scheduled": [
    "29 Sep 17:30",
@@ -477,7 +479,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 1537,
   "subs": 3,
-  "week": 6,
+  "week": 5,
   "added": 15,
   "scheduled": [
    "3 Oct 18:35",
@@ -1249,7 +1251,7 @@ window.CHANNELS = [
   "name": "Word Signs Wonders",
   "url": "https://www.youtube.com/@WordSignsWonders",
   "icon": "https://yt3.googleusercontent.com/i9x3Uv8UcSNA8jTpfcmnCTBsejZ0r4I9ueyzcrREQxdJIwaAz7XjazFcHxLsOKcCYDSH3xKdig=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 52,
+  "videos": 53,
   "views": 3512,
   "subs": 1070,
   "week": 1,
@@ -1269,6 +1271,7 @@ window.CHANNELS = [
    "18 Nov 11:45, Short 18 Nov 14:45",
    "20 Nov 13:11, Short 20 Nov 16:11",
    "21 Nov 06:00, Short 21 Nov 09:00",
+   "29 Nov 06:00, Short 29 Nov 09:00",
    "Short 18 Oct 14:49",
    "Short 13 Oct 12:05",
    "Short 11 Oct 12:05",
@@ -4270,10 +4273,10 @@ window.CHANNELS = [
   "name": "Many Are Called",
   "url": "https://www.youtube.com/@manyarecalled123",
   "icon": "https://yt3.googleusercontent.com/njA9PYdoWqnwhBmOhgvKyMoCwGuVwrO2N9wXciDcZuwpy21mfGJkOFYaWUoxcj11Z1Hwt777=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 89,
+  "videos": 90,
   "views": 6922,
   "subs": 1130,
-  "week": 4,
+  "week": 5,
   "added": 139,
   "scheduled": [
    "30 Oct 09:23, Short 30 Oct 09:30",
@@ -4296,6 +4299,7 @@ window.CHANNELS = [
    "9 Nov 09:37, Short 9 Nov 09:37",
    "22 Nov 11:00, Short 22 Nov 14:00",
    "25 Nov 06:00, Short 25 Nov 09:00",
+   "29 Nov 09:30, Short 29 Nov 12:30",
    "Short 24 Oct 12:45",
    "Short 19 Oct 14:52",
    "Short 17 Oct 22:35",
@@ -4446,10 +4450,10 @@ window.CHANNELS = [
   "name": "Holy Hill",
   "url": "https://www.youtube.com/@HolyHill100",
   "icon": "https://yt3.googleusercontent.com/JjImjx5lOtYfDg8CfGMCCb6D7A68s5Dk4aPw2g11wiMCWBaO4kvSIObBaAnzJfif-qWAr90eKlM=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 139,
+  "videos": 140,
   "views": 10282,
   "subs": 1160,
-  "week": 4,
+  "week": 5,
   "added": 145,
   "scheduled": [
    "19 Oct 19:56",
@@ -4464,6 +4468,7 @@ window.CHANNELS = [
    "18 Nov 15:00, Short 18 Nov 18:00",
    "22 Nov 10:30, Short 22 Nov 13:30",
    "24 Nov 20:00, Short 24 Nov 23:00",
+   "29 Nov 09:00, Short 29 Nov 12:00",
    "Short 19 Oct 13:56",
    "Short 11 Oct 12:10",
    "Short 10 Oct 12:10",
@@ -4515,6 +4520,7 @@ window.CHANNELS = [
    "5 Oct 18:30",
    "9 Nov 08:57, Short 9 Nov 08:57",
    "22 Nov 10:15, Short 22 Nov 13:15",
+   "29 Nov 07:30, Short 29 Nov 10:30",
    "Short 17 Oct 12:30",
    "Short 16 Oct 12:30",
    "Short 15 Oct 12:30",
@@ -4544,6 +4550,7 @@ window.CHANNELS = [
    "13 Oct 18:20",
    "9 Nov 08:45, Short 9 Nov 08:45",
    "24 Nov 18:00, Short 24 Nov 21:00",
+   "29 Nov 08:00, Short 29 Nov 11:00",
    "Short 17 Oct 12:20",
    "Short 16 Oct 12:20",
    "Short 15 Oct 12:20",
@@ -4555,10 +4562,10 @@ window.CHANNELS = [
   "name": "Dag Heward-Mills Church Channel",
   "url": "https://www.youtube.com/@DagHeward-MillsChurch",
   "icon": "https://yt3.googleusercontent.com/KmJeoAODZZiGAYOp8tqT9uo-cXGiHSTm6t1uSThg-8FxkL6v17Qv0CuNfkSrNQQoZ4OOHQDe=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 339,
+  "videos": 340,
   "views": 229487,
   "subs": 14400,
-  "week": 4,
+  "week": 5,
   "added": 149,
   "scheduled": [
    "16 Oct 17:45",
@@ -4577,6 +4584,7 @@ window.CHANNELS = [
    "20 Nov 16:48, Short 20 Nov 19:48",
    "22 Nov 16:30, Short 22 Nov 19:30",
    "28 Nov 10:15, Short 28 Nov 13:15",
+   "29 Nov 10:00, Short 29 Nov 13:00",
    "Short 14 Oct 12:45",
    "Short 13 Oct 12:45",
    "Short 11 Oct 12:45",
@@ -4642,6 +4650,7 @@ window.CHANNELS = [
    "10 Oct 18:20",
    "9 Oct 18:20",
    "22 Nov 09:30, Short 22 Nov 12:30",
+   "29 Nov 06:30, Short 29 Nov 09:30",
    "Short 13 Oct 12:20",
    "Short 10 Oct 12:20",
    "Short 9 Oct 12:20"
