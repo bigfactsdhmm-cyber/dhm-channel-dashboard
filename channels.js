@@ -1,11 +1,11 @@
 window.CREATED = 254;
-window.PLATFORMS = [{"platform":"Odysee","week":0,"views":1296,"name":"Pastors Conferences - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillspastorsconferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCKzD1RcWFLKLqJCUXYryztQ","videos":332,"followers":89,"latest":"2026-08-26"},{"platform":"Odysee","week":0,"views":200,"name":"Dag Heward-Mills - Revival at 7 ","url":"https://odysee.com/@daghewardmillsrevivalat7","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC4kZIrxs5mEBIfSkdz3cUXg","videos":65,"followers":38,"latest":"2024-05-16"},{"platform":"Odysee","week":0,"views":182,"name":"Impartation Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsimpartationservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCvUCYkSiLBDvk6mN9T0jKBg","videos":57,"followers":75,"latest":"2024-05-16"},{"platform":"Odysee","week":0,"views":1930,"name":"Dag Heward-Mills Flow Prayer Meetings","url":"https://odysee.com/@FlowChurchServices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g","videos":198,"followers":80,"latest":"2026-11-20"},{"platform":"Odysee","week":0,"views":83,"name":"Dag Heward-Mills GTWC International Conferences","url":"https://odysee.com/@GiveThyselfWhollyInternationalConferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/5be70208f1d3a9b50c1252ac7171acce.webp","videos":58,"followers":34,"latest":"2024-05-22"},{"platform":"Odysee","week":0,"views":598,"name":"Flow Church Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsflowchurchservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/1230442043d11f6c6776c26fbe0bfcc2.webp","videos":185,"followers":49,"latest":"2026-08-19"},{"platform":"Rumble","url":"https://rumble.com/c/DagHewardMills","videos":1,"views":64,"latest":"2026-05-06","name":"Dag Heward-Mills","icon":"https://hugh.cdn.rumble.cloud/video/z8/j/N/x/D/jNxDa.baa-DagHewardMills-svh1xh.jpeg","followers":205},{"platform":"Rumble","url":"https://rumble.com/c/c-6260523","videos":127,"views":47928,"latest":"2026-11-11","name":"Dag Heward-Mills Conventions","icon":"https://hugh.cdn.rumble.cloud/video/z8/R/C/4/x/RC4xa.baa-DagHewardMillsConventions-sdk0es.jpeg","followers":618},{"platform":"Rumble","url":"https://rumble.com/c/c-6116724","videos":8,"views":1862,"latest":"","name":"Dag Heward-Mills Shepherds' Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg","followers":273},{"platform":"Rumble","url":"https://rumble.com/c/daghewardmillstuesdayservices","videos":125,"views":3333,"latest":"","name":"Dag Heward-Mills Tuesday Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/Q/E/5/x/QE5xa.baa-DagHewardMillsTuesdayServ-sdl899.jpeg","followers":253},{"platform":"Rumble","url":"https://rumble.com/c/c-6264812","videos":273,"views":4215,"latest":"","name":"Dag Heward-Mills Korle Gonno","icon":"https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg","followers":238},{"platform":"Rumble","url":"https://rumble.com/c/c-6257904","videos":29,"views":2510,"latest":"","name":"Dag Heward-Mills Wisdom Impartation Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/W/Z/3/x/WZ3xa.baa-WisdomImpartationDagHewar-sdjbxq.jpeg","followers":253},{"platform":"Rumble","url":"https://rumble.com/c/c-7805020","videos":18,"views":1204,"latest":"2026-09-11","name":"Dag Heward-Mills Love First Church Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg","followers":69},{"platform":"BitChute","url":"https://www.bitchute.com/channel/Mg7id7fz3eCF/","name":"Dag Heward-Mills Qodesh","icon":"https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg","followers":5,"videos":131,"views":5594,"week":0,"latest":"2025-11-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/4MgIaXadefNI/","name":"Dag Heward-Mills Iron Sharpeneth Iron","icon":"https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg","followers":5,"videos":142,"views":11533,"week":0,"latest":"2024-07-03"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/11UXeAys0iQY/","name":"Dag Heward-Mills Miracle Wave Conventions","icon":"https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg","followers":5,"videos":19,"views":5153,"week":0,"latest":"2024-06-14"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/0PiH10KPVZix/","name":"Dag Heward-Mills Overcomers Services","icon":"https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg","followers":5,"videos":11,"views":184,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/zVljk4VmyC9q/","name":"Dag Heward-Mills Leaders Services","icon":"https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg","followers":5,"videos":10,"views":241,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/kwaYujwB7XMk/","name":"Dag Heward-Mills Unquenchable Fire Services","icon":"https://static-3.bitchute.com/live/channel_images/kwaYujwB7XMk/qgyjIBDToylbdJrx8NoKJ2ll_large.jpg","followers":4,"videos":32,"views":429,"week":0,"latest":"2024-06-13"}];
+window.PLATFORMS = [{"platform":"Odysee","week":0,"views":1296,"name":"Pastors Conferences - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillspastorsconferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCKzD1RcWFLKLqJCUXYryztQ","videos":332,"followers":89,"latest":"2026-08-26"},{"platform":"Odysee","week":0,"views":200,"name":"Dag Heward-Mills - Revival at 7 ","url":"https://odysee.com/@daghewardmillsrevivalat7","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC4kZIrxs5mEBIfSkdz3cUXg","videos":65,"followers":38,"latest":"2024-05-16"},{"platform":"Odysee","week":0,"views":182,"name":"Impartation Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsimpartationservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCvUCYkSiLBDvk6mN9T0jKBg","videos":57,"followers":75,"latest":"2024-05-16"},{"platform":"Odysee","week":1,"views":1930,"name":"Dag Heward-Mills Flow Prayer Meetings","url":"https://odysee.com/@FlowChurchServices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g","videos":199,"followers":80,"latest":"2026-11-27"},{"platform":"Odysee","week":0,"views":83,"name":"Dag Heward-Mills GTWC International Conferences","url":"https://odysee.com/@GiveThyselfWhollyInternationalConferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/5be70208f1d3a9b50c1252ac7171acce.webp","videos":58,"followers":34,"latest":"2024-05-22"},{"platform":"Odysee","week":0,"views":598,"name":"Flow Church Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsflowchurchservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/1230442043d11f6c6776c26fbe0bfcc2.webp","videos":185,"followers":49,"latest":"2026-08-19"},{"platform":"Rumble","url":"https://rumble.com/c/DagHewardMills","videos":1,"views":64,"latest":"2026-05-06","name":"Dag Heward-Mills","icon":"https://hugh.cdn.rumble.cloud/video/z8/j/N/x/D/jNxDa.baa-DagHewardMills-svh1xh.jpeg","followers":205},{"platform":"Rumble","url":"https://rumble.com/c/c-6260523","videos":127,"views":47928,"latest":"2026-11-11","name":"Dag Heward-Mills Conventions","icon":"https://hugh.cdn.rumble.cloud/video/z8/R/C/4/x/RC4xa.baa-DagHewardMillsConventions-sdk0es.jpeg","followers":618},{"platform":"Rumble","url":"https://rumble.com/c/c-6116724","videos":8,"views":1862,"latest":"","name":"Dag Heward-Mills Shepherds' Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg","followers":273},{"platform":"Rumble","url":"https://rumble.com/c/daghewardmillstuesdayservices","videos":125,"views":3333,"latest":"","name":"Dag Heward-Mills Tuesday Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/Q/E/5/x/QE5xa.baa-DagHewardMillsTuesdayServ-sdl899.jpeg","followers":253},{"platform":"Rumble","url":"https://rumble.com/c/c-6264812","videos":273,"views":4215,"latest":"","name":"Dag Heward-Mills Korle Gonno","icon":"https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg","followers":238},{"platform":"Rumble","url":"https://rumble.com/c/c-6257904","videos":29,"views":2510,"latest":"","name":"Dag Heward-Mills Wisdom Impartation Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/W/Z/3/x/WZ3xa.baa-WisdomImpartationDagHewar-sdjbxq.jpeg","followers":253},{"platform":"Rumble","url":"https://rumble.com/c/c-7805020","videos":18,"views":1204,"latest":"2026-09-11","name":"Dag Heward-Mills Love First Church Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg","followers":69},{"platform":"BitChute","url":"https://www.bitchute.com/channel/Mg7id7fz3eCF/","name":"Dag Heward-Mills Qodesh","icon":"https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg","followers":5,"videos":131,"views":5594,"week":0,"latest":"2025-11-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/4MgIaXadefNI/","name":"Dag Heward-Mills Iron Sharpeneth Iron","icon":"https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg","followers":5,"videos":142,"views":11533,"week":0,"latest":"2024-07-03"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/11UXeAys0iQY/","name":"Dag Heward-Mills Miracle Wave Conventions","icon":"https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg","followers":5,"videos":19,"views":5153,"week":0,"latest":"2024-06-14"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/0PiH10KPVZix/","name":"Dag Heward-Mills Overcomers Services","icon":"https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg","followers":5,"videos":11,"views":184,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/zVljk4VmyC9q/","name":"Dag Heward-Mills Leaders Services","icon":"https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg","followers":5,"videos":10,"views":241,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/kwaYujwB7XMk/","name":"Dag Heward-Mills Unquenchable Fire Services","icon":"https://static-3.bitchute.com/live/channel_images/kwaYujwB7XMk/qgyjIBDToylbdJrx8NoKJ2ll_large.jpg","followers":4,"videos":32,"views":429,"week":0,"latest":"2024-06-13"}];
 window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","url":"https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A","icon":"https://yt3.ggpht.com/e5VUjC_1AfYQvBzY43JZNi2MCfqGqLWi4yJ1v7kd6f-xSuamh78Z0BXPs2ZUj35BBhCqgLrc6A=s176-c-k-c0x00ffffff-no-rj","subs":389000,"videos":2203,"views":16261708,"week":15,"videos_api":2203,"api_at":"2026-11-29T05:24:04.411176+00:00"},{"id":"UCVzCxR3llvWZ_CMwI9m4KsQ","name":"Dag Heward-Mills Books Channel","url":"https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ","icon":"https://yt3.ggpht.com/s59XaBmk0vJM_kI1kBV8Bh4VsRQ0lPz1nQdqV8MdvU5lkOTF32dt3fDBHKHQmfp8JWbPzw-wDSc=s176-c-k-c0x00ffffff-no-rj","subs":8640,"videos":826,"views":73511,"week":0,"videos_api":826,"api_at":"2026-11-29T05:24:04.411176+00:00"},{"id":"UCqCPZBYsAPQmy3OpjXbpPew","name":"Dag Heward-Mills Loyalty Channel","url":"https://www.youtube.com/channel/UCqCPZBYsAPQmy3OpjXbpPew","icon":"https://yt3.ggpht.com/eUDB8fKdaJU598OQfQh0pfLuZVBDzChYLqQpYgna5m_NvYXGiDsPaJGZPQ--q9AtxedleVOX=s176-c-k-c0x00ffffff-no-rj","subs":9610,"videos":115,"views":33189,"week":0,"videos_api":115,"api_at":"2026-11-29T05:24:04.411176+00:00"},{"id":"UCkzOt9a_U5VnikkQ0lcmN9w","name":"Dag Heward-Mills Camps Channel","url":"https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w","icon":"https://yt3.ggpht.com/YGgxlEQVonz5WWrwNsVYGmJ1x0DNYVFGJGVcio4xo_doobofTCxTwwUkUW2WTYL5R3atL2urRw=s176-c-k-c0x00ffffff-no-rj","subs":26900,"videos":1763,"views":1710397,"week":0,"videos_api":1763,"api_at":"2026-11-29T05:24:04.411176+00:00"},{"id":"UChldDpbRRb5tSvmS7S1oNMw","name":"Dag Heward-Mills Conference (GTWC) Channel","url":"https://www.youtube.com/channel/UChldDpbRRb5tSvmS7S1oNMw","icon":"https://yt3.ggpht.com/lbjQyRHToD1FpaQu6IjD9izhS3ExJtA1tRUEKM5p-qUFxBR0V32SQBWl8huMEVWvA4bNvoYd=s176-c-k-c0x00ffffff-no-rj","subs":15800,"videos":475,"views":541836,"week":0,"videos_api":475,"api_at":"2026-11-29T05:24:04.411176+00:00"},{"id":"UCYYQSrD0b_1jtYN649pJOUQ","name":"Dag Heward-Mills Nations Channel","url":"https://www.youtube.com/channel/UCYYQSrD0b_1jtYN649pJOUQ","icon":"https://yt3.ggpht.com/XGmfsgzYcNPd8YvrJ3yGvMRCFq-jan5jUq98twMtmeT7ZrTe_ZqmC1yrmJEyn33JevRl0OmyYA=s176-c-k-c0x00ffffff-no-rj","subs":13500,"videos":237,"views":149878,"week":0,"videos_api":237,"api_at":"2026-11-29T05:24:04.411176+00:00"},{"id":"UCptt7A7_dtkFvYzDNFnufvQ","name":"Dag Heward-Mills Crusades","url":"https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ","icon":"https://yt3.ggpht.com/Xp7qi1i0KAKP41qERvNqqWVGyaMZWOuovjdARdjOMfHLPRWlxWemeU8OXXFqMYf7GnJ4i2LTVg=s176-c-k-c0x00ffffff-no-rj","subs":14200,"videos":484,"views":110326,"week":0,"videos_api":484,"api_at":"2026-11-29T05:24:04.411176+00:00"},{"id":"UCx0MhYkyJZ-bElQhu1Z43qQ","name":"Dag Heward-Mills Docufilms Channel","url":"https://www.youtube.com/channel/UCx0MhYkyJZ-bElQhu1Z43qQ","icon":"https://yt3.ggpht.com/4L3v2RoUlAe0LCX90Jxpz5246fvU2RvFuIyChOUDEG92r1C1gCanvARkps-t3x9mF4bxrrxH8Q=s176-c-k-c0x00ffffff-no-rj","subs":11000,"videos":49,"views":22379,"week":0,"videos_api":49,"api_at":"2026-11-29T05:24:04.411176+00:00"}];
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T07:09:31.333Z";
-window.LOG_UPDATED = "2026-11-29 06:59 Accra";
+window.UPDATED = "2026-11-29T07:42:41.107Z";
+window.LOG_UPDATED = "2026-11-29 07:34 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -55,10 +55,10 @@ window.CHANNELS = [
   "name": "Divine Voice TV",
   "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
   "icon": "https://yt3.googleusercontent.com/NZZcyOAXtzIGS-bkhdiNJ0J09ImmITJPCuAws_2stvukJFOoxYrK_S3KQ-BT9Gs1j1c8Ce8ELg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 10,
+  "videos": 11,
   "views": 385,
   "subs": 1,
-  "week": 2,
+  "week": 3,
   "added": 1,
   "scheduled": [
    "29 Sep 17:20",
@@ -67,6 +67,7 @@ window.CHANNELS = [
    "13 Oct 17:20",
    "18 Nov 13:40, Short 18 Nov 16:40",
    "23 Nov 13:00, Short 23 Nov 16:00",
+   "29 Nov 13:30, Short 29 Nov 16:30",
    "Short 13 Oct 12:20"
   ]
  },
@@ -413,7 +414,7 @@ window.CHANNELS = [
   "videos": 48,
   "views": 33964,
   "subs": 62,
-  "week": 4,
+  "week": 3,
   "added": 13,
   "scheduled": [
    "28 Sep 18:40",
@@ -1356,6 +1357,7 @@ window.CHANNELS = [
    "20 Nov 13:40, Short 20 Nov 16:40",
    "22 Nov 14:50, Short 22 Nov 17:50",
    "23 Nov 19:15, Short 24 Nov 11:15",
+   "29 Nov 13:00, Short 29 Nov 16:00",
    "Short 13 Oct 12:25",
    "Short 8 Oct 12:00"
   ]
@@ -1401,10 +1403,10 @@ window.CHANNELS = [
   "name": "Ancient Paths",
   "url": "https://www.youtube.com/@AncientPaths-l9s",
   "icon": "https://yt3.googleusercontent.com/JE40RpAAmpzFuZ5GUQjHLeLoZOKvrW7nHOaevRwc9YOwCKmBuYiP85R-KVSYGqngILE3TMlGgg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 677,
   "subs": 3,
-  "week": 2,
+  "week": 3,
   "added": 49,
   "scheduled": [
    "29 Sep 17:45, Short 29 Sep 12:45",
@@ -1413,6 +1415,7 @@ window.CHANNELS = [
    "1 Oct 06:15, Short 1 Oct 06:10",
    "20 Nov 13:29, Short 20 Nov 16:29",
    "23 Nov 13:50, Short 23 Nov 16:50",
+   "29 Nov 13:20, Short 29 Nov 16:20",
    "Short 13 Oct 12:45"
   ]
  },
@@ -2086,10 +2089,10 @@ window.CHANNELS = [
   "name": "Grace Wave TV",
   "url": "https://www.youtube.com/@GraceWaveTV-u5j",
   "icon": "https://yt3.googleusercontent.com/k3Fc387g0vTX8abf-tMIEpNHsAHoKvO8PXkk-dKj_wY-l7RgMK6EXiDSzgj8GrZDsF5Aceu2vcE=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 13,
+  "videos": 14,
   "views": 1591,
   "subs": 5,
-  "week": 2,
+  "week": 3,
   "added": 71,
   "scheduled": [
    "29 Sep 17:55, Short 29 Sep 12:55",
@@ -2328,10 +2331,10 @@ window.CHANNELS = [
   "name": "Kingdom Builders",
   "url": "https://www.youtube.com/@KingdomBuilders-d1p",
   "icon": "https://yt3.googleusercontent.com/FWSZCHGTdgX3bLpRpWdwGjqVJLWWTPw3I5mKxxfcBPK8AP59P7Ow4iAWdHNTzRf_-H0xuA-s=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 51,
+  "videos": 52,
   "views": 10143,
   "subs": 38,
-  "week": 3,
+  "week": 4,
   "added": 79,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -4507,7 +4510,7 @@ window.CHANNELS = [
   "name": "The Art Of Ministry",
   "url": "https://www.youtube.com/@TheArtOfMinistry",
   "icon": "https://yt3.googleusercontent.com/QHmppk25RXS4V-xvQsCBfRniw3A6bQEjNeoxaITNv2s0L94zDcH9f4GlqILfXLm1O4isHYUWvw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 143,
+  "videos": 144,
   "views": 11473,
   "subs": 1270,
   "week": 3,
@@ -4771,7 +4774,8 @@ window.CHANNELS = [
    "24 Nov 18:00",
    "25 Nov 18:00",
    "26 Nov 10:00",
-   "27 Nov 12:00"
+   "27 Nov 12:00",
+   "29 Nov 10:00"
   ]
  },
  {
@@ -4797,7 +4801,8 @@ window.CHANNELS = [
    "24 Nov 12:00",
    "25 Nov 10:00",
    "26 Nov 08:29",
-   "27 Nov 10:00"
+   "27 Nov 10:00",
+   "29 Nov 10:00"
   ]
  },
  {
@@ -4822,7 +4827,8 @@ window.CHANNELS = [
    "19 Nov 09:34",
    "24 Nov 10:00",
    "25 Nov 12:00",
-   "26 Nov 18:00"
+   "26 Nov 18:00",
+   "29 Nov 12:00"
   ]
  },
  {
@@ -4830,10 +4836,10 @@ window.CHANNELS = [
   "name": "Faith World News",
   "url": "https://www.youtube.com/@GlobalFocus24-j1n",
   "icon": "https://yt3.googleusercontent.com/eyij1ptpJ8VfDKSpazwBmuDAr29nUq5VCA2r8keyUPF1g_VNpnDq8WXZWdTwurn7E63DG54p=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 1985,
   "subs": 1,
-  "week": 4,
+  "week": 5,
   "added": 160,
   "scheduled": [
    "9 Nov 12:00",
@@ -4846,7 +4852,8 @@ window.CHANNELS = [
    "24 Nov 10:00",
    "25 Nov 18:00",
    "26 Nov 10:00",
-   "27 Nov 10:00"
+   "27 Nov 10:00",
+   "29 Nov 07:00"
   ]
  },
  {
@@ -4871,7 +4878,8 @@ window.CHANNELS = [
    "19 Nov 10:00",
    "24 Nov 12:00",
    "25 Nov 12:00",
-   "26 Nov 18:00"
+   "26 Nov 18:00",
+   "29 Nov 18:00"
   ]
  },
  {
@@ -4880,10 +4888,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@WorldWatchDaily-x6d",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_lVWraBn0a1sEA_1KpW2SM4uJwy_8yOlTYSuYPSgISNHCLQwyyu6T_DJvcGl5Wq2SmwtA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 74,
   "subs": 1,
-  "week": 3,
+  "week": 4,
   "added": 162,
   "scheduled": [
    "9 Nov 12:00",
@@ -4896,7 +4904,8 @@ window.CHANNELS = [
    "19 Nov 09:32",
    "24 Nov 10:00",
    "27 Nov 07:30",
-   "28 Nov 09:00"
+   "28 Nov 09:00",
+   "29 Nov 07:00"
   ]
  },
  {
@@ -4919,7 +4928,8 @@ window.CHANNELS = [
    "25 Nov 10:00",
    "26 Nov 08:29",
    "27 Nov 12:00",
-   "28 Nov 10:00"
+   "28 Nov 10:00",
+   "29 Nov 18:00"
   ]
  },
  {
@@ -4989,7 +4999,8 @@ window.CHANNELS = [
    "15 Nov 12:00",
    "19 Nov 10:00",
    "25 Nov 08:29",
-   "26 Nov 12:00"
+   "26 Nov 12:00",
+   "29 Nov 12:00"
   ]
  },
  {
@@ -5010,7 +5021,8 @@ window.CHANNELS = [
    "21 Oct 10:43",
    "24 Nov 07:00",
    "25 Nov 10:00",
-   "28 Nov 09:00"
+   "28 Nov 09:00",
+   "29 Nov 12:00"
   ]
  },
  {
@@ -5104,7 +5116,8 @@ window.CHANNELS = [
    "19 Nov 18:00",
    "25 Nov 08:29",
    "26 Nov 08:29",
-   "27 Nov 12:00"
+   "27 Nov 12:00",
+   "29 Nov 18:00"
   ]
  },
  {
@@ -5113,10 +5126,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@TheGlobalDesk-z1z",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_laeprnjeHjiSdCtkIY5ZekgChoopKGcpUw4d6SjxNavZDbGCmy_rqh6gzdnVcZjWhtBQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 18,
+  "videos": 19,
   "views": 214,
   "subs": 2,
-  "week": 4,
+  "week": 5,
   "added": 172,
   "scheduled": [
    "10 Nov 12:00",
@@ -5128,7 +5141,8 @@ window.CHANNELS = [
    "24 Nov 07:00",
    "25 Nov 18:00",
    "26 Nov 10:00",
-   "27 Nov 18:00"
+   "27 Nov 18:00",
+   "29 Nov 07:00"
   ]
  },
  {
@@ -5160,10 +5174,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@NewsHubGlobal-e9w",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nv8CUIQDdwQReKARt8EO2hJzLBVG6vYlndMtqrPLAbhErysRDW9CwEbhllNhAXVn-3gQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 342,
   "subs": 1,
-  "week": 4,
+  "week": 5,
   "added": 174,
   "scheduled": [
    "12 Nov 12:00",
@@ -5177,7 +5191,8 @@ window.CHANNELS = [
    "24 Nov 12:00",
    "26 Nov 08:29",
    "27 Nov 12:00",
-   "28 Nov 10:00"
+   "28 Nov 10:00",
+   "29 Nov 07:00"
   ]
  },
  {
@@ -5199,7 +5214,8 @@ window.CHANNELS = [
    "24 Oct 12:00",
    "19 Nov 09:30",
    "24 Nov 18:00",
-   "27 Nov 07:30"
+   "27 Nov 07:30",
+   "29 Nov 10:00"
   ]
  },
  {
@@ -5832,7 +5848,8 @@ window.CHANNELS = [
   "added": 215,
   "scheduled": [
    "22 Nov 13:20, Short 22 Nov 16:20",
-   "23 Nov 20:00, Short 24 Nov 10:15"
+   "23 Nov 20:00, Short 24 Nov 10:15",
+   "29 Nov 13:10, Short 29 Nov 16:10"
   ]
  },
  {
@@ -5940,7 +5957,8 @@ window.CHANNELS = [
   "week": 5,
   "added": 222,
   "scheduled": [
-   "27 Nov 18:00"
+   "27 Nov 18:00",
+   "29 Nov 10:00"
   ]
  },
  {
