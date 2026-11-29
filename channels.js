@@ -4,8 +4,8 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T07:42:41.107Z";
-window.LOG_UPDATED = "2026-11-29 07:34 Accra";
+window.UPDATED = "2026-11-29T08:56:48.565Z";
+window.LOG_UPDATED = "2026-11-29 08:48 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -411,10 +411,10 @@ window.CHANNELS = [
   "name": "Kingdom Minded",
   "url": "https://www.youtube.com/@KingdomMinded-h4d",
   "icon": "https://yt3.googleusercontent.com/QAuID-4x2xdjqR5hBfrpXJx5Lu3AuO5Ew_QFibnaYYUgPAxJjCHsldKrpUKq5yPVPejqBNesbA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 48,
+  "videos": 49,
   "views": 33964,
   "subs": 62,
-  "week": 3,
+  "week": 4,
   "added": 13,
   "scheduled": [
    "28 Sep 18:40",
@@ -436,6 +436,7 @@ window.CHANNELS = [
    "21 Nov 10:31, Short 21 Nov 13:31",
    "22 Nov 07:30",
    "23 Nov 17:00, Short 23 Nov 20:00",
+   "29 Nov 14:00, Short 29 Nov 17:00",
    "Short 18 Oct 13:00",
    "Short 11 Oct 12:40",
    "Short 8 Oct 12:40",
@@ -451,7 +452,7 @@ window.CHANNELS = [
   "name": "Kingdom Pulse",
   "url": "https://www.youtube.com/@KingdomPulse-j3w",
   "icon": "https://yt3.googleusercontent.com/j6bYn8uzCWFlBovDyPTmiLSqcnWe8KEAonDOs-Px4qrs9mk5CT5-33uSGO-pie6OxtdzvAWwiQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 23,
+  "videos": 24,
   "views": 1636,
   "subs": 2,
   "week": 3,
@@ -469,6 +470,7 @@ window.CHANNELS = [
    "21 Nov 14:40, Short 21 Nov 17:40",
    "22 Nov 08:00",
    "23 Nov 17:10, Short 23 Nov 20:10",
+   "29 Nov 14:10, Short 29 Nov 17:10",
    "Short 19 Oct 14:04",
    "Short 14 Oct 12:45",
    "Short 6 Oct 12:45",
@@ -529,10 +531,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@LetItFlow1",
   "icon": "https://yt3.googleusercontent.com/-C9YJlVgRKGyqIQzBM7tH9n_IGI2Bz-ptzMu2su6XcAscYHazvNSt82Mf2lSnKzUDAbU2bzrB8U=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 58,
+  "videos": 59,
   "views": 3212,
   "subs": 2860,
-  "week": 3,
+  "week": 4,
   "added": 17,
   "scheduled": [
    "29 Sep 17:30",
@@ -540,6 +542,7 @@ window.CHANNELS = [
    "14 Oct 17:30",
    "13 Oct 17:30",
    "5 Oct 17:30",
+   "29 Nov 12:20, Short 29 Nov 15:20",
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
    "Short 6 Oct 12:30"
@@ -640,10 +643,10 @@ window.CHANNELS = [
   "name": "One More Chapter",
   "url": "https://www.youtube.com/@OneMoreChapter-k5s",
   "icon": "https://yt3.googleusercontent.com/p1irAEvaIyJ5yRV15UdhC6JmV-x3cHIEEenUBOPTvZdIbZ-2wJBBqHN4cR3cR2yV5yRGhDgrJQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 860,
   "subs": 4,
-  "week": 2,
+  "week": 3,
   "added": 22,
   "scheduled": [
    "29 Sep 17:30",
@@ -653,6 +656,7 @@ window.CHANNELS = [
    "8 Oct 17:30",
    "20 Nov 13:38, Short 20 Nov 16:38",
    "23 Nov 14:10, Short 23 Nov 17:10",
+   "29 Nov 14:30, Short 29 Nov 17:30",
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
    "Short 8 Oct 12:30"
@@ -712,10 +716,10 @@ window.CHANNELS = [
   "name": "Purpose Network",
   "url": "https://www.youtube.com/@PurposeNetwork-u6z",
   "icon": "https://yt3.googleusercontent.com/r6aqLMz_Hx2f2oc9oiAgh0cHgtyEePcLY5cQ1LJWLNtNKU76vxHE-ik3niGLvKVl7eKdLyP9Ug=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 1035,
   "subs": 3,
-  "week": 2,
+  "week": 3,
   "added": 25,
   "scheduled": [
    "29 Sep 18:35",
@@ -724,6 +728,7 @@ window.CHANNELS = [
    "14 Oct 18:35",
    "18 Nov 20:00, Short 18 Nov 21:30",
    "23 Nov 13:30, Short 23 Nov 16:30",
+   "29 Nov 14:50, Short 29 Nov 17:50",
    "Short 19 Oct 14:28",
    "Short 14 Oct 12:35"
   ]
@@ -759,10 +764,10 @@ window.CHANNELS = [
   "name": "Saint & Stories",
   "url": "https://www.youtube.com/@SaintandStories",
   "icon": "https://yt3.googleusercontent.com/YshqkCIf1qWRxH3JBug-64t0wUbV8LTI_NkvtWOhcVMG72vuxmRvTHO0n2aue8TEG8BND9ooN3E=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 11337,
   "subs": 24,
-  "week": 2,
+  "week": 3,
   "added": 27,
   "scheduled": [
    "29 Sep 18:05",
@@ -774,6 +779,7 @@ window.CHANNELS = [
    "18 Nov 12:00, Short 18 Nov 15:00",
    "21 Nov 13:00, Short 21 Nov 16:00",
    "23 Nov 15:30, Short 23 Nov 18:30",
+   "29 Nov 15:00, Short 29 Nov 18:00",
    "Short 13 Oct 12:50",
    "Short 5 Oct 12:05"
   ]
@@ -943,10 +949,10 @@ window.CHANNELS = [
   "name": "The Peaceful Home",
   "url": "https://www.youtube.com/@ThePeacefulHome-i3b",
   "icon": "https://yt3.googleusercontent.com/65RCsyihJd0zUC1vhHAl5GXj0JFsa5F9hijknlLVFHSO56rH6ie9ppuHVfvqtozhAlJb25NczA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 20,
+  "videos": 21,
   "views": 1470,
   "subs": 8,
-  "week": 4,
+  "week": 5,
   "added": 33,
   "scheduled": [
    "29 Sep 17:15",
@@ -960,6 +966,7 @@ window.CHANNELS = [
    "1 Oct 17:05, Short 1 Oct 12:05",
    "22 Nov 14:10, Short 22 Nov 17:10",
    "23 Nov 18:45, Short 24 Nov 11:00",
+   "29 Nov 15:40, Short 29 Nov 18:40",
    "Short 19 Oct 13:32",
    "Short 15 Oct 12:15",
    "Short 14 Oct 12:15",
@@ -2102,6 +2109,7 @@ window.CHANNELS = [
    "17 Nov 08:30, Short 17 Nov 11:30",
    "18 Nov 14:50, Short 18 Nov 17:50",
    "23 Nov 13:10, Short 23 Nov 16:10",
+   "29 Nov 13:40, Short 29 Nov 16:40",
    "Short 13 Oct 12:55"
   ]
  },
@@ -2133,10 +2141,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@HeavensPerspective-p5s",
   "icon": "https://yt3.googleusercontent.com/_3CH8qdewg0eW0ggA7ad7EPWaj3Ix1rWmFLNikefx1JD2LuJt86w-9wqBZYk8WjaNsUm6OOmaw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 29,
+  "videos": 30,
   "views": 1146,
   "subs": 2,
-  "week": 2,
+  "week": 3,
   "added": 73,
   "scheduled": [
    "29 Sep 17:40, Short 29 Sep 12:40",
@@ -2153,6 +2161,7 @@ window.CHANNELS = [
    "17 Nov 15:10, Short 17 Nov 18:10",
    "20 Nov 12:45, Short 20 Nov 15:45",
    "28 Nov 13:20, Short 28 Nov 16:20",
+   "29 Nov 19:15, Short 29 Nov 21:30",
    "Short 19 Oct 11:40",
    "Short 13 Oct 12:40",
    "Short 11 Oct 12:40",
@@ -2169,10 +2178,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@HiddenManna-j4h",
   "icon": "https://yt3.googleusercontent.com/yFUvatFGJcOQ-41nJhrjoRrpl63js6_8SJWYJfIMC_heJtNSE5Ue5GgULL_i3b8gv-t1MGcOFw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 56,
+  "videos": 57,
   "views": 3940,
   "subs": 6,
-  "week": 7,
+  "week": 8,
   "added": 74,
   "scheduled": [
    "29 Sep 17:05, Short 29 Sep 12:05",
@@ -2200,6 +2209,7 @@ window.CHANNELS = [
    "22 Nov 12:45, Short 22 Nov 15:45",
    "24 Nov 19:30, Short 24 Nov 21:30",
    "28 Nov 06:30, Short 28 Nov 09:30",
+   "29 Nov 14:35, Short 29 Nov 17:35",
    "Short 13 Oct 12:05",
    "Short 11 Oct 12:05",
    "Short 7 Oct 12:05",
@@ -2356,6 +2366,7 @@ window.CHANNELS = [
    "18 Nov 08:20, Short 18 Nov 11:20",
    "20 Nov 16:00, Short 20 Nov 19:00",
    "23 Nov 15:00, Short 23 Nov 18:00",
+   "29 Nov 13:50, Short 29 Nov 16:50",
    "Short 18 Oct 14:25",
    "Short 16 Oct 12:50",
    "Short 14 Oct 12:50",
@@ -2914,7 +2925,7 @@ window.CHANNELS = [
   "name": "Saints in Training",
   "url": "https://www.youtube.com/@SaintsinTraining-x1p",
   "icon": "https://yt3.googleusercontent.com/dyMjae1DqtAyoPWCAP-kb9GmkUndB69FgEUe7In60jKdOYnda_2o86RacO6jOWC1_uLDMxnx=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 43,
+  "videos": 44,
   "views": 3386,
   "subs": 14,
   "week": 4,
@@ -2935,6 +2946,7 @@ window.CHANNELS = [
    "21 Nov 12:30, Short 21 Nov 15:30",
    "22 Nov 08:30, Short 22 Nov 11:30",
    "23 Nov 17:20, Short 23 Nov 20:20",
+   "29 Nov 15:10, Short 29 Nov 18:10",
    "Short 18 Oct 12:15",
    "Short 14 Oct 12:15",
    "Short 12 Oct 12:15",
@@ -2990,10 +3002,10 @@ window.CHANNELS = [
   "name": "Scripture & Dust",
   "url": "https://www.youtube.com/@ScriptureandDust",
   "icon": "https://yt3.googleusercontent.com/VFQZivKOhhRuj_xv6pjHBuKSt-dQCqCsqRv6daoZ_tmb-DKagyuKmHwMxzJARH3AJmvV8A5G=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 16,
+  "videos": 17,
   "views": 1561,
   "subs": 3,
-  "week": 2,
+  "week": 3,
   "added": 99,
   "scheduled": [
    "29 Sep 17:55, Short 29 Sep 12:55",
@@ -3003,6 +3015,7 @@ window.CHANNELS = [
    "17 Nov 12:00, Short 17 Nov 15:00",
    "20 Nov 15:35, Short 20 Nov 18:35",
    "23 Nov 14:50, Short 23 Nov 17:50",
+   "29 Nov 15:20, Short 29 Nov 18:20",
    "Short 15 Oct 12:55",
    "Short 14 Oct 12:55"
   ]
@@ -3053,10 +3066,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
   "icon": "https://yt3.googleusercontent.com/WabIssQWgTqm7mAn0bOIKKZZHvABDfhI8oyC6FNhO3sgfAqry3nu_vVg7sf9faZTqMiG7xl9xA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 48,
+  "videos": 49,
   "views": 4915,
   "subs": 11,
-  "week": 6,
+  "week": 7,
   "added": 101,
   "scheduled": [
    "30 Sep 17:10, Short 30 Sep 12:10",
@@ -3079,6 +3092,7 @@ window.CHANNELS = [
    "22 Nov 14:05, Short 22 Nov 17:05",
    "24 Nov 16:45, Short 24 Nov 19:45",
    "28 Nov 09:00, Short 28 Nov 12:00",
+   "29 Nov 16:35, Short 29 Nov 19:35",
    "Short 18 Oct 13:37",
    "Short 13 Oct 12:40",
    "Short 11 Oct 12:40",
@@ -3586,10 +3600,10 @@ window.CHANNELS = [
   "name": "The Potter's House Clips",
   "url": "https://www.youtube.com/@ThePottersHouseClips",
   "icon": "https://yt3.googleusercontent.com/q4bx-f8LGqoNFr-mctvIPSIGOZQ21tso6Sl_rh-85V6zw-8nO0JwSRM3vFjiC4bXMo_HXPiDE84=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 37,
+  "videos": 38,
   "views": 5522,
   "subs": 15,
-  "week": 2,
+  "week": 3,
   "added": 117,
   "scheduled": [
    "28 Sep 17:10, Short 28 Sep 12:10",
@@ -5758,14 +5772,15 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@TanWeiMing9",
   "icon": "https://yt3.googleusercontent.com/hOJToUms9QTblUCC6bYO5eqJ1E_4Kb9nYRRREnXNNFEk9omN1Qq4XrRoXJL_I0ZnlsHfxcTG=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 4,
+  "videos": 5,
   "views": 77,
   "subs": 0,
-  "week": 4,
+  "week": 5,
   "added": 210,
   "scheduled": [
    "22 Nov 12:00, Short 22 Nov 15:00",
-   "23 Nov 18:00, Short 24 Nov 09:00"
+   "23 Nov 18:00, Short 24 Nov 09:00",
+   "29 Nov 15:30, Short 29 Nov 18:30"
   ]
  },
  {
@@ -5825,14 +5840,15 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@OtienoOchieng-l9n",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_l9jaN2DSCtxDxrwsf0C9s7kZypukJ6RDO4hmBP0i96PKF4kMCghS8kcBN7rq3a0W9btg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 4,
+  "videos": 5,
   "views": 311,
   "subs": 1,
-  "week": 4,
+  "week": 5,
   "added": 214,
   "scheduled": [
    "22 Nov 13:10, Short 22 Nov 16:10",
-   "23 Nov 19:30, Short 24 Nov 10:00"
+   "23 Nov 19:30, Short 24 Nov 10:00",
+   "29 Nov 14:40, Short 29 Nov 17:40"
   ]
  },
  {
@@ -5858,14 +5874,15 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@NgoziEze-p9x",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nqG5kNb9WDoM5cFrNSQr9fzliieK8lWbCqB52t7OKShdvcGjZ-DNkPlowQu3IE1MHYgQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 4,
+  "videos": 5,
   "views": 408,
   "subs": 0,
-  "week": 4,
+  "week": 5,
   "added": 216,
   "scheduled": [
    "22 Nov 13:30, Short 22 Nov 16:30",
-   "23 Nov 17:40, Short 24 Nov 10:30"
+   "23 Nov 17:40, Short 24 Nov 10:30",
+   "29 Nov 14:20, Short 29 Nov 17:20"
   ]
  },
  {
