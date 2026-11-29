@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T09:34:12.012Z",
- "data_updated": "2026-11-29T09:34:11.881Z",
+ "generated": "2026-11-29T10:07:24.815Z",
+ "data_updated": "2026-11-29T10:07:24.704Z",
  "upload_log_updated": "2026-11-29 08:48 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543071,
   "views": 20674469,
-  "videos": 12257,
-  "videos_this_week": 599,
-  "videos_scheduled": 82
+  "videos": 12264,
+  "videos_this_week": 601,
+  "videos_scheduled": 76
  },
  "channels": [
   {
@@ -393,9 +393,9 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1270,
    "views": 8976,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1306,7 +1306,7 @@
    "subscribers": 7,
    "views": 1051,
    "videos": 30,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 229521,
-   "videos": 340,
+   "videos": 341,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2229,9 +2229,9 @@
    "url": "https://www.youtube.com/@WorldScopeNews-h9f",
    "subscribers": 41,
    "views": 35582,
-   "videos": 37,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 38,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2241,9 +2241,9 @@
    "url": "https://www.youtube.com/@WorldViewToday-j5q",
    "subscribers": 0,
    "views": 469,
-   "videos": 26,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2445,9 +2445,9 @@
    "url": "https://www.youtube.com/@GlobalBrief-l3w",
    "subscribers": 0,
    "views": 66,
-   "videos": 17,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 18,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2470,7 +2470,7 @@
    "subscribers": 1,
    "views": 104,
    "videos": 68,
-   "videos_this_week": 16,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2985,8 +2985,8 @@
    "url": "https://www.youtube.com/@YawOfori-y1g",
    "subscribers": 0,
    "views": 5,
-   "videos": 2,
-   "videos_this_week": 2,
+   "videos": 3,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2997,9 +2997,9 @@
    "url": "https://www.youtube.com/@GlobalReportNetwork-f4j",
    "subscribers": 2,
    "views": 1637,
-   "videos": 8,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 9,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {

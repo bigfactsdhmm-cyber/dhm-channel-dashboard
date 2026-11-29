@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T09:34:11.881Z";
+window.UPDATED = "2026-11-29T10:07:24.704Z";
 window.LOG_UPDATED = "2026-11-29 08:48 Accra";
 window.CHANNELS = [
  {
@@ -156,7 +156,7 @@ window.CHANNELS = [
   "name": "Fire Power Network",
   "url": "https://www.youtube.com/@FirePowerNetwork",
   "icon": "https://yt3.googleusercontent.com/y1pEd3irz49tqsOLbzghI53SwxUGPT-lASs00Y2-T9y3zNyvIlsk6gsIJsIyfpWOeVE11E74mA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 56,
+  "videos": 57,
   "views": 8976,
   "subs": 1270,
   "week": 3,
@@ -2389,7 +2389,7 @@ window.CHANNELS = [
   "videos": 30,
   "views": 1051,
   "subs": 7,
-  "week": 5,
+  "week": 4,
   "added": 80,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -4584,7 +4584,7 @@ window.CHANNELS = [
   "name": "Dag Heward-Mills Church Channel",
   "url": "https://www.youtube.com/@DagHeward-MillsChurch",
   "icon": "https://yt3.googleusercontent.com/KmJeoAODZZiGAYOp8tqT9uo-cXGiHSTm6t1uSThg-8FxkL6v17Qv0CuNfkSrNQQoZ4OOHQDe=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 340,
+  "videos": 341,
   "views": 229521,
   "subs": 14400,
   "week": 5,
@@ -4771,10 +4771,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@WorldScopeNews-h9f",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nbrwlophLjcFrG9bwBSSd70JVu6Nq0ijnyQA3vq7VNBUgDOOuLnjqxdsLnrZ6OWgNPhw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 37,
+  "videos": 38,
   "views": 35582,
   "subs": 41,
-  "week": 9,
+  "week": 10,
   "added": 157,
   "scheduled": [
    "10 Nov 12:00",
@@ -4798,10 +4798,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@WorldViewToday-j5q",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mSNCewYuvZ4m9_UB72NZFUF4Ge2_7Va3TDJyun7tD7Bn7Pel_CGJwrYXZHQT8cGIRc6Q=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 26,
+  "videos": 27,
   "views": 469,
   "subs": 0,
-  "week": 4,
+  "week": 5,
   "added": 158,
   "scheduled": [
    "9 Nov 07:25",
@@ -5215,10 +5215,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@GlobalBrief-l3w",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kou3dO5GhrvBQru7jrDY7-p0Ls3-FwpdfJn_A0CdgtFmBIy5ofV2XYbnym-k-Zi8t6WA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 17,
+  "videos": 18,
   "views": 66,
   "subs": 0,
-  "week": 2,
+  "week": 3,
   "added": 175,
   "scheduled": [
    "12 Nov 10:00",
@@ -5255,7 +5255,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 104,
   "subs": 1,
-  "week": 16,
+  "week": 14,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",
@@ -5954,10 +5954,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@YawOfori-y1g",
   "icon": "https://yt3.googleusercontent.com/KkWXLwisAHWKQBof8Bnu50_RQwHa4JxPuArYniTZJCjkGvjXtG9PponAs4sN7cwT19Ry2r3o=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 5,
   "subs": 0,
-  "week": 2,
+  "week": 3,
   "added": 221,
   "scheduled": [
    "23 Nov 12:15, Short 23 Nov 15:15"
@@ -5968,10 +5968,10 @@ window.CHANNELS = [
   "name": "Crosspoint News",
   "url": "https://www.youtube.com/@GlobalReportNetwork-f4j",
   "icon": "https://yt3.googleusercontent.com/YQSYMEzJTBVZYmLvoJiXB0mQP4QYDr1JQCleziZRRj2k3PUR_Z2rQgqU-i8-VGZVSGaB4dIW=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 8,
+  "videos": 9,
   "views": 1637,
   "subs": 2,
-  "week": 5,
+  "week": 6,
   "added": 222,
   "scheduled": [
    "27 Nov 18:00",

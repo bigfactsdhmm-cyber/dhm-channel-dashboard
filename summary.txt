@@ -1,14 +1,14 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-11-29T09:34:12.012Z   Numbers refreshed: 2026-11-29T09:34:11.881Z   Upload log: 2026-11-29 08:48 Accra
+Generated: 2026-11-29T10:07:24.815Z   Numbers refreshed: 2026-11-29T10:07:24.704Z   Upload log: 2026-11-29 08:48 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,071
   Views: 20,674,469
-  Videos on YouTube: 12,257
-  Videos posted in the last 7 days: 599
-  Videos scheduled (go-live time still ahead): 82
+  Videos on YouTube: 12,264
+  Videos posted in the last 7 days: 601
+  Videos scheduled (go-live time still ahead): 76
 
 SECTIONS
   Official YouTube channels: 8 channels, 488,650 subscribers, 18,903,638 views, 15 videos this week
@@ -17,9 +17,9 @@ SECTIONS
   Men of God channels: 12 channels, 142 subscribers, 41,202 views, 28 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,025 subscribers, 55,900 views, 31 videos this week
   Camps channels: 40 channels, 29 subscribers, 4,806 views, 15 videos this week
-  Lovely Diamond channels: 3 channels, 4 subscribers, 291 views, 48 videos this week
-  Christian Gist channels: 12 channels, 51 subscribers, 37,188 views, 46 videos this week
-  People channels: 14 channels, 10 subscribers, 5,616 views, 66 videos this week
+  Lovely Diamond channels: 3 channels, 4 subscribers, 291 views, 46 videos this week
+  Christian Gist channels: 12 channels, 51 subscribers, 37,188 views, 49 videos this week
+  People channels: 14 channels, 10 subscribers, 5,616 views, 67 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -47,9 +47,9 @@ TOP 10 BY VIEWS
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Lovely Diamond (Lovely Diamond channels): 32
-  2. Lovely Diamond Camps (Lovely Diamond channels): 16
-  3. Dag Heward-Mills (Official YouTube channels): 15
-  4. WorldScope News (Christian Gist channels): 9
+  2. Dag Heward-Mills (Official YouTube channels): 15
+  3. Lovely Diamond Camps (Lovely Diamond channels): 14
+  4. WorldScope News (Christian Gist channels): 10
   5. Hidden Manna (FLOW Prayer Meeting channels): 8
   6. Fatima Bello (People channels): 8
   7. Spirit Led Living (FLOW Prayer Meeting channels): 7
