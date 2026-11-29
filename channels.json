@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T10:07:24.815Z",
- "data_updated": "2026-11-29T10:07:24.704Z",
+ "generated": "2026-11-29T10:40:24.559Z",
+ "data_updated": "2026-11-29T10:40:24.443Z",
  "upload_log_updated": "2026-11-29 08:48 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543071,
   "views": 20674469,
-  "videos": 12264,
-  "videos_this_week": 601,
-  "videos_scheduled": 76
+  "videos": 12268,
+  "videos_this_week": 599,
+  "videos_scheduled": 73
  },
  "channels": [
   {
@@ -429,9 +429,9 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 28,
    "views": 6237,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -441,9 +441,9 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 127289,
-   "videos": 77,
+   "videos": 78,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1185,8 +1185,8 @@
    "url": "https://www.youtube.com/@GoodSoilTeachings",
    "subscribers": 20,
    "views": 5857,
-   "videos": 44,
-   "videos_this_week": 2,
+   "videos": 45,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2086,7 +2086,7 @@
    "subscribers": 1160,
    "views": 10283,
    "videos": 140,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 11473,
-   "videos": 143,
+   "videos": 144,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2470,7 +2470,7 @@
    "subscribers": 1,
    "views": 104,
    "videos": 68,
-   "videos_this_week": 14,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },

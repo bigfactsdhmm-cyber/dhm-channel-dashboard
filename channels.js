@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T10:07:24.704Z";
+window.UPDATED = "2026-11-29T10:40:24.443Z";
 window.LOG_UPDATED = "2026-11-29 08:48 Accra";
 window.CHANNELS = [
  {
@@ -236,7 +236,7 @@ window.CHANNELS = [
   "name": "Global Faith TV",
   "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
   "icon": "https://yt3.googleusercontent.com/fyfPm8AB1aCGmPH3rq00fyvHBVq0UFNReRsBOStVP2E6zk0ERnwqZfBFMtRGRn_2q9hxff6lDg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 6237,
   "subs": 28,
   "week": 1,
@@ -258,7 +258,7 @@ window.CHANNELS = [
   "name": "Glorious Impartation",
   "url": "https://www.youtube.com/@GloriousImpartation",
   "icon": "https://yt3.googleusercontent.com/wMmheTde_PDxGLiALvG9nIoNAvyFpuQ6Mg7EcydAWaqQa0K_ik82zzAMal_Hx4xLvaEiD5LuNQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 77,
+  "videos": 78,
   "views": 127289,
   "subs": 7740,
   "week": 5,
@@ -2056,10 +2056,10 @@ window.CHANNELS = [
   "name": "Good Soil Teachings",
   "url": "https://www.youtube.com/@GoodSoilTeachings",
   "icon": "https://yt3.googleusercontent.com/hHYsrioPGVZDzgW2HHBXbfT2pa2T4CWkG6Dnl25wN68Bi7rUJWloFPNq38mvzhAtHMvDWtFo5Q=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 44,
+  "videos": 45,
   "views": 5857,
   "subs": 20,
-  "week": 2,
+  "week": 3,
   "added": 70,
   "scheduled": [
    "28 Sep 18:40, Short 28 Sep 12:40",
@@ -4475,7 +4475,7 @@ window.CHANNELS = [
   "videos": 140,
   "views": 10283,
   "subs": 1160,
-  "week": 5,
+  "week": 4,
   "added": 145,
   "scheduled": [
    "19 Oct 19:56",
@@ -4524,7 +4524,7 @@ window.CHANNELS = [
   "name": "The Art Of Ministry",
   "url": "https://www.youtube.com/@TheArtOfMinistry",
   "icon": "https://yt3.googleusercontent.com/QHmppk25RXS4V-xvQsCBfRniw3A6bQEjNeoxaITNv2s0L94zDcH9f4GlqILfXLm1O4isHYUWvw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 143,
+  "videos": 144,
   "views": 11473,
   "subs": 1270,
   "week": 3,
@@ -5255,7 +5255,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 104,
   "subs": 1,
-  "week": 14,
+  "week": 12,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",
