@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T10:40:24.559Z",
- "data_updated": "2026-11-29T10:40:24.443Z",
+ "generated": "2026-11-29T11:13:32.078Z",
+ "data_updated": "2026-11-29T11:13:31.940Z",
  "upload_log_updated": "2026-11-29 08:48 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543071,
   "views": 20674469,
-  "videos": 12268,
-  "videos_this_week": 599,
-  "videos_scheduled": 73
+  "videos": 12274,
+  "videos_this_week": 601,
+  "videos_scheduled": 70
  },
  "channels": [
   {
@@ -465,8 +465,8 @@
    "url": "https://www.youtube.com/@GraceUnfolding-y5x",
    "subscribers": 20,
    "views": 4840,
-   "videos": 36,
-   "videos_this_week": 2,
+   "videos": 37,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1581,8 +1581,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 6,
    "views": 1874,
-   "videos": 15,
-   "videos_this_week": 2,
+   "videos": 16,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2014,7 +2014,7 @@
    "subscribers": 1130,
    "views": 6923,
    "videos": 91,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2061,8 +2061,8 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2385,
-   "videos": 12,
-   "videos_this_week": 2,
+   "videos": 13,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2121,9 +2121,9 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2230,
    "views": 31620,
-   "videos": 88,
-   "videos_this_week": 6,
-   "scheduled": 1,
+   "videos": 89,
+   "videos_this_week": 7,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2470,7 +2470,7 @@
    "subscribers": 1,
    "views": 104,
    "videos": 68,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2601,9 +2601,9 @@
    "url": "https://www.youtube.com/@Predestinationus",
    "subscribers": 0,
    "views": 12,
-   "videos": 2,
+   "videos": 3,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2709,9 +2709,9 @@
    "url": "https://www.youtube.com/@FightTheGoodFightgh",
    "subscribers": 1,
    "views": 40,
-   "videos": 2,
+   "videos": 3,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {

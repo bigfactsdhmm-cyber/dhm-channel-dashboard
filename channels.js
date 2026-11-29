@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-29T10:40:24.443Z";
+window.UPDATED = "2026-11-29T11:13:31.940Z";
 window.LOG_UPDATED = "2026-11-29 08:48 Accra";
 window.CHANNELS = [
  {
@@ -323,10 +323,10 @@ window.CHANNELS = [
   "name": "Grace Unfolding",
   "url": "https://www.youtube.com/@GraceUnfolding-y5x",
   "icon": "https://yt3.googleusercontent.com/GD4YQZ3FuH3SlVHuHb6LBrTrDhozPFyGBo8ec_j9dGkc2yhT1udpHWjUtJ2KpeMoCvdVl90SFA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 36,
+  "videos": 37,
   "views": 4840,
   "subs": 20,
-  "week": 2,
+  "week": 3,
   "added": 10,
   "scheduled": [
    "28 Sep 17:55",
@@ -3139,10 +3139,10 @@ window.CHANNELS = [
   "name": "Sunday Wasn't Enough",
   "url": "https://www.youtube.com/@SundayWasntEnough",
   "icon": "https://yt3.googleusercontent.com/vPEYyiSjyFbVk37prU3N0xrhSXqT1g0xqc-gUlmfIH-b8s6fJ8jjKplPXPayfgrR5bcTnnxlAvg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 1874,
   "subs": 6,
-  "week": 2,
+  "week": 3,
   "added": 103,
   "scheduled": [
    "29 Sep 17:45, Short 29 Sep 12:45",
@@ -4298,7 +4298,7 @@ window.CHANNELS = [
   "videos": 91,
   "views": 6923,
   "subs": 1130,
-  "week": 5,
+  "week": 4,
   "added": 139,
   "scheduled": [
    "30 Oct 09:23, Short 30 Oct 09:30",
@@ -4412,10 +4412,10 @@ window.CHANNELS = [
   "name": "Listen Again",
   "url": "https://www.youtube.com/@listenagain-r4k",
   "icon": "https://yt3.googleusercontent.com/2-NJ6D-XRKQ73ynZ5CZ0eS4Kpq-LgiCYC9eVJFK32nGNRjtyZvd-APVplYDcHCJl9uqY6b_A=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 2385,
   "subs": 12,
-  "week": 2,
+  "week": 3,
   "added": 143,
   "scheduled": [
    "22 Oct 18:40",
@@ -4560,10 +4560,10 @@ window.CHANNELS = [
   "name": "Revival Watch TV ",
   "url": "https://www.youtube.com/@RevivalWatchTV1",
   "icon": "https://yt3.googleusercontent.com/OruKlT-z5asJix-RCGV1r3zriEUN7KpYBQAeUTiuLCNye0FU8J5scCJern82hG4V1nzVXK_T0w=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 88,
+  "videos": 89,
   "views": 31620,
   "subs": 2230,
-  "week": 6,
+  "week": 7,
   "added": 148,
   "scheduled": [
    "16 Oct 18:20",
@@ -5255,7 +5255,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 104,
   "subs": 1,
-  "week": 12,
+  "week": 11,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",
@@ -5447,7 +5447,7 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@Predestinationus",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kQb66_r-tkBEn2iZDFhJ2GG4iHBNhSUfLuMmYXH4kfLpzB1eRO46tXEjwegiB59Ph2gg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 12,
   "subs": 0,
   "week": 1,
@@ -5585,7 +5585,7 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@FightTheGoodFightgh",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mMRF-rcRa9b_yXNV-hvxnhOm6TnYsgR_H4o8INMq8xI4X1RzG0FqBQ7ldbX62yXqGQeA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 40,
   "subs": 1,
   "week": 1,
