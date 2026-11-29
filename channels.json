@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-29T11:46:47.153Z",
- "data_updated": "2026-11-29T11:46:47.018Z",
- "upload_log_updated": "2026-11-29 08:48 Accra",
+ "generated": "2026-11-29T12:19:55.857Z",
+ "data_updated": "2026-11-29T12:19:55.726Z",
+ "upload_log_updated": "2026-11-29 12:01 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543071,
   "views": 20674469,
-  "videos": 12282,
-  "videos_this_week": 602,
-  "videos_scheduled": 66
+  "videos": 12291,
+  "videos_this_week": 604,
+  "videos_scheduled": 86
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16261708,
-   "videos": 2205,
+   "videos": 2206,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1008,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -467,7 +467,7 @@
    "views": 4840,
    "videos": 37,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -767,7 +767,7 @@
    "views": 418,
    "videos": 13,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1187,7 +1187,7 @@
    "views": 5857,
    "videos": 45,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1583,7 +1583,7 @@
    "views": 1874,
    "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1715,7 +1715,7 @@
    "views": 1500,
    "videos": 14,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 46,
    "views": 6994,
-   "videos": 44,
-   "videos_this_week": 1,
-   "scheduled": 0,
+   "videos": 45,
+   "videos_this_week": 2,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1751,7 +1751,7 @@
    "views": 5523,
    "videos": 38,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1967,7 +1967,7 @@
    "views": 133,
    "videos": 7,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 2975,
    "videos": 15,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 2385,
    "videos": 13,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 4950,
    "views": 75602,
    "videos": 246,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 10283,
-   "videos": 140,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 141,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2253,9 +2253,9 @@
    "url": "https://www.youtube.com/@NewsPulse24-n7i",
    "subscribers": 1,
    "views": 296,
-   "videos": 24,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2337,9 +2337,9 @@
    "url": "https://www.youtube.com/@TheNewsRoom-l5z",
    "subscribers": 0,
    "views": 223,
-   "videos": 10,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 11,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2349,9 +2349,9 @@
    "url": "https://www.youtube.com/@NewsSphere-f6h",
    "subscribers": 0,
    "views": 20,
-   "videos": 8,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 9,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2841,9 +2841,9 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 0,
    "views": 349,
-   "videos": 3,
+   "videos": 4,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2854,7 +2854,7 @@
    "subscribers": 0,
    "views": 77,
    "videos": 5,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2866,7 +2866,7 @@
    "subscribers": 1,
    "views": 266,
    "videos": 6,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2939,7 +2939,7 @@
    "views": 178,
    "videos": 5,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2949,7 +2949,7 @@
    "url": "https://www.youtube.com/@AminaHassanAli-z6j",
    "subscribers": 0,
    "views": 119,
-   "videos": 3,
+   "videos": 4,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -2975,7 +2975,7 @@
    "views": 18,
    "videos": 3,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2987,7 +2987,7 @@
    "views": 5,
    "videos": 3,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
