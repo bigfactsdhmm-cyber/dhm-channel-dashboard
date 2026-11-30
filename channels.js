@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T15:30:41.211Z";
+window.UPDATED = "2026-11-30T16:02:38.785Z";
 window.LOG_UPDATED = "2026-11-30 13:37 Accra";
 window.CHANNELS = [
  {
@@ -58,7 +58,7 @@ window.CHANNELS = [
   "videos": 12,
   "views": 386,
   "subs": 1,
-  "week": 3,
+  "week": 2,
   "added": 1,
   "scheduled": [
    "29 Sep 17:20",
@@ -115,10 +115,10 @@ window.CHANNELS = [
   "name": "Faith Foundations",
   "url": "https://www.youtube.com/@FaithFoundations-n6d",
   "icon": "https://yt3.googleusercontent.com/GqlffEJpI_RGTcMk7BKq4joK1fI38gSbW1QAbw3TuO3PUZmYOWq3PxiQ9jUbtj6A7-1VOL2KVw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 49,
+  "videos": 50,
   "views": 7996,
   "subs": 31,
-  "week": 1,
+  "week": 2,
   "added": 3,
   "scheduled": [
    "28 Sep 18:30",
@@ -189,7 +189,7 @@ window.CHANNELS = [
   "videos": 24,
   "views": 2899,
   "subs": 9,
-  "week": 4,
+  "week": 3,
   "added": 5,
   "scheduled": [
    "29 Sep 17:40",
@@ -298,7 +298,7 @@ window.CHANNELS = [
   "videos": 25,
   "views": 5477,
   "subs": 12,
-  "week": 6,
+  "week": 5,
   "added": 9,
   "scheduled": [
    "29 Sep 17:10",
@@ -558,7 +558,7 @@ window.CHANNELS = [
   "name": "Love, God's Way",
   "url": "https://www.youtube.com/@LoveGodsWay-x8i",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kGbzuHsf8CGdiFeKVM3TKi9r4JmymtqTsx0WMjsLQvZuItYdhl3_7MMdXoz9-I9Xxg9g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 24,
+  "videos": 25,
   "views": 39553,
   "subs": 91,
   "week": 3,
@@ -775,7 +775,7 @@ window.CHANNELS = [
   "videos": 17,
   "views": 11575,
   "subs": 26,
-  "week": 4,
+  "week": 3,
   "added": 27,
   "scheduled": [
    "29 Sep 18:05",
@@ -1513,7 +1513,7 @@ window.CHANNELS = [
   "name": "Before You Say I Do",
   "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
   "icon": "https://yt3.googleusercontent.com/zoWi0SrTBWqDGBL6mi0OVrMaANIreP3KmjpJB8QT6tVNs7nTbDZwhXcfO_DrMLw9PkRVOCmqrA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 16,
+  "videos": 17,
   "views": 42663,
   "subs": 219,
   "week": 3,
@@ -1534,7 +1534,7 @@ window.CHANNELS = [
   "name": "Called and Chosen",
   "url": "https://www.youtube.com/@CalledandChosen-i2j",
   "icon": "https://yt3.googleusercontent.com/4OzqLPmehF_WJBPKEdi0Iub5dyAaU3YBlmPRQGV3JTApuD69TAcuyLe8GgT75ROtanD2vWh8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 34,
+  "videos": 35,
   "views": 1415,
   "subs": 3,
   "week": 5,
@@ -1902,10 +1902,10 @@ window.CHANNELS = [
   "name": "Faithful Servant",
   "url": "https://www.youtube.com/@FaithfulServant-w8q",
   "icon": "https://yt3.googleusercontent.com/Ly267kf0vpzJwSxOp5Zu7-P-FRR4P-HCHFpYRi24viu1dcqggpPG-yGv0KbvXb0w9NUv0Nhp8h8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 45,
+  "videos": 46,
   "views": 5176,
   "subs": 11,
-  "week": 4,
+  "week": 5,
   "added": 64,
   "scheduled": [
    "2 Nov 06:49, Short 2 Nov 06:51",
@@ -3598,7 +3598,7 @@ window.CHANNELS = [
   "videos": 21,
   "views": 1461,
   "subs": 2,
-  "week": 4,
+  "week": 3,
   "added": 116,
   "scheduled": [
    "29 Sep 18:05, Short 29 Sep 12:05",
@@ -3626,7 +3626,7 @@ window.CHANNELS = [
   "videos": 39,
   "views": 5588,
   "subs": 15,
-  "week": 3,
+  "week": 2,
   "added": 117,
   "scheduled": [
    "28 Sep 17:10, Short 28 Sep 12:10",
@@ -4469,10 +4469,10 @@ window.CHANNELS = [
   "name": "Pastors and Leaders Channel",
   "url": "https://www.youtube.com/@PastorsandLeaders",
   "icon": "https://yt3.googleusercontent.com/stKw4h4sYWWrSUqIwRV44YXqGRPNPOtIVzbCBXgzrYOzmQ94SLyrxhIShTlpTEh2bRyzgZxzLg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 248,
+  "videos": 249,
   "views": 75703,
   "subs": 4950,
-  "week": 3,
+  "week": 4,
   "added": 144,
   "scheduled": [
    "22 Oct 17:08",
@@ -4660,10 +4660,10 @@ window.CHANNELS = [
   "name": "Single With Purpose",
   "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
   "icon": "https://yt3.googleusercontent.com/ksqaxLDeAOmimcdVQ4vk2LT8ZKMWRiEE4WcNTwuGWtKmDSfyfwwU0-fya4jw8G67v9XVnCPP=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 7,
+  "videos": 8,
   "views": 16,
   "subs": 0,
-  "week": 1,
+  "week": 2,
   "added": 150,
   "scheduled": [
    "15 Oct 18:10",
@@ -5791,10 +5791,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@FatimaBello-x3w",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mBIcRF7KJgZtH1sF9zpZLyP7dSzGRgl9uQCveLZwMNt8fOfoKZxIn1FLNP303YunpsIQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 8,
+  "videos": 9,
   "views": 731,
   "subs": 1,
-  "week": 6,
+  "week": 7,
   "added": 208,
   "scheduled": [
    "22 Nov 11:15, Short 22 Nov 14:15",
