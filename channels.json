@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T09:35:28.003Z",
- "data_updated": "2026-11-30T09:35:27.890Z",
- "upload_log_updated": "2026-11-29 12:01 Accra",
+ "generated": "2026-11-30T10:09:54.443Z",
+ "data_updated": "2026-11-30T10:09:54.337Z",
+ "upload_log_updated": "2026-11-30 09:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543230,
   "views": 20703208,
-  "videos": 12352,
-  "videos_this_week": 592,
-  "videos_scheduled": 6
+  "videos": 12360,
+  "videos_this_week": 596,
+  "videos_scheduled": 21
  },
  "channels": [
   {
@@ -371,7 +371,7 @@
    "views": 3941,
    "videos": 39,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -441,9 +441,9 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 127640,
-   "videos": 78,
-   "videos_this_week": 6,
-   "scheduled": 0,
+   "videos": 79,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -562,7 +562,7 @@
    "subscribers": 91,
    "views": 39536,
    "videos": 22,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -658,7 +658,7 @@
    "subscribers": 600,
    "views": 134766,
    "videos": 19,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2015,7 +2015,7 @@
    "views": 6992,
    "videos": 91,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2073,9 +2073,9 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4950,
    "views": 75665,
-   "videos": 246,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 247,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 10490,
    "videos": 142,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 11563,
-   "videos": 145,
+   "videos": 146,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 31654,
    "videos": 90,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2229,8 +2229,8 @@
    "url": "https://www.youtube.com/@WorldScopeNews-h9f",
    "subscribers": 41,
    "views": 35608,
-   "videos": 38,
-   "videos_this_week": 10,
+   "videos": 39,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2241,8 +2241,8 @@
    "url": "https://www.youtube.com/@WorldViewToday-j5q",
    "subscribers": 0,
    "views": 476,
-   "videos": 27,
-   "videos_this_week": 5,
+   "videos": 28,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2255,7 +2255,7 @@
    "views": 300,
    "videos": 25,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2267,7 +2267,7 @@
    "views": 1994,
    "videos": 28,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2279,7 +2279,7 @@
    "views": 401,
    "videos": 28,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2325,8 +2325,8 @@
    "url": "https://www.youtube.com/@NewsFrontGlobal-l1s",
    "subscribers": 0,
    "views": 78,
-   "videos": 17,
-   "videos_this_week": 3,
+   "videos": 18,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2337,8 +2337,8 @@
    "url": "https://www.youtube.com/@TheNewsRoom-l5z",
    "subscribers": 0,
    "views": 224,
-   "videos": 11,
-   "videos_this_week": 3,
+   "videos": 12,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2375,7 +2375,7 @@
    "views": 66,
    "videos": 8,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@lovelydiamond-l9e",
    "subscribers": 2,
    "views": 196,
-   "videos": 85,
+   "videos": 86,
    "videos_this_week": 36,
    "scheduled": 0,
    "ministers": ""

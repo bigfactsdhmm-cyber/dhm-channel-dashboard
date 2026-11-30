@@ -4,8 +4,8 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T09:35:27.890Z";
-window.LOG_UPDATED = "2026-11-29 12:01 Accra";
+window.UPDATED = "2026-11-30T10:09:54.337Z";
+window.LOG_UPDATED = "2026-11-30 09:55 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -97,6 +97,7 @@ window.CHANNELS = [
    "20 Nov 13:02, Short 20 Nov 16:02",
    "24 Nov 19:00, Short 24 Nov 22:00",
    "29 Nov 08:30, Short 29 Nov 11:30",
+   "30 Nov 10:40, Short 30 Nov 13:40",
    "Short 13 Oct 12:40",
    "Short 12 Oct 12:40",
    "Short 11 Oct 12:40",
@@ -259,10 +260,10 @@ window.CHANNELS = [
   "name": "Glorious Impartation",
   "url": "https://www.youtube.com/@GloriousImpartation",
   "icon": "https://yt3.googleusercontent.com/wMmheTde_PDxGLiALvG9nIoNAvyFpuQ6Mg7EcydAWaqQa0K_ik82zzAMal_Hx4xLvaEiD5LuNQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 78,
+  "videos": 79,
   "views": 127640,
   "subs": 7740,
-  "week": 6,
+  "week": 7,
   "added": 8,
   "scheduled": [
    "29 Sep 17:30",
@@ -278,6 +279,7 @@ window.CHANNELS = [
    "24 Nov 18:30, Short 24 Nov 21:30",
    "28 Nov 07:00, Short 28 Nov 10:00",
    "29 Nov 10:15, Short 29 Nov 13:15",
+   "30 Nov 11:40, Short 30 Nov 14:40",
    "Short 13 Oct 12:30",
    "Short 11 Oct 12:30",
    "Short 10 Oct 12:30",
@@ -558,7 +560,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 39536,
   "subs": 91,
-  "week": 4,
+  "week": 3,
   "added": 18,
   "scheduled": [
    "29 Sep 18:05",
@@ -743,7 +745,7 @@ window.CHANNELS = [
   "videos": 19,
   "views": 134766,
   "subs": 600,
-  "week": 4,
+  "week": 3,
   "added": 26,
   "scheduled": [
    "29 Sep 17:20",
@@ -4334,6 +4336,7 @@ window.CHANNELS = [
    "22 Nov 11:00, Short 22 Nov 14:00",
    "25 Nov 06:00, Short 25 Nov 09:00",
    "29 Nov 09:30, Short 29 Nov 12:30",
+   "30 Nov 11:20, Short 30 Nov 14:20",
    "Short 24 Oct 12:45",
    "Short 19 Oct 14:52",
    "Short 17 Oct 22:35",
@@ -4449,10 +4452,10 @@ window.CHANNELS = [
   "name": "Pastors and Leaders Channel",
   "url": "https://www.youtube.com/@PastorsandLeaders",
   "icon": "https://yt3.googleusercontent.com/stKw4h4sYWWrSUqIwRV44YXqGRPNPOtIVzbCBXgzrYOzmQ94SLyrxhIShTlpTEh2bRyzgZxzLg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 246,
+  "videos": 247,
   "views": 75665,
   "subs": 4950,
-  "week": 2,
+  "week": 3,
   "added": 144,
   "scheduled": [
    "22 Oct 17:08",
@@ -4468,6 +4471,7 @@ window.CHANNELS = [
    "18 Nov 18:30, Short 18 Nov 21:30",
    "22 Nov 09:00, Short 22 Nov 12:00",
    "28 Nov 13:10, Short 28 Nov 16:10",
+   "30 Nov 12:20, Short 30 Nov 15:20",
    "Short 19 Oct 14:20",
    "Short 15 Oct 12:00",
    "Short 14 Oct 12:00",
@@ -4504,6 +4508,7 @@ window.CHANNELS = [
    "22 Nov 10:30, Short 22 Nov 13:30",
    "24 Nov 20:00, Short 24 Nov 23:00",
    "29 Nov 09:00, Short 29 Nov 12:00",
+   "30 Nov 11:00, Short 30 Nov 14:00",
    "Short 19 Oct 13:56",
    "Short 11 Oct 12:10",
    "Short 10 Oct 12:10",
@@ -4537,7 +4542,7 @@ window.CHANNELS = [
   "name": "The Art Of Ministry",
   "url": "https://www.youtube.com/@TheArtOfMinistry",
   "icon": "https://yt3.googleusercontent.com/QHmppk25RXS4V-xvQsCBfRniw3A6bQEjNeoxaITNv2s0L94zDcH9f4GlqILfXLm1O4isHYUWvw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 145,
+  "videos": 146,
   "views": 11563,
   "subs": 1270,
   "week": 3,
@@ -4587,6 +4592,7 @@ window.CHANNELS = [
    "9 Nov 08:45, Short 9 Nov 08:45",
    "24 Nov 18:00, Short 24 Nov 21:00",
    "29 Nov 08:00, Short 29 Nov 11:00",
+   "30 Nov 10:20, Short 30 Nov 13:20",
    "Short 17 Oct 12:20",
    "Short 16 Oct 12:20",
    "Short 15 Oct 12:20",
@@ -4786,10 +4792,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@WorldScopeNews-h9f",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nbrwlophLjcFrG9bwBSSd70JVu6Nq0ijnyQA3vq7VNBUgDOOuLnjqxdsLnrZ6OWgNPhw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 38,
+  "videos": 39,
   "views": 35608,
   "subs": 41,
-  "week": 10,
+  "week": 11,
   "added": 157,
   "scheduled": [
    "10 Nov 12:00",
@@ -4804,7 +4810,8 @@ window.CHANNELS = [
    "25 Nov 18:00",
    "26 Nov 10:00",
    "27 Nov 12:00",
-   "29 Nov 10:00"
+   "29 Nov 10:00",
+   "30 Nov 10:00"
   ]
  },
  {
@@ -4813,10 +4820,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@WorldViewToday-j5q",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mSNCewYuvZ4m9_UB72NZFUF4Ge2_7Va3TDJyun7tD7Bn7Pel_CGJwrYXZHQT8cGIRc6Q=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 476,
   "subs": 0,
-  "week": 5,
+  "week": 6,
   "added": 158,
   "scheduled": [
    "9 Nov 07:25",
@@ -4831,7 +4838,8 @@ window.CHANNELS = [
    "25 Nov 10:00",
    "26 Nov 08:29",
    "27 Nov 10:00",
-   "29 Nov 10:00"
+   "29 Nov 10:00",
+   "30 Nov 10:00"
   ]
  },
  {
@@ -4857,7 +4865,8 @@ window.CHANNELS = [
    "24 Nov 10:00",
    "25 Nov 12:00",
    "26 Nov 18:00",
-   "29 Nov 12:00"
+   "29 Nov 12:00",
+   "30 Nov 12:00"
   ]
  },
  {
@@ -4882,7 +4891,8 @@ window.CHANNELS = [
    "25 Nov 18:00",
    "26 Nov 10:00",
    "27 Nov 10:00",
-   "29 Nov 07:00"
+   "29 Nov 07:00",
+   "30 Nov 12:00"
   ]
  },
  {
@@ -4908,7 +4918,8 @@ window.CHANNELS = [
    "24 Nov 12:00",
    "25 Nov 12:00",
    "26 Nov 18:00",
-   "29 Nov 18:00"
+   "29 Nov 18:00",
+   "30 Nov 12:00"
   ]
  },
  {
@@ -4993,10 +5004,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@NewsFrontGlobal-l1s",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_l3w5pHbAbv1UvTOPK0opzB0B7dPW0ZNUdarnydvhKgG4l6j3Av59TtPzgAeNOLj7pxDQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 17,
+  "videos": 18,
   "views": 78,
   "subs": 0,
-  "week": 3,
+  "week": 4,
   "added": 165,
   "scheduled": [
    "9 Nov 18:00",
@@ -5007,6 +5018,7 @@ window.CHANNELS = [
    "24 Nov 18:00",
    "27 Nov 07:30",
    "28 Nov 09:00",
+   "30 Nov 10:00",
    "14 Nov 18:00"
   ]
  },
@@ -5015,10 +5027,10 @@ window.CHANNELS = [
   "name": "Church News Today",
   "url": "https://www.youtube.com/@TheNewsRoom-l5z",
   "icon": "https://yt3.googleusercontent.com/nF_bsHJR35E-sF3XeaisFzjKsYZvhBnKfHYaKBWu0d8-rNXnIJyL4xQnNGYXs2eyyT1cbPWI=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 11,
+  "videos": 12,
   "views": 224,
   "subs": 0,
-  "week": 3,
+  "week": 4,
   "added": 166,
   "scheduled": [
    "10 Nov 07:00",
@@ -5029,7 +5041,8 @@ window.CHANNELS = [
    "19 Nov 10:00",
    "25 Nov 08:29",
    "26 Nov 12:00",
-   "29 Nov 12:00"
+   "29 Nov 12:00",
+   "30 Nov 10:00"
   ]
  },
  {
@@ -5072,7 +5085,8 @@ window.CHANNELS = [
    "24 Nov 10:00",
    "25 Nov 10:00",
    "27 Nov 07:30",
-   "28 Nov 10:00"
+   "28 Nov 10:00",
+   "30 Nov 07:40"
   ]
  },
  {
@@ -5093,7 +5107,8 @@ window.CHANNELS = [
    "15 Nov 18:00",
    "25 Nov 08:29",
    "27 Nov 10:00",
-   "28 Nov 09:00"
+   "28 Nov 09:00",
+   "30 Nov 12:00"
   ]
  },
  {
@@ -5171,7 +5186,8 @@ window.CHANNELS = [
    "25 Nov 18:00",
    "26 Nov 10:00",
    "27 Nov 18:00",
-   "29 Nov 07:00"
+   "29 Nov 07:00",
+   "30 Nov 07:40"
   ]
  },
  {
@@ -5244,7 +5260,8 @@ window.CHANNELS = [
    "19 Nov 09:30",
    "24 Nov 18:00",
    "27 Nov 07:30",
-   "29 Nov 10:00"
+   "29 Nov 10:00",
+   "30 Nov 07:40"
   ]
  },
  {
@@ -5993,7 +6010,8 @@ window.CHANNELS = [
   "added": 222,
   "scheduled": [
    "27 Nov 18:00",
-   "29 Nov 10:00"
+   "29 Nov 10:00",
+   "30 Nov 07:40"
   ]
  },
  {
@@ -6248,7 +6266,7 @@ window.CHANNELS = [
   "category": "Lovely Diamond channels",
   "url": "https://www.youtube.com/@lovelydiamond-l9e",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_m0TWGDJ1pPXYKd1OWZSHyNjjQEhHTuPiVpVP_rKDXXx93mplIIvtbIMrbtzIhsrc4YVA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 85,
+  "videos": 86,
   "views": 196,
   "subs": 2,
   "week": 36,
