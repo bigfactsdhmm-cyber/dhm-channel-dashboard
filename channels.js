@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T10:09:54.337Z";
+window.UPDATED = "2026-11-30T10:44:48.278Z";
 window.LOG_UPDATED = "2026-11-30 09:55 Accra";
 window.CHANNELS = [
  {
@@ -76,7 +76,7 @@ window.CHANNELS = [
   "name": "Evangelism By Fire",
   "url": "https://www.youtube.com/@EvangelismByFire123",
   "icon": "https://yt3.googleusercontent.com/zR6ntyPY5V8hz-eKBZ2wJ6AF_oaA6to2z7WKjw9dNEzjx7BwpYH5-Y-NukJtNIOwyH5s1JiPmw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 39,
+  "videos": 40,
   "views": 3941,
   "subs": 1130,
   "week": 7,
@@ -115,10 +115,10 @@ window.CHANNELS = [
   "name": "Faith Foundations",
   "url": "https://www.youtube.com/@FaithFoundations-n6d",
   "icon": "https://yt3.googleusercontent.com/GqlffEJpI_RGTcMk7BKq4joK1fI38gSbW1QAbw3TuO3PUZmYOWq3PxiQ9jUbtj6A7-1VOL2KVw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 48,
+  "videos": 49,
   "views": 7994,
   "subs": 31,
-  "week": 0,
+  "week": 1,
   "added": 3,
   "scheduled": [
    "28 Sep 18:30",
@@ -4579,7 +4579,7 @@ window.CHANNELS = [
   "name": "Revival Watch TV ",
   "url": "https://www.youtube.com/@RevivalWatchTV1",
   "icon": "https://yt3.googleusercontent.com/OruKlT-z5asJix-RCGV1r3zriEUN7KpYBQAeUTiuLCNye0FU8J5scCJern82hG4V1nzVXK_T0w=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 90,
+  "videos": 91,
   "views": 31654,
   "subs": 2230,
   "week": 8,
@@ -4643,10 +4643,10 @@ window.CHANNELS = [
   "name": "Single With Purpose",
   "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
   "icon": "https://yt3.googleusercontent.com/ksqaxLDeAOmimcdVQ4vk2LT8ZKMWRiEE4WcNTwuGWtKmDSfyfwwU0-fya4jw8G67v9XVnCPP=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 6,
+  "videos": 7,
   "views": 16,
   "subs": 0,
-  "week": 0,
+  "week": 1,
   "added": 150,
   "scheduled": [
    "15 Oct 18:10",
@@ -6266,7 +6266,7 @@ window.CHANNELS = [
   "category": "Lovely Diamond channels",
   "url": "https://www.youtube.com/@lovelydiamond-l9e",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_m0TWGDJ1pPXYKd1OWZSHyNjjQEhHTuPiVpVP_rKDXXx93mplIIvtbIMrbtzIhsrc4YVA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 86,
+  "videos": 89,
   "views": 196,
   "subs": 2,
   "week": 36,
