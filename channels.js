@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T07:15:22.721Z";
+window.UPDATED = "2026-11-30T07:48:34.183Z";
 window.LOG_UPDATED = "2026-11-29 12:01 Accra";
 window.CHANNELS = [
  {
@@ -4488,7 +4488,7 @@ window.CHANNELS = [
   "videos": 141,
   "views": 10490,
   "subs": 1160,
-  "week": 4,
+  "week": 5,
   "added": 145,
   "scheduled": [
    "19 Oct 19:56",
@@ -5059,10 +5059,10 @@ window.CHANNELS = [
   "name": "Kingdom News 24",
   "url": "https://www.youtube.com/@DailyWorldReport-f1e",
   "icon": "https://yt3.googleusercontent.com/kMLLQ-XEDG5qsDjvg8rA7uhGlDSGMlD_Eu8BgJ1pLAqIkQup_olKBgtLNes0QeQFsMGOaAT0cg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 11,
+  "videos": 12,
   "views": 116,
   "subs": 0,
-  "week": 4,
+  "week": 5,
   "added": 168,
   "scheduled": [
    "10 Nov 07:00",
@@ -5155,10 +5155,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@TheGlobalDesk-z1z",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_laeprnjeHjiSdCtkIY5ZekgChoopKGcpUw4d6SjxNavZDbGCmy_rqh6gzdnVcZjWhtBQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 19,
+  "videos": 20,
   "views": 233,
   "subs": 2,
-  "week": 5,
+  "week": 6,
   "added": 172,
   "scheduled": [
    "10 Nov 12:00",
@@ -5230,10 +5230,10 @@ window.CHANNELS = [
   "category": "Christian Gist channels",
   "url": "https://www.youtube.com/@GlobalBrief-l3w",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kou3dO5GhrvBQru7jrDY7-p0Ls3-FwpdfJn_A0CdgtFmBIy5ofV2XYbnym-k-Zi8t6WA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 18,
+  "videos": 19,
   "views": 204,
   "subs": 0,
-  "week": 3,
+  "week": 4,
   "added": 175,
   "scheduled": [
    "12 Nov 10:00",
@@ -5619,7 +5619,7 @@ window.CHANNELS = [
   "videos": 3,
   "views": 341,
   "subs": 1,
-  "week": 1,
+  "week": 0,
   "added": 199,
   "scheduled": [
    "Short 20 Nov 21:30",
@@ -5986,10 +5986,10 @@ window.CHANNELS = [
   "name": "Crosspoint News",
   "url": "https://www.youtube.com/@GlobalReportNetwork-f4j",
   "icon": "https://yt3.googleusercontent.com/YQSYMEzJTBVZYmLvoJiXB0mQP4QYDr1JQCleziZRRj2k3PUR_Z2rQgqU-i8-VGZVSGaB4dIW=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 9,
+  "videos": 10,
   "views": 1637,
   "subs": 2,
-  "week": 6,
+  "week": 7,
   "added": 222,
   "scheduled": [
    "27 Nov 18:00",

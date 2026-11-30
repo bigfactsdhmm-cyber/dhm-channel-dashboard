@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T07:15:23.052Z",
- "data_updated": "2026-11-30T07:15:22.721Z",
+ "generated": "2026-11-30T07:48:34.331Z",
+ "data_updated": "2026-11-30T07:48:34.183Z",
  "upload_log_updated": "2026-11-29 12:01 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543230,
   "views": 20703004,
-  "videos": 12342,
-  "videos_this_week": 589,
+  "videos": 12346,
+  "videos_this_week": 593,
   "videos_scheduled": 10
  },
  "channels": [
@@ -2086,7 +2086,7 @@
    "subscribers": 1160,
    "views": 10490,
    "videos": 141,
-   "videos_this_week": 4,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2361,8 +2361,8 @@
    "url": "https://www.youtube.com/@DailyWorldReport-f1e",
    "subscribers": 0,
    "views": 116,
-   "videos": 11,
-   "videos_this_week": 4,
+   "videos": 12,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2409,8 +2409,8 @@
    "url": "https://www.youtube.com/@TheGlobalDesk-z1z",
    "subscribers": 2,
    "views": 233,
-   "videos": 19,
-   "videos_this_week": 5,
+   "videos": 20,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2445,8 +2445,8 @@
    "url": "https://www.youtube.com/@GlobalBrief-l3w",
    "subscribers": 0,
    "views": 204,
-   "videos": 18,
-   "videos_this_week": 3,
+   "videos": 19,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2722,7 +2722,7 @@
    "subscribers": 1,
    "views": 341,
    "videos": 3,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2997,8 +2997,8 @@
    "url": "https://www.youtube.com/@GlobalReportNetwork-f4j",
    "subscribers": 2,
    "views": 1637,
-   "videos": 9,
-   "videos_this_week": 6,
+   "videos": 10,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
