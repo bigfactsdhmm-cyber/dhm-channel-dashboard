@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T20:02:39.276Z",
- "data_updated": "2026-11-30T20:02:39.149Z",
+ "generated": "2026-11-30T20:35:53.742Z",
+ "data_updated": "2026-11-30T20:35:53.626Z",
  "upload_log_updated": "2026-11-30 18:27 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543255,
   "views": 20721536,
-  "videos": 12439,
-  "videos_this_week": 593,
-  "videos_scheduled": 10
+  "videos": 12443,
+  "videos_this_week": 592,
+  "videos_scheduled": 7
  },
  "channels": [
   {
@@ -502,7 +502,7 @@
    "subscribers": 62,
    "views": 34095,
    "videos": 50,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -514,7 +514,7 @@
    "subscribers": 2,
    "views": 1641,
    "videos": 25,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1041,8 +1041,8 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 32,
    "views": 9615,
-   "videos": 46,
-   "videos_this_week": 5,
+   "videos": 47,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 82,
    "views": 50920,
-   "videos": 50,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 51,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 11,
    "views": 5186,
-   "videos": 46,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 47,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1510,7 +1510,7 @@
    "subscribers": 15,
    "views": 3475,
    "videos": 45,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2829,9 +2829,9 @@
    "url": "https://www.youtube.com/@FatimaBello-x3w",
    "subscribers": 1,
    "views": 733,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 6,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2914,7 +2914,7 @@
    "subscribers": 7,
    "views": 2904,
    "videos": 6,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },

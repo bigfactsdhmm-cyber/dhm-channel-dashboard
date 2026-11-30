@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T20:02:39.149Z";
+window.UPDATED = "2026-11-30T20:35:53.626Z";
 window.LOG_UPDATED = "2026-11-30 18:27 Accra";
 window.CHANNELS = [
  {
@@ -420,7 +420,7 @@ window.CHANNELS = [
   "videos": 50,
   "views": 34095,
   "subs": 62,
-  "week": 4,
+  "week": 3,
   "added": 13,
   "scheduled": [
    "28 Sep 18:40",
@@ -461,7 +461,7 @@ window.CHANNELS = [
   "videos": 25,
   "views": 1641,
   "subs": 2,
-  "week": 3,
+  "week": 2,
   "added": 14,
   "scheduled": [
    "29 Sep 17:45",
@@ -1720,10 +1720,10 @@ window.CHANNELS = [
   "name": "Doers of the Word",
   "url": "https://www.youtube.com/@DoersoftheWord-u4y",
   "icon": "https://yt3.googleusercontent.com/KjuciYcJCFCn6yZFCu58jqfJ2cgLa3NTCX8J284jTqmHfklYb4P6mVAqt22MGoMa9GlzIvyAJz0=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 46,
+  "videos": 47,
   "views": 9615,
   "subs": 32,
-  "week": 5,
+  "week": 6,
   "added": 58,
   "scheduled": [
    "31 Oct 06:03, Short 31 Oct 06:05",
@@ -1763,10 +1763,10 @@ window.CHANNELS = [
   "name": "Eagles Rising",
   "url": "https://www.youtube.com/@EaglesRising-c6g",
   "icon": "https://yt3.googleusercontent.com/i-4_o7emXZ0iCThXJLxkz-eADmO6pabY9-DJpGIgitERLdh6r9xy53Vw7uD34UsrfmQ736HN6uU=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 50,
+  "videos": 51,
   "views": 50920,
   "subs": 82,
-  "week": 5,
+  "week": 6,
   "added": 59,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -1908,10 +1908,10 @@ window.CHANNELS = [
   "name": "Faithful Servant",
   "url": "https://www.youtube.com/@FaithfulServant-w8q",
   "icon": "https://yt3.googleusercontent.com/Ly267kf0vpzJwSxOp5Zu7-P-FRR4P-HCHFpYRi24viu1dcqggpPG-yGv0KbvXb0w9NUv0Nhp8h8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 46,
+  "videos": 47,
   "views": 5186,
   "subs": 11,
-  "week": 5,
+  "week": 6,
   "added": 64,
   "scheduled": [
    "2 Nov 06:49, Short 2 Nov 06:51",
@@ -2959,7 +2959,7 @@ window.CHANNELS = [
   "videos": 45,
   "views": 3475,
   "subs": 15,
-  "week": 3,
+  "week": 2,
   "added": 97,
   "scheduled": [
    "30 Oct 04:16",
@@ -5803,7 +5803,7 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@FatimaBello-x3w",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mBIcRF7KJgZtH1sF9zpZLyP7dSzGRgl9uQCveLZwMNt8fOfoKZxIn1FLNP303YunpsIQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 9,
+  "videos": 10,
   "views": 733,
   "subs": 1,
   "week": 6,
@@ -5928,7 +5928,7 @@ window.CHANNELS = [
   "videos": 6,
   "views": 2904,
   "subs": 7,
-  "week": 4,
+  "week": 3,
   "added": 215,
   "scheduled": [
    "22 Nov 13:20, Short 22 Nov 16:20",
