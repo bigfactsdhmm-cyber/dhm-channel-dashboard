@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T12:30:18.289Z",
- "data_updated": "2026-11-30T12:30:18.171Z",
+ "generated": "2026-11-30T13:05:26.599Z",
+ "data_updated": "2026-11-30T13:05:26.482Z",
  "upload_log_updated": "2026-11-30 09:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
-  "subscribers": 543235,
-  "views": 20704716,
-  "videos": 12382,
-  "videos_this_week": 612,
-  "videos_scheduled": 7
+  "subscribers": 543236,
+  "views": 20704719,
+  "videos": 12389,
+  "videos_this_week": 610,
+  "videos_scheduled": 6
  },
  "channels": [
   {
@@ -199,8 +199,8 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
-   "subscribers": 619,
-   "views": 47930,
+   "subscribers": 620,
+   "views": 47932,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5594,
+   "views": 5595,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -358,7 +358,7 @@
    "subscribers": 1,
    "views": 386,
    "videos": 12,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@FaithFoundations-n6d",
    "subscribers": 31,
    "views": 7995,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -393,8 +393,8 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1270,
    "views": 9084,
-   "videos": 58,
-   "videos_this_week": 3,
+   "videos": 59,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -562,7 +562,7 @@
    "subscribers": 91,
    "views": 39540,
    "videos": 23,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -586,7 +586,7 @@
    "subscribers": 0,
    "views": 227,
    "videos": 12,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 30,
    "views": 2106,
-   "videos": 19,
-   "videos_this_week": 2,
+   "videos": 20,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -825,8 +825,8 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 7423,
-   "videos": 53,
-   "videos_this_week": 2,
+   "videos": 54,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1210,7 +1210,7 @@
    "subscribers": 9,
    "views": 1104,
    "videos": 13,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1750,7 +1750,7 @@
    "subscribers": 15,
    "views": 5586,
    "videos": 39,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1941,8 +1941,8 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 2,
    "views": 651,
-   "videos": 12,
-   "videos_this_week": 2,
+   "videos": 13,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 11571,
-   "videos": 145,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 146,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
    "subscribers": 0,
    "views": 16,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -2470,7 +2470,7 @@
    "subscribers": 1,
    "views": 118,
    "videos": 68,
-   "videos_this_week": 10,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
