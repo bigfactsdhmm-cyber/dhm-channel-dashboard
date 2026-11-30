@@ -4,8 +4,8 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T18:18:55.147Z";
-window.LOG_UPDATED = "2026-11-30 13:37 Accra";
+window.UPDATED = "2026-11-30T18:51:59.999Z";
+window.LOG_UPDATED = "2026-11-30 18:27 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -41,6 +41,7 @@ window.CHANNELS = [
    "23 Nov 14:40, Short 23 Nov 17:40",
    "26 Nov 15:00, Short 26 Nov 18:00",
    "28 Nov 08:00, Short 28 Nov 11:00",
+   "30 Nov 16:50, Short 30 Nov 19:50",
    "Short 13 Oct 12:40",
    "Short 11 Oct 12:40",
    "Short 8 Oct 12:40"
@@ -189,7 +190,7 @@ window.CHANNELS = [
   "videos": 24,
   "views": 2899,
   "subs": 9,
-  "week": 3,
+  "week": 2,
   "added": 5,
   "scheduled": [
    "29 Sep 17:40",
@@ -527,6 +528,7 @@ window.CHANNELS = [
    "21 Nov 14:10, Short 21 Nov 17:10",
    "26 Nov 07:00, Short 26 Nov 10:00",
    "28 Nov 16:20, Short 28 Nov 19:20",
+   "30 Nov 18:45, Short 30 Nov 21:30",
    "Short 13 Oct 12:50"
   ]
  },
@@ -558,10 +560,10 @@ window.CHANNELS = [
   "name": "Love, God's Way",
   "url": "https://www.youtube.com/@LoveGodsWay-x8i",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kGbzuHsf8CGdiFeKVM3TKi9r4JmymtqTsx0WMjsLQvZuItYdhl3_7MMdXoz9-I9Xxg9g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 25,
+  "videos": 26,
   "views": 39553,
   "subs": 91,
-  "week": 3,
+  "week": 4,
   "added": 18,
   "scheduled": [
    "29 Sep 18:05",
@@ -775,7 +777,7 @@ window.CHANNELS = [
   "videos": 17,
   "views": 11575,
   "subs": 26,
-  "week": 3,
+  "week": 2,
   "added": 27,
   "scheduled": [
    "29 Sep 18:05",
@@ -961,7 +963,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 1521,
   "subs": 9,
-  "week": 4,
+  "week": 3,
   "added": 33,
   "scheduled": [
    "29 Sep 17:15",
@@ -1513,10 +1515,10 @@ window.CHANNELS = [
   "name": "Before You Say I Do",
   "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
   "icon": "https://yt3.googleusercontent.com/zoWi0SrTBWqDGBL6mi0OVrMaANIreP3KmjpJB8QT6tVNs7nTbDZwhXcfO_DrMLw9PkRVOCmqrA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 17,
+  "videos": 18,
   "views": 42663,
   "subs": 219,
-  "week": 3,
+  "week": 4,
   "added": 52,
   "scheduled": [
    "29 Sep 18:05, Short 29 Sep 12:05",
@@ -1620,6 +1622,7 @@ window.CHANNELS = [
    "22 Nov 16:00, Short 22 Nov 19:00",
    "26 Nov 12:30, Short 26 Nov 15:30",
    "28 Nov 16:00, Short 28 Nov 19:00",
+   "30 Nov 16:20, Short 30 Nov 19:20",
    "Short 13 Oct 12:55",
    "Short 4 Oct 12:20",
    "Short 23 Oct 12:05"
@@ -1660,6 +1663,7 @@ window.CHANNELS = [
    "20 Nov 14:41, Short 20 Nov 17:41",
    "23 Nov 08:30, Short 23 Nov 11:30",
    "28 Nov 10:30, Short 28 Nov 13:30",
+   "30 Nov 16:30, Short 30 Nov 19:30",
    "Short 14 Oct 12:30",
    "Short 11 Oct 12:25",
    "Short 8 Oct 12:00",
@@ -1740,6 +1744,7 @@ window.CHANNELS = [
    "22 Nov 16:40, Short 22 Nov 19:40",
    "26 Nov 12:45, Short 26 Nov 15:45",
    "28 Nov 17:45, Short 28 Nov 20:45",
+   "30 Nov 17:00, Short 30 Nov 20:00",
    "Short 18 Oct 14:01",
    "Short 16 Oct 12:45",
    "Short 13 Oct 12:45",
@@ -1783,6 +1788,7 @@ window.CHANNELS = [
    "21 Nov 07:30, Short 21 Nov 10:30",
    "25 Nov 14:00, Short 25 Nov 17:00",
    "28 Nov 12:15, Short 28 Nov 15:15",
+   "30 Nov 17:10, Short 30 Nov 20:10",
    "Short 14 Oct 12:50",
    "Short 11 Oct 12:50",
    "Short 8 Oct 12:00",
@@ -1926,6 +1932,7 @@ window.CHANNELS = [
    "22 Nov 15:50",
    "26 Nov 13:00, Short 26 Nov 16:00",
    "28 Nov 18:30, Short 28 Nov 21:30",
+   "30 Nov 17:20, Short 30 Nov 20:20",
    "Short 13 Oct 12:25",
    "Short 11 Oct 12:25",
    "Short 7 Oct 12:00",
@@ -2149,6 +2156,7 @@ window.CHANNELS = [
    "1 Oct 06:35, Short 1 Oct 06:30",
    "23 Nov 09:30, Short 23 Nov 12:30",
    "28 Nov 08:30, Short 28 Nov 11:30",
+   "30 Nov 17:50, Short 30 Nov 20:50",
    "Short 14 Oct 12:00",
    "Short 13 Oct 12:00"
   ]
@@ -2427,6 +2435,7 @@ window.CHANNELS = [
    "22 Nov 07:00, Short 22 Nov 10:00",
    "23 Nov 16:50, Short 23 Nov 19:50",
    "28 Nov 09:30, Short 28 Nov 12:30",
+   "30 Nov 18:20, Short 30 Nov 21:20",
    "Short 18 Oct 12:25",
    "Short 14 Oct 12:25",
    "Short 13 Oct 12:25"
@@ -2456,6 +2465,7 @@ window.CHANNELS = [
    "22 Nov 06:30, Short 22 Nov 09:30",
    "26 Nov 10:30, Short 26 Nov 13:30",
    "28 Nov 12:45, Short 28 Nov 15:45",
+   "30 Nov 19:20, Short 30 Nov 21:30",
    "Short 13 Oct 12:35"
   ]
  },
@@ -2586,10 +2596,10 @@ window.CHANNELS = [
   "name": "Model Marriage",
   "url": "https://www.youtube.com/@ModelMarriage-k2k",
   "icon": "https://yt3.googleusercontent.com/GSacAz9_Fny8ZNaBKLa8rTkxDxWoFEeKERcJJJoe7cTW58MoxIfxMeX_uXrF2p7VmmV8lNMUjw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 11,
+  "videos": 12,
   "views": 1280,
   "subs": 0,
-  "week": 4,
+  "week": 5,
   "added": 86,
   "scheduled": [
    "29 Sep 17:40, Short 29 Sep 12:40",
@@ -2598,6 +2608,7 @@ window.CHANNELS = [
    "17 Nov 10:15, Short 17 Nov 13:15",
    "25 Nov 08:00, Short 25 Nov 11:00",
    "28 Nov 14:10, Short 28 Nov 17:10",
+   "30 Nov 20:00, Short 30 Nov 21:30",
    "Short 13 Oct 12:40"
   ]
  },
@@ -4385,10 +4396,10 @@ window.CHANNELS = [
   "name": "Word Alive Daily",
   "url": "https://www.youtube.com/@WordAliveDaily-y9l",
   "icon": "https://yt3.googleusercontent.com/fL45TcYN-RAs6VthYb7MAXCPxACHP7tyXZFJcM5m7xo-PbCt-8wFOQT8i7FAt8UsDr6LhO7t1Hk=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 45,
+  "videos": 46,
   "views": 4861,
   "subs": 14,
-  "week": 3,
+  "week": 4,
   "added": 141,
   "scheduled": [
    "8 Nov 05:50, Short 8 Nov 05:53",
@@ -4427,7 +4438,7 @@ window.CHANNELS = [
   "videos": 10,
   "views": 815,
   "subs": 8,
-  "week": 1,
+  "week": 0,
   "added": 142,
   "scheduled": [
    "29 Oct 00:45",
@@ -4691,6 +4702,7 @@ window.CHANNELS = [
    "20 Nov 13:56, Short 20 Nov 16:56",
    "25 Nov 11:00, Short 25 Nov 14:00",
    "28 Nov 16:50, Short 28 Nov 19:50",
+   "30 Nov 16:40, Short 30 Nov 19:40",
    "Short 15 Oct 12:20",
    "Short 14 Oct 12:20"
   ]
@@ -5308,7 +5320,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 118,
   "subs": 1,
-  "week": 4,
+  "week": 3,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",
@@ -5800,7 +5812,8 @@ window.CHANNELS = [
    "22 Nov 11:15, Short 22 Nov 14:15",
    "23 Nov 17:30, Short 23 Nov 20:30",
    "26 Nov 16:00, Short 26 Nov 19:00",
-   "28 Nov 13:30, Short 28 Nov 16:30"
+   "28 Nov 13:30, Short 28 Nov 16:30",
+   "30 Nov 17:30, Short 30 Nov 20:30"
   ]
  },
  {
@@ -5850,7 +5863,8 @@ window.CHANNELS = [
   "scheduled": [
    "22 Nov 12:15, Short 22 Nov 15:15",
    "23 Nov 18:15, Short 24 Nov 09:15",
-   "28 Nov 10:45, Short 28 Nov 13:45"
+   "28 Nov 10:45, Short 28 Nov 13:45",
+   "30 Nov 16:10, Short 30 Nov 19:10"
   ]
  },
  {
@@ -5862,12 +5876,13 @@ window.CHANNELS = [
   "videos": 7,
   "views": 45,
   "subs": 0,
-  "week": 5,
+  "week": 4,
   "added": 212,
   "scheduled": [
    "22 Nov 12:30, Short 22 Nov 15:30",
    "23 Nov 18:30, Short 24 Nov 09:30",
-   "28 Nov 15:10, Short 28 Nov 18:10"
+   "28 Nov 15:10, Short 28 Nov 18:10",
+   "30 Nov 19:40, Short 30 Nov 21:30"
   ]
  },
  {
@@ -5984,7 +5999,8 @@ window.CHANNELS = [
   "added": 219,
   "scheduled": [
    "23 Nov 11:30, Short 23 Nov 14:30",
-   "28 Nov 14:30, Short 28 Nov 17:30"
+   "28 Nov 14:30, Short 28 Nov 17:30",
+   "30 Nov 19:00, Short 30 Nov 21:30"
   ]
  },
  {
