@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T09:00:43.330Z";
+window.UPDATED = "2026-11-30T09:35:27.890Z";
 window.LOG_UPDATED = "2026-11-29 12:01 Accra";
 window.CHANNELS = [
  {
@@ -156,7 +156,7 @@ window.CHANNELS = [
   "name": "Fire Power Network",
   "url": "https://www.youtube.com/@FirePowerNetwork",
   "icon": "https://yt3.googleusercontent.com/y1pEd3irz49tqsOLbzghI53SwxUGPT-lASs00Y2-T9y3zNyvIlsk6gsIJsIyfpWOeVE11E74mA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 58,
+  "videos": 59,
   "views": 9082,
   "subs": 1270,
   "week": 3,
@@ -2127,7 +2127,7 @@ window.CHANNELS = [
   "videos": 13,
   "views": 1104,
   "subs": 9,
-  "week": 5,
+  "week": 4,
   "added": 72,
   "scheduled": [
    "29 Sep 18:00, Short 29 Sep 12:00",
@@ -4310,7 +4310,7 @@ window.CHANNELS = [
   "videos": 91,
   "views": 6992,
   "subs": 1130,
-  "week": 4,
+  "week": 5,
   "added": 139,
   "scheduled": [
    "30 Oct 09:23, Short 30 Oct 09:30",
@@ -4676,7 +4676,7 @@ window.CHANNELS = [
   "name": "Stir It Up Official",
   "url": "https://www.youtube.com/@StirItUp123",
   "icon": "https://yt3.googleusercontent.com/jcS4Dpl7LxBj3zDAMai5sxiuwd_Pg-Q2E-calYz5xiW2yr322kfqJ_QsFCR1kYVA_6YSpD7WeA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 151,
+  "videos": 152,
   "views": 18846,
   "subs": 1400,
   "week": 3,

@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T09:00:43.458Z",
- "data_updated": "2026-11-30T09:00:43.330Z",
+ "generated": "2026-11-30T09:35:28.003Z",
+ "data_updated": "2026-11-30T09:35:27.890Z",
  "upload_log_updated": "2026-11-29 12:01 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543230,
   "views": 20703208,
-  "videos": 12350,
+  "videos": 12352,
   "videos_this_week": 592,
-  "videos_scheduled": 8
+  "videos_scheduled": 6
  },
  "channels": [
   {
@@ -393,9 +393,9 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1270,
    "views": 9082,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1210,7 +1210,7 @@
    "subscribers": 9,
    "views": 1104,
    "videos": 13,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2014,7 +2014,7 @@
    "subscribers": 1130,
    "views": 6992,
    "videos": 91,
-   "videos_this_week": 4,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1400,
    "views": 18846,
-   "videos": 151,
+   "videos": 152,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
