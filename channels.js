@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T11:23:39.549Z";
+window.UPDATED = "2026-11-30T11:58:26.411Z";
 window.LOG_UPDATED = "2026-11-30 09:55 Accra";
 window.CHANNELS = [
  {
@@ -260,7 +260,7 @@ window.CHANNELS = [
   "name": "Glorious Impartation",
   "url": "https://www.youtube.com/@GloriousImpartation",
   "icon": "https://yt3.googleusercontent.com/wMmheTde_PDxGLiALvG9nIoNAvyFpuQ6Mg7EcydAWaqQa0K_ik82zzAMal_Hx4xLvaEiD5LuNQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 79,
+  "videos": 80,
   "views": 127682,
   "subs": 7740,
   "week": 7,
@@ -742,10 +742,10 @@ window.CHANNELS = [
   "name": "Quiet Fire",
   "url": "https://www.youtube.com/@QuietFire123",
   "icon": "https://yt3.googleusercontent.com/UEY4h7FhF9dz5XZswQJ9lX4HNhFWDKcd5iSmUVg93IZUFHeqlFTExR0zn2rwZNkQOXI1CgFe=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 18,
+  "videos": 19,
   "views": 134792,
   "subs": 600,
-  "week": 3,
+  "week": 4,
   "added": 26,
   "scheduled": [
    "29 Sep 17:20",
@@ -898,10 +898,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@TheMediaHub-l8m",
   "icon": "https://yt3.googleusercontent.com/gPaq558uWmK8gzGlI0ifEw2UW0BkjRZYcmSZMvPnLa2teTisriYAI_wsjFWpuqnuYw1E56Ez=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 13,
+  "videos": 14,
   "views": 2884,
   "subs": 15,
-  "week": 2,
+  "week": 3,
   "added": 31,
   "scheduled": [
    "29 Sep 18:50",
@@ -1268,10 +1268,10 @@ window.CHANNELS = [
   "name": "Word Signs Wonders",
   "url": "https://www.youtube.com/@WordSignsWonders",
   "icon": "https://yt3.googleusercontent.com/i9x3Uv8UcSNA8jTpfcmnCTBsejZ0r4I9ueyzcrREQxdJIwaAz7XjazFcHxLsOKcCYDSH3xKdig=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 54,
+  "videos": 55,
   "views": 3614,
   "subs": 1070,
-  "week": 3,
+  "week": 4,
   "added": 44,
   "scheduled": [
    "28 Sep 18:05",
@@ -1628,7 +1628,7 @@ window.CHANNELS = [
   "videos": 49,
   "views": 7119,
   "subs": 20,
-  "week": 3,
+  "week": 2,
   "added": 56,
   "scheduled": [
    "29 Sep 17:25, Short 29 Sep 12:25",
@@ -3679,10 +3679,10 @@ window.CHANNELS = [
   "name": "The Red Letter Room",
   "url": "https://www.youtube.com/@TheRedLetterRoom3",
   "icon": "https://yt3.googleusercontent.com/50GD7urENxk4lt_2d_wzeudSfOC6q8CoEEB2xw9gk1XF8w3YF1Ea7nUubCp3xbSPMDhBWK7Arg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 11,
+  "videos": 12,
   "views": 876,
   "subs": 7,
-  "week": 2,
+  "week": 3,
   "added": 119,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -4309,7 +4309,7 @@ window.CHANNELS = [
   "name": "Many Are Called",
   "url": "https://www.youtube.com/@manyarecalled123",
   "icon": "https://yt3.googleusercontent.com/njA9PYdoWqnwhBmOhgvKyMoCwGuVwrO2N9wXciDcZuwpy21mfGJkOFYaWUoxcj11Z1Hwt777=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 92,
+  "videos": 93,
   "views": 6997,
   "subs": 1130,
   "week": 5,
@@ -5959,7 +5959,7 @@ window.CHANNELS = [
   "videos": 4,
   "views": 224,
   "subs": 0,
-  "week": 4,
+  "week": 3,
   "added": 219,
   "scheduled": [
    "23 Nov 11:30, Short 23 Nov 14:30",
@@ -6266,7 +6266,7 @@ window.CHANNELS = [
   "category": "Lovely Diamond channels",
   "url": "https://www.youtube.com/@lovelydiamond-l9e",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_m0TWGDJ1pPXYKd1OWZSHyNjjQEhHTuPiVpVP_rKDXXx93mplIIvtbIMrbtzIhsrc4YVA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 90,
+  "videos": 91,
   "views": 197,
   "subs": 2,
   "week": 41,

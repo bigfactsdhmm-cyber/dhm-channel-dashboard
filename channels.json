@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T11:23:39.681Z",
- "data_updated": "2026-11-30T11:23:39.549Z",
+ "generated": "2026-11-30T11:58:26.531Z",
+ "data_updated": "2026-11-30T11:58:26.411Z",
  "upload_log_updated": "2026-11-30 09:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543235,
   "views": 20704716,
-  "videos": 12367,
-  "videos_this_week": 606,
-  "videos_scheduled": 17
+  "videos": 12374,
+  "videos_this_week": 608,
+  "videos_scheduled": 14
  },
  "channels": [
   {
@@ -441,9 +441,9 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 127682,
-   "videos": 79,
+   "videos": 80,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -657,9 +657,9 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 600,
    "views": 134792,
-   "videos": 18,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -717,8 +717,8 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 15,
    "views": 2884,
-   "videos": 13,
-   "videos_this_week": 2,
+   "videos": 14,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3614,
-   "videos": 54,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 55,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1018,7 +1018,7 @@
    "subscribers": 20,
    "views": 7119,
    "videos": 49,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1773,8 +1773,8 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 876,
-   "videos": 11,
-   "videos_this_week": 2,
+   "videos": 12,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1130,
    "views": 6997,
-   "videos": 92,
+   "videos": 93,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
@@ -2962,7 +2962,7 @@
    "subscribers": 0,
    "views": 224,
    "videos": 4,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@lovelydiamond-l9e",
    "subscribers": 2,
    "views": 197,
-   "videos": 90,
+   "videos": 91,
    "videos_this_week": 41,
    "scheduled": 0,
    "ministers": ""
