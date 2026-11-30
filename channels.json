@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T08:24:42.455Z",
- "data_updated": "2026-11-30T08:24:42.330Z",
+ "generated": "2026-11-30T09:00:43.458Z",
+ "data_updated": "2026-11-30T09:00:43.330Z",
  "upload_log_updated": "2026-11-29 12:01 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543230,
   "views": 20703208,
-  "videos": 12348,
-  "videos_this_week": 593,
-  "videos_scheduled": 10
+  "videos": 12350,
+  "videos_this_week": 592,
+  "videos_scheduled": 8
  },
  "channels": [
   {
@@ -657,9 +657,9 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 600,
    "views": 134766,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3607,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1018,7 +1018,7 @@
    "subscribers": 20,
    "views": 7109,
    "videos": 49,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
