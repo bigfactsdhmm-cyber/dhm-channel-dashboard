@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T17:10:51.192Z";
+window.UPDATED = "2026-11-30T17:45:47.027Z";
 window.LOG_UPDATED = "2026-11-30 13:37 Accra";
 window.CHANNELS = [
  {
@@ -15,7 +15,7 @@ window.CHANNELS = [
   "videos": 53,
   "views": 8491,
   "subs": 32,
-  "week": 6,
+  "week": 5,
   "added": 0,
   "scheduled": [
    "28 Sep 18:40",
@@ -460,7 +460,7 @@ window.CHANNELS = [
   "videos": 25,
   "views": 1641,
   "subs": 2,
-  "week": 4,
+  "week": 3,
   "added": 14,
   "scheduled": [
    "29 Sep 17:45",
@@ -513,10 +513,10 @@ window.CHANNELS = [
   "name": "Kruptos Channel",
   "url": "https://www.youtube.com/@KruptosChannel",
   "icon": "https://yt3.googleusercontent.com/28373B4-DNYrliXf1qYbVWlYwxvAUyS0Qs3Nkd8OanDLrO7jntP1zXSexM_womm5R74ibkBX=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 24,
+  "videos": 25,
   "views": 71309,
   "subs": 311,
-  "week": 4,
+  "week": 5,
   "added": 16,
   "scheduled": [
    "3 Oct 17:10",
@@ -653,7 +653,7 @@ window.CHANNELS = [
   "videos": 17,
   "views": 1425,
   "subs": 5,
-  "week": 3,
+  "week": 2,
   "added": 22,
   "scheduled": [
    "29 Sep 17:30",
@@ -1758,7 +1758,7 @@ window.CHANNELS = [
   "name": "Eagles Rising",
   "url": "https://www.youtube.com/@EaglesRising-c6g",
   "icon": "https://yt3.googleusercontent.com/i-4_o7emXZ0iCThXJLxkz-eADmO6pabY9-DJpGIgitERLdh6r9xy53Vw7uD34UsrfmQ736HN6uU=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 50,
+  "videos": 51,
   "views": 50772,
   "subs": 82,
   "week": 5,
@@ -2948,7 +2948,7 @@ window.CHANNELS = [
   "videos": 45,
   "views": 3469,
   "subs": 15,
-  "week": 4,
+  "week": 3,
   "added": 97,
   "scheduled": [
    "30 Oct 04:16",
@@ -3691,10 +3691,10 @@ window.CHANNELS = [
   "name": "The Red Letter Room",
   "url": "https://www.youtube.com/@TheRedLetterRoom3",
   "icon": "https://yt3.googleusercontent.com/50GD7urENxk4lt_2d_wzeudSfOC6q8CoEEB2xw9gk1XF8w3YF1Ea7nUubCp3xbSPMDhBWK7Arg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 876,
   "subs": 7,
-  "week": 3,
+  "week": 4,
   "added": 119,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -3802,7 +3802,7 @@ window.CHANNELS = [
   "videos": 28,
   "views": 1028,
   "subs": 3,
-  "week": 3,
+  "week": 2,
   "added": 122,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -3914,10 +3914,10 @@ window.CHANNELS = [
   "name": "Treasures of Wisdom",
   "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
   "icon": "https://yt3.googleusercontent.com/IywH2lOf-EwPjDwzhHd_-sWLsvOrna07_0RMs2YADA37z49KQWuNL-pB3BSfLoKeHyzNh7JN=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 48,
+  "videos": 49,
   "views": 2606,
   "subs": 9,
-  "week": 3,
+  "week": 4,
   "added": 125,
   "scheduled": [
    "28 Sep 17:40, Short 28 Sep 12:40",
@@ -4030,10 +4030,10 @@ window.CHANNELS = [
   "name": "Victory Voice",
   "url": "https://www.youtube.com/@VictoryVoice-p1r",
   "icon": "https://yt3.googleusercontent.com/wYcYEO9ePP9aOI6Qx5mZSDwbF0cJHVvMuyFx7Q-vjS5ILAG61sb2llGidr_H_GeKSjbOCT0iLJQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 10,
+  "videos": 11,
   "views": 1157,
   "subs": 4,
-  "week": 3,
+  "week": 4,
   "added": 128,
   "scheduled": [
    "29 Sep 17:00, Short 29 Sep 12:00",
@@ -5308,7 +5308,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 118,
   "subs": 1,
-  "week": 6,
+  "week": 4,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",
@@ -5794,7 +5794,7 @@ window.CHANNELS = [
   "videos": 9,
   "views": 731,
   "subs": 1,
-  "week": 7,
+  "week": 6,
   "added": 208,
   "scheduled": [
    "22 Nov 11:15, Short 22 Nov 14:15",
@@ -5930,7 +5930,7 @@ window.CHANNELS = [
   "videos": 6,
   "views": 451,
   "subs": 0,
-  "week": 4,
+  "week": 3,
   "added": 216,
   "scheduled": [
    "22 Nov 13:30, Short 22 Nov 16:30",
@@ -5977,10 +5977,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@KwameMensah-l8t",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_n7T2HLU7JQUvDRxPv3L4O8Bt6iJvjdFI3DbJCb2haaET6FyolDnJdpfFCiEZLMcXsZpw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 4,
+  "videos": 5,
   "views": 224,
   "subs": 0,
-  "week": 2,
+  "week": 3,
   "added": 219,
   "scheduled": [
    "23 Nov 11:30, Short 23 Nov 14:30",
