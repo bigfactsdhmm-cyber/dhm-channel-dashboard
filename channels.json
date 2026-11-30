@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T16:02:38.911Z",
- "data_updated": "2026-11-30T16:02:38.785Z",
+ "generated": "2026-11-30T16:37:50.305Z",
+ "data_updated": "2026-11-30T16:37:50.174Z",
  "upload_log_updated": "2026-11-30 13:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
-  "subscribers": 543143,
-  "views": 20707004,
-  "videos": 12411,
-  "videos_this_week": 606,
-  "videos_scheduled": 19
+  "subscribers": 543252,
+  "views": 20707271,
+  "videos": 12419,
+  "videos_this_week": 605,
+  "videos_scheduled": 16
  },
  "channels": [
   {
@@ -139,8 +139,8 @@
    "platform": "Odysee",
    "name": "Impartation Services - Dag Heward-Mills",
    "url": "https://odysee.com/@daghewardmillsimpartationservices",
-   "subscribers": "",
-   "views": "",
+   "subscribers": 75,
+   "views": 182,
    "videos": 57,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -163,8 +163,8 @@
    "platform": "Odysee",
    "name": "Dag Heward-Mills GTWC International Conferences",
    "url": "https://odysee.com/@GiveThyselfWhollyInternationalConferences",
-   "subscribers": "",
-   "views": "",
+   "subscribers": 34,
+   "views": 83,
    "videos": 58,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47933,
+   "views": 47934,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11533,
+   "views": 11534,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -646,7 +646,7 @@
    "subscribers": 3,
    "views": 1098,
    "videos": 14,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -682,7 +682,7 @@
    "subscribers": 2,
    "views": 1453,
    "videos": 20,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1005,7 +1005,7 @@
    "url": "https://www.youtube.com/@CrossroadsofFaith-w1k",
    "subscribers": 14,
    "views": 2657,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -1017,7 +1017,7 @@
    "url": "https://www.youtube.com/@CrownedWithGlory-l1f",
    "subscribers": 20,
    "views": 7123,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
@@ -1101,9 +1101,9 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 4,
    "views": 1359,
-   "videos": 16,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1138,7 +1138,7 @@
    "subscribers": 1,
    "views": 1138,
    "videos": 14,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1198,7 +1198,7 @@
    "subscribers": 5,
    "views": 1635,
    "videos": 15,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1209,8 +1209,8 @@
    "url": "https://www.youtube.com/@HappyMarriage-n7j",
    "subscribers": 9,
    "views": 1105,
-   "videos": 13,
-   "videos_this_week": 3,
+   "videos": 14,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1281,9 +1281,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 5,
    "views": 769,
-   "videos": 13,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 14,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1425,9 +1425,9 @@
    "url": "https://www.youtube.com/@PathwayofLight-o5k",
    "subscribers": 16,
    "views": 3318,
-   "videos": 39,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 41,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1498,7 +1498,7 @@
    "subscribers": 61,
    "views": 28479,
    "videos": 52,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1618,7 +1618,7 @@
    "subscribers": 12,
    "views": 2953,
    "videos": 25,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2865,7 +2865,7 @@
    "url": "https://www.youtube.com/@ChineduOkafor-o3h",
    "subscribers": 1,
    "views": 278,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
