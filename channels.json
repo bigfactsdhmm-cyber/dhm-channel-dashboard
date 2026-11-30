@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T13:05:26.599Z",
- "data_updated": "2026-11-30T13:05:26.482Z",
+ "generated": "2026-11-30T13:39:38.335Z",
+ "data_updated": "2026-11-30T13:39:38.217Z",
  "upload_log_updated": "2026-11-30 09:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
-  "subscribers": 543236,
+  "subscribers": 543239,
   "views": 20704719,
-  "videos": 12389,
-  "videos_this_week": 610,
-  "videos_scheduled": 6
+  "videos": 12397,
+  "videos_this_week": 612,
+  "videos_scheduled": 5
  },
  "channels": [
   {
@@ -223,7 +223,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
-   "subscribers": 253,
+   "subscribers": 254,
    "views": 3333,
    "videos": 125,
    "videos_this_week": 0,
@@ -235,7 +235,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
-   "subscribers": 238,
+   "subscribers": 239,
    "views": 4215,
    "videos": 273,
    "videos_this_week": 0,
@@ -247,7 +247,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
-   "subscribers": 253,
+   "subscribers": 254,
    "views": 2510,
    "videos": 29,
    "videos_this_week": 0,
@@ -561,8 +561,8 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 91,
    "views": 39540,
-   "videos": 23,
-   "videos_this_week": 2,
+   "videos": 24,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -646,7 +646,7 @@
    "subscribers": 3,
    "views": 1095,
    "videos": 14,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 42653,
-   "videos": 15,
-   "videos_this_week": 2,
+   "videos": 16,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -981,8 +981,8 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 3,
    "views": 1415,
-   "videos": 33,
-   "videos_this_week": 4,
+   "videos": 34,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1101,7 +1101,7 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 4,
    "views": 1359,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -1138,7 +1138,7 @@
    "subscribers": 1,
    "views": 1137,
    "videos": 14,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1198,7 +1198,7 @@
    "subscribers": 5,
    "views": 1633,
    "videos": 15,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1281,7 +1281,7 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 5,
    "views": 769,
-   "videos": 13,
+   "videos": 14,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
@@ -1425,7 +1425,7 @@
    "url": "https://www.youtube.com/@PathwayofLight-o5k",
    "subscribers": 16,
    "views": 3318,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -2037,8 +2037,8 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 14,
    "views": 4860,
-   "videos": 43,
-   "videos_this_week": 2,
+   "videos": 44,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2121,9 +2121,9 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2230,
    "views": 31654,
-   "videos": 90,
-   "videos_this_week": 8,
-   "scheduled": 1,
+   "videos": 91,
+   "videos_this_week": 9,
+   "scheduled": 0,
    "ministers": ""
   },
   {
