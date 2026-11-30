@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T11:58:26.531Z",
- "data_updated": "2026-11-30T11:58:26.411Z",
+ "generated": "2026-11-30T12:30:18.289Z",
+ "data_updated": "2026-11-30T12:30:18.171Z",
  "upload_log_updated": "2026-11-30 09:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543235,
   "views": 20704716,
-  "videos": 12374,
-  "videos_this_week": 608,
-  "videos_scheduled": 14
+  "videos": 12382,
+  "videos_this_week": 612,
+  "videos_scheduled": 7
  },
  "channels": [
   {
@@ -395,7 +395,7 @@
    "views": 9084,
    "videos": 58,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1845,8 +1845,8 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2606,
-   "videos": 47,
-   "videos_this_week": 2,
+   "videos": 48,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 4,
    "views": 1157,
-   "videos": 9,
-   "videos_this_week": 2,
+   "videos": 10,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2073,9 +2073,9 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4950,
    "views": 75682,
-   "videos": 247,
+   "videos": 248,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1400,
    "views": 18856,
-   "videos": 151,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 152,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2253,9 +2253,9 @@
    "url": "https://www.youtube.com/@NewsPulse24-n7i",
    "subscribers": 1,
    "views": 304,
-   "videos": 25,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 26,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2265,9 +2265,9 @@
    "url": "https://www.youtube.com/@GlobalFocus24-j1n",
    "subscribers": 2,
    "views": 1995,
-   "videos": 28,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 29,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2277,9 +2277,9 @@
    "url": "https://www.youtube.com/@TheWorldDesk-x6j",
    "subscribers": 1,
    "views": 401,
-   "videos": 28,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 29,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2373,9 +2373,9 @@
    "url": "https://www.youtube.com/@WorldNewsNow-h4o",
    "subscribers": 0,
    "views": 66,
-   "videos": 8,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 9,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2470,7 +2470,7 @@
    "subscribers": 1,
    "views": 118,
    "videos": 68,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2974,7 +2974,7 @@
    "subscribers": 0,
    "views": 50,
    "videos": 4,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2986,7 +2986,7 @@
    "subscribers": 0,
    "views": 7,
    "videos": 4,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
