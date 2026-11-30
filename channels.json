@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T14:15:57.537Z",
- "data_updated": "2026-11-30T14:15:57.419Z",
+ "generated": "2026-11-30T14:47:52.856Z",
+ "data_updated": "2026-11-30T14:47:52.727Z",
  "upload_log_updated": "2026-11-30 13:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543239,
   "views": 20704719,
-  "videos": 12402,
-  "videos_this_week": 610,
-  "videos_scheduled": 33
+  "videos": 12408,
+  "videos_this_week": 611,
+  "videos_scheduled": 29
  },
  "channels": [
   {
@@ -345,7 +345,7 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 32,
    "views": 8486,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
@@ -441,9 +441,9 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 127682,
-   "videos": 80,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 81,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "url": "https://www.youtube.com/@CrossroadsofFaith-w1k",
    "subscribers": 14,
    "views": 2656,
-   "videos": 39,
-   "videos_this_week": 4,
+   "videos": 40,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1017,8 +1017,8 @@
    "url": "https://www.youtube.com/@CrownedWithGlory-l1f",
    "subscribers": 20,
    "views": 7119,
-   "videos": 49,
-   "videos_this_week": 2,
+   "videos": 50,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1126,7 +1126,7 @@
    "subscribers": 6,
    "views": 2428,
    "videos": 18,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1810,7 +1810,7 @@
    "subscribers": 3,
    "views": 1028,
    "videos": 28,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1847,7 +1847,7 @@
    "views": 2606,
    "videos": 48,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1883,7 +1883,7 @@
    "views": 1157,
    "videos": 10,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1130,
    "views": 6997,
-   "videos": 93,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 94,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2157,8 +2157,8 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 15,
    "views": 315,
-   "videos": 14,
-   "videos_this_week": 4,
+   "videos": 15,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2470,7 +2470,7 @@
    "subscribers": 1,
    "views": 118,
    "videos": 68,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2962,7 +2962,7 @@
    "subscribers": 0,
    "views": 224,
    "videos": 4,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
