@@ -4,8 +4,8 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T13:39:38.217Z";
-window.LOG_UPDATED = "2026-11-30 09:55 Accra";
+window.UPDATED = "2026-11-30T14:15:57.419Z";
+window.LOG_UPDATED = "2026-11-30 13:37 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -76,10 +76,10 @@ window.CHANNELS = [
   "name": "Evangelism By Fire",
   "url": "https://www.youtube.com/@EvangelismByFire123",
   "icon": "https://yt3.googleusercontent.com/zR6ntyPY5V8hz-eKBZ2wJ6AF_oaA6to2z7WKjw9dNEzjx7BwpYH5-Y-NukJtNIOwyH5s1JiPmw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 39,
+  "videos": 40,
   "views": 3941,
   "subs": 1130,
-  "week": 7,
+  "week": 8,
   "added": 2,
   "scheduled": [
    "29 Sep 18:40",
@@ -139,6 +139,7 @@ window.CHANNELS = [
    "17 Nov 09:00, Short 17 Nov 12:00",
    "18 Nov 06:40, Short 18 Nov 09:40",
    "20 Nov 17:06, Short 20 Nov 20:06",
+   "30 Nov 13:00, Short 30 Nov 16:00",
    "Short 18 Oct 14:09",
    "Short 13 Oct 12:30",
    "Short 11 Oct 12:30",
@@ -571,6 +572,7 @@ window.CHANNELS = [
    "22 Nov 14:20, Short 22 Nov 17:20",
    "23 Nov 10:00, Short 23 Nov 13:00",
    "27 Nov 06:00, Short 27 Nov 09:00",
+   "30 Nov 15:30, Short 30 Nov 18:30",
    "Short 22 Oct 12:05",
    "16 Oct 18:05",
    "Short 16 Oct 12:05",
@@ -605,7 +607,7 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@NextWaveTV-n9z",
   "icon": "https://yt3.googleusercontent.com/P_aFsYF-3rtaYVyuQykfPYG_dFUWYBNQfCnvmlarZWuW-we2wD-N6N991-y6kYw08A0rP06V=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 227,
   "subs": 0,
   "week": 1,
@@ -616,6 +618,7 @@ window.CHANNELS = [
    "1 Oct 17:20, Short 1 Oct 12:20",
    "18 Nov 13:20, Short 18 Nov 16:20",
    "23 Nov 12:45",
+   "30 Nov 13:50, Short 30 Nov 16:50",
    "Short 5 Oct 12:45"
   ]
  },
@@ -628,7 +631,7 @@ window.CHANNELS = [
   "videos": 13,
   "views": 191,
   "subs": 2,
-  "week": 2,
+  "week": 1,
   "added": 21,
   "scheduled": [
    "28 Sep 18:10",
@@ -650,7 +653,7 @@ window.CHANNELS = [
   "videos": 17,
   "views": 1412,
   "subs": 5,
-  "week": 4,
+  "week": 3,
   "added": 22,
   "scheduled": [
    "29 Sep 17:30",
@@ -912,6 +915,7 @@ window.CHANNELS = [
    "13 Oct 18:50",
    "5 Oct 18:50",
    "25 Nov 07:30, Short 25 Nov 10:30",
+   "30 Nov 14:00, Short 30 Nov 17:00",
    "Short 14 Oct 12:50",
    "Short 5 Oct 12:50",
    "Short 23 Oct 12:50"
@@ -1059,6 +1063,7 @@ window.CHANNELS = [
    "20 Nov 14:05, Short 20 Nov 17:05",
    "22 Nov 15:00, Short 22 Nov 18:00",
    "26 Nov 10:45, Short 26 Nov 13:45",
+   "30 Nov 15:05, Short 30 Nov 18:05",
    "Short 15 Oct 12:30",
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
@@ -1124,7 +1129,7 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@VisionHub-j7b",
   "icon": "https://yt3.googleusercontent.com/f5VlQMDYozXENMSw0eyK-XYFyEq04rWh4vrI7ewAPLScnzGCei_basE_I-Y0H7wxBlUKT0Zv1g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 2592,
   "subs": 8,
   "week": 1,
@@ -1142,6 +1147,7 @@ window.CHANNELS = [
    "1 Oct 05:01",
    "20 Nov 14:40, Short 20 Nov 17:40",
    "22 Nov 15:30, Short 22 Nov 18:30",
+   "30 Nov 13:40, Short 30 Nov 16:40",
    "Short 14 Oct 12:35",
    "Short 10 Oct 12:35",
    "Short 9 Oct 12:35",
@@ -1184,6 +1190,7 @@ window.CHANNELS = [
    "20 Nov 15:17, Short 20 Nov 18:17",
    "21 Nov 16:21, Short 21 Nov 19:21",
    "26 Nov 08:00, Short 26 Nov 11:00",
+   "30 Nov 15:10, Short 30 Nov 18:10",
    "Short 19 Oct 12:20",
    "Short 16 Oct 12:15",
    "Short 13 Oct 12:15",
@@ -1205,7 +1212,7 @@ window.CHANNELS = [
   "videos": 7,
   "views": 20,
   "subs": 0,
-  "week": 1,
+  "week": 0,
   "added": 41,
   "scheduled": [
    "28 Sep 18:30",
@@ -1420,7 +1427,7 @@ window.CHANNELS = [
   "videos": 14,
   "views": 815,
   "subs": 3,
-  "week": 4,
+  "week": 3,
   "added": 49,
   "scheduled": [
    "29 Sep 17:45, Short 29 Sep 12:45",
@@ -1518,6 +1525,7 @@ window.CHANNELS = [
    "1 Oct 06:20, Short 1 Oct 06:25",
    "18 Nov 13:30, Short 18 Nov 16:30",
    "28 Nov 10:00, Short 28 Nov 13:00",
+   "30 Nov 15:40, Short 30 Nov 18:40",
    "Short 13 Oct 12:05"
   ]
  },
@@ -1547,6 +1555,7 @@ window.CHANNELS = [
    "22 Nov 15:40, Short 22 Nov 18:40",
    "26 Nov 12:15, Short 26 Nov 15:15",
    "28 Nov 17:00, Short 28 Nov 20:00",
+   "30 Nov 15:50, Short 30 Nov 18:50",
    "Short 13 Oct 12:45",
    "Short 11 Oct 12:45",
    "Short 5 Oct 12:45"
@@ -1884,6 +1893,7 @@ window.CHANNELS = [
    "18 Nov 14:10, Short 18 Nov 17:10",
    "21 Nov 14:00, Short 21 Nov 17:00",
    "22 Nov 17:30, Short 22 Nov 20:30",
+   "30 Nov 13:20, Short 30 Nov 16:20",
    "Short 13 Oct 12:25"
   ]
  },
@@ -2340,6 +2350,7 @@ window.CHANNELS = [
    "1 Oct 17:10, Short 1 Oct 12:10",
    "18 Nov 15:10",
    "22 Nov 14:30",
+   "30 Nov 13:30, Short 30 Nov 16:30",
    "Short 14 Oct 12:40",
    "Short 5 Oct 12:40"
   ]
@@ -2715,6 +2726,7 @@ window.CHANNELS = [
    "16 Nov 13:00, Short 16 Nov 16:00",
    "18 Nov 10:00, Short 18 Nov 13:00",
    "21 Nov 11:31, Short 21 Nov 14:31",
+   "30 Nov 13:10, Short 30 Nov 16:10",
    "Short 18 Oct 12:15",
    "Short 13 Oct 12:15",
    "Short 11 Oct 12:15",
@@ -3690,6 +3702,7 @@ window.CHANNELS = [
    "17 Nov 12:30, Short 17 Nov 15:30",
    "20 Nov 15:53, Short 20 Nov 18:53",
    "25 Nov 12:30, Short 25 Nov 15:30",
+   "30 Nov 14:10, Short 30 Nov 17:10",
    "Short 14 Oct 12:30"
   ]
  },
@@ -3926,6 +3939,7 @@ window.CHANNELS = [
    "16 Nov 16:00, Short 16 Nov 19:00",
    "20 Nov 15:08",
    "25 Nov 11:30, Short 25 Nov 14:30",
+   "30 Nov 14:20, Short 30 Nov 17:20",
    "Short 17 Oct 21:20",
    "Short 13 Oct 13:00",
    "Short 11 Oct 12:40",
@@ -4027,6 +4041,7 @@ window.CHANNELS = [
    "1 Oct 17:35, Short 1 Oct 12:35",
    "21 Nov 07:00, Short 21 Nov 10:00",
    "25 Nov 13:40, Short 25 Nov 16:40",
+   "30 Nov 14:30, Short 30 Nov 17:30",
    "Short 13 Oct 12:00"
   ]
  },
@@ -4180,6 +4195,7 @@ window.CHANNELS = [
    "4 Oct 17:15",
    "1 Oct 17:50, Short 1 Oct 12:50",
    "25 Nov 06:30, Short 25 Nov 09:30",
+   "30 Nov 14:50, Short 30 Nov 17:50",
    "Short 6 Oct 12:15",
    "Short 5 Oct 12:15",
    "Short 4 Oct 12:15"
@@ -4271,7 +4287,7 @@ window.CHANNELS = [
   "videos": 16,
   "views": 3335,
   "subs": 12,
-  "week": 5,
+  "week": 4,
   "added": 137,
   "scheduled": [
    "30 Sep 18:40, Short 30 Sep 12:40",
@@ -4395,6 +4411,7 @@ window.CHANNELS = [
    "20 Nov 18:00, Short 20 Nov 21:00",
    "22 Nov 17:10, Short 22 Nov 20:10",
    "26 Nov 14:40, Short 26 Nov 17:40",
+   "30 Nov 15:20, Short 30 Nov 18:20",
    "Short 18 Oct 13:13",
    "Short 13 Oct 12:35",
    "Short 11 Oct 12:10",
@@ -4489,10 +4506,10 @@ window.CHANNELS = [
   "name": "Holy Hill",
   "url": "https://www.youtube.com/@HolyHill100",
   "icon": "https://yt3.googleusercontent.com/JjImjx5lOtYfDg8CfGMCCb6D7A68s5Dk4aPw2g11wiMCWBaO4kvSIObBaAnzJfif-qWAr90eKlM=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 142,
+  "videos": 143,
   "views": 10495,
   "subs": 1160,
-  "week": 5,
+  "week": 6,
   "added": 145,
   "scheduled": [
    "19 Oct 19:56",
@@ -4653,6 +4670,7 @@ window.CHANNELS = [
    "14 Oct 18:10",
    "13 Oct 18:10",
    "6 Oct 18:00",
+   "30 Nov 12:40, Short 30 Nov 15:40",
    "Short 14 Oct 12:10",
    "Short 6 Oct 12:00"
   ]
@@ -4995,7 +5013,8 @@ window.CHANNELS = [
    "25 Nov 12:00",
    "26 Nov 12:00",
    "27 Nov 18:00",
-   "28 Nov 12:00"
+   "28 Nov 12:00",
+   "30 Nov 18:00"
   ]
  },
  {
@@ -5161,7 +5180,8 @@ window.CHANNELS = [
    "25 Nov 08:29",
    "26 Nov 08:29",
    "27 Nov 12:00",
-   "29 Nov 18:00"
+   "29 Nov 18:00",
+   "30 Nov 18:00"
   ]
  },
  {
@@ -5210,7 +5230,8 @@ window.CHANNELS = [
    "19 Nov 10:00",
    "25 Nov 08:29",
    "27 Nov 10:00",
-   "28 Nov 10:00"
+   "28 Nov 10:00",
+   "30 Nov 18:00"
   ]
  },
  {
@@ -5821,10 +5842,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@ChineduOkafor-o3h",
   "icon": "https://yt3.googleusercontent.com/BILybmqLHEmee6SUMXn33FfUdIR06SjdhhYsdR-iuKrg63iPsy8R7Iz_zJBsBYkK-ybSterRrg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 6,
+  "videos": 7,
   "views": 278,
   "subs": 1,
-  "week": 4,
+  "week": 5,
   "added": 211,
   "scheduled": [
    "22 Nov 12:15, Short 22 Nov 15:15",

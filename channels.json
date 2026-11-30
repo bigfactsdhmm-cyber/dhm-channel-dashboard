@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T13:39:38.335Z",
- "data_updated": "2026-11-30T13:39:38.217Z",
- "upload_log_updated": "2026-11-30 09:55 Accra",
+ "generated": "2026-11-30T14:15:57.537Z",
+ "data_updated": "2026-11-30T14:15:57.419Z",
+ "upload_log_updated": "2026-11-30 13:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543239,
   "views": 20704719,
-  "videos": 12397,
-  "videos_this_week": 612,
-  "videos_scheduled": 5
+  "videos": 12402,
+  "videos_this_week": 610,
+  "videos_scheduled": 33
  },
  "channels": [
   {
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 3941,
-   "videos": 39,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 40,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -383,7 +383,7 @@
    "views": 7995,
    "videos": 50,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -563,7 +563,7 @@
    "views": 39540,
    "videos": 24,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 0,
    "views": 227,
-   "videos": 12,
+   "videos": 13,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -598,7 +598,7 @@
    "subscribers": 2,
    "views": 191,
    "videos": 13,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -610,7 +610,7 @@
    "subscribers": 5,
    "views": 1412,
    "videos": 17,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -719,7 +719,7 @@
    "views": 2884,
    "videos": 14,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -779,7 +779,7 @@
    "views": 2106,
    "videos": 20,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 8,
    "views": 2592,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -827,7 +827,7 @@
    "views": 7423,
    "videos": 54,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -838,7 +838,7 @@
    "subscribers": 0,
    "views": 20,
    "videos": 7,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -934,7 +934,7 @@
    "subscribers": 3,
    "views": 815,
    "videos": 14,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -971,7 +971,7 @@
    "views": 42653,
    "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -983,7 +983,7 @@
    "views": 1415,
    "videos": 34,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1103,7 +1103,7 @@
    "views": 1359,
    "videos": 17,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1283,7 +1283,7 @@
    "views": 769,
    "videos": 14,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1427,7 +1427,7 @@
    "views": 3318,
    "videos": 40,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1775,7 +1775,7 @@
    "views": 876,
    "videos": 12,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1847,7 +1847,7 @@
    "views": 2606,
    "videos": 48,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1883,7 +1883,7 @@
    "views": 1157,
    "videos": 10,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1943,7 +1943,7 @@
    "views": 651,
    "videos": 13,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
   {
@@ -1990,7 +1990,7 @@
    "subscribers": 12,
    "views": 3335,
    "videos": 16,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2039,7 +2039,7 @@
    "views": 4860,
    "videos": 44,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 10495,
-   "videos": 142,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 143,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2147,7 +2147,7 @@
    "views": 16,
    "videos": 8,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2315,7 +2315,7 @@
    "views": 695,
    "videos": 29,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2399,7 +2399,7 @@
    "views": 517,
    "videos": 29,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2423,7 +2423,7 @@
    "views": 72,
    "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2865,8 +2865,8 @@
    "url": "https://www.youtube.com/@ChineduOkafor-o3h",
    "subscribers": 1,
    "views": 278,
-   "videos": 6,
-   "videos_this_week": 4,
+   "videos": 7,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
