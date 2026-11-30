@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-11-30T21:08:46.519Z   Numbers refreshed: 2026-11-30T21:08:46.383Z   Upload log: 2026-11-30 18:27 Accra
+Generated: 2026-11-30T21:41:42.755Z   Numbers refreshed: 2026-11-30T21:41:42.644Z   Upload log: 2026-11-30 18:27 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,255
   Views: 20,721,536
-  Videos on YouTube: 12,444
-  Videos posted in the last 7 days: 593
-  Videos scheduled (go-live time still ahead): 6
+  Videos on YouTube: 12,450
+  Videos posted in the last 7 days: 598
+  Videos scheduled (go-live time still ahead): 0
 
 SECTIONS
   Official YouTube channels: 8 channels, 488,790 subscribers, 18,933,255 views, 16 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,548 views, 1 videos this week
-  Fan channels: 145 channels, 48,888 subscribers, 1,551,151 views, 357 videos this week
+  Fan channels: 145 channels, 48,888 subscribers, 1,551,151 views, 361 videos this week
   Men of God channels: 12 channels, 148 subscribers, 42,806 views, 32 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,025 subscribers, 56,555 views, 29 videos this week
   Camps channels: 40 channels, 29 subscribers, 4,859 views, 12 videos this week
-  Lovely Diamond channels: 3 channels, 4 subscribers, 319 views, 44 videos this week
+  Lovely Diamond channels: 3 channels, 4 subscribers, 319 views, 43 videos this week
   Christian Gist channels: 12 channels, 51 subscribers, 37,548 views, 58 videos this week
-  People channels: 14 channels, 12 subscribers, 6,495 views, 44 videos this week
+  People channels: 14 channels, 12 subscribers, 6,495 views, 46 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -55,7 +55,7 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   7. Hidden Manna (FLOW Prayer Meeting channels): 7
   8. Crosspoint News (Fan channels): 7
   9. Daily Bread Word (Fan channels): 6
-  10. Called and Chosen (Fan channels): 6
+  10. Kruptos Channel (Fan channels): 6
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)

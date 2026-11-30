@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T21:08:46.383Z";
+window.UPDATED = "2026-11-30T21:41:42.644Z";
 window.LOG_UPDATED = "2026-11-30 18:27 Accra";
 window.CHANNELS = [
  {
@@ -514,10 +514,10 @@ window.CHANNELS = [
   "name": "Kruptos Channel",
   "url": "https://www.youtube.com/@KruptosChannel",
   "icon": "https://yt3.googleusercontent.com/28373B4-DNYrliXf1qYbVWlYwxvAUyS0Qs3Nkd8OanDLrO7jntP1zXSexM_womm5R74ibkBX=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 25,
+  "videos": 26,
   "views": 71340,
   "subs": 311,
-  "week": 5,
+  "week": 6,
   "added": 16,
   "scheduled": [
    "3 Oct 17:10",
@@ -2413,10 +2413,10 @@ window.CHANNELS = [
   "name": "Kingdom Notes",
   "url": "https://www.youtube.com/@KingdomNotes-u8w",
   "icon": "https://yt3.googleusercontent.com/hWPD-MgS-EnwqKt1rvQgdeCoblgn_4GK_SS0jRjdD_SqAIf4JSjcxQkO-IXBau3aps5INf5Gsg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 31,
+  "videos": 32,
   "views": 1058,
   "subs": 7,
-  "week": 3,
+  "week": 4,
   "added": 80,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -2450,10 +2450,10 @@ window.CHANNELS = [
   "name": "Letters to the Church",
   "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
   "icon": "https://yt3.googleusercontent.com/YaEM0naNLrflUBrolQF7XJGm45unVgXqAsHP4GmtW_HQ2DalMWk_lzdxgwopKr1RL4cNODDOZ8E=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 19,
+  "videos": 20,
   "views": 1193,
   "subs": 1,
-  "week": 5,
+  "week": 6,
   "added": 81,
   "scheduled": [
    "29 Sep 17:35, Short 29 Sep 12:35",
@@ -2596,10 +2596,10 @@ window.CHANNELS = [
   "name": "Model Marriage",
   "url": "https://www.youtube.com/@ModelMarriage-k2k",
   "icon": "https://yt3.googleusercontent.com/GSacAz9_Fny8ZNaBKLa8rTkxDxWoFEeKERcJJJoe7cTW58MoxIfxMeX_uXrF2p7VmmV8lNMUjw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 13,
+  "videos": 14,
   "views": 1280,
   "subs": 0,
-  "week": 5,
+  "week": 6,
   "added": 86,
   "scheduled": [
    "29 Sep 17:40, Short 29 Sep 12:40",
@@ -5320,7 +5320,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 121,
   "subs": 1,
-  "week": 2,
+  "week": 1,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",
@@ -5873,10 +5873,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@LimJiaHui23",
   "icon": "https://yt3.googleusercontent.com/XuxUuzeBRPGbl3BTrxtsG8nVT6USfbxpNaVnZ9PvZbJGfSzdF1WpCZMC-x1crIUcoyjwG06N=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 8,
+  "videos": 9,
   "views": 46,
   "subs": 0,
-  "week": 4,
+  "week": 5,
   "added": 212,
   "scheduled": [
    "22 Nov 12:30, Short 22 Nov 15:30",
@@ -5992,10 +5992,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@KwameMensah-l8t",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_n7T2HLU7JQUvDRxPv3L4O8Bt6iJvjdFI3DbJCb2haaET6FyolDnJdpfFCiEZLMcXsZpw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 5,
+  "videos": 6,
   "views": 226,
   "subs": 0,
-  "week": 3,
+  "week": 4,
   "added": 219,
   "scheduled": [
    "23 Nov 11:30, Short 23 Nov 14:30",
