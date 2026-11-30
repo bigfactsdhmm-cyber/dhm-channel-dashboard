@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T19:29:23.114Z";
+window.UPDATED = "2026-11-30T20:02:39.149Z";
 window.LOG_UPDATED = "2026-11-30 18:27 Accra";
 window.CHANNELS = [
  {
@@ -12,10 +12,10 @@ window.CHANNELS = [
   "name": "Daily Bread Word",
   "url": "https://www.youtube.com/@DailyBreadWord-c4s",
   "icon": "https://yt3.googleusercontent.com/EHFT9rogwWo7OlfaMvIdsiG9eoKUqFb6WFsmAD0W_mMBQBeBcjOmZXxUEcOPpGtwRDyx-sr6KyM=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 52,
+  "videos": 53,
   "views": 8493,
   "subs": 32,
-  "week": 5,
+  "week": 6,
   "added": 0,
   "scheduled": [
    "28 Sep 18:40",
@@ -491,7 +491,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 1561,
   "subs": 3,
-  "week": 3,
+  "week": 2,
   "added": 15,
   "scheduled": [
    "3 Oct 18:35",
@@ -1637,10 +1637,10 @@ window.CHANNELS = [
   "name": "Crowned With Glory",
   "url": "https://www.youtube.com/@CrownedWithGlory-l1f",
   "icon": "https://yt3.googleusercontent.com/kgJ3vWB_IOf6EmIPN9FeoYQ0Wnxzelv4V8rn7uRuizxJNUul4iL48lzav_-oPtYhA1PuHBtsdg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 50,
+  "videos": 51,
   "views": 7128,
   "subs": 20,
-  "week": 3,
+  "week": 4,
   "added": 56,
   "scheduled": [
    "29 Sep 17:25, Short 29 Sep 12:25",
@@ -2416,7 +2416,7 @@ window.CHANNELS = [
   "videos": 31,
   "views": 1058,
   "subs": 7,
-  "week": 4,
+  "week": 3,
   "added": 80,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -2596,7 +2596,7 @@ window.CHANNELS = [
   "name": "Model Marriage",
   "url": "https://www.youtube.com/@ModelMarriage-k2k",
   "icon": "https://yt3.googleusercontent.com/GSacAz9_Fny8ZNaBKLa8rTkxDxWoFEeKERcJJJoe7cTW58MoxIfxMeX_uXrF2p7VmmV8lNMUjw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 1280,
   "subs": 0,
   "week": 5,
@@ -2920,7 +2920,7 @@ window.CHANNELS = [
   "videos": 52,
   "views": 28483,
   "subs": 61,
-  "week": 3,
+  "week": 2,
   "added": 96,
   "scheduled": [
    "6 Nov 01:10, Short 6 Nov 01:13",
@@ -4691,10 +4691,10 @@ window.CHANNELS = [
   "name": "Dag Heward-Mills Catch The Anointing Channel",
   "url": "https://www.youtube.com/@CatchTheAnointingChannel",
   "icon": "https://yt3.googleusercontent.com/Ho9Fq3bwePqVQ1lrhxbevlNyaOxvVVun7dgSUfbV7GHDOx6MqCX56V2EuAtvT9Y9n4KxUkjpyw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 319,
   "subs": 15,
-  "week": 5,
+  "week": 6,
   "added": 151,
   "scheduled": [
    "15 Oct 17:20",
@@ -5320,7 +5320,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 121,
   "subs": 1,
-  "week": 3,
+  "week": 2,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",
@@ -5873,7 +5873,7 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@LimJiaHui23",
   "icon": "https://yt3.googleusercontent.com/XuxUuzeBRPGbl3BTrxtsG8nVT6USfbxpNaVnZ9PvZbJGfSzdF1WpCZMC-x1crIUcoyjwG06N=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 7,
+  "videos": 8,
   "views": 46,
   "subs": 0,
   "week": 4,
@@ -5911,7 +5911,7 @@ window.CHANNELS = [
   "videos": 6,
   "views": 359,
   "subs": 1,
-  "week": 4,
+  "week": 3,
   "added": 214,
   "scheduled": [
    "22 Nov 13:10, Short 22 Nov 16:10",
