@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-11-30T16:37:50.174Z";
+window.UPDATED = "2026-11-30T17:10:51.192Z";
 window.LOG_UPDATED = "2026-11-30 13:37 Accra";
 window.CHANNELS = [
  {
@@ -12,7 +12,7 @@ window.CHANNELS = [
   "name": "Daily Bread Word",
   "url": "https://www.youtube.com/@DailyBreadWord-c4s",
   "icon": "https://yt3.googleusercontent.com/EHFT9rogwWo7OlfaMvIdsiG9eoKUqFb6WFsmAD0W_mMBQBeBcjOmZXxUEcOPpGtwRDyx-sr6KyM=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 52,
+  "videos": 53,
   "views": 8491,
   "subs": 32,
   "week": 6,
@@ -419,7 +419,7 @@ window.CHANNELS = [
   "videos": 50,
   "views": 34084,
   "subs": 62,
-  "week": 5,
+  "week": 4,
   "added": 13,
   "scheduled": [
    "28 Sep 18:40",
@@ -490,7 +490,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 1558,
   "subs": 3,
-  "week": 4,
+  "week": 3,
   "added": 15,
   "scheduled": [
    "3 Oct 18:35",
@@ -607,10 +607,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@NextWaveTV-n9z",
   "icon": "https://yt3.googleusercontent.com/P_aFsYF-3rtaYVyuQykfPYG_dFUWYBNQfCnvmlarZWuW-we2wD-N6N991-y6kYw08A0rP06V=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 13,
+  "videos": 14,
   "views": 227,
   "subs": 0,
-  "week": 1,
+  "week": 2,
   "added": 20,
   "scheduled": [
    "29 Sep 18:45, Short 29 Sep 12:45",
@@ -631,7 +631,7 @@ window.CHANNELS = [
   "videos": 13,
   "views": 191,
   "subs": 2,
-  "week": 1,
+  "week": 0,
   "added": 21,
   "scheduled": [
    "28 Sep 18:10",
@@ -901,10 +901,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@TheMediaHub-l8m",
   "icon": "https://yt3.googleusercontent.com/gPaq558uWmK8gzGlI0ifEw2UW0BkjRZYcmSZMvPnLa2teTisriYAI_wsjFWpuqnuYw1E56Ez=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 14,
+  "videos": 15,
   "views": 2885,
   "subs": 15,
-  "week": 3,
+  "week": 4,
   "added": 31,
   "scheduled": [
    "29 Sep 18:50",
@@ -1129,10 +1129,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@VisionHub-j7b",
   "icon": "https://yt3.googleusercontent.com/f5VlQMDYozXENMSw0eyK-XYFyEq04rWh4vrI7ewAPLScnzGCei_basE_I-Y0H7wxBlUKT0Zv1g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 2593,
   "subs": 8,
-  "week": 1,
+  "week": 2,
   "added": 39,
   "scheduled": [
    "29 Sep 17:35",
@@ -1427,7 +1427,7 @@ window.CHANNELS = [
   "videos": 14,
   "views": 818,
   "subs": 3,
-  "week": 3,
+  "week": 2,
   "added": 49,
   "scheduled": [
    "29 Sep 17:45, Short 29 Sep 12:45",
@@ -1716,7 +1716,7 @@ window.CHANNELS = [
   "name": "Doers of the Word",
   "url": "https://www.youtube.com/@DoersoftheWord-u4y",
   "icon": "https://yt3.googleusercontent.com/KjuciYcJCFCn6yZFCu58jqfJ2cgLa3NTCX8J284jTqmHfklYb4P6mVAqt22MGoMa9GlzIvyAJz0=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 46,
+  "videos": 47,
   "views": 9610,
   "subs": 32,
   "week": 5,
@@ -2405,7 +2405,7 @@ window.CHANNELS = [
   "name": "Kingdom Notes",
   "url": "https://www.youtube.com/@KingdomNotes-u8w",
   "icon": "https://yt3.googleusercontent.com/hWPD-MgS-EnwqKt1rvQgdeCoblgn_4GK_SS0jRjdD_SqAIf4JSjcxQkO-IXBau3aps5INf5Gsg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 30,
+  "videos": 31,
   "views": 1057,
   "subs": 7,
   "week": 4,
@@ -4680,7 +4680,7 @@ window.CHANNELS = [
   "name": "Dag Heward-Mills Catch The Anointing Channel",
   "url": "https://www.youtube.com/@CatchTheAnointingChannel",
   "icon": "https://yt3.googleusercontent.com/Ho9Fq3bwePqVQ1lrhxbevlNyaOxvVVun7dgSUfbV7GHDOx6MqCX56V2EuAtvT9Y9n4KxUkjpyw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 315,
   "subs": 15,
   "week": 5,
@@ -5308,7 +5308,7 @@ window.CHANNELS = [
   "videos": 68,
   "views": 118,
   "subs": 1,
-  "week": 7,
+  "week": 6,
   "added": 178,
   "scheduled": [
    "18 Nov 20:33",

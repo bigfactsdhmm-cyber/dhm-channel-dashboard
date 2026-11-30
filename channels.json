@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T16:37:50.305Z",
- "data_updated": "2026-11-30T16:37:50.174Z",
+ "generated": "2026-11-30T17:10:51.317Z",
+ "data_updated": "2026-11-30T17:10:51.192Z",
  "upload_log_updated": "2026-11-30 13:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543252,
   "views": 20707271,
-  "videos": 12419,
-  "videos_this_week": 605,
-  "videos_scheduled": 16
+  "videos": 12426,
+  "videos_this_week": 603,
+  "videos_scheduled": 12
  },
  "channels": [
   {
@@ -345,7 +345,7 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 32,
    "views": 8491,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
@@ -502,7 +502,7 @@
    "subscribers": 62,
    "views": 34084,
    "videos": 50,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -526,7 +526,7 @@
    "subscribers": 3,
    "views": 1558,
    "videos": 22,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 0,
    "views": 227,
-   "videos": 13,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 14,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -598,7 +598,7 @@
    "subscribers": 2,
    "views": 191,
    "videos": 13,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -717,9 +717,9 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 15,
    "views": 2885,
-   "videos": 14,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 15,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 8,
    "views": 2593,
-   "videos": 27,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 28,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -934,7 +934,7 @@
    "subscribers": 3,
    "views": 818,
    "videos": 14,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1041,7 +1041,7 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 32,
    "views": 9610,
-   "videos": 46,
+   "videos": 47,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -1305,7 +1305,7 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 7,
    "views": 1057,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
@@ -1775,7 +1775,7 @@
    "views": 876,
    "videos": 12,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2157,7 +2157,7 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 15,
    "views": 315,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -2470,7 +2470,7 @@
    "subscribers": 1,
    "views": 118,
    "videos": 68,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },

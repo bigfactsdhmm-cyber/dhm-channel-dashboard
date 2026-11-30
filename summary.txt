@@ -1,23 +1,23 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-11-30T16:37:50.305Z   Numbers refreshed: 2026-11-30T16:37:50.174Z   Upload log: 2026-11-30 13:37 Accra
+Generated: 2026-11-30T17:10:51.317Z   Numbers refreshed: 2026-11-30T17:10:51.192Z   Upload log: 2026-11-30 13:37 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,252
   Views: 20,707,271
-  Videos on YouTube: 12,419
-  Videos posted in the last 7 days: 605
-  Videos scheduled (go-live time still ahead): 16
+  Videos on YouTube: 12,426
+  Videos posted in the last 7 days: 603
+  Videos scheduled (go-live time still ahead): 12
 
 SECTIONS
   Official YouTube channels: 8 channels, 488,790 subscribers, 18,923,232 views, 17 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,548 views, 1 videos this week
-  Fan channels: 145 channels, 48,888 subscribers, 1,547,714 views, 360 videos this week
-  Men of God channels: 12 channels, 145 subscribers, 42,261 views, 28 videos this week
+  Fan channels: 145 channels, 48,888 subscribers, 1,547,714 views, 357 videos this week
+  Men of God channels: 12 channels, 145 subscribers, 42,261 views, 31 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,025 subscribers, 56,503 views, 29 videos this week
-  Camps channels: 40 channels, 29 subscribers, 4,852 views, 14 videos this week
-  Lovely Diamond channels: 3 channels, 4 subscribers, 316 views, 49 videos this week
+  Camps channels: 40 channels, 29 subscribers, 4,852 views, 13 videos this week
+  Lovely Diamond channels: 3 channels, 4 subscribers, 316 views, 48 videos this week
   Christian Gist channels: 12 channels, 51 subscribers, 37,510 views, 57 videos this week
   People channels: 14 channels, 12 subscribers, 6,335 views, 50 videos this week
 
@@ -53,9 +53,9 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   5. Evangelism By Fire (Fan channels): 8
   6. Glorious Impartation (Fan channels): 8
   7. Hidden Manna (FLOW Prayer Meeting channels): 7
-  8. Lovely Diamond Camps (Lovely Diamond channels): 7
-  9. Fatima Bello (People channels): 7
-  10. Crosspoint News (Fan channels): 7
+  8. Fatima Bello (People channels): 7
+  9. Crosspoint News (Fan channels): 7
+  10. Daily Bread Word (Fan channels): 6
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
