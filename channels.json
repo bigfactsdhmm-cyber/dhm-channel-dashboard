@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T05:34:45.385Z",
- "data_updated": "2026-11-30T05:34:45.274Z",
+ "generated": "2026-11-30T06:38:16.159Z",
+ "data_updated": "2026-11-30T06:38:16.044Z",
  "upload_log_updated": "2026-11-29 12:01 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543220,
-  "views": 20691324,
-  "videos": 12335,
-  "videos_this_week": 583,
+  "views": 20691326,
+  "videos": 12338,
+  "videos_this_week": 586,
   "videos_scheduled": 0
  },
  "channels": [
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 619,
-   "views": 47928,
+   "views": 47930,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -657,8 +657,8 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 600,
    "views": 134759,
-   "videos": 17,
-   "videos_this_week": 4,
+   "videos": 18,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -873,8 +873,8 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3601,
-   "videos": 53,
-   "videos_this_week": 2,
+   "videos": 54,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,8 +2169,8 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1400,
    "views": 18831,
-   "videos": 150,
-   "videos_this_week": 2,
+   "videos": 151,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
