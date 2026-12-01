@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T04:50:53.665Z",
- "data_updated": "2026-12-01T04:50:53.556Z",
- "upload_log_updated": "2026-11-30 18:27 Accra",
+ "generated": "2026-12-01T05:49:03.789Z",
+ "data_updated": "2026-12-01T05:49:03.663Z",
+ "upload_log_updated": "2026-12-01 05:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543484,
-  "views": 20739715,
-  "videos": 12495,
-  "videos_this_week": 647,
-  "videos_scheduled": 0
+  "views": 20739716,
+  "videos": 12496,
+  "videos_this_week": 648,
+  "videos_scheduled": 99
  },
  "channels": [
   {
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4216,
+   "views": 4217,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -359,7 +359,7 @@
    "views": 389,
    "videos": 13,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -371,7 +371,7 @@
    "views": 4275,
    "videos": 41,
    "videos_this_week": 9,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -407,7 +407,7 @@
    "views": 2905,
    "videos": 25,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -419,7 +419,7 @@
    "views": 1034,
    "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -431,7 +431,7 @@
    "views": 6497,
    "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -443,7 +443,7 @@
    "views": 128248,
    "videos": 81,
    "videos_this_week": 9,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -491,7 +491,7 @@
    "views": 912,
    "videos": 19,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -503,7 +503,7 @@
    "views": 34130,
    "videos": 51,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -515,7 +515,7 @@
    "views": 1641,
    "videos": 25,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -527,7 +527,7 @@
    "views": 1562,
    "videos": 23,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 7674,
    "videos": 24,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -659,7 +659,7 @@
    "views": 135076,
    "videos": 20,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -671,7 +671,7 @@
    "views": 11700,
    "videos": 18,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -695,7 +695,7 @@
    "views": 4505,
    "videos": 26,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -803,7 +803,7 @@
    "views": 2894,
    "videos": 23,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -851,7 +851,7 @@
    "views": 717,
    "videos": 13,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -863,7 +863,7 @@
    "views": 22924,
    "videos": 18,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -875,7 +875,7 @@
    "views": 3698,
    "videos": 56,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -911,7 +911,7 @@
    "views": 1798,
    "videos": 20,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1199,7 +1199,7 @@
    "views": 1642,
    "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1295,7 +1295,7 @@
    "views": 10215,
    "videos": 54,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1451,7 +1451,7 @@
    "views": 4010,
    "videos": 45,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1499,7 +1499,7 @@
    "views": 28493,
    "videos": 53,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1511,7 +1511,7 @@
    "views": 3486,
    "videos": 46,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1631,7 +1631,7 @@
    "views": 6898,
    "videos": 52,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 47,
    "views": 7089,
-   "videos": 46,
-   "videos_this_week": 3,
-   "scheduled": 0,
+   "videos": 47,
+   "videos_this_week": 4,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1739,7 +1739,7 @@
    "views": 1462,
    "videos": 22,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1763,7 +1763,7 @@
    "views": 23024,
    "videos": 23,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1787,7 +1787,7 @@
    "views": 3737,
    "videos": 50,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1799,7 +1799,7 @@
    "views": 6762,
    "videos": 51,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1811,7 +1811,7 @@
    "views": 1029,
    "videos": 29,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1895,7 +1895,7 @@
    "views": 1603,
    "videos": 15,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 3343,
    "videos": 17,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2015,7 +2015,7 @@
    "views": 7107,
    "videos": 94,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 2399,
    "videos": 15,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 76999,
    "videos": 249,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 10893,
    "videos": 144,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2111,7 +2111,7 @@
    "views": 11745,
    "videos": 147,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 31679,
    "videos": 92,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 230076,
    "videos": 342,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2171,7 +2171,7 @@
    "views": 18966,
    "videos": 152,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2843,7 +2843,7 @@
    "views": 909,
    "videos": 5,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2855,7 +2855,7 @@
    "views": 161,
    "videos": 7,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2903,7 +2903,7 @@
    "views": 362,
    "videos": 7,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2915,7 +2915,7 @@
    "views": 2904,
    "videos": 7,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2939,7 +2939,7 @@
    "views": 226,
    "videos": 7,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2951,7 +2951,7 @@
    "views": 176,
    "videos": 5,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2975,7 +2975,7 @@
    "views": 51,
    "videos": 5,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2987,7 +2987,7 @@
    "views": 7,
    "videos": 5,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3000,6 +3000,18 @@
    "videos": 10,
    "videos_this_week": 7,
    "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Camps channels",
+   "platform": "YouTube",
+   "name": "The Message Of Sacrifice",
+   "url": "https://www.youtube.com/@TheMessageOfSacrifice",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 1,
+   "videos_this_week": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3215,18 +3227,6 @@
    "views": 70,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Camps channels",
-   "platform": "YouTube",
-   "name": "The Message Of Sacrifice",
-   "url": "https://www.youtube.com/@TheMessageOfSacrifice",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 1,
-   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
