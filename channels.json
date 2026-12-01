@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T18:12:58.107Z",
- "data_updated": "2026-12-01T18:12:57.997Z",
+ "generated": "2026-12-01T18:47:10.309Z",
+ "data_updated": "2026-12-01T18:47:10.202Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543535,
-  "views": 20765090,
-  "videos": 12531,
-  "videos_this_week": 642,
-  "videos_scheduled": 37
+  "views": 20765092,
+  "videos": 12541,
+  "videos_this_week": 647,
+  "videos_scheduled": 30
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47937,
+   "views": 47938,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4224,
+   "views": 4225,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -417,8 +417,8 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1034,
-   "videos": 17,
-   "videos_this_week": 3,
+   "videos": 18,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -442,7 +442,7 @@
    "subscribers": 7740,
    "views": 128438,
    "videos": 82,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -669,8 +669,8 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 28,
    "views": 11748,
-   "videos": 18,
-   "videos_this_week": 3,
+   "videos": 19,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -801,9 +801,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 2895,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1197,9 +1197,9 @@
    "url": "https://www.youtube.com/@GraceWaveTV-u5j",
    "subscribers": 5,
    "views": 1648,
-   "videos": 16,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1221,9 +1221,9 @@
    "url": "https://www.youtube.com/@HeavensPerspective-p5s",
    "subscribers": 2,
    "views": 1211,
-   "videos": 32,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 33,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1233,7 +1233,7 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 7,
    "views": 4075,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 8,
    "scheduled": 1,
    "ministers": ""
@@ -1451,7 +1451,7 @@
    "views": 4013,
    "videos": 45,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1497,9 +1497,9 @@
    "url": "https://www.youtube.com/@RootedinChrist-i8x",
    "subscribers": 61,
    "views": 28500,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1797,7 +1797,7 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 38,
    "views": 6765,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -2853,9 +2853,9 @@
    "url": "https://www.youtube.com/@TanWeiMing9",
    "subscribers": 0,
    "views": 164,
-   "videos": 7,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 8,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2913,9 +2913,9 @@
    "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
    "subscribers": 7,
    "views": 2904,
-   "videos": 7,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 8,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
