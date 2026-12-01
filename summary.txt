@@ -1,22 +1,22 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-12-01T16:25:42.216Z   Numbers refreshed: 2026-12-01T16:25:42.107Z   Upload log: 2026-12-01 13:06 Accra
+Generated: 2026-12-01T16:59:16.272Z   Numbers refreshed: 2026-12-01T16:59:16.154Z   Upload log: 2026-12-01 13:06 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,488
-  Views: 20,744,351
-  Videos on YouTube: 12,536
-  Videos posted in the last 7 days: 640
-  Videos scheduled (go-live time still ahead): 61
+  Views: 20,744,352
+  Videos on YouTube: 12,542
+  Videos posted in the last 7 days: 641
+  Videos scheduled (go-live time still ahead): 55
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,010 subscribers, 18,944,521 views, 14 videos this week
-  Alternative Platforms: 19 channels, 2,308 subscribers, 88,571 views, 1 videos this week
-  Fan channels: 145 channels, 48,899 subscribers, 1,560,500 views, 404 videos this week
+  Alternative Platforms: 19 channels, 2,308 subscribers, 88,572 views, 1 videos this week
+  Fan channels: 145 channels, 48,899 subscribers, 1,560,500 views, 406 videos this week
   Men of God channels: 12 channels, 149 subscribers, 43,834 views, 36 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,026 subscribers, 56,843 views, 36 videos this week
-  Camps channels: 40 channels, 29 subscribers, 4,873 views, 14 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,026 subscribers, 56,843 views, 34 videos this week
+  Camps channels: 40 channels, 29 subscribers, 4,873 views, 15 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 331 views, 37 videos this week
   Christian Gist channels: 12 channels, 51 subscribers, 37,678 views, 52 videos this week
   People channels: 14 channels, 12 subscribers, 7,200 views, 46 videos this week

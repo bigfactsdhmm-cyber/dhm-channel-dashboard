@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T16:25:42.216Z",
- "data_updated": "2026-12-01T16:25:42.107Z",
+ "generated": "2026-12-01T16:59:16.272Z",
+ "data_updated": "2026-12-01T16:59:16.154Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543488,
-  "views": 20744351,
-  "videos": 12536,
-  "videos_this_week": 640,
-  "videos_scheduled": 61
+  "views": 20744352,
+  "videos": 12542,
+  "videos_this_week": 641,
+  "videos_scheduled": 55
  },
  "channels": [
   {
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4223,
+   "views": 4224,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 62,
    "views": 34156,
-   "videos": 51,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 52,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1402,7 +1402,7 @@
    "subscribers": 7,
    "views": 1912,
    "videos": 36,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1558,7 +1558,7 @@
    "subscribers": 11,
    "views": 4948,
    "videos": 51,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1785,9 +1785,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 12,
    "views": 3738,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1989,9 +1989,9 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 3346,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 230153,
-   "videos": 342,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 343,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2937,9 +2937,9 @@
    "url": "https://www.youtube.com/@TundeAdeyemi-s8g",
    "subscribers": 0,
    "views": 226,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3009,9 +3009,9 @@
    "url": "https://www.youtube.com/@TheMessageOfSacrifice",
    "subscribers": 0,
    "views": 0,
-   "videos": 1,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 2,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
