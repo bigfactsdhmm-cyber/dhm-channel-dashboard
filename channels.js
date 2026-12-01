@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-01T15:51:47.453Z";
+window.UPDATED = "2026-12-01T16:25:42.107Z";
 window.LOG_UPDATED = "2026-12-01 13:06 Accra";
 window.CHANNELS = [
  {
@@ -56,7 +56,7 @@ window.CHANNELS = [
   "name": "Divine Voice TV",
   "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
   "icon": "https://yt3.googleusercontent.com/NZZcyOAXtzIGS-bkhdiNJ0J09ImmITJPCuAws_2stvukJFOoxYrK_S3KQ-BT9Gs1j1c8Ce8ELg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 13,
+  "videos": 14,
   "views": 389,
   "subs": 1,
   "week": 3,
@@ -267,10 +267,10 @@ window.CHANNELS = [
   "name": "Glorious Impartation",
   "url": "https://www.youtube.com/@GloriousImpartation",
   "icon": "https://yt3.googleusercontent.com/wMmheTde_PDxGLiALvG9nIoNAvyFpuQ6Mg7EcydAWaqQa0K_ik82zzAMal_Hx4xLvaEiD5LuNQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 81,
+  "videos": 82,
   "views": 128385,
   "subs": 7740,
-  "week": 9,
+  "week": 10,
   "added": 8,
   "scheduled": [
    "29 Sep 17:30",
@@ -1384,7 +1384,7 @@ window.CHANNELS = [
   "name": "After the Service",
   "url": "https://www.youtube.com/@AftertheService-h7h",
   "icon": "https://yt3.googleusercontent.com/QQHg3uo8sb0cp3a5VkktSxHS7lDMEYrmahwQKpAx-hbzJ60P9p22Ivoaab839h4u0B__ANsyVtg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 20,
+  "videos": 21,
   "views": 1806,
   "subs": 1,
   "week": 3,
@@ -2668,10 +2668,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@MountCarmelFire",
   "icon": "https://yt3.googleusercontent.com/Ur5Kynrvt1hpdWaqWLh2j3BWj4_Cvtt56HMCU8WgP7_oK9fZp9cbQ4BY72opgc-TQOM4Uq_WUls=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 35,
+  "videos": 36,
   "views": 1912,
   "subs": 7,
-  "week": 3,
+  "week": 4,
   "added": 88,
   "scheduled": [
    "29 Sep 18:35, Short 29 Sep 12:35",
@@ -4375,10 +4375,10 @@ window.CHANNELS = [
   "name": "Many Are Called",
   "url": "https://www.youtube.com/@manyarecalled123",
   "icon": "https://yt3.googleusercontent.com/njA9PYdoWqnwhBmOhgvKyMoCwGuVwrO2N9wXciDcZuwpy21mfGJkOFYaWUoxcj11Z1Hwt777=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 94,
+  "videos": 95,
   "views": 7116,
   "subs": 1130,
-  "week": 7,
+  "week": 8,
   "added": 139,
   "scheduled": [
    "30 Oct 09:23, Short 30 Oct 09:30",
@@ -4495,7 +4495,7 @@ window.CHANNELS = [
   "name": "Listen Again",
   "url": "https://www.youtube.com/@listenagain-r4k",
   "icon": "https://yt3.googleusercontent.com/2-NJ6D-XRKQ73ynZ5CZ0eS4Kpq-LgiCYC9eVJFK32nGNRjtyZvd-APVplYDcHCJl9uqY6b_A=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 2403,
   "subs": 12,
   "week": 5,
@@ -4521,10 +4521,10 @@ window.CHANNELS = [
   "name": "Pastors and Leaders Channel",
   "url": "https://www.youtube.com/@PastorsandLeaders",
   "icon": "https://yt3.googleusercontent.com/stKw4h4sYWWrSUqIwRV44YXqGRPNPOtIVzbCBXgzrYOzmQ94SLyrxhIShTlpTEh2bRyzgZxzLg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 249,
+  "videos": 250,
   "views": 77053,
   "subs": 4950,
-  "week": 5,
+  "week": 6,
   "added": 144,
   "scheduled": [
    "22 Oct 17:08",
@@ -4559,10 +4559,10 @@ window.CHANNELS = [
   "name": "Holy Hill",
   "url": "https://www.youtube.com/@HolyHill100",
   "icon": "https://yt3.googleusercontent.com/JjImjx5lOtYfDg8CfGMCCb6D7A68s5Dk4aPw2g11wiMCWBaO4kvSIObBaAnzJfif-qWAr90eKlM=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 144,
+  "videos": 145,
   "views": 10963,
   "subs": 1160,
-  "week": 7,
+  "week": 8,
   "added": 145,
   "scheduled": [
    "19 Oct 19:56",
@@ -5957,7 +5957,7 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@OtienoOchieng-l9n",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_l9jaN2DSCtxDxrwsf0C9s7kZypukJ6RDO4hmBP0i96PKF4kMCghS8kcBN7rq3a0W9btg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 7,
+  "videos": 8,
   "views": 364,
   "subs": 1,
   "week": 3,
