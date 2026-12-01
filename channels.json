@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T05:49:03.789Z",
- "data_updated": "2026-12-01T05:49:03.663Z",
+ "generated": "2026-12-01T07:24:00.416Z",
+ "data_updated": "2026-12-01T07:24:00.270Z",
  "upload_log_updated": "2026-12-01 05:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543484,
-  "views": 20739716,
+  "views": 20739719,
   "videos": 12496,
-  "videos_this_week": 648,
+  "videos_this_week": 644,
   "videos_scheduled": 99
  },
  "channels": [
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4217,
+   "views": 4218,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11540,
+   "views": 11542,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2302,7 +2302,7 @@
    "subscribers": 3,
    "views": 161,
    "videos": 19,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2314,7 +2314,7 @@
    "subscribers": 1,
    "views": 696,
    "videos": 30,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2350,7 +2350,7 @@
    "subscribers": 0,
    "views": 21,
    "videos": 9,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2410,7 +2410,7 @@
    "subscribers": 2,
    "views": 244,
    "videos": 20,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
