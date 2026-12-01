@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T00:23:04.144Z",
- "data_updated": "2026-12-01T00:23:04.026Z",
+ "generated": "2026-12-01T00:56:03.326Z",
+ "data_updated": "2026-12-01T00:56:03.215Z",
  "upload_log_updated": "2026-11-30 18:27 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543273,
   "views": 20727086,
-  "videos": 12453,
-  "videos_this_week": 602,
+  "videos": 12458,
+  "videos_this_week": 607,
   "videos_scheduled": 0
  },
  "channels": [
@@ -369,8 +369,8 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 4184,
-   "videos": 40,
-   "videos_this_week": 8,
+   "videos": 41,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 128138,
-   "videos": 80,
-   "videos_this_week": 8,
+   "videos": 81,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2013,8 +2013,8 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1130,
    "views": 7104,
-   "videos": 93,
-   "videos_this_week": 6,
+   "videos": 94,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,8 +2085,8 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 10698,
-   "videos": 143,
-   "videos_this_week": 6,
+   "videos": 144,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2121,8 +2121,8 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2230,
    "views": 31679,
-   "videos": 91,
-   "videos_this_week": 9,
+   "videos": 92,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },

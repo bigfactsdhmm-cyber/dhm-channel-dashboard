@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-01T00:23:04.026Z";
+window.UPDATED = "2026-12-01T00:56:03.215Z";
 window.LOG_UPDATED = "2026-11-30 18:27 Accra";
 window.CHANNELS = [
  {
@@ -77,10 +77,10 @@ window.CHANNELS = [
   "name": "Evangelism By Fire",
   "url": "https://www.youtube.com/@EvangelismByFire123",
   "icon": "https://yt3.googleusercontent.com/zR6ntyPY5V8hz-eKBZ2wJ6AF_oaA6to2z7WKjw9dNEzjx7BwpYH5-Y-NukJtNIOwyH5s1JiPmw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 40,
+  "videos": 41,
   "views": 4184,
   "subs": 1130,
-  "week": 8,
+  "week": 9,
   "added": 2,
   "scheduled": [
    "29 Sep 18:40",
@@ -262,10 +262,10 @@ window.CHANNELS = [
   "name": "Glorious Impartation",
   "url": "https://www.youtube.com/@GloriousImpartation",
   "icon": "https://yt3.googleusercontent.com/wMmheTde_PDxGLiALvG9nIoNAvyFpuQ6Mg7EcydAWaqQa0K_ik82zzAMal_Hx4xLvaEiD5LuNQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 80,
+  "videos": 81,
   "views": 128138,
   "subs": 7740,
-  "week": 8,
+  "week": 9,
   "added": 8,
   "scheduled": [
    "29 Sep 17:30",
@@ -4336,10 +4336,10 @@ window.CHANNELS = [
   "name": "Many Are Called",
   "url": "https://www.youtube.com/@manyarecalled123",
   "icon": "https://yt3.googleusercontent.com/njA9PYdoWqnwhBmOhgvKyMoCwGuVwrO2N9wXciDcZuwpy21mfGJkOFYaWUoxcj11Z1Hwt777=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 93,
+  "videos": 94,
   "views": 7104,
   "subs": 1130,
-  "week": 6,
+  "week": 7,
   "added": 139,
   "scheduled": [
    "30 Oct 09:23, Short 30 Oct 09:30",
@@ -4517,10 +4517,10 @@ window.CHANNELS = [
   "name": "Holy Hill",
   "url": "https://www.youtube.com/@HolyHill100",
   "icon": "https://yt3.googleusercontent.com/JjImjx5lOtYfDg8CfGMCCb6D7A68s5Dk4aPw2g11wiMCWBaO4kvSIObBaAnzJfif-qWAr90eKlM=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 143,
+  "videos": 144,
   "views": 10698,
   "subs": 1160,
-  "week": 6,
+  "week": 7,
   "added": 145,
   "scheduled": [
    "19 Oct 19:56",
@@ -4607,10 +4607,10 @@ window.CHANNELS = [
   "name": "Revival Watch TV ",
   "url": "https://www.youtube.com/@RevivalWatchTV1",
   "icon": "https://yt3.googleusercontent.com/OruKlT-z5asJix-RCGV1r3zriEUN7KpYBQAeUTiuLCNye0FU8J5scCJern82hG4V1nzVXK_T0w=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 91,
+  "videos": 92,
   "views": 31679,
   "subs": 2230,
-  "week": 9,
+  "week": 10,
   "added": 148,
   "scheduled": [
    "16 Oct 18:20",
