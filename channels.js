@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-01T03:07:57.679Z";
+window.UPDATED = "2026-12-01T03:40:47.007Z";
 window.LOG_UPDATED = "2026-11-30 18:27 Accra";
 window.CHANNELS = [
  {
@@ -827,10 +827,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@TheDailyWave-s3x",
   "icon": "https://yt3.googleusercontent.com/3EJfUo4hZ9tCpY-tq6G6_tl6K5MNNMeisi3b1hdr-sOFM0Rg89hJsxtASkvbWKo5-hCc5uVB2g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 25,
+  "videos": 26,
   "views": 4494,
   "subs": 22,
-  "week": 4,
+  "week": 5,
   "added": 29,
   "scheduled": [
    "29 Sep 17:30",
@@ -1234,10 +1234,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kmZYzKVWQjJAUlnH7IlLfloqTLqWwElYOqabfpVNV6I-jDwgTR-fRhzJ0ofbX0v5rhbA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 717,
   "subs": 3,
-  "week": 4,
+  "week": 5,
   "added": 42,
   "scheduled": [
    "29 Sep 18:45, Short 29 Sep 12:45",
@@ -3606,10 +3606,10 @@ window.CHANNELS = [
   "name": "The Pilgrim Radio",
   "url": "https://www.youtube.com/@ThePilgrimRadio",
   "icon": "https://yt3.googleusercontent.com/oMR_aeWmYXVqdGG_BBHODfpZ3t27kHZZkI-U_jxm-ScjKBJfAcpPXyjOSmqnPA4GP_YReiKIRmw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 21,
+  "videos": 22,
   "views": 1462,
   "subs": 2,
-  "week": 2,
+  "week": 3,
   "added": 116,
   "scheduled": [
    "29 Sep 18:05, Short 29 Sep 12:05",
@@ -3722,10 +3722,10 @@ window.CHANNELS = [
   "name": "The Remnant Voice",
   "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
   "icon": "https://yt3.googleusercontent.com/P6XPltYxVuKp6aXfPIz4gYP7OQ4ir8DrdLiorcHO2fPakkHfcJ9FAo0ZEajp7LB89q9_2_z7Hw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 49,
+  "videos": 50,
   "views": 3737,
   "subs": 12,
-  "week": 4,
+  "week": 5,
   "added": 120,
   "scheduled": [
    "28 Sep 18:00, Short 28 Sep 12:00",
@@ -6025,10 +6025,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@YawOfori-y1g",
   "icon": "https://yt3.googleusercontent.com/KkWXLwisAHWKQBof8Bnu50_RQwHa4JxPuArYniTZJCjkGvjXtG9PponAs4sN7cwT19Ry2r3o=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 4,
+  "videos": 5,
   "views": 7,
   "subs": 0,
-  "week": 2,
+  "week": 3,
   "added": 221,
   "scheduled": [
    "23 Nov 12:15, Short 23 Nov 15:15",
