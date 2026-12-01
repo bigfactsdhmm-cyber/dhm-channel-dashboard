@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T14:09:13.823Z",
- "data_updated": "2026-12-01T14:09:13.712Z",
+ "generated": "2026-12-01T14:43:32.527Z",
+ "data_updated": "2026-12-01T14:43:32.419Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543488,
-  "views": 20744349,
-  "videos": 12512,
-  "videos_this_week": 633,
-  "videos_scheduled": 84
+  "views": 20744350,
+  "videos": 12518,
+  "videos_this_week": 634,
+  "videos_scheduled": 78
  },
  "channels": [
   {
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4222,
+   "views": 4223,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -429,9 +429,9 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 29,
    "views": 6547,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -633,9 +633,9 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 26,
    "views": 7706,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -1413,7 +1413,7 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 13,
    "views": 6233,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 11783,
-   "videos": 147,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 148,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 31825,
    "videos": 92,
    "videos_this_week": 9,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2841,9 +2841,9 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 1,
    "views": 910,
-   "videos": 5,
+   "videos": 6,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2949,9 +2949,9 @@
    "url": "https://www.youtube.com/@AminaHassanAli-z6j",
    "subscribers": 1,
    "views": 181,
-   "videos": 5,
+   "videos": 6,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
