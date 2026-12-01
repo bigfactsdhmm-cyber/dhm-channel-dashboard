@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T15:17:40.422Z",
- "data_updated": "2026-12-01T15:17:40.302Z",
+ "generated": "2026-12-01T15:51:47.564Z",
+ "data_updated": "2026-12-01T15:51:47.453Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543488,
-  "views": 20744350,
-  "videos": 12522,
-  "videos_this_week": 634,
-  "videos_scheduled": 75
+  "views": 20744351,
+  "videos": 12527,
+  "videos_this_week": 635,
+  "videos_scheduled": 68
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47936,
+   "views": 47937,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 4543,
-   "videos": 41,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 42,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -911,7 +911,7 @@
    "views": 1806,
    "videos": 20,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1197,9 +1197,9 @@
    "url": "https://www.youtube.com/@GraceWaveTV-u5j",
    "subscribers": 5,
    "views": 1648,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1221,9 +1221,9 @@
    "url": "https://www.youtube.com/@HeavensPerspective-p5s",
    "subscribers": 2,
    "views": 1211,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 10963,
    "videos": 144,
    "videos_this_week": 7,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2853,9 +2853,9 @@
    "url": "https://www.youtube.com/@TanWeiMing9",
    "subscribers": 0,
    "views": 163,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2913,9 +2913,9 @@
    "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
    "subscribers": 7,
    "views": 2904,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {

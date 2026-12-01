@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-12-01T15:17:40.422Z   Numbers refreshed: 2026-12-01T15:17:40.302Z   Upload log: 2026-12-01 13:06 Accra
+Generated: 2026-12-01T15:51:47.564Z   Numbers refreshed: 2026-12-01T15:51:47.453Z   Upload log: 2026-12-01 13:06 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,488
-  Views: 20,744,350
-  Videos on YouTube: 12,522
-  Videos posted in the last 7 days: 634
-  Videos scheduled (go-live time still ahead): 75
+  Views: 20,744,351
+  Videos on YouTube: 12,527
+  Videos posted in the last 7 days: 635
+  Videos scheduled (go-live time still ahead): 68
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,010 subscribers, 18,944,521 views, 14 videos this week
-  Alternative Platforms: 19 channels, 2,308 subscribers, 88,570 views, 1 videos this week
-  Fan channels: 145 channels, 48,899 subscribers, 1,560,500 views, 399 videos this week
+  Alternative Platforms: 19 channels, 2,308 subscribers, 88,571 views, 1 videos this week
+  Fan channels: 145 channels, 48,899 subscribers, 1,560,500 views, 400 videos this week
   Men of God channels: 12 channels, 149 subscribers, 43,834 views, 36 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,026 subscribers, 56,843 views, 35 videos this week
   Camps channels: 40 channels, 29 subscribers, 4,873 views, 14 videos this week
@@ -49,8 +49,8 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Lovely Diamond (Lovely Diamond channels): 36
   2. Dag Heward-Mills (Official YouTube channels): 14
   3. WorldScope News (Christian Gist channels): 11
-  4. Revival Watch TV (Fan channels): 10
-  5. Evangelism By Fire (Fan channels): 9
+  4. Evangelism By Fire (Fan channels): 10
+  5. Revival Watch TV (Fan channels): 10
   6. Glorious Impartation (Fan channels): 9
   7. Hidden Manna (FLOW Prayer Meeting channels): 8
   8. Kruptos Channel (Fan channels): 7
