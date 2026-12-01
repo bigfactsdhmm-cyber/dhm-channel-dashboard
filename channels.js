@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-01T08:36:43.279Z";
+window.UPDATED = "2026-12-01T09:14:43.478Z";
 window.LOG_UPDATED = "2026-12-01 05:08 Accra";
 window.CHANNELS = [
  {
@@ -4095,7 +4095,7 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@ViralHorizon-j9f",
   "icon": "https://yt3.googleusercontent.com/AnPRKHNtWLSOFZvdWLKWmvVludPhu_3ukQeSgueXDw2-BiZFyPGosFkl1Cp1P1jKhmeXcQ2Dc44=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 1603,
   "subs": 9,
   "week": 3,
@@ -5883,7 +5883,7 @@ window.CHANNELS = [
   "videos": 7,
   "views": 162,
   "subs": 0,
-  "week": 4,
+  "week": 3,
   "added": 210,
   "scheduled": [
    "22 Nov 12:00, Short 22 Nov 15:00",

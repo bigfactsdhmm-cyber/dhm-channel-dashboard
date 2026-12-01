@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T08:36:43.426Z",
- "data_updated": "2026-12-01T08:36:43.279Z",
+ "generated": "2026-12-01T09:14:43.620Z",
+ "data_updated": "2026-12-01T09:14:43.478Z",
  "upload_log_updated": "2026-12-01 05:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543485,
   "views": 20741914,
-  "videos": 12494,
-  "videos_this_week": 645,
-  "videos_scheduled": 98
+  "videos": 12495,
+  "videos_this_week": 644,
+  "videos_scheduled": 97
  },
  "channels": [
   {
@@ -1893,9 +1893,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 9,
    "views": 1603,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -2854,7 +2854,7 @@
    "subscribers": 0,
    "views": 162,
    "videos": 7,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
