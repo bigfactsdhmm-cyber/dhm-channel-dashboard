@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T19:54:10.257Z",
- "data_updated": "2026-12-01T19:54:10.139Z",
+ "generated": "2026-12-01T20:27:37.893Z",
+ "data_updated": "2026-12-01T20:27:37.779Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543535,
-  "views": 20765093,
-  "videos": 12553,
-  "videos_this_week": 649,
-  "videos_scheduled": 18
+  "views": 20765095,
+  "videos": 12559,
+  "videos_this_week": 652,
+  "videos_scheduled": 13
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5599,
+   "views": 5601,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 22,
    "views": 4546,
-   "videos": 26,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 1808,
-   "videos": 20,
-   "videos_this_week": 3,
+   "videos": 21,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1293,9 +1293,9 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 38,
    "views": 10221,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1474,7 +1474,7 @@
    "subscribers": 3,
    "views": 2018,
    "videos": 47,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1557,9 +1557,9 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 11,
    "views": 4948,
-   "videos": 51,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 52,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 2,
    "views": 1462,
-   "videos": 22,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2086,7 +2086,7 @@
    "subscribers": 1160,
    "views": 10974,
    "videos": 145,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2985,9 +2985,9 @@
    "url": "https://www.youtube.com/@YawOfori-y1g",
    "subscribers": 0,
    "views": 20,
-   "videos": 5,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 6,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
