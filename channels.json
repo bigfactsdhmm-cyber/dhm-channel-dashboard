@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T20:27:37.893Z",
- "data_updated": "2026-12-01T20:27:37.779Z",
+ "generated": "2026-12-01T21:01:25.103Z",
+ "data_updated": "2026-12-01T21:01:24.992Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543535,
-  "views": 20765095,
-  "videos": 12559,
-  "videos_this_week": 652,
-  "videos_scheduled": 13
+  "views": 20765098,
+  "videos": 12562,
+  "videos_this_week": 655,
+  "videos_scheduled": 10
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47938,
+   "views": 47940,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4225,
+   "views": 4226,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -849,9 +849,9 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 3,
    "views": 718,
-   "videos": 13,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 14,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -861,9 +861,9 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 93,
    "views": 22927,
-   "videos": 18,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 6900,
-   "videos": 52,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 53,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
