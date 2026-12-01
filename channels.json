@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T07:24:00.416Z",
- "data_updated": "2026-12-01T07:24:00.270Z",
+ "generated": "2026-12-01T07:57:39.560Z",
+ "data_updated": "2026-12-01T07:57:39.407Z",
  "upload_log_updated": "2026-12-01 05:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543484,
   "views": 20739719,
-  "videos": 12496,
-  "videos_this_week": 644,
+  "videos": 12497,
+  "videos_this_week": 645,
   "videos_scheduled": 99
  },
  "channels": [
@@ -537,8 +537,8 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 311,
    "views": 71377,
-   "videos": 26,
-   "videos_this_week": 6,
+   "videos": 27,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },

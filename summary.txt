@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-12-01T07:24:00.416Z   Numbers refreshed: 2026-12-01T07:24:00.270Z   Upload log: 2026-12-01 05:08 Accra
+Generated: 2026-12-01T07:57:39.560Z   Numbers refreshed: 2026-12-01T07:57:39.407Z   Upload log: 2026-12-01 05:08 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,484
   Views: 20,739,719
-  Videos on YouTube: 12,496
-  Videos posted in the last 7 days: 644
+  Videos on YouTube: 12,497
+  Videos posted in the last 7 days: 645
   Videos scheduled (go-live time still ahead): 99
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,010 subscribers, 18,943,368 views, 16 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,562 views, 1 videos this week
-  Fan channels: 145 channels, 48,895 subscribers, 1,557,628 views, 397 videos this week
+  Fan channels: 145 channels, 48,895 subscribers, 1,557,628 views, 398 videos this week
   Men of God channels: 12 channels, 149 subscribers, 43,605 views, 35 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,026 subscribers, 56,707 views, 29 videos this week
   Camps channels: 40 channels, 29 subscribers, 4,867 views, 14 videos this week
@@ -52,10 +52,10 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   4. Revival Watch TV (Fan channels): 10
   5. Evangelism By Fire (Fan channels): 9
   6. Glorious Impartation (Fan channels): 9
-  7. Hidden Manna (FLOW Prayer Meeting channels): 7
-  8. Many Are Called (Fan channels): 7
-  9. Holy Hill (Fan channels): 7
-  10. Crosspoint News (Fan channels): 7
+  7. Kruptos Channel (Fan channels): 7
+  8. Hidden Manna (FLOW Prayer Meeting channels): 7
+  9. Many Are Called (Fan channels): 7
+  10. Holy Hill (Fan channels): 7
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
