@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-01T18:47:10.202Z";
+window.UPDATED = "2026-12-01T19:20:56.155Z";
 window.LOG_UPDATED = "2026-12-01 13:06 Accra";
 window.CHANNELS = [
  {
@@ -56,10 +56,10 @@ window.CHANNELS = [
   "name": "Divine Voice TV",
   "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
   "icon": "https://yt3.googleusercontent.com/NZZcyOAXtzIGS-bkhdiNJ0J09ImmITJPCuAws_2stvukJFOoxYrK_S3KQ-BT9Gs1j1c8Ce8ELg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 13,
+  "videos": 14,
   "views": 389,
   "subs": 1,
-  "week": 3,
+  "week": 4,
   "added": 1,
   "scheduled": [
    "29 Sep 17:20",
@@ -81,7 +81,7 @@ window.CHANNELS = [
   "videos": 42,
   "views": 4650,
   "subs": 1130,
-  "week": 10,
+  "week": 9,
   "added": 2,
   "scheduled": [
    "29 Sep 18:40",
@@ -466,7 +466,7 @@ window.CHANNELS = [
   "name": "Kingdom Pulse",
   "url": "https://www.youtube.com/@KingdomPulse-j3w",
   "icon": "https://yt3.googleusercontent.com/j6bYn8uzCWFlBovDyPTmiLSqcnWe8KEAonDOs-Px4qrs9mk5CT5-33uSGO-pie6OxtdzvAWwiQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 26,
+  "videos": 27,
   "views": 1640,
   "subs": 2,
   "week": 3,
@@ -548,7 +548,7 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@LetItFlow1",
   "icon": "https://yt3.googleusercontent.com/-C9YJlVgRKGyqIQzBM7tH9n_IGI2Bz-ptzMu2su6XcAscYHazvNSt82Mf2lSnKzUDAbU2bzrB8U=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 61,
+  "videos": 62,
   "views": 3827,
   "subs": 2860,
   "week": 6,
@@ -1384,10 +1384,10 @@ window.CHANNELS = [
   "name": "After the Service",
   "url": "https://www.youtube.com/@AftertheService-h7h",
   "icon": "https://yt3.googleusercontent.com/QQHg3uo8sb0cp3a5VkktSxHS7lDMEYrmahwQKpAx-hbzJ60P9p22Ivoaab839h4u0B__ANsyVtg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 20,
+  "videos": 21,
   "views": 1808,
   "subs": 1,
-  "week": 3,
+  "week": 4,
   "added": 47,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -2801,7 +2801,7 @@ window.CHANNELS = [
   "name": "Pillars of Faith",
   "url": "https://www.youtube.com/@PillarsofFaith-d1k",
   "icon": "https://yt3.googleusercontent.com/rn5EQkqQhHlzWXCmdipaGqJ4xqvpDBIVng_tS4DtZLKR7SBqE7GeprgwbHqq8qC8qOuM0RRR_LY=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 45,
+  "videos": 46,
   "views": 4013,
   "subs": 11,
   "week": 3,
@@ -3594,7 +3594,7 @@ window.CHANNELS = [
   "name": "The Narrow Way",
   "url": "https://www.youtube.com/@TheNarrowWay-j1w",
   "icon": "https://yt3.googleusercontent.com/ttypZpogEIY4tUi4QzoDdS5lvSb0ezsdolR2dzBKX38wcfjyLN0utSCLLKtLp6JITB7Aj8BUpE4=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 47,
+  "videos": 48,
   "views": 7108,
   "subs": 48,
   "week": 4,
@@ -5957,10 +5957,10 @@ window.CHANNELS = [
   "category": "People channels",
   "url": "https://www.youtube.com/@OtienoOchieng-l9n",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_l9jaN2DSCtxDxrwsf0C9s7kZypukJ6RDO4hmBP0i96PKF4kMCghS8kcBN7rq3a0W9btg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 7,
+  "videos": 8,
   "views": 366,
   "subs": 1,
-  "week": 3,
+  "week": 4,
   "added": 214,
   "scheduled": [
    "22 Nov 13:10, Short 22 Nov 16:10",
