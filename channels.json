@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T11:00:45.859Z",
- "data_updated": "2026-12-01T11:00:45.455Z",
+ "generated": "2026-12-01T11:34:30.297Z",
+ "data_updated": "2026-12-01T11:34:30.167Z",
  "upload_log_updated": "2026-12-01 05:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543485,
   "views": 20741918,
-  "videos": 12500,
-  "videos_this_week": 633,
-  "videos_scheduled": 92
+  "videos": 12503,
+  "videos_this_week": 632,
+  "videos_scheduled": 90
  },
  "channels": [
   {
@@ -657,9 +657,9 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 601,
    "views": 135105,
-   "videos": 21,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 22,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -742,7 +742,7 @@
    "subscribers": 9,
    "views": 1524,
    "videos": 22,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -910,7 +910,7 @@
    "subscribers": 1,
    "views": 1805,
    "videos": 20,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 11766,
-   "videos": 147,
+   "videos": 148,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1400,
    "views": 18974,
-   "videos": 153,
+   "videos": 154,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
