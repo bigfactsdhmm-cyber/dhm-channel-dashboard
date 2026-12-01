@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-11-30T23:49:58.984Z",
- "data_updated": "2026-11-30T23:49:58.873Z",
+ "generated": "2026-12-01T00:23:04.144Z",
+ "data_updated": "2026-12-01T00:23:04.026Z",
  "upload_log_updated": "2026-11-30 18:27 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543273,
   "views": 20727086,
-  "videos": 12448,
-  "videos_this_week": 597,
+  "videos": 12453,
+  "videos_this_week": 602,
   "videos_scheduled": 0
  },
  "channels": [
@@ -657,8 +657,8 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 601,
    "views": 135054,
-   "videos": 19,
-   "videos_this_week": 4,
+   "videos": 20,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -873,8 +873,8 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3695,
-   "videos": 55,
-   "videos_this_week": 4,
+   "videos": 56,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 9,
    "views": 1603,
-   "videos": 14,
-   "videos_this_week": 2,
+   "videos": 15,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
@@ -2109,8 +2109,8 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 11721,
-   "videos": 146,
-   "videos_this_week": 4,
+   "videos": 147,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,8 +2169,8 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1400,
    "views": 18944,
-   "videos": 152,
-   "videos_this_week": 4,
+   "videos": 153,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
