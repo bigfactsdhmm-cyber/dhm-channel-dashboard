@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T19:20:56.282Z",
- "data_updated": "2026-12-01T19:20:56.155Z",
+ "generated": "2026-12-01T19:54:10.257Z",
+ "data_updated": "2026-12-01T19:54:10.139Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543535,
-  "views": 20765092,
-  "videos": 12548,
+  "views": 20765093,
+  "videos": 12553,
   "videos_this_week": 649,
-  "videos_scheduled": 22
+  "videos_scheduled": 18
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 69,
-   "views": 1205,
+   "views": 1206,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 1808,
-   "videos": 21,
-   "videos_this_week": 4,
+   "videos": 20,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1234,7 +1234,7 @@
    "subscribers": 7,
    "views": 4075,
    "videos": 60,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1402,7 +1402,7 @@
    "subscribers": 7,
    "views": 1956,
    "videos": 36,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1558,7 +1558,7 @@
    "subscribers": 11,
    "views": 4948,
    "videos": 51,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1761,9 +1761,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 91,
    "views": 23060,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1785,9 +1785,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 12,
    "views": 3739,
-   "videos": 50,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 51,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 3,
    "views": 1029,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -1989,9 +1989,9 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 3349,
-   "videos": 17,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 18,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2061,8 +2061,8 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2403,
-   "videos": 15,
-   "videos_this_week": 5,
+   "videos": 16,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2937,9 +2937,9 @@
    "url": "https://www.youtube.com/@TundeAdeyemi-s8g",
    "subscribers": 0,
    "views": 227,
-   "videos": 7,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 8,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
