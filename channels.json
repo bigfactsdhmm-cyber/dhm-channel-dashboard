@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T02:01:54.678Z",
- "data_updated": "2026-12-01T02:01:54.564Z",
+ "generated": "2026-12-01T02:34:52.694Z",
+ "data_updated": "2026-12-01T02:34:52.581Z",
  "upload_log_updated": "2026-11-30 18:27 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543273,
-  "views": 20727089,
-  "videos": 12469,
-  "videos_this_week": 618,
+  "views": 20727090,
+  "videos": 12472,
+  "videos_this_week": 621,
   "videos_scheduled": 0
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5596,
+   "views": 5597,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1197,8 +1197,8 @@
    "url": "https://www.youtube.com/@GraceWaveTV-u5j",
    "subscribers": 5,
    "views": 1640,
-   "videos": 15,
-   "videos_this_week": 2,
+   "videos": 16,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2853,8 +2853,8 @@
    "url": "https://www.youtube.com/@TanWeiMing9",
    "subscribers": 0,
    "views": 160,
-   "videos": 6,
-   "videos_this_week": 3,
+   "videos": 7,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2913,8 +2913,8 @@
    "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
    "subscribers": 7,
    "views": 2904,
-   "videos": 6,
-   "videos_this_week": 3,
+   "videos": 7,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
