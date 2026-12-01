@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T14:43:32.527Z",
- "data_updated": "2026-12-01T14:43:32.419Z",
+ "generated": "2026-12-01T15:17:40.422Z",
+ "data_updated": "2026-12-01T15:17:40.302Z",
  "upload_log_updated": "2026-12-01 13:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543488,
   "views": 20744350,
-  "videos": 12518,
+  "videos": 12522,
   "videos_this_week": 634,
-  "videos_scheduled": 78
+  "videos_scheduled": 75
  },
  "channels": [
   {
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16296585,
    "videos": 2208,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1034,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -669,9 +669,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 27,
    "views": 11739,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2121,8 +2121,8 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2230,
    "views": 31825,
-   "videos": 92,
-   "videos_this_week": 9,
+   "videos": 93,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2973,9 +2973,9 @@
    "url": "https://www.youtube.com/@WanjikuNjeri-e4f",
    "subscribers": 0,
    "views": 51,
-   "videos": 5,
+   "videos": 6,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
