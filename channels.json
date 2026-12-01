@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-01T10:25:43.854Z",
- "data_updated": "2026-12-01T10:25:42.328Z",
+ "generated": "2026-12-01T11:00:45.859Z",
+ "data_updated": "2026-12-01T11:00:45.455Z",
  "upload_log_updated": "2026-12-01 05:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543485,
-  "views": 20741915,
-  "videos": 12499,
-  "videos_this_week": 635,
-  "videos_scheduled": 94
+  "views": 20741918,
+  "videos": 12500,
+  "videos_this_week": 633,
+  "videos_scheduled": 92
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47934,
+   "views": 47936,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4220,
+   "views": 4221,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3700,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2171,7 +2171,7 @@
    "views": 18974,
    "videos": 153,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2926,7 +2926,7 @@
    "subscribers": 0,
    "views": 450,
    "videos": 6,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2938,7 +2938,7 @@
    "subscribers": 0,
    "views": 226,
    "videos": 7,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
