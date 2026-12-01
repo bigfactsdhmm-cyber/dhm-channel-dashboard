@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-01T21:01:24.992Z";
+window.UPDATED = "2026-12-01T21:34:39.601Z";
 window.LOG_UPDATED = "2026-12-01 13:06 Accra";
 window.CHANNELS = [
  {
@@ -270,7 +270,7 @@ window.CHANNELS = [
   "videos": 82,
   "views": 128438,
   "subs": 7740,
-  "week": 9,
+  "week": 8,
   "added": 8,
   "scheduled": [
    "29 Sep 17:30",
@@ -466,10 +466,10 @@ window.CHANNELS = [
   "name": "Kingdom Pulse",
   "url": "https://www.youtube.com/@KingdomPulse-j3w",
   "icon": "https://yt3.googleusercontent.com/j6bYn8uzCWFlBovDyPTmiLSqcnWe8KEAonDOs-Px4qrs9mk5CT5-33uSGO-pie6OxtdzvAWwiQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 1640,
   "subs": 2,
-  "week": 3,
+  "week": 4,
   "added": 14,
   "scheduled": [
    "29 Sep 17:45",
@@ -548,10 +548,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@LetItFlow1",
   "icon": "https://yt3.googleusercontent.com/-C9YJlVgRKGyqIQzBM7tH9n_IGI2Bz-ptzMu2su6XcAscYHazvNSt82Mf2lSnKzUDAbU2bzrB8U=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 62,
+  "videos": 63,
   "views": 3827,
   "subs": 2860,
-  "week": 6,
+  "week": 7,
   "added": 17,
   "scheduled": [
    "29 Sep 17:30",
@@ -1115,10 +1115,10 @@ window.CHANNELS = [
   "name": "Unseen Things",
   "url": "https://www.youtube.com/@UnseenThings321",
   "icon": "https://yt3.googleusercontent.com/_moTYeoBnqdwT3N7VSnpTAPBFcebr3bCSPZLUagB6PZvkb5tJj9BXsvBxQwRUjS4lkPEMkfXdKo=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 24,
+  "videos": 25,
   "views": 2895,
   "subs": 11,
-  "week": 5,
+  "week": 6,
   "added": 38,
   "scheduled": [
    "29 Sep 17:05",
@@ -2226,7 +2226,7 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@HiddenManna-j4h",
   "icon": "https://yt3.googleusercontent.com/yFUvatFGJcOQ-41nJhrjoRrpl63js6_8SJWYJfIMC_heJtNSE5Ue5GgULL_i3b8gv-t1MGcOFw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 60,
+  "videos": 61,
   "views": 4075,
   "subs": 7,
   "week": 7,
@@ -2391,10 +2391,10 @@ window.CHANNELS = [
   "name": "Kingdom Builders",
   "url": "https://www.youtube.com/@KingdomBuilders-d1p",
   "icon": "https://yt3.googleusercontent.com/FWSZCHGTdgX3bLpRpWdwGjqVJLWWTPw3I5mKxxfcBPK8AP59P7Ow4iAWdHNTzRf_-H0xuA-s=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 55,
+  "videos": 56,
   "views": 10221,
   "subs": 38,
-  "week": 4,
+  "week": 5,
   "added": 79,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -2801,10 +2801,10 @@ window.CHANNELS = [
   "name": "Pillars of Faith",
   "url": "https://www.youtube.com/@PillarsofFaith-d1k",
   "icon": "https://yt3.googleusercontent.com/rn5EQkqQhHlzWXCmdipaGqJ4xqvpDBIVng_tS4DtZLKR7SBqE7GeprgwbHqq8qC8qOuM0RRR_LY=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 46,
+  "videos": 47,
   "views": 4013,
   "subs": 11,
-  "week": 3,
+  "week": 4,
   "added": 92,
   "scheduled": [
    "8 Nov 04:52",
@@ -2944,10 +2944,10 @@ window.CHANNELS = [
   "name": "Rooted in Christ",
   "url": "https://www.youtube.com/@RootedinChrist-i8x",
   "icon": "https://yt3.googleusercontent.com/bkDaZytfwlRkc-Q5ZNuf_YaPCq9iswuYZTF3HqCvtm6IJQjzLj5DjNt22SLKKkGxtfe23FdpmuI=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 54,
+  "videos": 55,
   "views": 28500,
   "subs": 61,
-  "week": 3,
+  "week": 4,
   "added": 96,
   "scheduled": [
    "6 Nov 01:10, Short 6 Nov 01:13",
@@ -3708,10 +3708,10 @@ window.CHANNELS = [
   "name": "The Prayer Corner",
   "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
   "icon": "https://yt3.googleusercontent.com/Po0bVN1KMdcHUrut_1YrikTqdCJUjqfH4AihAmMkqAxRA8B8Za5ZcJH8kJL-st4YH4sG3elvfg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 24,
+  "videos": 25,
   "views": 23060,
   "subs": 91,
-  "week": 5,
+  "week": 6,
   "added": 118,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -3800,10 +3800,10 @@ window.CHANNELS = [
   "name": "The Shepherd's Staff",
   "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
   "icon": "https://yt3.googleusercontent.com/m0WWJd-MQKSvdoL0FDl2svBTBWTufgUNxtcgcOX3xTQfPaKWPm3cbC0IQ0yIvqr2wFeR7uI71Tk=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 52,
+  "videos": 53,
   "views": 6765,
   "subs": 38,
-  "week": 3,
+  "week": 4,
   "added": 121,
   "scheduled": [
    "1 Nov 04:56, Short 1 Nov 04:59",
@@ -3846,10 +3846,10 @@ window.CHANNELS = [
   "name": "The Third Pew",
   "url": "https://www.youtube.com/@The3rdpew3",
   "icon": "https://yt3.googleusercontent.com/50B_TH2_2WNK2RCFoUbREw1t_70OxqR1yOaueh7EM45odk1g6dWiWHULJo1kztMq1KGI7x-fIw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 30,
+  "videos": 31,
   "views": 1029,
   "subs": 3,
-  "week": 3,
+  "week": 4,
   "added": 122,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -4654,7 +4654,7 @@ window.CHANNELS = [
   "videos": 93,
   "views": 31825,
   "subs": 2230,
-  "week": 9,
+  "week": 8,
   "added": 148,
   "scheduled": [
    "16 Oct 18:20",

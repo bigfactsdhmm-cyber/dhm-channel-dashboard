@@ -1,21 +1,21 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-12-01T21:01:25.103Z   Numbers refreshed: 2026-12-01T21:01:24.992Z   Upload log: 2026-12-01 13:06 Accra
+Generated: 2026-12-01T21:34:39.711Z   Numbers refreshed: 2026-12-01T21:34:39.601Z   Upload log: 2026-12-01 13:06 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,535
   Views: 20,765,098
-  Videos on YouTube: 12,562
-  Videos posted in the last 7 days: 655
-  Videos scheduled (go-live time still ahead): 10
+  Videos on YouTube: 12,572
+  Videos posted in the last 7 days: 662
+  Videos scheduled (go-live time still ahead): 0
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,030 subscribers, 18,962,196 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,581 views, 1 videos this week
-  Fan channels: 145 channels, 48,925 subscribers, 1,563,326 views, 415 videos this week
+  Fan channels: 145 channels, 48,925 subscribers, 1,563,326 views, 421 videos this week
   Men of God channels: 12 channels, 150 subscribers, 43,951 views, 38 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,026 subscribers, 56,913 views, 31 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,026 subscribers, 56,913 views, 32 videos this week
   Camps channels: 40 channels, 29 subscribers, 4,875 views, 16 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 331 views, 37 videos this week
   Christian Gist channels: 12 channels, 51 subscribers, 37,683 views, 49 videos this week
@@ -50,12 +50,12 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   2. Dag Heward-Mills (Official YouTube channels): 14
   3. WorldScope News (Christian Gist channels): 10
   4. Evangelism By Fire (Fan channels): 9
-  5. Glorious Impartation (Fan channels): 9
-  6. Revival Watch TV (Fan channels): 9
-  7. Many Are Called (Fan channels): 8
+  5. Glorious Impartation (Fan channels): 8
+  6. Many Are Called (Fan channels): 8
+  7. Revival Watch TV (Fan channels): 8
   8. Kruptos Channel (Fan channels): 7
-  9. Hidden Manna (FLOW Prayer Meeting channels): 7
-  10. Holy Hill (Fan channels): 7
+  9. Let It Flow (FLOW Prayer Meeting channels): 7
+  10. Hidden Manna (FLOW Prayer Meeting channels): 7
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
