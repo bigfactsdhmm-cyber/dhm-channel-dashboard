@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T21:20:40.202Z",
- "data_updated": "2026-12-02T21:20:40.034Z",
+ "generated": "2026-12-02T22:05:28.753Z",
+ "data_updated": "2026-12-02T22:05:28.639Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
-  "views": 20793037,
-  "videos": 12716,
-  "videos_this_week": 702,
-  "videos_scheduled": 10
+  "views": 20792323,
+  "videos": 12722,
+  "videos_this_week": 708,
+  "videos_scheduled": 4
  },
  "channels": [
   {
@@ -224,8 +224,8 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 254,
-   "views": 3336,
-   "videos": 125,
+   "views": 2622,
+   "videos": 72,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -537,9 +537,9 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 313,
    "views": 71813,
-   "videos": 28,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 29,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -825,9 +825,9 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 7694,
-   "videos": 57,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 58,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 84,
    "views": 52924,
-   "videos": 53,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 54,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1281,9 +1281,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 933,
-   "videos": 16,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 7,
    "views": 1258,
-   "videos": 34,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 35,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2037,9 +2037,9 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 14,
    "views": 4952,
-   "videos": 47,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 48,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
