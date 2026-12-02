@@ -5,7 +5,7 @@ window.PENDING = [];
 window.VERIFIED = {"checked":"2026-12-02T18:50:26.682046+00:00","ticks":["UCmpJUHS40NNiHGCV_K7ya-A"],"checkedCount":261,"phone":[],"phoneCheck":["The Covenant Keeper","Salt and Light TV","Treasures of Wisdom","Voice of the Cross","Overflowing Cup","Daily Bread Word","The Golden Lampstand","The Remnant Voice","Upper Room Fire","Rooted in Christ","The Prayer Closet","Pillars of Faith","Kingdom Notes","The Watchman's Call","Saints in Training","Everlasting Arms","Spirit Led Living","Refiner's Fire","The Shepherd's Staff","The Faith Walk","Zion's Trumpet","Deep Calls to Deep","Peace Like a River","The Believer's Walk","Rock of Ages TV","The Vine and Branches","The Lord's Army","Crowned With Glory","Good Soil Teachings","Kingdom Minded","The Harvest Field","Voice in the Wilderness","The Potter's House Clips","Trumpet Call Daily","Kingdom Builders","Sword of the Spirit","Ambassadors for Christ","Arise and Shine","Doers of the Word","The Burning Bush","Grace Unfolding","The Daily Wave","Faith Foundations","Mighty Warriors TV","Faithful Servant","Glory to Glory","Holy Ground Moments","Mercy Endures","Shout of Victory","Eagles Rising","Hope Anchored","The Narrow Way","Called and Chosen","Wise Master Builder","The Great Commission","The Anointed Word","Crossroads of Faith"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-02T19:26:23.306Z";
+window.UPDATED = "2026-12-02T20:02:50.942Z";
 window.LOG_UPDATED = "2026-12-02 09:51 Accra";
 window.CHANNELS = [
  {
@@ -1054,10 +1054,10 @@ window.CHANNELS = [
   "name": "The Relationship Room",
   "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
   "icon": "https://yt3.googleusercontent.com/popvaPI7LZgguWvuExe7NYpj1u9y3CN5m-VmLr7hQzCFgFg5z1Vzv5PdVr5lQczh6qp0qrRT=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 17,
+  "videos": 18,
   "views": 1220,
   "subs": 6,
-  "week": 3,
+  "week": 4,
   "added": 35,
   "scheduled": [
    "29 Sep 17:05, Short 29 Sep 12:05",
@@ -1270,7 +1270,7 @@ window.CHANNELS = [
   "videos": 14,
   "views": 768,
   "subs": 3,
-  "week": 5,
+  "week": 4,
   "added": 42,
   "scheduled": [
    "29 Sep 18:45, Short 29 Sep 12:45",
@@ -2465,7 +2465,7 @@ window.CHANNELS = [
   "name": "Kingdom Notes",
   "url": "https://www.youtube.com/@KingdomNotes-u8w",
   "icon": "https://yt3.googleusercontent.com/hWPD-MgS-EnwqKt1rvQgdeCoblgn_4GK_SS0jRjdD_SqAIf4JSjcxQkO-IXBau3aps5INf5Gsg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 33,
+  "videos": 34,
   "views": 1258,
   "subs": 7,
   "week": 5,
@@ -4325,10 +4325,10 @@ window.CHANNELS = [
   "name": "When Love Hurts",
   "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
   "icon": "https://yt3.googleusercontent.com/H9NIvS6P9xkdf45KMoKWaF27CZYFXKDk6kRX6wBf6zIIKDR_hRwX5EOIJs79mk1nnNfmFdq8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 10,
+  "videos": 11,
   "views": 443,
   "subs": 0,
-  "week": 3,
+  "week": 4,
   "added": 135,
   "scheduled": [
    "14 Oct 18:10",

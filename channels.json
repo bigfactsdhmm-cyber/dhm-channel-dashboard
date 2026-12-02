@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T19:26:23.441Z",
- "data_updated": "2026-12-02T19:26:23.306Z",
+ "generated": "2026-12-02T20:02:51.091Z",
+ "data_updated": "2026-12-02T20:02:50.942Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793037,
-  "videos": 12707,
-  "videos_this_week": 697,
-  "videos_scheduled": 18
+  "videos": 12710,
+  "videos_this_week": 698,
+  "videos_scheduled": 14
  },
  "channels": [
   {
@@ -539,7 +539,7 @@
    "views": 71813,
    "videos": 27,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -765,9 +765,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 6,
    "views": 1220,
-   "videos": 17,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 18,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -850,7 +850,7 @@
    "subscribers": 3,
    "views": 768,
    "videos": 14,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 7,
    "views": 1258,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1965,9 +1965,9 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 0,
    "views": 443,
-   "videos": 10,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 11,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
