@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T22:39:29.888Z",
- "data_updated": "2026-12-02T22:39:29.773Z",
- "upload_log_updated": "2026-12-02 09:51 Accra",
+ "generated": "2026-12-02T23:12:40.517Z",
+ "data_updated": "2026-12-02T23:12:40.394Z",
+ "upload_log_updated": "2026-12-02 22:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793037,
-  "videos": 12724,
-  "videos_this_week": 710,
-  "videos_scheduled": 4
+  "videos": 12727,
+  "videos_this_week": 713,
+  "videos_scheduled": 10
  },
  "channels": [
   {
@@ -443,7 +443,7 @@
    "views": 128768,
    "videos": 86,
    "videos_this_week": 11,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -971,7 +971,7 @@
    "views": 42793,
    "videos": 21,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1797,8 +1797,8 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 38,
    "views": 7215,
-   "videos": 52,
-   "videos_this_week": 4,
+   "videos": 53,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3913,
-   "videos": 42,
-   "videos_this_week": 4,
+   "videos": 43,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2037,8 +2037,8 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 14,
    "views": 4952,
-   "videos": 48,
-   "videos_this_week": 6,
+   "videos": 49,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2075,7 +2075,7 @@
    "views": 78571,
    "videos": 254,
    "videos_this_week": 9,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
