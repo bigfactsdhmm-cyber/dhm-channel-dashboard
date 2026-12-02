@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T18:25:03.309Z",
- "data_updated": "2026-12-02T18:25:03.162Z",
+ "generated": "2026-12-02T18:56:19.216Z",
+ "data_updated": "2026-12-02T18:56:19.091Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
-  "views": 20793035,
-  "videos": 12698,
-  "videos_this_week": 692,
-  "videos_scheduled": 27
+  "views": 20793037,
+  "videos": 12703,
+  "videos_this_week": 695,
+  "videos_scheduled": 22
  },
  "channels": [
   {
@@ -224,7 +224,7 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 254,
-   "views": 3334,
+   "views": 3336,
    "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -825,9 +825,9 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 7694,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 84,
    "views": 52924,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1845,9 +1845,9 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2676,
-   "videos": 51,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 52,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1881,9 +1881,9 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 4,
    "views": 1338,
-   "videos": 13,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 14,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2181,9 +2181,9 @@
    "url": "https://www.youtube.com/@StirItUpEU",
    "subscribers": 3,
    "views": 163,
-   "videos": 8,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 9,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {

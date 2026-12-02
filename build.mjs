@@ -290,8 +290,19 @@ const keysOf = c => [c.id, (c.url.match(/@[^/?]+/) || [''])[0]].filter(Boolean).
 const notInGrok = createdCount(grok) ? channels.filter(c => !keysOf(c).some(k => grokKeys.has(k))) : [];
 const createdTotal = Math.max(created + notInGrok.length, channels.length);
 if (notInGrok.length) console.error(`  + ${notInGrok.length} channels not in Grok's list counted as created: ${notInGrok.map(c => c.name.trim()).join(', ')}`);
+// "Verified channels" tab: YouTube's tick (verified.py), the hand-kept phone-verified list, and the
+// channels whose uploads Grok's sheet records as blocked by YouTube's phone check.
+const tickData = await readJson('./data/live/verified.json', null) || await readJson('./data/verified.json', { checked: '', ids: {} });
+const phoneText = await readFile(new URL('./data/phone-verified.txt', import.meta.url), 'utf8').catch(() => '');
+const verified = {
+  checked: tickData.checked,
+  ticks: Object.keys(tickData.ids).filter(id => tickData.ids[id]),
+  checkedCount: Object.keys(tickData.ids).length,
+  phone: phoneText.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#')),
+  phoneCheck: Object.entries(held.channels).filter(([, why]) => why['phone check']).map(([name]) => name.trim()),
+};
 await writeFile(new URL('./channels.js', import.meta.url),
-  `window.CREATED = ${createdTotal};\nwindow.PLATFORMS = ${JSON.stringify(platformList)};\nwindow.OFFICIAL = ${JSON.stringify(officialList)};\nwindow.PENDING = [];\nwindow.CATEGORIES = ${JSON.stringify(categories)};\nwindow.HELD = ${JSON.stringify(heldOnly)};\nwindow.UPDATED = ${JSON.stringify(new Date().toISOString())};\nwindow.LOG_UPDATED = ${JSON.stringify(held.updated || '')};\nwindow.CHANNELS = ${JSON.stringify(channels, null, 1)};\n`);
+  `window.CREATED = ${createdTotal};\nwindow.PLATFORMS = ${JSON.stringify(platformList)};\nwindow.OFFICIAL = ${JSON.stringify(officialList)};\nwindow.PENDING = [];\nwindow.VERIFIED = ${JSON.stringify(verified)};\nwindow.CATEGORIES = ${JSON.stringify(categories)};\nwindow.HELD = ${JSON.stringify(heldOnly)};\nwindow.UPDATED = ${JSON.stringify(new Date().toISOString())};\nwindow.LOG_UPDATED = ${JSON.stringify(held.updated || '')};\nwindow.CHANNELS = ${JSON.stringify(channels, null, 1)};\n`);
 const waiting = new Set([...order, ...Object.keys(held.channels)].map(norm));
 const unfiled = [...categoryOf.keys()].filter(k => !channels.some(c => norm(c.name) === k) && !waiting.has(k));
 if (unfiled.length) console.error(`  ! categories.txt names not on the page: ${unfiled.join(', ')}`);

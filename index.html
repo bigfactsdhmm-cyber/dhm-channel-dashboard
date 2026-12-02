@@ -190,6 +190,7 @@
     width: clamp(64px, 6vw, 84px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
     background: rgba(255,255,255,.1); font: 700 22px var(--helvetica); color: var(--dim);
   }
+  .stats.ver { grid-column: 1 / -1; margin: 0 0 6px; }
   .none { grid-column: 1 / -1; color: var(--dim); font-size: 14px; padding: 4px 0 8px; }
   .group small { font-size: .7em; font-weight: 500; color: var(--dim); margin-left: 8px; }
 
@@ -277,7 +278,7 @@
   const tabFromHash = () => {
     const h = decodeURIComponent(location.hash.slice(1));
     if (!h) return null;
-    const all = ['official', 'all', 'Alternative Platforms', 'Fan channels', ...(window.CATEGORIES || [])];
+    const all = ['official', 'all', 'Alternative Platforms', 'Fan channels', 'Verified channels', ...(window.CATEGORIES || [])];
     return all.find(v => slug(v) === h) || null;
   };
   if (!TV && tabFromHash()) view = tabFromHash();
@@ -396,6 +397,32 @@
     }).catch(() => {});  // keep the last good data if Google is unreachable
 
   const PINNED = new Set(['Lovely Diamond']);
+  // "Verified channels" tab: YouTube's verified tick (read from each channel page once a day),
+  // phone-verified channels (hand-kept list, data/phone-verified.txt), and channels whose uploads
+  // Grok's sheet records as blocked by YouTube's phone check.
+  const VER = 'Verified channels';
+  const verifiedHtml = (tile, sorted) => {
+    const v = window.VERIFIED || { ticks: [], phone: [], phoneCheck: [], checkedCount: 0 };
+    const offNames = new Set((window.OFFICIAL || []).map(o => o.name.trim().toLowerCase()));
+    const everyone = [...(window.OFFICIAL || []).map(o => ({ ...o, official: true })),
+      ...chs.filter(c => !offNames.has(c.name.trim().toLowerCase()))];
+    const byName = new Map(everyone.map(c => [c.name.trim().toLowerCase(), c]));
+    const pick = names => names.map(x => byName.get(x.trim().toLowerCase())).filter(Boolean);
+    const ticks = sorted(everyone.filter(c => v.ticks.includes(c.id)));
+    const phone = sorted(pick(v.phone));
+    const blocked = sorted(pick(v.phoneCheck));
+    const when = v.checked ? new Date(v.checked).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '';
+    const head = (t, k, note) => `<h2 class="group">${t}<small>${plural(k, 'channel')}${note ? ` · ${note}` : ''}</small></h2>`;
+    return `<div class="stats ver">${[
+        [ticks.length, 'verified on YouTube (tick)', `of ${n(v.checkedCount)} channels checked${when ? ` ${when}` : ''}`],
+        [phone.length, 'phone verified', v.phone.length ? '' : 'list not recorded yet'],
+        [blocked.length, 'blocked by phone check', "from Grok's sheet"],
+      ].map(([x, label, note]) => `<div class="stat"><b>${n(x)}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('')}</div>`
+      + head('Verified on YouTube', ticks.length, 'grey tick next to the name') + ticks.map(tile).join('')
+      + head('Phone verified', phone.length) + (phone.length ? phone.map(tile).join('')
+        : '<p class="none">Not recorded yet: Grok\'s sheet does not say which channels have passed the phone check.</p>')
+      + head('Uploads blocked by YouTube\'s phone check', blocked.length, "as recorded in Grok's sheet") + blocked.map(tile).join('');
+  };
   const render = () => {
     const q = document.getElementById('q').value.trim().toLowerCase();
     const dir = mode === 'name' ? 1 : -1;
@@ -457,6 +484,12 @@
       drawOfficial();
       return;
     }
+    if (view === VER) {
+      grid.innerHTML = verifiedHtml(tile, l => l.sort((a, b) => dir * cmp(key[mode](a), key[mode](b))));
+      empty.hidden = true;
+      drawOfficial();
+      return;
+    }
     if (view === 'grouped' || view === 'all') {
       // Every category gets its heading and count, even before any channel is filed under it.
       const groups = [OTHER, ...cats].map(t => [t, shown.filter(c => (c.category || OTHER) === t), inCat(t)])
@@ -478,9 +511,9 @@
   // Chips: All · Grouped · one per category. Hidden until data/categories.txt has a category.
   const drawViews = () => {
     const cats = window.CATEGORIES || [];
-    if (!['all', 'grouped', 'official', ALT, OTHER, ...cats].includes(view)) view = 'official';
+    if (!['all', 'grouped', 'official', ALT, OTHER, VER, ...cats].includes(view)) view = 'official';
     views.hidden = !cats.length;
-    views.innerHTML = [['official', 'Official YouTube Channels'], [ALT, ALT], [OTHER, OTHER], ...cats.map(c => [c, c]), ['all', 'All channels']]
+    views.innerHTML = [['official', 'Official YouTube Channels'], [ALT, ALT], [OTHER, OTHER], ...cats.map(c => [c, c]), [VER, VER], ['all', 'All channels']]
       .map(([v, label]) => `<button data-view="${v}" aria-pressed="${v === view}">${label}</button>`).join('');
   };
   views.onclick = e => {

@@ -15,6 +15,7 @@ if [[ "$SKIP_YT" == 1 ]]; then echo "(YouTube numbers: not due this run)"; else
 python3 refresh-stats.py 2>/tmp/refresh-stats.err || { echo "!! YouTube numbers NOT refreshed ($(grep -o 'quotaExceeded\|invalid_grant\|HttpError [0-9]*' /tmp/refresh-stats.err | head -1)) - keeping the last numbers"; }
 fi
 python3 week-feed.py | head -1 || echo "!! weekly counts from feeds failed - keeping the last numbers"
+python3 verified.py || echo "!! verified ticks not checked - keeping the last answers"
 python3 fetch-platforms.py || echo "!! Rumble/Odysee not refreshed - keeping the last numbers"
 node build.mjs 2>&1 | grep -E 'unresolved|live ->' || true
 node check.mjs
