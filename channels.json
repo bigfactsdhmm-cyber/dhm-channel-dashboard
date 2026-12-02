@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T15:22:45.396Z",
- "data_updated": "2026-12-02T15:22:45.271Z",
+ "generated": "2026-12-02T16:11:07.411Z",
+ "data_updated": "2026-12-02T16:11:07.268Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793035,
-  "videos": 12662,
-  "videos_this_week": 684,
-  "videos_scheduled": 61
+  "videos": 12671,
+  "videos_this_week": 686,
+  "videos_scheduled": 52
  },
  "channels": [
   {
@@ -717,9 +717,9 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 15,
    "views": 3101,
-   "videos": 17,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 18,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 10,
    "views": 2776,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -839,7 +839,7 @@
    "views": 20,
    "videos": 9,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1137,9 +1137,9 @@
    "url": "https://www.youtube.com/@FrmtheBackRow-0",
    "subscribers": 1,
    "views": 1139,
-   "videos": 16,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1269,8 +1269,8 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 9,
    "views": 2022,
-   "videos": 36,
-   "videos_this_week": 1,
+   "videos": 37,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1425,9 +1425,9 @@
    "url": "https://www.youtube.com/@PathwayofLight-o5k",
    "subscribers": 16,
    "views": 3774,
-   "videos": 43,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 44,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1774,7 +1774,7 @@
    "subscribers": 7,
    "views": 1102,
    "videos": 15,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1845,9 +1845,9 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2676,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1881,9 +1881,9 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 4,
    "views": 1338,
-   "videos": 12,
+   "videos": 13,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1977,9 +1977,9 @@
    "url": "https://www.youtube.com/@KeepThisWord",
    "subscribers": 4,
    "views": 1021,
-   "videos": 26,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2062,7 +2062,7 @@
    "subscribers": 12,
    "views": 2436,
    "videos": 16,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2181,9 +2181,9 @@
    "url": "https://www.youtube.com/@StirItUpEU",
    "subscribers": 3,
    "views": 163,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2206,7 +2206,7 @@
    "subscribers": 10,
    "views": 404,
    "videos": 18,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
