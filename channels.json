@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T17:18:12.033Z",
- "data_updated": "2026-12-02T17:18:11.865Z",
+ "generated": "2026-12-02T17:51:36.427Z",
+ "data_updated": "2026-12-02T17:51:36.289Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793035,
-  "videos": 12682,
-  "videos_this_week": 687,
-  "videos_scheduled": 42
+  "videos": 12686,
+  "videos_this_week": 688,
+  "videos_scheduled": 36
  },
  "channels": [
   {
@@ -453,9 +453,9 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 12,
    "views": 5640,
-   "videos": 27,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 28,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -477,9 +477,9 @@
    "url": "https://www.youtube.com/@ImpactWorld-o1f",
    "subscribers": 9,
    "views": 3123,
-   "videos": 22,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -683,7 +683,7 @@
    "views": 1457,
    "videos": 22,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -898,7 +898,7 @@
    "subscribers": 32,
    "views": 9182,
    "videos": 25,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -981,9 +981,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 4,
    "views": 1539,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1485,9 +1485,9 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 56,
    "views": 15698,
-   "videos": 52,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 53,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1894,7 +1894,7 @@
    "subscribers": 9,
    "views": 1665,
    "videos": 15,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
@@ -2159,7 +2159,7 @@
    "views": 881,
    "videos": 17,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
