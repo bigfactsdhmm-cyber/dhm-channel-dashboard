@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-02T16:44:40.404Z";
+window.UPDATED = "2026-12-02T17:18:11.865Z";
 window.LOG_UPDATED = "2026-12-02 09:51 Accra";
 window.CHANNELS = [
  {
@@ -1269,7 +1269,7 @@ window.CHANNELS = [
   "videos": 14,
   "views": 768,
   "subs": 3,
-  "week": 6,
+  "week": 5,
   "added": 42,
   "scheduled": [
    "29 Sep 18:45, Short 29 Sep 12:45",
@@ -1290,7 +1290,7 @@ window.CHANNELS = [
   "videos": 19,
   "views": 23162,
   "subs": 94,
-  "week": 6,
+  "week": 5,
   "added": 43,
   "scheduled": [
    "29 Sep 18:10, Short 29 Sep 12:10",
@@ -1554,7 +1554,7 @@ window.CHANNELS = [
   "name": "Before You Say I Do",
   "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
   "icon": "https://yt3.googleusercontent.com/zoWi0SrTBWqDGBL6mi0OVrMaANIreP3KmjpJB8QT6tVNs7nTbDZwhXcfO_DrMLw9PkRVOCmqrA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 18,
+  "videos": 19,
   "views": 42793,
   "subs": 219,
   "week": 5,
@@ -1807,7 +1807,7 @@ window.CHANNELS = [
   "videos": 52,
   "views": 52924,
   "subs": 84,
-  "week": 6,
+  "week": 5,
   "added": 59,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -1907,10 +1907,10 @@ window.CHANNELS = [
   "name": "Faith Impact TV",
   "url": "https://www.youtube.com/@FaithImpactTV-o3i",
   "icon": "https://yt3.googleusercontent.com/lTLO389eyVx4PSDIbfT4nwW0nESG6zG5hQtLOwq23TtPSQ1Md3ou39kkkeUJiMi6ZY0P74atcg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 16,
+  "videos": 17,
   "views": 531,
   "subs": 2,
-  "week": 3,
+  "week": 4,
   "added": 62,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -1991,10 +1991,10 @@ window.CHANNELS = [
   "name": "Found in the Message",
   "url": "https://www.youtube.com/@FoundintheMessage",
   "icon": "https://yt3.googleusercontent.com/_XaLTwhe216cESZf6S2l2omn7_u7eEBnaZS0QusJMSRpOzDERkehkpuyIJVtjbHSOPMVPTeU0YA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 20,
+  "videos": 21,
   "views": 2438,
   "subs": 6,
-  "week": 3,
+  "week": 4,
   "added": 65,
   "scheduled": [
    "29 Sep 17:05, Short 29 Sep 12:05",
@@ -4229,10 +4229,10 @@ window.CHANNELS = [
   "name": "Wise Master Builder",
   "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
   "icon": "https://yt3.googleusercontent.com/32NkOG672ktMxNMkyM1lest9Ry_dtsW7WB8l8Vx50UJz-ETBwVbjYUT_PcsmGnQZRSKvvU5k=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 41,
+  "videos": 42,
   "views": 3913,
   "subs": 9,
-  "week": 3,
+  "week": 4,
   "added": 132,
   "scheduled": [
    "26 Oct 18:20, Short 26 Oct 12:20",
@@ -4324,7 +4324,7 @@ window.CHANNELS = [
   "name": "When Love Hurts",
   "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
   "icon": "https://yt3.googleusercontent.com/H9NIvS6P9xkdf45KMoKWaF27CZYFXKDk6kRX6wBf6zIIKDR_hRwX5EOIJs79mk1nnNfmFdq8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 9,
+  "videos": 10,
   "views": 443,
   "subs": 0,
   "week": 3,
@@ -6454,7 +6454,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 42539,
   "subs": 1700,
-  "week": 1,
+  "week": 0,
   "added": 247
  },
  {

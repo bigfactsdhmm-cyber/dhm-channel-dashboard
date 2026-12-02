@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T16:44:40.547Z",
- "data_updated": "2026-12-02T16:44:40.404Z",
+ "generated": "2026-12-02T17:18:12.033Z",
+ "data_updated": "2026-12-02T17:18:11.865Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793035,
-  "videos": 12677,
-  "videos_this_week": 688,
-  "videos_scheduled": 47
+  "videos": 12682,
+  "videos_this_week": 687,
+  "videos_scheduled": 42
  },
  "channels": [
   {
@@ -850,7 +850,7 @@
    "subscribers": 3,
    "views": 768,
    "videos": 14,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -862,7 +862,7 @@
    "subscribers": 94,
    "views": 23162,
    "videos": 19,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 42793,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "subscribers": 84,
    "views": 52924,
    "videos": 52,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1089,9 +1089,9 @@
    "url": "https://www.youtube.com/@FaithImpactTV-o3i",
    "subscribers": 2,
    "views": 531,
-   "videos": 16,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1125,9 +1125,9 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 6,
    "views": 2438,
-   "videos": 20,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1929,9 +1929,9 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3913,
-   "videos": 41,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 42,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1965,9 +1965,9 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 0,
    "views": 443,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3298,7 +3298,7 @@
    "subscribers": 1700,
    "views": 42539,
    "videos": 22,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
