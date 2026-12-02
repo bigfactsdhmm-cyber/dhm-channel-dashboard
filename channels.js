@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-02T16:11:07.268Z";
+window.UPDATED = "2026-12-02T16:44:40.404Z";
 window.LOG_UPDATED = "2026-12-02 09:51 Accra";
 window.CHANNELS = [
  {
@@ -1053,7 +1053,7 @@ window.CHANNELS = [
   "name": "The Relationship Room",
   "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
   "icon": "https://yt3.googleusercontent.com/popvaPI7LZgguWvuExe7NYpj1u9y3CN5m-VmLr7hQzCFgFg5z1Vzv5PdVr5lQczh6qp0qrRT=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 16,
+  "videos": 17,
   "views": 1220,
   "subs": 6,
   "week": 3,
@@ -1107,7 +1107,7 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@TrendSphere-b3r",
   "icon": "https://yt3.googleusercontent.com/X7_GDn75nPjGgt0gmISbZ9NiK__jw9L5WKBZDcWL7ScTMHozvZqVjUVwsr_7TqvmHtLCnIcrtQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 14461,
   "subs": 32,
   "week": 2,
@@ -1242,10 +1242,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@WarfareKeys",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nPJ4joKBNG1QXoFUaaTix47BBZ4PIGkUGACXcHu1D3JB7O_rQyCsb15fk7nwY3T_gC1A=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 9,
+  "videos": 10,
   "views": 20,
   "subs": 0,
-  "week": 1,
+  "week": 2,
   "added": 41,
   "scheduled": [
    "28 Sep 18:30",
@@ -1376,10 +1376,10 @@ window.CHANNELS = [
   "name": "A Voice in the Crowd",
   "url": "https://www.youtube.com/@AVoiceintheCrowd123",
   "icon": "https://yt3.googleusercontent.com/RrYvQowtgUjgK0UdED9HbUJzyyzRTxnE9ZjQ55K0tCvIr7Ii9t9ioNb6uX4uHAlQYaWaVRe7Tw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 24,
+  "videos": 25,
   "views": 9182,
   "subs": 32,
-  "week": 2,
+  "week": 3,
   "added": 46,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -2870,10 +2870,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
   "icon": "https://yt3.googleusercontent.com/EoaUibECeWgIB0_3sf2vRMM9x11ao0fOhtHeE_jYESkmHTUV3SeJm6IseMZ5yTwyVahquUwrgw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 22,
+  "videos": 23,
   "views": 3006,
   "subs": 13,
-  "week": 1,
+  "week": 2,
   "added": 93,
   "scheduled": [
    "29 Sep 17:45, Short 29 Sep 12:45",
@@ -3700,7 +3700,7 @@ window.CHANNELS = [
   "name": "The Potter's House Clips",
   "url": "https://www.youtube.com/@ThePottersHouseClips",
   "icon": "https://yt3.googleusercontent.com/q4bx-f8LGqoNFr-mctvIPSIGOZQ21tso6Sl_rh-85V6zw-8nO0JwSRM3vFjiC4bXMo_HXPiDE84=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 40,
+  "videos": 41,
   "views": 5609,
   "subs": 15,
   "week": 3,
@@ -4117,7 +4117,7 @@ window.CHANNELS = [
   "videos": 13,
   "views": 1338,
   "subs": 4,
-  "week": 4,
+  "week": 3,
   "added": 128,
   "scheduled": [
    "29 Sep 17:00, Short 29 Sep 12:00",

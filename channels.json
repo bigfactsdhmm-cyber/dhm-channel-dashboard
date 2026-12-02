@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T16:11:07.411Z",
- "data_updated": "2026-12-02T16:11:07.268Z",
+ "generated": "2026-12-02T16:44:40.547Z",
+ "data_updated": "2026-12-02T16:44:40.404Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793035,
-  "videos": 12671,
-  "videos_this_week": 686,
-  "videos_scheduled": 52
+  "videos": 12677,
+  "videos_this_week": 688,
+  "videos_scheduled": 47
  },
  "channels": [
   {
@@ -765,9 +765,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 6,
    "views": 1220,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -789,9 +789,9 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 32,
    "views": 14461,
-   "videos": 12,
+   "videos": 13,
    "videos_this_week": 2,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -837,8 +837,8 @@
    "url": "https://www.youtube.com/@WarfareKeys",
    "subscribers": 0,
    "views": 20,
-   "videos": 9,
-   "videos_this_week": 1,
+   "videos": 10,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 32,
    "views": 9182,
-   "videos": 24,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1461,9 +1461,9 @@
    "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
    "subscribers": 13,
    "views": 3006,
-   "videos": 22,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePottersHouseClips",
    "subscribers": 15,
    "views": 5609,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1882,7 +1882,7 @@
    "subscribers": 4,
    "views": 1338,
    "videos": 13,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
   },
