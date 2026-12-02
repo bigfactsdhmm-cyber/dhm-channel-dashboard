@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T12:19:19.954Z",
- "data_updated": "2026-12-02T12:19:19.824Z",
+ "generated": "2026-12-02T12:27:33.997Z",
+ "data_updated": "2026-12-02T12:27:33.860Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793029,
-  "videos": 12632,
+  "videos": 12633,
   "videos_this_week": 687,
-  "videos_scheduled": 92
+  "videos_scheduled": 91
  },
  "channels": [
   {
@@ -1269,9 +1269,9 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 9,
    "views": 2022,
-   "videos": 35,
+   "videos": 36,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
