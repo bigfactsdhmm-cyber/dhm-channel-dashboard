@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T18:58:18.424Z",
- "data_updated": "2026-12-02T18:58:18.281Z",
+ "generated": "2026-12-02T19:26:23.441Z",
+ "data_updated": "2026-12-02T19:26:23.306Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793037,
-  "videos": 12703,
-  "videos_this_week": 695,
-  "videos_scheduled": 22
+  "videos": 12707,
+  "videos_this_week": 697,
+  "videos_scheduled": 18
  },
  "channels": [
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 10,
    "views": 2776,
-   "videos": 30,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 31,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -1281,9 +1281,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 933,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePottersHouseClips",
    "subscribers": 15,
    "views": 5609,
-   "videos": 41,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 42,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2037,9 +2037,9 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 14,
    "views": 4952,
-   "videos": 46,
+   "videos": 47,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
