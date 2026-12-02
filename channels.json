@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T13:01:16.753Z",
- "data_updated": "2026-12-02T13:01:15.806Z",
+ "generated": "2026-12-02T13:35:06.869Z",
+ "data_updated": "2026-12-02T13:35:06.722Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
-  "views": 20793029,
-  "videos": 12638,
-  "videos_this_week": 688,
-  "videos_scheduled": 85
+  "views": 20793030,
+  "videos": 12643,
+  "videos_this_week": 685,
+  "videos_scheduled": 81
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11547,
+   "views": 11548,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 6228,
-   "videos": 43,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 44,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -790,7 +790,7 @@
    "subscribers": 32,
    "views": 14461,
    "videos": 11,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -837,9 +837,9 @@
    "url": "https://www.youtube.com/@WarfareKeys",
    "subscribers": 0,
    "views": 20,
-   "videos": 8,
+   "videos": 9,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 32,
    "views": 9182,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1137,7 +1137,7 @@
    "url": "https://www.youtube.com/@FrmtheBackRow-0",
    "subscribers": 1,
    "views": 1139,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
@@ -1186,7 +1186,7 @@
    "subscribers": 20,
    "views": 5919,
    "videos": 46,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1461,9 +1461,9 @@
    "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
    "subscribers": 13,
    "views": 3006,
-   "videos": 21,
-   "videos_this_week": 2,
-   "scheduled": 2,
+   "videos": 22,
+   "videos_this_week": 1,
+   "scheduled": 1,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
@@ -2062,7 +2062,7 @@
    "subscribers": 12,
    "views": 2436,
    "videos": 16,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
