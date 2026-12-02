@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T20:02:51.091Z",
- "data_updated": "2026-12-02T20:02:50.942Z",
+ "generated": "2026-12-02T20:36:26.414Z",
+ "data_updated": "2026-12-02T20:36:26.235Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793037,
-  "videos": 12710,
-  "videos_this_week": 698,
-  "videos_scheduled": 14
+  "videos": 12714,
+  "videos_this_week": 700,
+  "videos_scheduled": 12
  },
  "channels": [
   {
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 128768,
-   "videos": 85,
-   "videos_this_week": 10,
+   "videos": 86,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -537,7 +537,7 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 313,
    "views": 71813,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
@@ -862,7 +862,7 @@
    "subscribers": 94,
    "views": 23162,
    "videos": 19,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 42793,
-   "videos": 19,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 20,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -981,9 +981,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 4,
    "views": 1539,
-   "videos": 37,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 38,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {

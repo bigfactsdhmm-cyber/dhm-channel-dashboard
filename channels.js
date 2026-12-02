@@ -5,7 +5,7 @@ window.PENDING = [];
 window.VERIFIED = {"checked":"2026-12-02T18:50:26.682046+00:00","ticks":["UCmpJUHS40NNiHGCV_K7ya-A"],"checkedCount":261,"phone":[],"phoneCheck":["The Covenant Keeper","Salt and Light TV","Treasures of Wisdom","Voice of the Cross","Overflowing Cup","Daily Bread Word","The Golden Lampstand","The Remnant Voice","Upper Room Fire","Rooted in Christ","The Prayer Closet","Pillars of Faith","Kingdom Notes","The Watchman's Call","Saints in Training","Everlasting Arms","Spirit Led Living","Refiner's Fire","The Shepherd's Staff","The Faith Walk","Zion's Trumpet","Deep Calls to Deep","Peace Like a River","The Believer's Walk","Rock of Ages TV","The Vine and Branches","The Lord's Army","Crowned With Glory","Good Soil Teachings","Kingdom Minded","The Harvest Field","Voice in the Wilderness","The Potter's House Clips","Trumpet Call Daily","Kingdom Builders","Sword of the Spirit","Ambassadors for Christ","Arise and Shine","Doers of the Word","The Burning Bush","Grace Unfolding","The Daily Wave","Faith Foundations","Mighty Warriors TV","Faithful Servant","Glory to Glory","Holy Ground Moments","Mercy Endures","Shout of Victory","Eagles Rising","Hope Anchored","The Narrow Way","Called and Chosen","Wise Master Builder","The Great Commission","The Anointed Word","Crossroads of Faith"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-02T20:02:50.942Z";
+window.UPDATED = "2026-12-02T20:36:26.235Z";
 window.LOG_UPDATED = "2026-12-02 09:51 Accra";
 window.CHANNELS = [
  {
@@ -270,10 +270,10 @@ window.CHANNELS = [
   "name": "Glorious Impartation",
   "url": "https://www.youtube.com/@GloriousImpartation",
   "icon": "https://yt3.googleusercontent.com/wMmheTde_PDxGLiALvG9nIoNAvyFpuQ6Mg7EcydAWaqQa0K_ik82zzAMal_Hx4xLvaEiD5LuNQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 85,
+  "videos": 86,
   "views": 128768,
   "subs": 7740,
-  "week": 10,
+  "week": 11,
   "added": 8,
   "scheduled": [
    "29 Sep 17:30",
@@ -531,7 +531,7 @@ window.CHANNELS = [
   "name": "Kruptos Channel",
   "url": "https://www.youtube.com/@KruptosChannel",
   "icon": "https://yt3.googleusercontent.com/28373B4-DNYrliXf1qYbVWlYwxvAUyS0Qs3Nkd8OanDLrO7jntP1zXSexM_womm5R74ibkBX=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 71813,
   "subs": 313,
   "week": 7,
@@ -1291,7 +1291,7 @@ window.CHANNELS = [
   "videos": 19,
   "views": 23162,
   "subs": 94,
-  "week": 5,
+  "week": 4,
   "added": 43,
   "scheduled": [
    "29 Sep 18:10, Short 29 Sep 12:10",
@@ -1555,10 +1555,10 @@ window.CHANNELS = [
   "name": "Before You Say I Do",
   "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
   "icon": "https://yt3.googleusercontent.com/zoWi0SrTBWqDGBL6mi0OVrMaANIreP3KmjpJB8QT6tVNs7nTbDZwhXcfO_DrMLw9PkRVOCmqrA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 19,
+  "videos": 20,
   "views": 42793,
   "subs": 219,
-  "week": 5,
+  "week": 6,
   "added": 52,
   "scheduled": [
    "29 Sep 18:05, Short 29 Sep 12:05",
@@ -1577,10 +1577,10 @@ window.CHANNELS = [
   "name": "Called and Chosen",
   "url": "https://www.youtube.com/@CalledandChosen-i2j",
   "icon": "https://yt3.googleusercontent.com/4OzqLPmehF_WJBPKEdi0Iub5dyAaU3YBlmPRQGV3JTApuD69TAcuyLe8GgT75ROtanD2vWh8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 37,
+  "videos": 38,
   "views": 1539,
   "subs": 4,
-  "week": 7,
+  "week": 8,
   "added": 53,
   "scheduled": [
    "28 Sep 17:45, Short 28 Sep 12:45",
