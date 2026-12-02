@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T11:20:38.228Z",
- "data_updated": "2026-12-02T11:20:38.078Z",
+ "generated": "2026-12-02T11:53:44.396Z",
+ "data_updated": "2026-12-02T11:53:44.252Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543200,
-  "views": 20786229,
-  "videos": 12617,
-  "videos_this_week": 688,
-  "videos_scheduled": 103
+  "views": 20788739,
+  "videos": 12625,
+  "videos_this_week": 685,
+  "videos_scheduled": 99
  },
  "channels": [
   {
@@ -248,8 +248,8 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 254,
-   "views": 0,
-   "videos": 0,
+   "views": 2510,
+   "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -441,7 +441,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7740,
    "views": 128768,
-   "videos": 83,
+   "videos": 84,
    "videos_this_week": 9,
    "scheduled": 1,
    "ministers": ""
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 91,
    "views": 39810,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3849,
-   "videos": 58,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 59,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1317,7 +1317,7 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 3,
    "views": 1540,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
@@ -1377,9 +1377,9 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 0,
    "views": 2380,
-   "videos": 14,
-   "videos_this_week": 6,
-   "scheduled": 2,
+   "videos": 15,
+   "videos_this_week": 5,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1714,7 +1714,7 @@
    "subscribers": 8,
    "views": 1553,
    "videos": 15,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1846,7 +1846,7 @@
    "subscribers": 9,
    "views": 2676,
    "videos": 50,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 7752,
-   "videos": 96,
+   "videos": 97,
    "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
@@ -2073,9 +2073,9 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4950,
    "views": 78571,
-   "videos": 251,
+   "videos": 252,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 11265,
-   "videos": 146,
+   "videos": 147,
    "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
@@ -2158,7 +2158,7 @@
    "subscribers": 16,
    "views": 881,
    "videos": 17,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
