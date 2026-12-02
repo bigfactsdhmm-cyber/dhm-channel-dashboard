@@ -4,7 +4,7 @@ window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","u
 window.PENDING = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-02T12:27:33.860Z";
+window.UPDATED = "2026-12-02T13:01:15.806Z";
 window.LOG_UPDATED = "2026-12-02 09:51 Accra";
 window.CHANNELS = [
  {
@@ -928,7 +928,7 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@TheMediaHub-l8m",
   "icon": "https://yt3.googleusercontent.com/gPaq558uWmK8gzGlI0ifEw2UW0BkjRZYcmSZMvPnLa2teTisriYAI_wsjFWpuqnuYw1E56Ez=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 16,
+  "videos": 17,
   "views": 3101,
   "subs": 15,
   "week": 3,
@@ -2771,7 +2771,7 @@ window.CHANNELS = [
   "name": "Pathway of Light",
   "url": "https://www.youtube.com/@PathwayofLight-o5k",
   "icon": "https://yt3.googleusercontent.com/psxRx_-VqzMDsom_3rLL4-3WzjQOz-ApN4ccePlkUFbTUklUrtv7vcfWr67Y_tD1cfnFER6eZg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 42,
+  "videos": 43,
   "views": 3774,
   "subs": 16,
   "week": 4,
@@ -3773,7 +3773,7 @@ window.CHANNELS = [
   "videos": 14,
   "views": 1102,
   "subs": 7,
-  "week": 5,
+  "week": 4,
   "added": 119,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -4342,7 +4342,7 @@ window.CHANNELS = [
   "name": "Keep This Word",
   "url": "https://www.youtube.com/@KeepThisWord",
   "icon": "https://yt3.googleusercontent.com/SPFnwDgiR20TU58lzy4eEj2ETQW8FRr-lAdVLV0Jz07k-mp1l1PjjtfGThA9j0idHyLB2-Aj9-4=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 25,
+  "videos": 26,
   "views": 1021,
   "subs": 4,
   "week": 1,
@@ -4657,10 +4657,10 @@ window.CHANNELS = [
   "name": "The Art Of Ministry",
   "url": "https://www.youtube.com/@TheArtOfMinistry",
   "icon": "https://yt3.googleusercontent.com/QHmppk25RXS4V-xvQsCBfRniw3A6bQEjNeoxaITNv2s0L94zDcH9f4GlqILfXLm1O4isHYUWvw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 149,
+  "videos": 150,
   "views": 12145,
   "subs": 1280,
-  "week": 7,
+  "week": 8,
   "added": 147,
   "scheduled": [
    "17 Oct 18:30",
@@ -4696,10 +4696,10 @@ window.CHANNELS = [
   "name": "Revival Watch TV ",
   "url": "https://www.youtube.com/@RevivalWatchTV1",
   "icon": "https://yt3.googleusercontent.com/OruKlT-z5asJix-RCGV1r3zriEUN7KpYBQAeUTiuLCNye0FU8J5scCJern82hG4V1nzVXK_T0w=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 94,
+  "videos": 95,
   "views": 32016,
   "subs": 2230,
-  "week": 9,
+  "week": 10,
   "added": 148,
   "scheduled": [
    "16 Oct 18:20",
