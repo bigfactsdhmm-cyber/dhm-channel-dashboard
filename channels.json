@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T14:49:22.550Z",
- "data_updated": "2026-12-02T14:49:22.419Z",
+ "generated": "2026-12-02T15:22:45.396Z",
+ "data_updated": "2026-12-02T15:22:45.271Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793035,
-  "videos": 12656,
-  "videos_this_week": 685,
-  "videos_scheduled": 68
+  "videos": 12662,
+  "videos_this_week": 684,
+  "videos_scheduled": 61
  },
  "channels": [
   {
@@ -465,9 +465,9 @@
    "url": "https://www.youtube.com/@GraceUnfolding-y5x",
    "subscribers": 21,
    "views": 5248,
-   "videos": 39,
-   "videos_this_week": 5,
-   "scheduled": 2,
+   "videos": 40,
+   "videos_this_week": 4,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 0,
    "views": 273,
-   "videos": 16,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 2,
    "views": 1457,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -933,9 +933,9 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 3,
    "views": 843,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1271,7 +1271,7 @@
    "views": 2022,
    "videos": 36,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1377,9 +1377,9 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 0,
    "views": 2380,
-   "videos": 15,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 16,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1582,7 +1582,7 @@
    "subscribers": 6,
    "views": 1968,
    "videos": 17,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1666,7 +1666,7 @@
    "subscribers": 31,
    "views": 6057,
    "videos": 46,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1102,
-   "videos": 14,
+   "videos": 15,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
