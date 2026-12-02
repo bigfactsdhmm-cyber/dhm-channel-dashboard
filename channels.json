@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T23:12:40.517Z",
- "data_updated": "2026-12-02T23:12:40.394Z",
+ "generated": "2026-12-02T23:45:50.238Z",
+ "data_updated": "2026-12-02T23:45:50.110Z",
  "upload_log_updated": "2026-12-02 22:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793037,
-  "videos": 12727,
-  "videos_this_week": 713,
+  "videos": 12732,
+  "videos_this_week": 717,
   "videos_scheduled": 10
  },
  "channels": [
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16321172,
    "videos": 2211,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -633,8 +633,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 26,
    "views": 8034,
-   "videos": 25,
-   "videos_this_week": 4,
+   "videos": 26,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -729,8 +729,8 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1130,
    "views": 4925,
-   "videos": 33,
-   "videos_this_week": 1,
+   "videos": 34,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1053,8 +1053,8 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 84,
    "views": 52924,
-   "videos": 54,
-   "videos_this_week": 6,
+   "videos": 55,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1485,8 +1485,8 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 56,
    "views": 15698,
-   "videos": 53,
-   "videos_this_week": 6,
+   "videos": 54,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1629,8 +1629,8 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 6989,
-   "videos": 53,
-   "videos_this_week": 6,
+   "videos": 54,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
