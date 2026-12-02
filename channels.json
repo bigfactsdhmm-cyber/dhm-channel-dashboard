@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T17:51:36.427Z",
- "data_updated": "2026-12-02T17:51:36.289Z",
+ "generated": "2026-12-02T18:25:03.309Z",
+ "data_updated": "2026-12-02T18:25:03.162Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793035,
-  "videos": 12686,
-  "videos_this_week": 688,
-  "videos_scheduled": 36
+  "videos": 12698,
+  "videos_this_week": 692,
+  "videos_scheduled": 27
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16321172,
-   "videos": 2210,
+   "videos": 2211,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -345,9 +345,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 32,
    "views": 8562,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -465,9 +465,9 @@
    "url": "https://www.youtube.com/@GraceUnfolding-y5x",
    "subscribers": 21,
    "views": 5248,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -681,8 +681,8 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 2,
    "views": 1457,
-   "videos": 22,
-   "videos_this_week": 3,
+   "videos": 23,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -933,9 +933,9 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 3,
    "views": 843,
-   "videos": 16,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1666,7 +1666,7 @@
    "subscribers": 31,
    "views": 6057,
    "videos": 46,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1102,
-   "videos": 15,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 16,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2157,7 +2157,7 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 16,
    "views": 881,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
@@ -2230,7 +2230,7 @@
    "subscribers": 41,
    "views": 35680,
    "videos": 40,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2265,9 +2265,9 @@
    "url": "https://www.youtube.com/@GlobalFocus24-j1n",
    "subscribers": 2,
    "views": 2020,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2277,9 +2277,9 @@
    "url": "https://www.youtube.com/@TheWorldDesk-x6j",
    "subscribers": 1,
    "views": 404,
-   "videos": 29,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 30,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2313,9 +2313,9 @@
    "url": "https://www.youtube.com/@WorldLineNews-q3u",
    "subscribers": 1,
    "views": 705,
-   "videos": 30,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 31,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2337,9 +2337,9 @@
    "url": "https://www.youtube.com/@TheNewsRoom-l5z",
    "subscribers": 0,
    "views": 236,
-   "videos": 12,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 13,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2397,9 +2397,9 @@
    "url": "https://www.youtube.com/@WorldPointNews-b6p",
    "subscribers": 2,
    "views": 532,
-   "videos": 30,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 31,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2410,7 +2410,7 @@
    "subscribers": 2,
    "views": 256,
    "videos": 21,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
