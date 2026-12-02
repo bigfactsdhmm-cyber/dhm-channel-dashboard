@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T20:36:26.414Z",
- "data_updated": "2026-12-02T20:36:26.235Z",
+ "generated": "2026-12-02T21:20:40.202Z",
+ "data_updated": "2026-12-02T21:20:40.034Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793037,
-  "videos": 12714,
-  "videos_this_week": 700,
-  "videos_scheduled": 12
+  "videos": 12716,
+  "videos_this_week": 702,
+  "videos_scheduled": 10
  },
  "channels": [
   {
@@ -345,9 +345,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 32,
    "views": 8562,
-   "videos": 55,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 56,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2157,9 +2157,9 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 16,
    "views": 881,
-   "videos": 18,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
