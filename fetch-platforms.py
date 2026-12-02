@@ -45,10 +45,20 @@ def ody_token():
         return tok
 
 
-def ody_api(path, **q):
+def ody_api(path, _retry=True, **q):
     url = f"https://api.odysee.com/{path}?" + urllib.parse.urlencode(dict(auth_token=ody_token(), **q))
-    r = json.load(urllib.request.urlopen(url, timeout=30))
+    try:
+        r = json.load(urllib.request.urlopen(url, timeout=30))
+    except urllib.error.HTTPError as e:
+        r = {"success": False, "error": f"HTTP {e.code}", "auth": e.code in (401, 403)}
     if not r.get("success"):
+        # Odysee sometimes cancels the anonymous token ("could not authenticate user"): get a new one, once.
+        if _retry and (r.get("auth") or "authenticate" in str(r.get("error"))):
+            try:
+                os.remove(TOKEN_FILE)
+            except OSError:
+                pass
+            return ody_api(path, _retry=False, **q)
         raise RuntimeError(r.get("error"))
     return r["data"]
 
@@ -170,6 +180,20 @@ try:
     last = {o["url"]: o for o in json.load(open(LAST))}
 except Exception:
     last = {}
+# A count that could not be read (None), or a Rumble channel whose video pages were refused (0 videos
+# where there were some), keeps its last good value instead of dropping out of the totals.
+for o in out:
+    prev = last.get(o["url"])
+    if not prev:
+        continue
+    gaps = [k for k in ("followers", "views") if o.get(k) is None and prev.get(k) is not None]
+    if o["platform"] == "Rumble" and not o.get("videos") and prev.get("videos"):
+        gaps += ["videos", "views"]
+    for k in set(gaps):
+        o[k] = prev[k]
+    if gaps:
+        o["stale"] = True
+        print(f"  kept last {'/'.join(sorted(set(gaps)))} for {o['name']}")
 got = {o["url"] for o in out}
 wanted = ([f"https://rumble.com/c/{h}" for h in RUMBLE] + [f"https://www.bitchute.com/channel/{c}/" for c in BITCHUTE]
           + ["https://odysee.com/" + n for n in ODYSEE])
