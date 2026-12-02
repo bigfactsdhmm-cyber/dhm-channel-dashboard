@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T11:53:44.396Z",
- "data_updated": "2026-12-02T11:53:44.252Z",
+ "generated": "2026-12-02T12:14:19.552Z",
+ "data_updated": "2026-12-02T12:14:19.417Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543200,
   "views": 20788739,
-  "videos": 12625,
-  "videos_this_week": 685,
-  "videos_scheduled": 99
+  "videos": 12632,
+  "videos_this_week": 687,
+  "videos_scheduled": 92
  },
  "channels": [
   {
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 0,
    "views": 273,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -1582,7 +1582,7 @@
    "subscribers": 6,
    "views": 1968,
    "videos": 17,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1400,
    "views": 19119,
-   "videos": 155,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 156,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2229,9 +2229,9 @@
    "url": "https://www.youtube.com/@WorldScopeNews-h9f",
    "subscribers": 41,
    "views": 35680,
-   "videos": 39,
-   "videos_this_week": 10,
-   "scheduled": 1,
+   "videos": 40,
+   "videos_this_week": 11,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2241,9 +2241,9 @@
    "url": "https://www.youtube.com/@WorldViewToday-j5q",
    "subscribers": 0,
    "views": 492,
-   "videos": 28,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 29,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2253,9 +2253,9 @@
    "url": "https://www.youtube.com/@NewsPulse24-n7i",
    "subscribers": 1,
    "views": 313,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2278,7 +2278,7 @@
    "subscribers": 1,
    "views": 404,
    "videos": 29,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2314,7 +2314,7 @@
    "subscribers": 1,
    "views": 705,
    "videos": 30,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2409,9 +2409,9 @@
    "url": "https://www.youtube.com/@TheGlobalDesk-z1z",
    "subscribers": 2,
    "views": 256,
-   "videos": 20,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2421,9 +2421,9 @@
    "url": "https://www.youtube.com/@NewsCentral24-g5b",
    "subscribers": 0,
    "views": 73,
-   "videos": 18,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
