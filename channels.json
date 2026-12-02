@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T22:05:28.753Z",
- "data_updated": "2026-12-02T22:05:28.639Z",
+ "generated": "2026-12-02T22:39:29.888Z",
+ "data_updated": "2026-12-02T22:39:29.773Z",
  "upload_log_updated": "2026-12-02 09:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
-  "views": 20792323,
-  "videos": 12722,
-  "videos_this_week": 708,
+  "views": 20793037,
+  "videos": 12724,
+  "videos_this_week": 710,
   "videos_scheduled": 4
  },
  "channels": [
@@ -224,8 +224,8 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 254,
-   "views": 2622,
-   "videos": 72,
+   "views": 3336,
+   "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 42793,
-   "videos": 20,
-   "videos_this_week": 6,
+   "videos": 21,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2073,8 +2073,8 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4950,
    "views": 78571,
-   "videos": 253,
-   "videos_this_week": 8,
+   "videos": 254,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
