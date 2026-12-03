@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T01:59:34.607Z",
- "data_updated": "2026-12-03T01:59:34.498Z",
+ "generated": "2026-12-03T02:33:36.527Z",
+ "data_updated": "2026-12-03T02:33:36.413Z",
  "upload_log_updated": "2026-12-03 01:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793041,
-  "videos": 12746,
-  "videos_this_week": 731,
+  "videos": 12751,
+  "videos_this_week": 736,
   "videos_scheduled": 48
  },
  "channels": [
@@ -633,8 +633,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 26,
    "views": 8034,
-   "videos": 26,
-   "videos_this_week": 5,
+   "videos": 27,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -729,8 +729,8 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1130,
    "views": 4925,
-   "videos": 34,
-   "videos_this_week": 2,
+   "videos": 35,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1485,8 +1485,8 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 56,
    "views": 15698,
-   "videos": 54,
-   "videos_this_week": 7,
+   "videos": 55,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1629,8 +1629,8 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 6989,
-   "videos": 54,
-   "videos_this_week": 7,
+   "videos": 55,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2037,8 +2037,8 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 14,
    "views": 4952,
-   "videos": 49,
-   "videos_this_week": 7,
+   "videos": 50,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
