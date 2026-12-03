@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T12:59:56.359Z",
- "data_updated": "2026-12-03T12:59:56.239Z",
+ "generated": "2026-12-03T13:33:33.687Z",
+ "data_updated": "2026-12-03T13:33:33.543Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543710,
   "views": 20829578,
-  "videos": 12772,
-  "videos_this_week": 763,
-  "videos_scheduled": 94
+  "videos": 12774,
+  "videos_this_week": 760,
+  "videos_scheduled": 93
  },
  "channels": [
   {
@@ -345,8 +345,8 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 32,
    "views": 8625,
-   "videos": 55,
-   "videos_this_week": 8,
+   "videos": 56,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -802,7 +802,7 @@
    "subscribers": 11,
    "views": 2982,
    "videos": 24,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 27,
    "views": 12413,
    "videos": 51,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1318,7 +1318,7 @@
    "subscribers": 4,
    "views": 1564,
    "videos": 22,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1485,9 +1485,9 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 57,
    "views": 15802,
-   "videos": 55,
-   "videos_this_week": 9,
-   "scheduled": 6,
+   "videos": 56,
+   "videos_this_week": 8,
+   "scheduled": 5,
    "ministers": ""
   },
   {
