@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T05:19:29.983Z",
- "data_updated": "2026-12-03T05:19:29.869Z",
+ "generated": "2026-12-03T05:52:34.931Z",
+ "data_updated": "2026-12-03T05:52:34.810Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
-  "views": 20793041,
+  "views": 20793042,
   "videos": 12774,
-  "videos_this_week": 759,
+  "videos_this_week": 758,
   "videos_scheduled": 110
  },
  "channels": [
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16321172,
    "videos": 2211,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11552,
+   "views": 11553,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
