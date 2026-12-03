@@ -5,7 +5,7 @@ window.PENDING = [];
 window.VERIFIED = {"checked":"2026-12-02T18:50:26.682046+00:00","ticks":["UCmpJUHS40NNiHGCV_K7ya-A"],"checkedCount":261,"phone":[],"phoneCheck":["The Covenant Keeper","Salt and Light TV","Treasures of Wisdom","Voice of the Cross","Overflowing Cup","Daily Bread Word","The Golden Lampstand","The Remnant Voice","Upper Room Fire","Rooted in Christ","The Prayer Closet","Pillars of Faith","Kingdom Notes","The Watchman's Call","Saints in Training","Everlasting Arms","Spirit Led Living","Refiner's Fire","The Shepherd's Staff","The Faith Walk","Zion's Trumpet","Deep Calls to Deep","Peace Like a River","The Believer's Walk","Rock of Ages TV","The Vine and Branches","The Lord's Army","Crowned With Glory","Good Soil Teachings","Kingdom Minded","The Harvest Field","Voice in the Wilderness","The Potter's House Clips","Trumpet Call Daily","Kingdom Builders","Sword of the Spirit","Ambassadors for Christ","Arise and Shine","Doers of the Word","The Burning Bush","Grace Unfolding","The Daily Wave","Faith Foundations","Mighty Warriors TV","Faithful Servant","Glory to Glory","Holy Ground Moments","Mercy Endures","Shout of Victory","Eagles Rising","Hope Anchored","The Narrow Way","Called and Chosen","Wise Master Builder","The Great Commission","The Anointed Word","Crossroads of Faith"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-03T02:33:36.413Z";
+window.UPDATED = "2026-12-03T03:07:27.451Z";
 window.LOG_UPDATED = "2026-12-03 01:08 Accra";
 window.CHANNELS = [
  {
@@ -192,10 +192,10 @@ window.CHANNELS = [
   "name": "Fresh Impact TV",
   "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
   "icon": "https://yt3.googleusercontent.com/8x-U20OQkYBT4mkrkcf-7WXDOEtFeV0rrXLqpxiylnga5g1a8OcQR83Xcye2g_MJi4r5djzIaA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 28,
+  "videos": 29,
   "views": 2983,
   "subs": 9,
-  "week": 6,
+  "week": 7,
   "added": 5,
   "scheduled": [
    "29 Sep 17:40",
@@ -725,10 +725,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@PulseNation-j9j",
   "icon": "https://yt3.googleusercontent.com/xgPSXoG2n0m84COzDYQe5ubQ6f3HDrrQSBf8mDcRSaHXecff9SQ1bEpbM_rbxQjS8M81ao_f=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 27,
+  "videos": 28,
   "views": 8034,
   "subs": 26,
-  "week": 6,
+  "week": 7,
   "added": 24,
   "scheduled": [
    "29 Sep 17:30",
@@ -961,10 +961,10 @@ window.CHANNELS = [
   "name": "The Overcomers Channel",
   "url": "https://www.youtube.com/@TheOvercomersChannel1",
   "icon": "https://yt3.googleusercontent.com/VJwH9LxOJYcG9rmDDm4E1kGzhiEwv7lCk0t8nGZdt4eZ5EbMkM24EY7sZImiGWUomzhV9_L-Tg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 35,
+  "videos": 36,
   "views": 4925,
   "subs": 1130,
-  "week": 3,
+  "week": 4,
   "added": 32,
   "scheduled": [
    "28 Sep 17:40",
@@ -2951,10 +2951,10 @@ window.CHANNELS = [
   "name": "Rock of Ages TV",
   "url": "https://www.youtube.com/@RockofAgesTV-l5s",
   "icon": "https://yt3.googleusercontent.com/HOlbEw_lZ51U40wN-FzJPaeLTCYIVfj8cfjuqN7MkbfGs3BUY2UeC2VnOnGymcWrVYSgwdoY=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 55,
+  "videos": 56,
   "views": 15698,
   "subs": 56,
-  "week": 8,
+  "week": 9,
   "added": 95,
   "scheduled": [
    "28 Sep 17:45, Short 28 Sep 12:45",
@@ -3356,10 +3356,10 @@ window.CHANNELS = [
   "name": "The Believer's Walk",
   "url": "https://www.youtube.com/@TheBelieversWalk",
   "icon": "https://yt3.googleusercontent.com/4kqkDXdMHR-rY4KaWqqEdQzRrV-Z0pjo9tT45WH9lEE5YInVqFKTZBwiP6T5RgZrchttJmRfq8g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 55,
+  "videos": 56,
   "views": 6989,
   "subs": 16,
-  "week": 8,
+  "week": 9,
   "added": 107,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
