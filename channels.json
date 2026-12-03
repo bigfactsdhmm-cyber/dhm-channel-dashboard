@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T03:40:24.480Z",
- "data_updated": "2026-12-03T03:40:24.363Z",
+ "generated": "2026-12-03T04:13:26.052Z",
+ "data_updated": "2026-12-03T04:13:25.929Z",
  "upload_log_updated": "2026-12-03 01:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793041,
-  "videos": 12761,
-  "videos_this_week": 746,
+  "videos": 12765,
+  "videos_this_week": 750,
   "videos_scheduled": 48
  },
  "channels": [
@@ -549,8 +549,8 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2860,
    "views": 4130,
-   "videos": 63,
-   "videos_this_week": 8,
+   "videos": 64,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1053,8 +1053,8 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 84,
    "views": 52924,
-   "videos": 57,
-   "videos_this_week": 9,
+   "videos": 58,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3913,
-   "videos": 45,
-   "videos_this_week": 7,
+   "videos": 46,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2133,8 +2133,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 231066,
-   "videos": 344,
-   "videos_this_week": 7,
+   "videos": 345,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
