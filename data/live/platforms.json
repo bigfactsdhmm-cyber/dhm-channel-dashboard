@@ -41,7 +41,8 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g",
   "videos": 199,
   "followers": 80,
-  "latest": "2026-11-27"
+  "latest": "2026-11-27",
+  "stale": true
  },
  {
   "platform": "Odysee",
