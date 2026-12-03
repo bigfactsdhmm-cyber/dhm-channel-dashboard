@@ -5,8 +5,8 @@ window.PENDING = [];
 window.VERIFIED = {"checked":"2026-12-02T18:50:26.682046+00:00","ticks":["UCmpJUHS40NNiHGCV_K7ya-A"],"checkedCount":261,"phone":[],"phoneCheck":["The Covenant Keeper","Salt and Light TV","Treasures of Wisdom","Voice of the Cross","Overflowing Cup","Daily Bread Word","The Golden Lampstand","The Remnant Voice","Upper Room Fire","Rooted in Christ","The Prayer Closet","Pillars of Faith","Kingdom Notes","The Watchman's Call","Saints in Training","Everlasting Arms","Spirit Led Living","Refiner's Fire","The Shepherd's Staff","The Faith Walk","Zion's Trumpet","Deep Calls to Deep","Peace Like a River","The Believer's Walk","Rock of Ages TV","The Vine and Branches","The Lord's Army","Crowned With Glory","Good Soil Teachings","Kingdom Minded","The Harvest Field","Voice in the Wilderness","The Potter's House Clips","Trumpet Call Daily","Kingdom Builders","Sword of the Spirit","Ambassadors for Christ","Arise and Shine","Doers of the Word","The Burning Bush","Grace Unfolding","The Daily Wave","Faith Foundations","Mighty Warriors TV","Faithful Servant","Glory to Glory","Holy Ground Moments","Mercy Endures","Shout of Victory","Eagles Rising","Hope Anchored","The Narrow Way","Called and Chosen","Wise Master Builder","The Great Commission","The Anointed Word","Crossroads of Faith"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-03T04:46:27.933Z";
-window.LOG_UPDATED = "2026-12-03 01:08 Accra";
+window.UPDATED = "2026-12-03T05:19:29.869Z";
+window.LOG_UPDATED = "2026-12-03 05:11 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -215,6 +215,7 @@ window.CHANNELS = [
    "1 Dec 09:30, Short 1 Dec 12:30",
    "3 Dec 17:00, Short 3 Dec 20:00",
    "4 Dec 08:00, Short 4 Dec 11:00",
+   "5 Dec 14:00, Short 5 Dec 17:00",
    "Short 19 Oct 14:36",
    "Short 14 Oct 12:40",
    "Short 4 Oct 12:40"
@@ -560,10 +561,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@LetItFlow1",
   "icon": "https://yt3.googleusercontent.com/-C9YJlVgRKGyqIQzBM7tH9n_IGI2Bz-ptzMu2su6XcAscYHazvNSt82Mf2lSnKzUDAbU2bzrB8U=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 65,
+  "videos": 66,
   "views": 4130,
   "subs": 2860,
-  "week": 10,
+  "week": 11,
   "added": 17,
   "scheduled": [
    "29 Sep 17:30",
@@ -574,6 +575,9 @@ window.CHANNELS = [
    "29 Nov 12:20, Short 29 Nov 15:20",
    "1 Dec 19:15, Short 1 Dec 21:30",
    "4 Dec 15:05, Short 4 Dec 18:05",
+   "5 Dec 20:00, Short 5 Dec 21:30",
+   "6 Dec 11:30, Short 6 Dec 14:30",
+   "7 Dec 16:00, Short 7 Dec 19:00",
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
    "Short 6 Oct 12:30"
@@ -744,6 +748,9 @@ window.CHANNELS = [
    "28 Nov 14:00, Short 28 Nov 17:00",
    "1 Dec 14:10, Short 1 Dec 17:10",
    "3 Dec 14:20, Short 3 Dec 17:20",
+   "4 Dec 19:00, Short 4 Dec 21:30",
+   "5 Dec 10:30, Short 5 Dec 13:30",
+   "6 Dec 15:20, Short 6 Dec 18:20",
    "Short 14 Oct 12:30",
    "Short 8 Oct 12:00"
   ]
@@ -979,6 +986,9 @@ window.CHANNELS = [
    "7 Oct 17:40",
    "6 Oct 17:40",
    "3 Dec 13:40, Short 3 Dec 16:40",
+   "4 Dec 17:30, Short 4 Dec 20:30",
+   "5 Dec 09:00, Short 5 Dec 12:00",
+   "6 Dec 14:40, Short 6 Dec 17:40",
    "Short 13 Oct 12:40",
    "Short 12 Oct 12:40",
    "Short 11 Oct 12:40",
@@ -1612,6 +1622,7 @@ window.CHANNELS = [
    "2 Dec 17:20, Short 2 Dec 20:20",
    "3 Dec 16:40, Short 3 Dec 19:40",
    "4 Dec 06:00, Short 4 Dec 09:00",
+   "5 Dec 13:00, Short 5 Dec 16:00",
    "Short 13 Oct 12:45",
    "Short 11 Oct 12:45",
    "Short 5 Oct 12:45"
@@ -1817,10 +1828,10 @@ window.CHANNELS = [
   "name": "Eagles Rising",
   "url": "https://www.youtube.com/@EaglesRising-c6g",
   "icon": "https://yt3.googleusercontent.com/i-4_o7emXZ0iCThXJLxkz-eADmO6pabY9-DJpGIgitERLdh6r9xy53Vw7uD34UsrfmQ736HN6uU=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 58,
+  "videos": 59,
   "views": 52924,
   "subs": 84,
-  "week": 10,
+  "week": 11,
   "added": 59,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -1845,6 +1856,10 @@ window.CHANNELS = [
    "30 Nov 17:10, Short 30 Nov 20:10",
    "2 Dec 18:30, Short 2 Dec 21:30",
    "3 Dec 11:00, Short 3 Dec 14:00",
+   "4 Dec 13:20, Short 4 Dec 16:20",
+   "5 Dec 17:00, Short 5 Dec 20:00",
+   "6 Dec 08:30, Short 6 Dec 11:30",
+   "7 Dec 14:20, Short 7 Dec 17:20",
    "Short 14 Oct 12:50",
    "Short 11 Oct 12:50",
    "Short 8 Oct 12:00",
@@ -2977,6 +2992,8 @@ window.CHANNELS = [
    "28 Nov 16:30, Short 28 Nov 19:30",
    "2 Dec 14:40, Short 2 Dec 17:40",
    "3 Dec 13:00, Short 3 Dec 16:00",
+   "4 Dec 15:40, Short 4 Dec 18:40",
+   "5 Dec 06:00, Short 5 Dec 09:00",
    "Short 18 Oct 12:45",
    "Short 13 Oct 12:45",
    "Short 11 Oct 12:45",
@@ -3356,10 +3373,10 @@ window.CHANNELS = [
   "name": "The Believer's Walk",
   "url": "https://www.youtube.com/@TheBelieversWalk",
   "icon": "https://yt3.googleusercontent.com/4kqkDXdMHR-rY4KaWqqEdQzRrV-Z0pjo9tT45WH9lEE5YInVqFKTZBwiP6T5RgZrchttJmRfq8g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 57,
+  "videos": 58,
   "views": 6989,
   "subs": 16,
-  "week": 10,
+  "week": 11,
   "added": 107,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -3385,6 +3402,10 @@ window.CHANNELS = [
    "28 Nov 15:20, Short 28 Nov 18:20",
    "1 Dec 17:40, Short 1 Dec 20:40",
    "3 Dec 12:30, Short 3 Dec 15:30",
+   "4 Dec 16:20, Short 4 Dec 19:20",
+   "5 Dec 07:30, Short 5 Dec 10:30",
+   "6 Dec 13:40, Short 6 Dec 16:40",
+   "7 Dec 17:30, Short 7 Dec 20:30",
    "Short 17 Oct 20:05",
    "Short 13 Oct 12:30",
    "Short 11 Oct 12:30",
@@ -3879,6 +3900,9 @@ window.CHANNELS = [
    "28 Nov 20:00, Short 28 Nov 21:30",
    "1 Dec 18:10, Short 1 Dec 21:10",
    "3 Dec 09:30, Short 3 Dec 12:30",
+   "4 Dec 14:00, Short 4 Dec 17:00",
+   "5 Dec 18:30, Short 5 Dec 21:30",
+   "6 Dec 09:30, Short 6 Dec 12:30",
    "Short 18 Oct 14:41",
    "Short 16 Oct 12:05",
    "Short 14 Oct 12:05",
@@ -4269,6 +4293,9 @@ window.CHANNELS = [
    "26 Nov 14:20, Short 26 Nov 17:20",
    "2 Dec 14:10, Short 2 Dec 17:10",
    "3 Dec 06:00, Short 3 Dec 09:00",
+   "4 Dec 13:00, Short 4 Dec 16:00",
+   "5 Dec 16:40, Short 5 Dec 19:40",
+   "6 Dec 08:00, Short 6 Dec 11:00",
    "Short 17 Oct 22:05",
    "Short 13 Oct 12:20",
    "Short 9 Oct 12:00",
@@ -4526,6 +4553,9 @@ window.CHANNELS = [
    "30 Nov 15:20, Short 30 Nov 18:20",
    "2 Dec 19:00, Short 2 Dec 21:30",
    "3 Dec 09:00, Short 3 Dec 12:00",
+   "4 Dec 14:40, Short 4 Dec 17:40",
+   "5 Dec 19:30, Short 5 Dec 21:30",
+   "6 Dec 11:00, Short 6 Dec 14:00",
    "Short 18 Oct 13:13",
    "Short 13 Oct 12:35",
    "Short 11 Oct 12:10",
@@ -4770,6 +4800,7 @@ window.CHANNELS = [
    "29 Nov 10:00, Short 29 Nov 13:00",
    "1 Dec 13:30, Short 1 Dec 16:30",
    "4 Dec 15:20, Short 4 Dec 18:20",
+   "5 Dec 20:30, Short 5 Dec 21:30",
    "Short 14 Oct 12:45",
    "Short 13 Oct 12:45",
    "Short 11 Oct 12:45",

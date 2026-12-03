@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T04:46:28.055Z",
- "data_updated": "2026-12-03T04:46:27.933Z",
- "upload_log_updated": "2026-12-03 01:08 Accra",
+ "generated": "2026-12-03T05:19:29.983Z",
+ "data_updated": "2026-12-03T05:19:29.869Z",
+ "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793041,
-  "videos": 12771,
-  "videos_this_week": 756,
-  "videos_scheduled": 48
+  "videos": 12774,
+  "videos_this_week": 759,
+  "videos_scheduled": 110
  },
  "channels": [
   {
@@ -407,7 +407,7 @@
    "views": 2983,
    "videos": 29,
    "videos_this_week": 7,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2860,
    "views": 4130,
-   "videos": 65,
-   "videos_this_week": 10,
-   "scheduled": 2,
+   "videos": 66,
+   "videos_this_week": 11,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 8034,
    "videos": 29,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 8,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -731,7 +731,7 @@
    "views": 4925,
    "videos": 37,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -983,7 +983,7 @@
    "views": 1539,
    "videos": 41,
    "videos_this_week": 11,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 84,
    "views": 52924,
-   "videos": 58,
-   "videos_this_week": 10,
-   "scheduled": 2,
+   "videos": 59,
+   "videos_this_week": 11,
+   "scheduled": 10,
    "ministers": ""
   },
   {
@@ -1487,7 +1487,7 @@
    "views": 15698,
    "videos": 56,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 6989,
-   "videos": 57,
-   "videos_this_week": 10,
-   "scheduled": 2,
+   "videos": 58,
+   "videos_this_week": 11,
+   "scheduled": 10,
    "ministers": ""
   },
   {
@@ -1799,7 +1799,7 @@
    "views": 7215,
    "videos": 56,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -1931,7 +1931,7 @@
    "views": 3913,
    "videos": 46,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -2039,7 +2039,7 @@
    "views": 4952,
    "videos": 52,
    "videos_this_week": 10,
-   "scheduled": 2,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 231066,
    "videos": 345,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
