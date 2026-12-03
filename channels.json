@@ -1,16 +1,16 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T01:25:23.911Z",
- "data_updated": "2026-12-03T01:25:23.794Z",
+ "generated": "2026-12-03T01:59:34.607Z",
+ "data_updated": "2026-12-03T01:59:34.498Z",
  "upload_log_updated": "2026-12-03 01:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
-  "views": 20793040,
-  "videos": 12743,
-  "videos_this_week": 728,
+  "views": 20793041,
+  "videos": 12746,
+  "videos_this_week": 731,
   "videos_scheduled": 48
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5602,
+   "views": 5603,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1053,8 +1053,8 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 84,
    "views": 52924,
-   "videos": 55,
-   "videos_this_week": 7,
+   "videos": 56,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1797,8 +1797,8 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 38,
    "views": 7215,
-   "videos": 53,
-   "videos_this_week": 5,
+   "videos": 54,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3913,
-   "videos": 43,
-   "videos_this_week": 5,
+   "videos": 44,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
