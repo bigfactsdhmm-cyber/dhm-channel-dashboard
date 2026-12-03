@@ -445,8 +445,9 @@
     [TOPSUBS]: tile => {
       const all = everyone().sort((a, b) => b.subs - a.subs);
       const off = all.filter(c => c.official), net = all.filter(c => !c.official).slice(0, 50);
-      return head('Official channels', off.length) + ranked(off).map(tile).join('')
-        + head('Operation channels · top 50', net.length) + ranked(net).map(tile).join('');
+      // The operation's own channels come first; the official channels are listed at the bottom.
+      return head('Operation channels · top 50', net.length) + ranked(net).map(tile).join('')
+        + head('Official Dag Heward-Mills channels', off.length) + ranked(off).map(tile).join('');
     },
     [TOPVID]: () => {
       const v = window.TOPVIDEOS || [];
@@ -458,7 +459,7 @@
       const net = v.filter(x => !x.official), off = v.filter(x => x.official);
       return `<p class="lead">Views at the last refresh. Each channel's latest 15 videos are counted every 30 minutes, and its all-time top 10 whenever YouTube's numbers refresh.</p>`
         + head('Operation channels · top 50', net.length, '', 'video') + net.map(vt).join('')
-        + head('Official channels · top 20', off.length, '', 'video') + off.map(vt).join('');
+        + head('Official Dag Heward-Mills channels · top 20', off.length, '', 'video') + off.map(vt).join('');
     },
     [MONET]: tile => {
       const m = new Set((window.MONETIZED || {}).ids || []);

@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T06:55:57.501Z",
- "data_updated": "2026-12-03T06:55:57.373Z",
+ "generated": "2026-12-03T07:15:38.273Z",
+ "data_updated": "2026-12-03T07:15:38.163Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793042,
-  "videos": 12777,
-  "videos_this_week": 759,
-  "videos_scheduled": 108
+  "videos": 12782,
+  "videos_this_week": 763,
+  "videos_scheduled": 104
  },
  "channels": [
   {
@@ -538,7 +538,7 @@
    "subscribers": 313,
    "views": 71813,
    "videos": 29,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1113,8 +1113,8 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 18,
    "views": 7353,
-   "videos": 47,
-   "videos_this_week": 6,
+   "videos": 48,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2325,9 +2325,9 @@
    "url": "https://www.youtube.com/@NewsFrontGlobal-l1s",
    "subscribers": 0,
    "views": 116,
-   "videos": 18,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2361,9 +2361,9 @@
    "url": "https://www.youtube.com/@DailyWorldReport-f1e",
    "subscribers": 0,
    "views": 121,
-   "videos": 12,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 13,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2445,9 +2445,9 @@
    "url": "https://www.youtube.com/@GlobalBrief-l3w",
    "subscribers": 0,
    "views": 363,
-   "videos": 19,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 20,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2997,9 +2997,9 @@
    "url": "https://www.youtube.com/@GlobalReportNetwork-f4j",
    "subscribers": 2,
    "views": 1638,
-   "videos": 10,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 11,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
