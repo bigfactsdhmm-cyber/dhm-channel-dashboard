@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-02T23:45:50.238Z",
- "data_updated": "2026-12-02T23:45:50.110Z",
+ "generated": "2026-12-03T00:19:04.367Z",
+ "data_updated": "2026-12-03T00:19:04.248Z",
  "upload_log_updated": "2026-12-02 22:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793037,
-  "videos": 12732,
-  "videos_this_week": 717,
+  "videos": 12736,
+  "videos_this_week": 721,
   "videos_scheduled": 10
  },
  "channels": [
@@ -405,8 +405,8 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 9,
    "views": 2983,
-   "videos": 26,
-   "videos_this_week": 4,
+   "videos": 27,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -501,8 +501,8 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 62,
    "views": 34618,
-   "videos": 52,
-   "videos_this_week": 5,
+   "videos": 53,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -873,8 +873,8 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3849,
-   "videos": 59,
-   "videos_this_week": 8,
+   "videos": 60,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -981,8 +981,8 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 4,
    "views": 1539,
-   "videos": 38,
-   "videos_this_week": 8,
+   "videos": 39,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
