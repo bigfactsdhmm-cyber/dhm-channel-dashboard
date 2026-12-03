@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-03T18:12:03.973Z",
- "data_updated": "2026-12-03T18:12:03.845Z",
+ "generated": "2026-12-03T20:12:17.509Z",
+ "data_updated": "2026-12-03T20:12:17.361Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543722,
-  "views": 20833979,
-  "videos": 12773,
-  "videos_this_week": 748,
-  "videos_scheduled": 81
+  "views": 20833981,
+  "videos": 12783,
+  "videos_this_week": 751,
+  "videos_scheduled": 76
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5603,
+   "views": 5604,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11558,
+   "views": 11559,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -370,7 +370,7 @@
    "subscribers": 1130,
    "views": 6465,
    "videos": 46,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 9,
    "views": 3008,
-   "videos": 30,
-   "videos_this_week": 7,
-   "scheduled": 5,
+   "videos": 31,
+   "videos_this_week": 8,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 3982,
-   "videos": 61,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 62,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -933,8 +933,8 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 3,
    "views": 894,
-   "videos": 16,
-   "videos_this_week": 4,
+   "videos": 17,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 42864,
-   "videos": 20,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -981,9 +981,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 4,
    "views": 1663,
-   "videos": 40,
-   "videos_this_week": 9,
-   "scheduled": 5,
+   "videos": 41,
+   "videos_this_week": 10,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1078,7 +1078,7 @@
    "subscribers": 6,
    "views": 1139,
    "videos": 14,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1126,7 +1126,7 @@
    "subscribers": 6,
    "views": 2443,
    "videos": 20,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1221,8 +1221,8 @@
    "url": "https://www.youtube.com/@HeavensPerspective-p5s",
    "subscribers": 2,
    "views": 1237,
-   "videos": 33,
-   "videos_this_week": 6,
+   "videos": 34,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1233,8 +1233,8 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 7,
    "views": 4110,
-   "videos": 60,
-   "videos_this_week": 7,
+   "videos": 61,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1269,8 +1269,8 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 9,
    "views": 2035,
-   "videos": 36,
-   "videos_this_week": 2,
+   "videos": 37,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1413,8 +1413,8 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 13,
    "views": 6280,
-   "videos": 46,
-   "videos_this_week": 4,
+   "videos": 47,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1990,7 +1990,7 @@
    "subscribers": 12,
    "views": 3378,
    "videos": 18,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 7923,
-   "videos": 99,
+   "videos": 100,
    "videos_this_week": 10,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2122,7 +2122,7 @@
    "subscribers": 2230,
    "views": 32152,
    "videos": 96,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2830,7 +2830,7 @@
    "subscribers": 1,
    "views": 1065,
    "videos": 11,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
