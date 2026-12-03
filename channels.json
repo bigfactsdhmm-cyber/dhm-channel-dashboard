@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T08:06:36.690Z",
- "data_updated": "2026-12-03T08:06:36.546Z",
+ "generated": "2026-12-03T08:39:40.954Z",
+ "data_updated": "2026-12-03T08:39:40.813Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543708,
   "views": 20826817,
-  "videos": 12740,
-  "videos_this_week": 766,
+  "videos": 12744,
+  "videos_this_week": 767,
   "videos_scheduled": 103
  },
  "channels": [
@@ -501,8 +501,8 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 63,
    "views": 34717,
-   "videos": 54,
-   "videos_this_week": 7,
+   "videos": 57,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -682,7 +682,7 @@
    "subscribers": 2,
    "views": 1576,
    "videos": 23,
-   "videos_this_week": 5,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1449,8 +1449,8 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4042,
-   "videos": 47,
-   "videos_this_week": 5,
+   "videos": 48,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2242,7 +2242,7 @@
    "subscribers": 0,
    "views": 506,
    "videos": 29,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2302,7 +2302,7 @@
    "subscribers": 3,
    "views": 167,
    "videos": 20,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2398,7 +2398,7 @@
    "subscribers": 2,
    "views": 540,
    "videos": 31,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2434,7 +2434,7 @@
    "subscribers": 1,
    "views": 401,
    "videos": 29,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
