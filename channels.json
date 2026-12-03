@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-03T15:45:19.458Z",
- "data_updated": "2026-12-03T15:45:19.316Z",
+ "generated": "2026-12-03T16:20:20.979Z",
+ "data_updated": "2026-12-03T16:20:20.854Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543712,
   "views": 20829771,
-  "videos": 12775,
-  "videos_this_week": 750,
-  "videos_scheduled": 88
+  "videos": 12776,
+  "videos_this_week": 748,
+  "videos_scheduled": 86
  },
  "channels": [
   {
@@ -875,7 +875,7 @@
    "views": 3974,
    "videos": 61,
    "videos_this_week": 10,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "subscribers": 32,
    "views": 9765,
    "videos": 52,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 29,
    "views": 12905,
    "videos": 51,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1485,9 +1485,9 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 57,
    "views": 15818,
-   "videos": 55,
-   "videos_this_week": 8,
-   "scheduled": 5,
+   "videos": 56,
+   "videos_this_week": 9,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2830,7 +2830,7 @@
    "subscribers": 1,
    "views": 1065,
    "videos": 11,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
