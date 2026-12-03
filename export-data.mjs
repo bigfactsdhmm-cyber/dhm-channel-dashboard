@@ -5,7 +5,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const w = {};
 new Function('window', await readFile(new URL('./channels.js', import.meta.url), 'utf8'))(w);
-const site = 'https://dhmm-youtube-channels.netlify.app';
+const site = 'https://youtube.flowlive.org';
 const officialNames = new Set(w.OFFICIAL.map(o => o.name.trim().toLowerCase()));
 
 // Same rule as the page: a go-live time counts as scheduled while it is still ahead (Accra = UTC).

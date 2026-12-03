@@ -1,10 +1,12 @@
 #!/bin/zsh
-# "Dashboard website": full refresh of the channel dashboard and publish to
-# https://dhmm-youtube-channels.netlify.app
+# "Dashboard website": full refresh of the channel dashboard and publish to GitHub
+# (bigfactsdhmm-cyber/dhm-channel-dashboard), which https://youtube.flowlive.org is built from.
+# Netlify (dhmm-youtube-channels.netlify.app) is no longer updated since 2026-12-03: every link
+# there forwards to youtube.flowlive.org (~/1000-channels/netlify-forward).
 #   1. Grok's live sheet (channels, uploads, held)   -> import-log.py
 #   2. exact YouTube numbers + per-video view sums   -> refresh-stats.py (youtube-cleanup/token.json)
 #   3. Rumble + Odysee official channels             -> fetch-platforms.py
-#   4. rebuild channels.js, then publish (draft deploy + publish: direct --prod deploys return Forbidden)
+#   4. rebuild channels.js, then push to GitHub
 set -e
 R=~/1000-channels/repo; N=~/1000-channels/netlify-site; SITE=aea480b1-9d77-4b52-acae-ca71be193e47
 cd $R
@@ -28,10 +30,6 @@ fs.writeFileSync(process.argv[1],JSON.stringify({youtube:[...new Set(all.map(c=>
   views:Object.fromEntries(all.filter(c=>c.id).map(c=>[c.id,c.views])),
   rumble:w.PLATFORMS.filter(p=>p.platform==="Rumble").map(p=>p.url)}));' $N/netlify/functions/channels.json
 node export-data.mjs   # channels.json / channels.csv / summary.txt for other tools and AI platforms
-cp index.html channels.js manifest.webmanifest icon.svg channels.json channels.csv summary.txt $N/
-cd $N
-DID=$(npx --yes netlify-cli deploy --dir . --functions netlify/functions --site $SITE --message "Update $(date '+%Y-%m-%d %H:%M')" --json 2>/dev/null | python3 -c 'import json,sys;print(json.load(sys.stdin)["deploy_id"])')
-npx --yes netlify-cli api restoreSiteDeploy --data "{\"site_id\":\"$SITE\",\"deploy_id\":\"$DID\"}" >/dev/null
-echo "Published: https://dhmm-youtube-channels.netlify.app  (deploy $DID)"
-# same update to GitHub, which youtube.flowlive.org is built from
-~/1000-channels/github-sync.sh || echo "!! GitHub not updated - the .org site will catch up on the next run"
+cp index.html channels.js manifest.webmanifest icon.svg channels.json channels.csv summary.txt $N/  # local copy only
+# publish: GitHub, which youtube.flowlive.org is built from (it rebuilds within a few minutes)
+~/1000-channels/github-sync.sh || { echo "!! GitHub not updated - youtube.flowlive.org will catch up on the next run"; exit 1; }
