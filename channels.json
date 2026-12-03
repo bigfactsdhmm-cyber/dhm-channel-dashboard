@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T06:39:26.807Z",
- "data_updated": "2026-12-03T06:39:26.701Z",
+ "generated": "2026-12-03T06:43:10.676Z",
+ "data_updated": "2026-12-03T06:43:10.558Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {

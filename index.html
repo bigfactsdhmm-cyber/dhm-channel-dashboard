@@ -191,6 +191,7 @@
     background: rgba(255,255,255,.1); font: 700 22px var(--helvetica); color: var(--dim);
   }
   .stats.ver { grid-column: 1 / -1; margin: 0 0 6px; }
+  .group.part { position: static; margin-top: clamp(22px, 2.6vw, 34px); background: none; border-bottom: 2px solid rgba(255,255,255,.35); font-size: clamp(22px, 2.4vw, 30px); }
   .rank { color: var(--dim); font-weight: 700; margin-right: 2px; }
   .soon.ok { color: #c9f7d4; background: rgba(60,200,110,.18); border-color: rgba(110,220,150,.45); }
   .tile.vid img { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; }
@@ -459,22 +460,33 @@
         + head('Operation channels · top 50', net.length, '', 'video') + net.map(vt).join('')
         + head('Official channels · top 20', off.length, '', 'video') + off.map(vt).join('');
     },
-    [MONET]: (tile, sorted) => {
+    [MONET]: tile => {
       const m = new Set((window.MONETIZED || {}).ids || []);
       const all = everyone().sort((a, b) => b.subs - a.subs);
-      const yes = all.filter(c => m.has(c.id)).map(c => ({ ...c, note: 'Monetized · ads showing', noteClass: 'ok' }));
-      const rest = all.filter(c => !m.has(c.id));
+      const ok = c => ({ ...c, note: 'Monetized · ads showing', noteClass: 'ok' });
+      // Official channels and the operation's own channels are kept apart.
+      const off = all.filter(c => c.official), net = all.filter(c => !c.official);
+      const offYes = off.filter(c => m.has(c.id)).map(ok);
+      const offNo = off.filter(c => !m.has(c.id)).map(c => ({ ...c, note: 'No ads seen' }));
+      const yes = net.filter(c => m.has(c.id)).map(ok);
+      const rest = net.filter(c => !m.has(c.id));
       const s3 = rest.filter(c => c.subs >= 1000).map(c => ({ ...c, note: 'Stage 3 · has 1,000 subscribers' }));
       const s2 = rest.filter(c => c.subs >= 500 && c.subs < 1000).map(c => ({ ...c, note: `Stage 2 · ${n(1000 - c.subs)} to 1,000` }));
       const s1 = rest.filter(c => c.subs < 500).slice(0, 30).map(c => ({ ...c, note: `Stage 1 · ${n(500 - c.subs)} to 500` }));
       const when = window.MONETIZED?.checked ? new Date(window.MONETIZED.checked).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '';
-      return statRow([[yes.length, 'monetized', `ads showing on their videos${when ? ` · checked ${when}` : ''}`],
-          [s3.length, 'stage 3', '1,000+ subscribers, not monetized yet'], [s2.length, 'stage 2', '500–999 subscribers']])
+      const part = t => `<h2 class="group part">${t}</h2>`;
+      return statRow([[yes.length, 'operation channels monetized', `ads showing${when ? ` · checked ${when}` : ''}`],
+          [offYes.length, 'official channels monetized', `of ${n(off.length)} official channels`],
+          [s3.length, 'operation channels at stage 3', '1,000+ subscribers, not monetized yet'], [s2.length, 'at stage 2', '500–999 subscribers']])
         + `<p class="lead">YouTube does not publish who is in the Partner Program. A channel counts as monetized when ads show on its videos (checked daily). The stages go by subscribers only: YouTube also needs 4,000 public watch hours in 12 months (or 10 million Shorts views in 90 days) for full monetization, or 3,000 hours (or 3 million Shorts views) for the early level at 500 subscribers, and watch hours are only visible in each channel's YouTube Studio.</p>`
+        + part('Operation channels')
         + head('Monetized', yes.length, 'ads showing') + yes.map(tile).join('')
         + head('Stage 3 · 1,000+ subscribers', s3.length, 'needs the watch hours or Shorts views') + s3.map(tile).join('')
         + head('Stage 2 · 500–999 subscribers', s2.length, 'can apply for the early level with 3,000 watch hours') + s2.map(tile).join('')
-        + head('Stage 1 · closest to 500 subscribers', s1.length) + s1.map(tile).join('');
+        + head('Stage 1 · closest to 500 subscribers', s1.length) + s1.map(tile).join('')
+        + part('Official Dag Heward-Mills channels')
+        + head('Monetized', offYes.length, 'ads showing') + offYes.map(tile).join('')
+        + head('No ads seen', offNo.length) + offNo.map(tile).join('');
     },
     [NEW]: tile => {
       const list = everyone().filter(c => c.created).sort((a, b) => b.created.localeCompare(a.created)).slice(0, 50)
