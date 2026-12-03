@@ -214,12 +214,11 @@
   <p id="updated"></p>
   <div class="controls">
     <input id="q" type="search" placeholder="Search channels…" aria-label="Search channels" autocomplete="off">
-    <div class="sorts" role="group" aria-label="Sort channels">
-      <button data-sort="week" aria-pressed="false">Most this week</button>
-      <button data-sort="sched" aria-pressed="false">Most scheduled</button>
-      <button data-sort="views" aria-pressed="false">Most views</button>
-      <button data-sort="subs" aria-pressed="false">Most subscribers</button>
-      <button data-sort="name" aria-pressed="true">A–Z</button>
+    <div class="sorts" id="ranks" role="group" aria-label="Rankings">
+      <button data-view="Most subscribers" aria-pressed="false">Most subscribers</button>
+      <button data-view="Most viewed videos" aria-pressed="false">Most viewed videos</button>
+      <button data-view="Monetization" aria-pressed="false">Monetization</button>
+      <button data-view="Newest channels" aria-pressed="false">Newest channels</button>
     </div>
   </div>
   <div class="controls views" id="views" role="group" aria-label="Category" hidden></div>
@@ -563,19 +562,21 @@
     empty.textContent = `No channel matches “${q}”.`;
   };
 
-  document.querySelector('.sorts').onclick = e => {
+  // The ranking buttons next to the search box open the ranking tabs (channels are listed A–Z elsewhere).
+  document.getElementById('ranks').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
-    document.querySelectorAll('.sorts button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    mode = b.dataset.sort;
-    render();
+    document.getElementById('q').value = '';
+    view = b.dataset.view; drawViews(); render();
+    history.replaceState(null, '', `#${slug(view)}`);
   };
   // Chips: All · Grouped · one per category. Hidden until data/categories.txt has a category.
   const drawViews = () => {
     const cats = window.CATEGORIES || [];
     if (!['all', 'grouped', 'official', ALT, OTHER, ...Object.keys(SPECIAL), ...cats].includes(view)) view = 'official';
     views.hidden = !cats.length;
-    views.innerHTML = [['official', 'Official YouTube Channels'], ...[TOPSUBS, TOPVID, MONET, NEW].map(v => [v, v]), [ALT, ALT], [OTHER, OTHER], ...cats.map(c => [c, c]), [VER, VER], ['all', 'All channels']]
+    views.innerHTML = [['official', 'Official YouTube Channels'], [ALT, ALT], [OTHER, OTHER], ...cats.map(c => [c, c]), [VER, VER], ['all', 'All channels']]
       .map(([v, label]) => `<button data-view="${v}" aria-pressed="${v === view}">${label}</button>`).join('');
+    document.querySelectorAll('#ranks button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === view));
   };
   views.onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
