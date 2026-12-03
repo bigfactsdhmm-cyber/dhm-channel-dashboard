@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T06:27:32.644Z",
- "data_updated": "2026-12-03T06:27:32.534Z",
+ "generated": "2026-12-03T06:39:26.807Z",
+ "data_updated": "2026-12-03T06:39:26.701Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543565,
   "views": 20793042,
-  "videos": 12774,
+  "videos": 12775,
   "videos_this_week": 757,
-  "videos_scheduled": 109
+  "videos_scheduled": 108
  },
  "channels": [
   {
@@ -443,7 +443,7 @@
    "views": 128768,
    "videos": 86,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -501,8 +501,8 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 62,
    "views": 34618,
-   "videos": 53,
-   "videos_this_week": 6,
+   "videos": 54,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1090,7 +1090,7 @@
    "subscribers": 2,
    "views": 531,
    "videos": 17,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },

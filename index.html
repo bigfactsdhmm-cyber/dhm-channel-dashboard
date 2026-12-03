@@ -30,14 +30,17 @@
     font: 400 16px/1.45 -apple-system, "SF Pro Text", var(--helvetica);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
-    background: #14263f radial-gradient(120% 90% at 18% -10%, #4b7fb5 0%, #2a4f7c 38%, #14263f 78%) fixed;
+    background: #14263f;
   }
-  /* soft out-of-focus orbs, like the reference photo */
-  body::before, body::after {
-    content: ""; position: fixed; z-index: -1; border-radius: 50%; filter: blur(80px);
+  /* Background gradient and soft out-of-focus orbs, like the reference photo. Fixed layers of plain
+     gradients (no blur filter, no background-attachment: fixed), so scrolling never repaints them. */
+  body::before, body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; transform: translateZ(0); }
+  body::before { background: radial-gradient(120% 90% at 18% -10%, #4b7fb5 0%, #2a4f7c 38%, #14263f 78%); }
+  body::after {
+    background:
+      radial-gradient(closest-side at 82% 8%, rgba(125,178,230,.30), transparent) right -8vw top -14vw / 46vw 46vw no-repeat,
+      radial-gradient(closest-side at 18% 92%, rgba(58,104,160,.45), transparent) left -10vw bottom -14vw / 38vw 38vw no-repeat;
   }
-  body::before { width: 46vw; height: 46vw; top: -14vw; right: -8vw; background: rgba(125,178,230,.38); }
-  body::after  { width: 38vw; height: 38vw; bottom: -14vw; left: -10vw; background: rgba(58,104,160,.55); }
 
   header { max-width: 1320px; margin: 0 auto clamp(30px, 4vw, 56px); text-align: center; }
   h1 {
@@ -82,7 +85,6 @@
     font: inherit; font-size: 16px; color: var(--ink);
     width: min(320px, 100%); padding: 11px 18px; border-radius: 999px;
     background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18);
-    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
   }
   #q::placeholder { color: var(--dim); }
   #q:focus { outline: none; border-color: rgba(255,255,255,.55); background: rgba(255,255,255,.16); }
@@ -91,7 +93,6 @@
     font: inherit; font-size: 14px; color: var(--dim); cursor: pointer;
     padding: 10px 18px; border-radius: 999px;
     background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
-    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
     transition: color .18s, background .18s;
   }
   .controls button[aria-pressed="true"] {
@@ -109,7 +110,6 @@
     padding: clamp(22px, 2.2vw, 30px) 16px clamp(18px, 1.8vw, 24px);
     border-radius: 22px; text-align: center; text-decoration: none; color: inherit;
     background: var(--glass); border: 1px solid var(--edge);
-    backdrop-filter: blur(26px) saturate(160%); -webkit-backdrop-filter: blur(26px) saturate(160%);
     box-shadow: 0 10px 30px rgba(8,22,40,.22), inset 0 1px 0 rgba(255,255,255,.18);
     transition: transform .22s cubic-bezier(.2,.8,.3,1), background .22s, box-shadow .22s;
   }
@@ -181,7 +181,7 @@
     grid-column: 1 / -1; position: sticky; top: 0; z-index: 2;
     margin: 14px calc(-1 * var(--gap)) 0; padding: 12px var(--gap);
     font: 700 clamp(18px, 1.8vw, 24px)/1.2 var(--helvetica); letter-spacing: -.01em;
-    background: rgba(20,38,63,.78); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    background: rgba(20,38,63,.95);
     border-bottom: 1px solid var(--edge);
   }
   .group:first-child { margin-top: 0; }
@@ -623,7 +623,8 @@
   setInterval(() => {
     const s = document.createElement('script');
     s.src = `channels.js?${Date.now()}`;
-    s.onload = () => { s.remove(); summarize(); drawViews(); render(); loadLive(); };
+    const was = window.UPDATED;
+    s.onload = () => { s.remove(); if (window.UPDATED !== was) { summarize(); drawViews(); render(); } };
     s.onerror = () => s.remove();
     document.body.append(s);
   }, 5 * 60e3);
