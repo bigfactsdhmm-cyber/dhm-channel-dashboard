@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-03T17:38:23.706Z",
- "data_updated": "2026-12-03T17:38:23.580Z",
+ "generated": "2026-12-03T18:12:03.973Z",
+ "data_updated": "2026-12-03T18:12:03.845Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 260,
   "subscribers": 543722,
   "views": 20833979,
-  "videos": 12769,
+  "videos": 12773,
   "videos_this_week": 748,
   "videos_scheduled": 81
  },
@@ -21,8 +21,8 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16335630,
-   "videos": 2210,
-   "videos_this_week": 13,
+   "videos": 2211,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -346,7 +346,7 @@
    "subscribers": 32,
    "views": 8628,
    "videos": 56,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -369,8 +369,8 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 6465,
-   "videos": 45,
-   "videos_this_week": 10,
+   "videos": 46,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -465,8 +465,8 @@
    "url": "https://www.youtube.com/@GraceUnfolding-y5x",
    "subscribers": 22,
    "views": 5341,
-   "videos": 40,
-   "videos_this_week": 4,
+   "videos": 41,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -897,8 +897,8 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 33,
    "views": 9336,
-   "videos": 24,
-   "videos_this_week": 2,
+   "videos": 25,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2038,7 +2038,7 @@
    "subscribers": 14,
    "views": 5021,
    "videos": 52,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 6,
    "ministers": ""
   },
@@ -2254,7 +2254,7 @@
    "subscribers": 1,
    "views": 324,
    "videos": 27,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2278,7 +2278,7 @@
    "subscribers": 1,
    "views": 407,
    "videos": 30,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },

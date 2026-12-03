@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-03T17:38:23.706Z   Numbers refreshed: 2026-12-03T17:38:23.580Z   Upload log: 2026-12-03 05:11 Accra
+Generated: 2026-12-03T18:12:03.973Z   Numbers refreshed: 2026-12-03T18:12:03.845Z   Upload log: 2026-12-03 05:11 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,722
   Views: 20,833,979
-  Videos on YouTube: 12,769
+  Videos on YouTube: 12,773
   Videos posted in the last 7 days: 748
   Videos scheduled (go-live time still ahead): 81
 
 SECTIONS
-  Official YouTube channels: 8 channels, 489,160 subscribers, 18,991,152 views, 13 videos this week
+  Official YouTube channels: 8 channels, 489,160 subscribers, 18,991,152 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,615 views, 1 videos this week
-  Fan channels: 145 channels, 48,966 subscribers, 1,595,540 views, 508 videos this week
+  Fan channels: 145 channels, 48,966 subscribers, 1,595,540 views, 507 videos this week
   Men of God channels: 12 channels, 163 subscribers, 46,945 views, 43 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,827 views, 36 videos this week
   Camps channels: 40 channels, 29 subscribers, 5,005 views, 18 videos this week
@@ -47,12 +47,12 @@ TOP 10 BY VIEWS
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Lovely Diamond (Lovely Diamond channels): 24
-  2. Dag Heward-Mills (Official YouTube channels): 13
+  2. Dag Heward-Mills (Official YouTube channels): 14
   3. Glorious Impartation (Fan channels): 12
   4. Eagles Rising (Fan channels): 12
   5. Pastors and Leaders Channel (Fan channels): 12
-  6. The Art Of Ministry (Fan channels): 11
-  7. Evangelism By Fire (Fan channels): 10
+  6. Evangelism By Fire (Fan channels): 11
+  7. The Art Of Ministry (Fan channels): 11
   8. Kingdom Minded (Fan channels): 10
   9. Let It Flow (FLOW Prayer Meeting channels): 10
   10. Word Signs Wonders (Fan channels): 10
