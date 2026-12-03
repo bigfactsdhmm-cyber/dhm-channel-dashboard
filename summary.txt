@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-03T21:23:50.255Z   Numbers refreshed: 2026-12-03T21:23:50.111Z   Upload log: 2026-12-03 05:11 Accra
+Generated: 2026-12-03T22:00:49.909Z   Numbers refreshed: 2026-12-03T22:00:49.760Z   Upload log: 2026-12-03 05:11 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,720
   Views: 20,846,226
-  Videos on YouTube: 12,785
-  Videos posted in the last 7 days: 751
-  Videos scheduled (go-live time still ahead): 75
+  Videos on YouTube: 12,787
+  Videos posted in the last 7 days: 753
+  Videos scheduled (go-live time still ahead): 74
 
 SECTIONS
-  Official YouTube channels: 8 channels, 489,160 subscribers, 18,997,915 views, 14 videos this week
+  Official YouTube channels: 8 channels, 489,160 subscribers, 18,997,915 views, 15 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,617 views, 1 videos this week
-  Fan channels: 145 channels, 48,961 subscribers, 1,599,587 views, 506 videos this week
+  Fan channels: 145 channels, 48,961 subscribers, 1,599,587 views, 507 videos this week
   Men of God channels: 12 channels, 166 subscribers, 48,220 views, 43 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,894 views, 39 videos this week
   Camps channels: 40 channels, 29 subscribers, 5,006 views, 19 videos this week
@@ -47,15 +47,15 @@ TOP 10 BY VIEWS
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Lovely Diamond (Lovely Diamond channels): 24
-  2. Dag Heward-Mills (Official YouTube channels): 14
+  2. Dag Heward-Mills (Official YouTube channels): 15
   3. Glorious Impartation (Fan channels): 12
   4. Eagles Rising (Fan channels): 12
   5. Pastors and Leaders Channel (Fan channels): 12
   6. Word Signs Wonders (Fan channels): 11
-  7. The Art Of Ministry (Fan channels): 11
-  8. Evangelism By Fire (Fan channels): 10
-  9. Kingdom Minded (Fan channels): 10
-  10. Let It Flow (FLOW Prayer Meeting channels): 10
+  7. Many Are Called (Fan channels): 11
+  8. The Art Of Ministry (Fan channels): 11
+  9. Evangelism By Fire (Fan channels): 10
+  10. Kingdom Minded (Fan channels): 10
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
