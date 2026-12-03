@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-03T14:04:42.061Z",
- "data_updated": "2026-12-03T14:04:41.931Z",
+ "generated": "2026-12-03T14:37:55.176Z",
+ "data_updated": "2026-12-03T14:37:55.031Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543712,
   "views": 20829768,
-  "videos": 12772,
-  "videos_this_week": 758,
-  "videos_scheduled": 91
+  "videos": 12773,
+  "videos_this_week": 756,
+  "videos_scheduled": 90
  },
  "channels": [
   {
@@ -633,9 +633,9 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 26,
    "views": 8276,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 8,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -1630,7 +1630,7 @@
    "subscribers": 16,
    "views": 6998,
    "videos": 57,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 9,
    "ministers": ""
   },
@@ -1930,7 +1930,7 @@
    "subscribers": 9,
    "views": 3922,
    "videos": 46,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 6,
    "ministers": ""
   },
