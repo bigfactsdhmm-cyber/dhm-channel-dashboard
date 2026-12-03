@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T00:52:10.452Z",
- "data_updated": "2026-12-03T00:52:10.347Z",
- "upload_log_updated": "2026-12-02 22:37 Accra",
+ "generated": "2026-12-03T01:25:23.911Z",
+ "data_updated": "2026-12-03T01:25:23.794Z",
+ "upload_log_updated": "2026-12-03 01:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543565,
-  "views": 20793039,
-  "videos": 12741,
-  "videos_this_week": 726,
-  "videos_scheduled": 10
+  "views": 20793040,
+  "videos": 12743,
+  "videos_this_week": 728,
+  "videos_scheduled": 48
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11551,
+   "views": 11552,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -407,7 +407,7 @@
    "views": 2983,
    "videos": 28,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -503,7 +503,7 @@
    "views": 34618,
    "videos": 53,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2860,
    "views": 4130,
-   "videos": 62,
-   "videos_this_week": 7,
-   "scheduled": 0,
+   "videos": 63,
+   "videos_this_week": 8,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 8034,
    "videos": 26,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -731,7 +731,7 @@
    "views": 4925,
    "videos": 34,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -875,7 +875,7 @@
    "views": 3849,
    "videos": 61,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -983,7 +983,7 @@
    "views": 1539,
    "videos": 40,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1055,7 +1055,7 @@
    "views": 52924,
    "videos": 55,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1487,7 +1487,7 @@
    "views": 15698,
    "videos": 54,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1631,7 +1631,7 @@
    "views": 6989,
    "videos": 54,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1799,7 +1799,7 @@
    "views": 7215,
    "videos": 53,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1931,7 +1931,7 @@
    "views": 3913,
    "videos": 43,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2015,7 +2015,7 @@
    "views": 7752,
    "videos": 100,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2039,7 +2039,7 @@
    "views": 4952,
    "videos": 49,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 231066,
-   "videos": 343,
-   "videos_this_week": 6,
-   "scheduled": 0,
+   "videos": 344,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
