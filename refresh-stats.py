@@ -50,6 +50,9 @@ def ex(request):
 WEEK_AGO = (__import__("datetime").datetime.utcnow() - __import__("datetime").timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%S")
 
 
+TOP = {}
+
+
 def video_views(uploads):
     """Sum of the views of every public video in a channel's uploads playlist. YouTube's channel-level
     view total lags (days, for new channels with a fast-growing video); the per-video counts don't."""
@@ -65,10 +68,14 @@ def video_views(uploads):
         tok = r.get("nextPageToken")
         if not tok:
             break
-    total = 0
+    total, top = 0, []
     for k in range(0, len(ids), 50):
-        for v in yt.videos().list(part="statistics", id=",".join(ids[k:k + 50])).execute().get("items", []):
+        # snippet costs no extra quota; it gives the titles for the "Most viewed videos" tab
+        for v in yt.videos().list(part="snippet,statistics", id=",".join(ids[k:k + 50])).execute().get("items", []):
             total += int(v["statistics"].get("viewCount", 0))
+            top.append(dict(id=v["id"], title=v["snippet"]["title"], at=v["snippet"]["publishedAt"][:10],
+                            views=int(v["statistics"].get("viewCount", 0))))
+    TOP[uploads] = sorted(top, key=lambda x: -x["views"])[:10]
     return total, week
 
 
@@ -91,6 +98,8 @@ def fetch(ids):
                 views=max(int(st.get("viewCount", 0)), summed or 0), channel_views=int(st.get("viewCount", 0)),
                 videos=int(st.get("videoCount", 0)), week=week,
                 videos_api=int(st.get("videoCount", 0)), api_at=NOW_ISO,
+                created=sn.get("publishedAt", "")[:10],
+                top=TOP.get(ch["contentDetails"]["relatedPlaylists"]["uploads"], []),
                 icon=re.sub(r"=s\d+", "=s176", (t.get("high") or t.get("medium") or t["default"])["url"]))
     return out
 
@@ -105,6 +114,6 @@ for o in official:
     f = fresh.get(o["id"])
     if f:
         o.update(name=f["title"], icon=f["icon"], subs=f["subs"], views=f["views"], videos=f["videos"], week=f["week"],
-                     videos_api=f["videos_api"], api_at=f["api_at"])
+                     videos_api=f["videos_api"], api_at=f["api_at"], created=f["created"], top=f["top"])
 json.dump(official, open(op, "w"), indent=1)
 print(f"{len(network)} network channels, {len(fresh)} official channels refreshed from the YouTube API")

@@ -16,6 +16,7 @@ python3 refresh-stats.py 2>/tmp/refresh-stats.err || { echo "!! YouTube numbers 
 fi
 python3 week-feed.py | head -1 || echo "!! weekly counts from feeds failed - keeping the last numbers"
 python3 verified.py || echo "!! verified ticks not checked - keeping the last answers"
+python3 monetized.py || echo "!! monetization / join dates not checked - keeping the last answers"
 python3 fetch-platforms.py || echo "!! Rumble/Odysee not refreshed - keeping the last numbers"
 node build.mjs 2>&1 | grep -E 'unresolved|live ->' || true
 node check.mjs

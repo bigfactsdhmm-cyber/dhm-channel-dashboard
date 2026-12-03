@@ -1,11 +1,13 @@
 window.CREATED = 254;
 window.PLATFORMS = [{"platform":"Odysee","week":0,"views":1296,"name":"Pastors Conferences - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillspastorsconferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCKzD1RcWFLKLqJCUXYryztQ","videos":332,"followers":89,"latest":"2026-08-26"},{"platform":"Odysee","week":0,"views":200,"name":"Dag Heward-Mills - Revival at 7 ","url":"https://odysee.com/@daghewardmillsrevivalat7","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC4kZIrxs5mEBIfSkdz3cUXg","videos":65,"followers":38,"latest":"2024-05-16"},{"platform":"Odysee","week":0,"views":182,"name":"Impartation Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsimpartationservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCvUCYkSiLBDvk6mN9T0jKBg","videos":57,"followers":75,"latest":"2024-05-16"},{"platform":"Odysee","week":1,"views":1930,"name":"Dag Heward-Mills Flow Prayer Meetings","url":"https://odysee.com/@FlowChurchServices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g","videos":199,"followers":80,"latest":"2026-11-27"},{"platform":"Odysee","week":0,"views":83,"name":"Dag Heward-Mills GTWC International Conferences","url":"https://odysee.com/@GiveThyselfWhollyInternationalConferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/5be70208f1d3a9b50c1252ac7171acce.webp","videos":58,"followers":34,"latest":"2024-05-22"},{"platform":"Odysee","week":0,"views":598,"name":"Flow Church Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsflowchurchservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/1230442043d11f6c6776c26fbe0bfcc2.webp","videos":185,"followers":49,"latest":"2026-08-19"},{"platform":"Rumble","url":"https://rumble.com/c/DagHewardMills","videos":1,"views":64,"latest":"2026-05-06","name":"Dag Heward-Mills","icon":"https://hugh.cdn.rumble.cloud/video/z8/j/N/x/D/jNxDa.baa-DagHewardMills-svh1xh.jpeg","followers":205},{"platform":"Rumble","url":"https://rumble.com/c/c-6260523","videos":127,"views":47946,"latest":"2026-11-11","name":"Dag Heward-Mills Conventions","icon":"https://hugh.cdn.rumble.cloud/video/z8/R/C/4/x/RC4xa.baa-DagHewardMillsConventions-sdk0es.jpeg","followers":620},{"platform":"Rumble","url":"https://rumble.com/c/c-6116724","videos":8,"views":1862,"latest":"","name":"Dag Heward-Mills Shepherds' Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg","followers":273},{"platform":"Rumble","url":"https://rumble.com/c/daghewardmillstuesdayservices","videos":125,"views":3337,"latest":"","name":"Dag Heward-Mills Tuesday Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/Q/E/5/x/QE5xa.baa-DagHewardMillsTuesdayServ-sdl899.jpeg","followers":254},{"platform":"Rumble","url":"https://rumble.com/c/c-6264812","videos":273,"views":4227,"latest":"","name":"Dag Heward-Mills Korle Gonno","icon":"https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg","followers":239},{"platform":"Rumble","url":"https://rumble.com/c/c-6257904","videos":29,"views":2510,"latest":"","name":"Dag Heward-Mills Wisdom Impartation Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/W/Z/3/x/WZ3xa.baa-WisdomImpartationDagHewar-sdjbxq.jpeg","followers":254},{"platform":"Rumble","url":"https://rumble.com/c/c-7805020","videos":20,"views":1206,"latest":"2026-09-11","name":"Dag Heward-Mills Love First Church Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg","followers":69},{"platform":"BitChute","url":"https://www.bitchute.com/channel/Mg7id7fz3eCF/","name":"Dag Heward-Mills Qodesh","icon":"https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg","followers":5,"videos":131,"views":5603,"week":0,"latest":"2025-11-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/4MgIaXadefNI/","name":"Dag Heward-Mills Iron Sharpeneth Iron","icon":"https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg","followers":5,"videos":142,"views":11553,"week":0,"latest":"2024-07-03"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/11UXeAys0iQY/","name":"Dag Heward-Mills Miracle Wave Conventions","icon":"https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg","followers":5,"videos":19,"views":5153,"week":0,"latest":"2024-06-14"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/0PiH10KPVZix/","name":"Dag Heward-Mills Overcomers Services","icon":"https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg","followers":5,"videos":11,"views":184,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/zVljk4VmyC9q/","name":"Dag Heward-Mills Leaders Services","icon":"https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg","followers":5,"videos":10,"views":241,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/kwaYujwB7XMk/","name":"Dag Heward-Mills Unquenchable Fire Services","icon":"https://static-3.bitchute.com/live/channel_images/kwaYujwB7XMk/qgyjIBDToylbdJrx8NoKJ2ll_large.jpg","followers":4,"videos":32,"views":429,"week":0,"latest":"2024-06-13"}];
-window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","url":"https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A","icon":"https://yt3.ggpht.com/e5VUjC_1AfYQvBzY43JZNi2MCfqGqLWi4yJ1v7kd6f-xSuamh78Z0BXPs2ZUj35BBhCqgLrc6A=s176-c-k-c0x00ffffff-no-rj","subs":389000,"videos":2211,"views":16321172,"week":13,"videos_api":2210,"api_at":"2026-12-02T10:32:03.762933+00:00"},{"id":"UCVzCxR3llvWZ_CMwI9m4KsQ","name":"Dag Heward-Mills Books Channel","url":"https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ","icon":"https://yt3.ggpht.com/s59XaBmk0vJM_kI1kBV8Bh4VsRQ0lPz1nQdqV8MdvU5lkOTF32dt3fDBHKHQmfp8JWbPzw-wDSc=s176-c-k-c0x00ffffff-no-rj","subs":8690,"videos":826,"views":74016,"week":0,"videos_api":826,"api_at":"2026-12-02T10:32:03.762933+00:00"},{"id":"UCqCPZBYsAPQmy3OpjXbpPew","name":"Dag Heward-Mills Loyalty Channel","url":"https://www.youtube.com/channel/UCqCPZBYsAPQmy3OpjXbpPew","icon":"https://yt3.ggpht.com/eUDB8fKdaJU598OQfQh0pfLuZVBDzChYLqQpYgna5m_NvYXGiDsPaJGZPQ--q9AtxedleVOX=s176-c-k-c0x00ffffff-no-rj","subs":9650,"videos":115,"views":33287,"week":0,"videos_api":115,"api_at":"2026-12-02T10:32:03.762933+00:00"},{"id":"UCkzOt9a_U5VnikkQ0lcmN9w","name":"Dag Heward-Mills Camps Channel","url":"https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w","icon":"https://yt3.ggpht.com/YGgxlEQVonz5WWrwNsVYGmJ1x0DNYVFGJGVcio4xo_doobofTCxTwwUkUW2WTYL5R3atL2urRw=s176-c-k-c0x00ffffff-no-rj","subs":27000,"videos":1763,"views":1716977,"week":0,"videos_api":1763,"api_at":"2026-12-02T10:32:03.762933+00:00"},{"id":"UChldDpbRRb5tSvmS7S1oNMw","name":"Dag Heward-Mills Conference (GTWC) Channel","url":"https://www.youtube.com/channel/UChldDpbRRb5tSvmS7S1oNMw","icon":"https://yt3.ggpht.com/lbjQyRHToD1FpaQu6IjD9izhS3ExJtA1tRUEKM5p-qUFxBR0V32SQBWl8huMEVWvA4bNvoYd=s176-c-k-c0x00ffffff-no-rj","subs":15900,"videos":475,"views":543110,"week":0,"videos_api":475,"api_at":"2026-12-02T10:32:03.762933+00:00"},{"id":"UCYYQSrD0b_1jtYN649pJOUQ","name":"Dag Heward-Mills Nations Channel","url":"https://www.youtube.com/channel/UCYYQSrD0b_1jtYN649pJOUQ","icon":"https://yt3.ggpht.com/XGmfsgzYcNPd8YvrJ3yGvMRCFq-jan5jUq98twMtmeT7ZrTe_ZqmC1yrmJEyn33JevRl0OmyYA=s176-c-k-c0x00ffffff-no-rj","subs":13500,"videos":237,"views":150426,"week":0,"videos_api":237,"api_at":"2026-12-02T10:32:03.762933+00:00"},{"id":"UCptt7A7_dtkFvYzDNFnufvQ","name":"Dag Heward-Mills Crusades","url":"https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ","icon":"https://yt3.ggpht.com/Xp7qi1i0KAKP41qERvNqqWVGyaMZWOuovjdARdjOMfHLPRWlxWemeU8OXXFqMYf7GnJ4i2LTVg=s176-c-k-c0x00ffffff-no-rj","subs":14200,"videos":484,"views":110743,"week":0,"videos_api":484,"api_at":"2026-12-02T10:32:03.762933+00:00"},{"id":"UCx0MhYkyJZ-bElQhu1Z43qQ","name":"Dag Heward-Mills Docufilms Channel","url":"https://www.youtube.com/channel/UCx0MhYkyJZ-bElQhu1Z43qQ","icon":"https://yt3.ggpht.com/4L3v2RoUlAe0LCX90Jxpz5246fvU2RvFuIyChOUDEG92r1C1gCanvARkps-t3x9mF4bxrrxH8Q=s176-c-k-c0x00ffffff-no-rj","subs":11100,"videos":49,"views":22434,"week":0,"videos_api":49,"api_at":"2026-12-02T10:32:03.762933+00:00"}];
+window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","url":"https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A","icon":"https://yt3.ggpht.com/e5VUjC_1AfYQvBzY43JZNi2MCfqGqLWi4yJ1v7kd6f-xSuamh78Z0BXPs2ZUj35BBhCqgLrc6A=s176-c-k-c0x00ffffff-no-rj","subs":389000,"videos":2211,"views":16321172,"week":13,"videos_api":2210,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2014-07-09"},{"id":"UCVzCxR3llvWZ_CMwI9m4KsQ","name":"Dag Heward-Mills Books Channel","url":"https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ","icon":"https://yt3.ggpht.com/s59XaBmk0vJM_kI1kBV8Bh4VsRQ0lPz1nQdqV8MdvU5lkOTF32dt3fDBHKHQmfp8JWbPzw-wDSc=s176-c-k-c0x00ffffff-no-rj","subs":8690,"videos":826,"views":74016,"week":0,"videos_api":826,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2025-12-10"},{"id":"UCqCPZBYsAPQmy3OpjXbpPew","name":"Dag Heward-Mills Loyalty Channel","url":"https://www.youtube.com/channel/UCqCPZBYsAPQmy3OpjXbpPew","icon":"https://yt3.ggpht.com/eUDB8fKdaJU598OQfQh0pfLuZVBDzChYLqQpYgna5m_NvYXGiDsPaJGZPQ--q9AtxedleVOX=s176-c-k-c0x00ffffff-no-rj","subs":9650,"videos":115,"views":33287,"week":0,"videos_api":115,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2023-08-11"},{"id":"UCkzOt9a_U5VnikkQ0lcmN9w","name":"Dag Heward-Mills Camps Channel","url":"https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w","icon":"https://yt3.ggpht.com/YGgxlEQVonz5WWrwNsVYGmJ1x0DNYVFGJGVcio4xo_doobofTCxTwwUkUW2WTYL5R3atL2urRw=s176-c-k-c0x00ffffff-no-rj","subs":27000,"videos":1763,"views":1716977,"week":0,"videos_api":1763,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2024-01-30"},{"id":"UChldDpbRRb5tSvmS7S1oNMw","name":"Dag Heward-Mills Conference (GTWC) Channel","url":"https://www.youtube.com/channel/UChldDpbRRb5tSvmS7S1oNMw","icon":"https://yt3.ggpht.com/lbjQyRHToD1FpaQu6IjD9izhS3ExJtA1tRUEKM5p-qUFxBR0V32SQBWl8huMEVWvA4bNvoYd=s176-c-k-c0x00ffffff-no-rj","subs":15900,"videos":475,"views":543110,"week":0,"videos_api":475,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2023-09-07"},{"id":"UCYYQSrD0b_1jtYN649pJOUQ","name":"Dag Heward-Mills Nations Channel","url":"https://www.youtube.com/channel/UCYYQSrD0b_1jtYN649pJOUQ","icon":"https://yt3.ggpht.com/XGmfsgzYcNPd8YvrJ3yGvMRCFq-jan5jUq98twMtmeT7ZrTe_ZqmC1yrmJEyn33JevRl0OmyYA=s176-c-k-c0x00ffffff-no-rj","subs":13500,"videos":237,"views":150426,"week":0,"videos_api":237,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2023-09-28"},{"id":"UCptt7A7_dtkFvYzDNFnufvQ","name":"Dag Heward-Mills Crusades","url":"https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ","icon":"https://yt3.ggpht.com/Xp7qi1i0KAKP41qERvNqqWVGyaMZWOuovjdARdjOMfHLPRWlxWemeU8OXXFqMYf7GnJ4i2LTVg=s176-c-k-c0x00ffffff-no-rj","subs":14200,"videos":484,"views":110743,"week":0,"videos_api":484,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2023-11-06"},{"id":"UCx0MhYkyJZ-bElQhu1Z43qQ","name":"Dag Heward-Mills Docufilms Channel","url":"https://www.youtube.com/channel/UCx0MhYkyJZ-bElQhu1Z43qQ","icon":"https://yt3.ggpht.com/4L3v2RoUlAe0LCX90Jxpz5246fvU2RvFuIyChOUDEG92r1C1gCanvARkps-t3x9mF4bxrrxH8Q=s176-c-k-c0x00ffffff-no-rj","subs":11100,"videos":49,"views":22434,"week":0,"videos_api":49,"api_at":"2026-12-02T10:32:03.762933+00:00","created":"2024-01-09"}];
 window.PENDING = [];
 window.VERIFIED = {"checked":"2026-12-02T18:50:26.682046+00:00","ticks":["UCmpJUHS40NNiHGCV_K7ya-A"],"checkedCount":261,"phone":[],"phoneCheck":["The Covenant Keeper","Salt and Light TV","Treasures of Wisdom","Voice of the Cross","Overflowing Cup","Daily Bread Word","The Golden Lampstand","The Remnant Voice","Upper Room Fire","Rooted in Christ","The Prayer Closet","Pillars of Faith","Kingdom Notes","The Watchman's Call","Saints in Training","Everlasting Arms","Spirit Led Living","Refiner's Fire","The Shepherd's Staff","The Faith Walk","Zion's Trumpet","Deep Calls to Deep","Peace Like a River","The Believer's Walk","Rock of Ages TV","The Vine and Branches","The Lord's Army","Crowned With Glory","Good Soil Teachings","Kingdom Minded","The Harvest Field","Voice in the Wilderness","The Potter's House Clips","Trumpet Call Daily","Kingdom Builders","Sword of the Spirit","Ambassadors for Christ","Arise and Shine","Doers of the Word","The Burning Bush","Grace Unfolding","The Daily Wave","Faith Foundations","Mighty Warriors TV","Faithful Servant","Glory to Glory","Holy Ground Moments","Mercy Endures","Shout of Victory","Eagles Rising","Hope Anchored","The Narrow Way","Called and Chosen","Wise Master Builder","The Great Commission","The Anointed Word","Crossroads of Faith"]};
+window.TOPVIDEOS = [{"id":"BUf1rAbokOI","title":"What I Discovered When I Started Praying More in the Night | Dag Heward-Mills","views":120115,"at":"2026-10-16","channel":"Quiet Fire","official":false},{"id":"nboyY7PaSJM","title":"He Married a Virgin Then Understood Why His Father Strayed | Dag Heward-Mills","views":27831,"at":"2026-10-03","channel":"Before You Say I Do","official":false},{"id":"rUfbwqYjPew","title":"ONLY SPIRITUAL GIRLS GET MARRIED | Dag Heward-Mills","views":18507,"at":"2026-10-06","channel":"Psalm 23","official":false},{"id":"T1nxEuccppo","title":"20 YEARS IN MINISTRY WITH ONLY 20 MEMBERS | Dag Heward-Mills","views":13404,"at":"2026-10-01","channel":"TrendSphere","official":false},{"id":"8cnXzv-mu5o","title":"THE HOLY OIL | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":12167,"at":"2023-09-18","channel":"Psalm 23","official":false},{"id":"hCDCAE0_yzQ","title":"Every Church I Built Was Born in Travailing Prayer | Dag Heward-Mills","views":11186,"at":"2026-10-15","channel":"Quiet Fire","official":false},{"id":"GTH6PY2vBvM","title":"I Was Despised But I Kept Coming Back for 20 Years | Dag Heward-Mills","views":10297,"at":"2026-10-13","channel":"Saint & Stories","official":false},{"id":"WGAFRvRvppg","title":"CHURCH GROWTH IS A SPIRITUAL BATTLE  | ACCRA, GHANA | DAG HEWARD-MILLS","views":9848,"at":"2025-05-06","channel":"Dag Heward-Mills Church Growth Channel","official":false},{"id":"b3U6bu3KjbA","title":"WHEN GOD STARTS TEXTING WHILE YOU ARE PRAYING | Dag Heward-Mills","views":9607,"at":"2026-10-09","channel":"Voice in the Wilderness","official":false},{"id":"__AZllvvitw","title":"HIS WIFE SLAPPED A CHURCH MEMBER AND 25 YEARS ENDED IN ONE DAY | Bishop Dag Heward-Mills","views":5995,"at":"2026-11-28","channel":"Faithful Servant","official":false},{"id":"zRJ4ig-HuWA","title":"LEVELS OF SHEPHERDING ANOINTING | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":5877,"at":"2023-09-25","channel":"Psalm 23","official":false},{"id":"2Y__wW5wKMs","title":"I Heard My Friend Talking About Me: The Power of Positive Words | Dag Heward-Mills","views":4167,"at":"2026-10-01","channel":"Global Faith TV","official":false},{"id":"0QevIqsBMqM","title":"FATHERLINESS | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":3308,"at":"2023-09-25","channel":"Psalm 23","official":false},{"id":"2QMsoxI8G80","title":"The Pastor Who Hid When The Bishop Flew In | Dag Heward-Mills","views":3302,"at":"2026-10-19","channel":"Holy Hill","official":false},{"id":"Z0Df7IiI1TQ","title":"THE PASTOR WHO WALKED HIM OUT OF HIS HOUSE | Bishop Dag Heward-Mills #Shorts","views":2765,"at":"2026-11-22","channel":"Aisha Ibrahim Musa","official":false},{"id":"HqskpasKA70","title":"Stop Asking What The Church Gives You | Bishop Dag Heward-Mills #Shorts","views":2437,"at":"2026-11-26","channel":"Carry the Cross","official":false},{"id":"XVtCDwFBLXo","title":"HE DOESN'T REMEMBER WHAT HE DID | Bishop Dag Heward-Mills #Shorts","views":2356,"at":"2026-11-20","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"8gjqyMn6Acg","title":"HE TOLD HIS OWN CHURCH MEMBERS 'I DON'T KNOW YOU' | Bishop Dag Heward-Mills #Shorts","views":2046,"at":"2026-11-28","channel":"God & Me","official":false},{"id":"xTht75_dJGw","title":"MORE SHEMEN | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":2041,"at":"2023-09-15","channel":"Psalm 23","official":false},{"id":"vLA0uwMgpMc","title":"Together in Accra: Apostle Eric Nyamekye & Dag Heward-Mills #Shorts","views":1611,"at":"2026-10-15","channel":"Crosspoint News","official":false},{"id":"oZo6rGowL8g","title":"The Prayer for Pope Francis That Everyone Is Talking About | Dag Heward-Mills #fyp #popefrancis","views":1512,"at":"2025-04-28","channel":"Called2Ministry","official":false},{"id":"Cl3U68U6TRU","title":"HOLY SPIRIT SHEPHERDS | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":1487,"at":"2023-09-19","channel":"Psalm 23","official":false},{"id":"Y14CuQgvssA","title":"A GIRL ASKED WHY HE WASN'T AFRAID TODAY | Dag Heward-Mills #Shorts","views":1388,"at":"2026-11-06","channel":"Ambassadors for Christ","official":false},{"id":"YzxAlFTImNo","title":"THE VISITOR | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":1385,"at":"2023-09-27","channel":"Psalm 23","official":false},{"id":"L_HOWTEyTBo","title":"BEFORE GOOGLE MAPS HE DREW HIS OWN | Dag Heward-Mills #Shorts","views":1364,"at":"2026-12-01","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"Djqk79yfleM","title":"THE UNCTION | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":1363,"at":"2023-09-16","channel":"Psalm 23","official":false},{"id":"WuCPl6Wn_wo","title":"16 DEMONS CAME OUT BUT THE LAST ONE SPOKE | Dag Heward-Mills #Shorts","views":1342,"at":"2026-10-13","channel":"Stir It Up Official","official":false},{"id":"TZmJudsZEcA","title":"GOD NEVER SENT ANYONE WITHOUT A MESSAGE | Dag Heward-Mills #Shorts","views":1311,"at":"2026-11-05","channel":"The Harvest Field","official":false},{"id":"sVywIwbQV_w","title":"HIS CAR SAID OPEL INSIDE | Dag Heward-Mills #Shorts","views":1288,"at":"2026-12-01","channel":"Pastors and Leaders Channel","official":false},{"id":"E-HqwYFTfiI","title":"They Killed His Twins But He Refused to Leave | Pastor E.A. Adeboye","views":1277,"at":"2026-10-09","channel":"Prime Spotlight","official":false},{"id":"_Fs7uEvyAnY","title":"She Was A First Class Engineer, He Failed Three Times | Dag Heward-Mills #Shorts","views":1256,"at":"2026-10-28","channel":"Love, God's Way","official":false},{"id":"r49um0iyePI","title":"Satan Is Not Expecting The Ladies | Bishop Dag Heward-Mills #Shorts","views":1238,"at":"2026-11-25","channel":"Listen Again","official":false},{"id":"Mu-uBcnTobc","title":"THE NUMBER ONE THING BLOCKING YOUR BLESSING | Bishop Dag Heward-Mills #Shorts","views":1237,"at":"2026-11-14","channel":"Good Soil Teachings","official":false},{"id":"KeTM0vKUJYc","title":"His Mother Asked Who Are You | Bishop Dag Heward-Mills #Shorts","views":1232,"at":"2026-11-20","channel":"Sunday Wasn't Enough","official":false},{"id":"ukkkSXNOfSw","title":"PRAYER RELEASED AN ANGEL INTO THE PRISON | Dag Heward-Mills #Shorts","views":1218,"at":"2026-10-17","channel":"Voice in the Wilderness","official":false},{"id":"--e7_3E5UeI","title":"HE FROZE IN A VISION IN THE KITCHEN | Dag Heward-Mills #Shorts","views":1216,"at":"2026-11-06","channel":"Holy Ground Moments","official":false},{"id":"SaqB7AJBW_w","title":"HIS FIRST COMMAND VS HIS LAST COMMAND | Dag Heward-Mills #Shorts","views":1214,"at":"2026-12-01","channel":"Evangelism By Fire","official":false},{"id":"SmgbxqDK0nY","title":"Dogs Licked His Sores at the Rich Man's Gate | Bishop Dag Heward-Mills #Shorts","views":1214,"at":"2026-11-23","channel":"Scripture & Dust","official":false},{"id":"xaSyxoku-d0","title":"'Let There Be Light' Was Not the Sun | Dag Heward-Mills #Shorts","views":1212,"at":"2026-11-01","channel":"The Golden Lampstand","official":false},{"id":"4ZPyqnjfS0Q","title":"HE STARTED MEDICAL SCHOOL IN 1982, WONDERING IF HE'D EVER... | Bishop Dag Heward-Mills #Shorts","views":1211,"at":"2026-11-14","channel":"Rooted in Christ","official":false},{"id":"G1RnucBYBRY","title":"HE PRAYED FOR A MAN TO DIE - THE MAN GOT FATTER | Bishop Dag Heward-Mills #Shorts","views":1208,"at":"2026-11-24","channel":"Holy Hill","official":false},{"id":"PqaC18P3Llk","title":"He Followed Him to the Next Town After His Miracle | Bishop Dag Heward-Mills #Shorts","views":1207,"at":"2026-11-25","channel":"A Voice in the Crowd","official":false},{"id":"cU05k8jLlcY","title":"HE WANTED THE HEART FOR A STEW | Bishop Dag Heward-Mills #Shorts","views":1206,"at":"2026-11-30","channel":"Pastors and Leaders Channel","official":false},{"id":"NIr82_hKQU0","title":"60 CIGARETTES A DAY, THEN MERCY CAME | Rev. Theodore Effiong #Shorts","views":1204,"at":"2026-11-10","channel":"The Daily Wave","official":false},{"id":"EIB8ooR_nqo","title":"HE ALMOST WET HIMSELF AT THE DOOR | Bishop Dag Heward-Mills #Shorts","views":1204,"at":"2026-11-20","channel":"Fresh Impact TV","official":false},{"id":"t8C7ygWn15w","title":"THE LABOURERS ARE FEW | Dag Heward-Mills #Shorts","views":1204,"at":"2026-10-27","channel":"Beautiful Feet","official":false},{"id":"NdIjW4ZFJ14","title":"HE TOOK 3,000 MEMBERS AND LEFT 18 | Bishop Dag Heward-Mills #Shorts","views":1200,"at":"2026-11-15","channel":"Faithful Servant","official":false},{"id":"VzwN4Fbavk0","title":"JESUS TALKED TO A WOMAN NOBODY ELSE WOULD | Pastor Poju Oyemade #Shorts","views":1165,"at":"2026-11-10","channel":"Pulse Nation","official":false},{"id":"5btD8znGSWU","title":"NEVER SEND A CHOIR TO FIGHT | Bishop Dag Heward-Mills #Shorts","views":1162,"at":"2026-11-10","channel":"Kruptos Channel","official":false},{"id":"3vy3mcl4CZU","title":"250 YEARS IN A 7 BY 11 CELL | Bishop Dag Heward-Mills #Shorts","views":1161,"at":"2026-11-30","channel":"Evangelism By Fire","official":false},{"id":"NRrZdSKSFGk","title":"FLOW AWAKE WITH DAG HEWARD-MILLS S13 EP 31 |  FRIDAY 27TH NOV 2026","views":19629,"at":"2026-11-28","channel":"Dag Heward-Mills","official":true},{"id":"B9J5-J6W1go","title":"Rich and Deeply Spiritual | LABBLAM Conference | Dag Heward-Mills | 2026","views":17666,"at":"2026-11-29","channel":"Dag Heward-Mills","official":true},{"id":"iXgdNYxDFaM","title":"FLOW Supernatural | Dag Heward-Mills | Thursday 26th Nov 2026","views":14532,"at":"2026-11-26","channel":"Dag Heward-Mills","official":true},{"id":"SEv9_exzvbI","title":"FLOW Supernatural | Dag Heward-Mills | Wednesday 25th Nov 2026","views":13686,"at":"2026-11-25","channel":"Dag Heward-Mills","official":true},{"id":"vRsa2vG_lDY","title":"FLOW Supernatural LIVE | Dag Heward-Mills | Tuesday  1st Dec 2026","views":13059,"at":"2026-12-01","channel":"Dag Heward-Mills","official":true},{"id":"psTC4EuBErQ","title":"If I Live, I Live for You | Day 1 | Southampton, UK | Dag Heward-Mills | 2026","views":7033,"at":"2026-10-29","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"wFuuIUcvVZg","title":"FLOW Sunday Service  LIVE | Dag Heward-Mills | Sunday  29th Nov 2026","views":5364,"at":"2026-11-29","channel":"Dag Heward-Mills","official":true},{"id":"-JUWilP5Oqs","title":"The Greater Blessing: Giving vs. Receiving in Christianity | Dag Heward-Mills","views":4055,"at":"2026-11-29","channel":"Dag Heward-Mills","official":true},{"id":"1mWsdWldN40","title":"LATEST MESSAGE : How to Have More Faith | DAG HEWARD-MILLS | 2026","views":3898,"at":"2026-11-30","channel":"Dag Heward-Mills","official":true},{"id":"xax2hJy86uc","title":"YOU TOO CAN BE A MISSIONARY || MADAGASCAR MISSIONARY LIFE DOCUMENTARY || DAG HEWARD-MILLS","views":3131,"at":"2025-06-05","channel":"Dag Heward-Mills Docufilms Channel","official":true},{"id":"VuVWqyVOieg","title":"PS KONG HEE: CHURCH GROWTH | THE CHURCH MUST SEND | DAG HEWARD-MILLS","views":2945,"at":"2026-08-11","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"Qw_hn_sZF0c","title":"OPENING CEREMONY | THE CHURCH MUST SEND | DAG HEWARD-MILLS | 2026","views":2684,"at":"2026-08-07","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"OdPJe7zBpkc","title":"HOW TO CONVERT A PERSON INTO SOMEONE YOU CAN SEND | THE CHURCH MUST SEND | DAG HEWARD-MILLS | 2026","views":2672,"at":"2026-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"ntf1hSgRsyM","title":"The Desire for the Anointing | Day 2 | Southampton, UK | Dag Heward-Mills | 2026","views":2351,"at":"2026-11-01","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"SZ7ENGxqR60","title":"Ordained a Preacher | Day 1 | Southampton, UK | Dag Heward-Mills | 2026","views":2323,"at":"2026-10-31","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"v3YWO8Mi63I","title":"8 FOUNDATIONS OF THE CHURCH MUST SEND | THE CHURCH MUST SEND | DAG HEWARD-MILLS | 2026","views":2082,"at":"2026-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"xU0XaFvzPHo","title":"All Out for God | Day 1 | Southampton, UK | Dag Heward-Mills | 2026","views":2058,"at":"2026-11-01","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"P3Z4BZ2Q32c","title":"Young People: Discover the Excitement of Knowing God | Dag Heward-Mills","views":1991,"at":"2026-12-02","channel":"Dag Heward-Mills","official":true},{"id":"lp_mmzET1tc","title":"ANOINTED AND CONSECRATED | MOS 2025 | COCHABAMBA, BOLIVIA | 2025 | DAG HEWARD-MILLS","views":1868,"at":"2025-11-09","channel":"Dag Heward-Mills Nations Channel","official":true},{"id":"z167wTNcyUs","title":"THE HOLY SPIRIT: HELPING AND GUIDING  | EKKLESIA 2023 | PANAMA | 2023 | DAG HEWARD-MILLS ","views":1747,"at":"2025-10-26","channel":"Dag Heward-Mills Nations Channel","official":true}];
+window.MONETIZED = {"checked":"2026-12-03T06:07:21.042646+00:00","ids":["UCmpJUHS40NNiHGCV_K7ya-A","UCkzOt9a_U5VnikkQ0lcmN9w","UChldDpbRRb5tSvmS7S1oNMw","UCptt7A7_dtkFvYzDNFnufvQ","UCx0MhYkyJZ-bElQhu1Z43qQ","UCvUCYkSiLBDvk6mN9T0jKBg","UCEgHX6qqtRJVJJ7b3hhQkXg","UC4kZIrxs5mEBIfSkdz3cUXg","UCKzD1RcWFLKLqJCUXYryztQ","UC9EMXFQuoOosiQdylFxG0Zw","UCZOePeQWUz8itr3a2YE3gXA"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-03T05:52:34.810Z";
+window.UPDATED = "2026-12-03T06:12:31.402Z";
 window.LOG_UPDATED = "2026-12-03 05:11 Accra";
 window.CHANNELS = [
  {
@@ -51,7 +53,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 8,
    "phone check": 5
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCfnQsovBSVuiR6Rbe7RYMpg",
@@ -73,7 +76,8 @@ window.CHANNELS = [
    "29 Nov 13:30, Short 29 Nov 16:30",
    "1 Dec 16:00, Short 1 Dec 19:00",
    "Short 13 Oct 12:20"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCDfJrRC6t-Mr4mp-h_RjlSw",
@@ -114,7 +118,8 @@ window.CHANNELS = [
    "Short 6 Oct 12:40",
    "Short 5 Oct 12:40",
    "Short 4 Oct 12:40"
-  ]
+  ],
+  "created": "2023-09-08"
  },
  {
   "id": "UC7-Mj4GDT-iEdItYkOECLbg",
@@ -157,7 +162,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCu_jf5ESKrqDfnxCnLlqAfw",
@@ -185,7 +191,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:50",
    "Short 6 Oct 12:50",
    "Short 5 Oct 12:50"
-  ]
+  ],
+  "created": "2023-09-08"
  },
  {
   "id": "UCc17pOBc8Z11eBMH5Q7VZAA",
@@ -219,7 +226,8 @@ window.CHANNELS = [
    "Short 19 Oct 14:36",
    "Short 14 Oct 12:40",
    "Short 4 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCkL0ZiSLFzoA0jStg0FHiCA",
@@ -243,7 +251,8 @@ window.CHANNELS = [
    "Short 13 Oct 12:05",
    "Short 6 Oct 12:05",
    "Short 5 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCvHVWeVBvK14uGWoxhM4pUw",
@@ -266,7 +275,8 @@ window.CHANNELS = [
    "1 Dec 14:30, Short 1 Dec 17:30",
    "Short 19 Oct 13:48",
    "Short 13 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCvUCYkSiLBDvk6mN9T0jKBg",
@@ -303,7 +313,8 @@ window.CHANNELS = [
    "Short 8 Oct 12:30",
    "Short 7 Oct 12:30",
    "Short 6 Oct 12:30"
-  ]
+  ],
+  "created": "2023-09-07"
  },
  {
   "id": "UCOiVOTO7t9acFNB1ExEHpDA",
@@ -336,7 +347,8 @@ window.CHANNELS = [
   ],
   "held": {
    "on hold": 1
-  }
+  },
+  "created": "2026-09-19"
  },
  {
   "id": "UCeDkV_LlHMPtAyPE7x9QKPA",
@@ -374,7 +386,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC3tIriUinkKd0uHUet2UUZA",
@@ -385,7 +398,7 @@ window.CHANNELS = [
   "videos": 23,
   "views": 3123,
   "subs": 9,
-  "week": 6,
+  "week": 5,
   "added": 11,
   "scheduled": [
    "29 Sep 18:25",
@@ -402,7 +415,8 @@ window.CHANNELS = [
    "2 Dec 14:30, Short 2 Dec 17:30",
    "Short 8 Oct 12:25",
    "Short 22 Oct 12:25"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCIi6DidgNPybm5LgX7mJRDA",
@@ -428,7 +442,8 @@ window.CHANNELS = [
    "1 Dec 09:50, Short 1 Dec 12:50",
    "Short 19 Oct 14:44",
    "Short 14 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCZJh-S2JM-NbJRI7VyU9Iww",
@@ -471,7 +486,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCvMv-s32JucXpYiSNHd8s0A",
@@ -502,7 +518,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:45",
    "Short 6 Oct 12:45",
    "Short 5 Oct 12:45"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCHDujh2W80w_NxoVAjcR4TQ",
@@ -529,7 +546,8 @@ window.CHANNELS = [
    "1 Dec 10:20, Short 1 Dec 13:20",
    "Short 19 Oct 14:12",
    "Short 14 Oct 12:55"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC14iQLfsHro95Hp5zBhpa9g",
@@ -553,7 +571,8 @@ window.CHANNELS = [
    "30 Nov 18:45, Short 30 Nov 21:30",
    "2 Dec 20:00, Short 2 Dec 21:30",
    "Short 13 Oct 12:50"
-  ]
+  ],
+  "created": "2023-08-19"
  },
  {
   "id": "UC8DKNfwM7rdx1ZxN7JkoZ8g",
@@ -581,7 +600,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
    "Short 6 Oct 12:30"
-  ]
+  ],
+  "created": "2024-01-11"
  },
  {
   "id": "UCR2yx-7zAAJ1CtxAONTFqcg",
@@ -609,7 +629,8 @@ window.CHANNELS = [
    "Short 16 Oct 12:05",
    "15 Oct 18:05",
    "Short 15 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCncgWhTVSEd9SzhZiEnNfJw",
@@ -628,7 +649,8 @@ window.CHANNELS = [
    "17 Nov 10:00, Short 17 Nov 13:00",
    "18 Nov 15:50, Short 18 Nov 18:50",
    "Short 13 Oct 12:55"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCC8xDCJ2-HyiijiE_dPvheQ",
@@ -652,7 +674,8 @@ window.CHANNELS = [
    "30 Nov 13:50, Short 30 Nov 16:50",
    "2 Dec 12:10, Short 2 Dec 15:10",
    "Short 5 Oct 12:45"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCxE2J0Bo8xF4KiNo7zd4H9A",
@@ -675,7 +698,8 @@ window.CHANNELS = [
    "19 Nov 06:30, Short 19 Nov 09:30",
    "20 Nov 13:20, Short 20 Nov 16:20",
    "23 Nov 13:40, Short 23 Nov 16:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCyf70nm5txSuRWk3aNTWKvA",
@@ -699,7 +723,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
    "Short 8 Oct 12:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCgogmelivB6Q-jPqNxr4zMQ",
@@ -719,7 +744,8 @@ window.CHANNELS = [
    "5 Oct 18:40",
    "Short 6 Oct 12:40",
    "Short 5 Oct 12:40"
-  ]
+  ],
+  "created": "2023-09-08"
  },
  {
   "id": "UCjiHM9a1nstah9GMG0RpCEA",
@@ -753,7 +779,8 @@ window.CHANNELS = [
    "6 Dec 15:20, Short 6 Dec 18:20",
    "Short 14 Oct 12:30",
    "Short 8 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCIbcrHNfLPRovCd1wHrY7Cg",
@@ -775,7 +802,8 @@ window.CHANNELS = [
    "29 Nov 14:50, Short 29 Nov 17:50",
    "Short 19 Oct 14:28",
    "Short 14 Oct 12:35"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCk64IJGoIxbFO70sCx4481g",
@@ -803,7 +831,8 @@ window.CHANNELS = [
    "Short 16 Oct 12:20",
    "Short 15 Oct 12:20",
    "Short 14 Oct 12:20"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC4nfqE5DcsGmSFdvNEOmQuQ",
@@ -829,7 +858,8 @@ window.CHANNELS = [
    "1 Dec 15:10, Short 1 Dec 18:10",
    "Short 13 Oct 12:50",
    "Short 5 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCg3MekWhVsVLeZ7kHaOro9g",
@@ -855,7 +885,8 @@ window.CHANNELS = [
    "2 Dec 14:50, Short 2 Dec 17:50",
    "Short 19 Oct 12:52",
    "Short 14 Oct 12:25"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCGLs7cwXMeOvbbW_U1wmFcA",
@@ -891,7 +922,8 @@ window.CHANNELS = [
   ],
   "held": {
    "phone check": 1
-  }
+  },
+  "created": "2026-09-19"
  },
  {
   "id": "UCq1x2OECY3czNkvAF1vfFpA",
@@ -932,7 +964,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 7,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCgX-8rOtHFbeasQ-zuk5SDg",
@@ -961,7 +994,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:50",
    "Short 5 Oct 12:50",
    "Short 23 Oct 12:50"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCyFxP5SDNWsBtiXxFLtFqWQ",
@@ -997,7 +1031,8 @@ window.CHANNELS = [
    "Short 8 Oct 12:40",
    "Short 7 Oct 12:40",
    "Short 6 Oct 12:40"
-  ]
+  ],
+  "created": "2023-09-08"
  },
  {
   "id": "UCkr4Z1A0PctJWNbcgRZ1ZWg",
@@ -1027,7 +1062,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:15",
    "Short 13 Oct 12:15",
    "Short 23 Oct 12:15"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCg3-ui88SLdrc1_AJtZIvfg",
@@ -1064,7 +1100,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 5,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCD2cDvT9-9c2NDDAV5oMrtw",
@@ -1088,7 +1125,8 @@ window.CHANNELS = [
    "2 Dec 16:30, Short 2 Dec 19:30",
    "Short 14 Oct 12:05",
    "Short 13 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC31rRiZcZBIVR9fgF88M8NA",
@@ -1115,7 +1153,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
    "Short 6 Oct 12:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCdWPCIwdeFb-OXJwoLBGozg",
@@ -1139,7 +1178,8 @@ window.CHANNELS = [
    "25 Nov 13:20, Short 25 Nov 16:20",
    "2 Dec 13:40, Short 2 Dec 16:40",
    "Short 5 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCubMaVszRyDxCm7VeAN0HtA",
@@ -1168,7 +1208,8 @@ window.CHANNELS = [
    "Short 19 Oct 13:24",
    "Short 14 Oct 12:00",
    "Short 6 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCmpurJvNppjquLDGBdPHwiQ",
@@ -1205,7 +1246,8 @@ window.CHANNELS = [
    "Short 23 Oct 12:35",
    "Short 25 Oct 12:35",
    "Short 26 Oct 12:35"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCKupt5hf0q8SVojj0Pp05Sw",
@@ -1252,7 +1294,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 11,
    "phone check": 6
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCxuLE1pzy6QRKfq8bDXZXxA",
@@ -1276,7 +1319,8 @@ window.CHANNELS = [
   ],
   "held": {
    "on hold": 1
-  }
+  },
+  "created": "2026-09-19"
  },
  {
   "id": "UCWTVeWYf5HcU3dWY1S27VWA",
@@ -1298,7 +1342,8 @@ window.CHANNELS = [
    "28 Nov 16:10, Short 28 Nov 19:10",
    "1 Dec 17:30, Short 1 Dec 20:30",
    "Short 13 Oct 12:45"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC-sDV7PYd6JsWE2ZDESwTMA",
@@ -1322,7 +1367,8 @@ window.CHANNELS = [
    "1 Dec 17:50, Short 1 Dec 20:50",
    "Short 14 Oct 12:10",
    "Short 13 Oct 12:10"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCPPvWFJ-LSyUhxSJN8v8-yA",
@@ -1360,7 +1406,8 @@ window.CHANNELS = [
    "Short 11 Oct 12:05",
    "Short 8 Oct 12:45",
    "Short 6 Oct 12:45"
-  ]
+  ],
+  "created": "2023-09-10"
  },
  {
   "id": "UChKffuAMnw86mC7nu5KjlYw",
@@ -1389,7 +1436,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:20",
    "Short 9 Oct 12:20",
    "Short 5 Oct 12:20"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCV1uSf5GWaoK1WhwGKhBqOg",
@@ -1415,7 +1463,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:25",
    "Short 13 Oct 12:25",
    "Short 5 Oct 12:25"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCmZ1YOO8VAhkvRxYRIMyzSg",
@@ -1441,7 +1490,8 @@ window.CHANNELS = [
    "1 Dec 15:50, Short 1 Dec 18:50",
    "Short 13 Oct 12:25",
    "Short 8 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCluHa42t8EZcpJunV2_aKBw",
@@ -1477,7 +1527,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 3,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCRyOPFCbxbn4nBk7cDPXcyQ",
@@ -1499,7 +1550,8 @@ window.CHANNELS = [
    "29 Nov 13:20, Short 29 Nov 16:20",
    "2 Dec 15:10, Short 2 Dec 18:10",
    "Short 13 Oct 12:45"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCUrXt0xwo0hDMyiS1EAKN2Q",
@@ -1535,7 +1587,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC3APRSpr05rnJs6WiHLOmkA",
@@ -1567,7 +1620,8 @@ window.CHANNELS = [
    "Short 6 Oct 12:50",
    "Short 21 Oct 14:04",
    "Short 23 Oct 12:15"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UC85e4UNNroO3tylIVTqJ38w",
@@ -1590,7 +1644,8 @@ window.CHANNELS = [
    "2 Dec 17:10, Short 2 Dec 20:10",
    "3 Dec 15:20, Short 3 Dec 18:20",
    "Short 13 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC9Brf1Si7crMIWflOHxMezA",
@@ -1629,7 +1684,8 @@ window.CHANNELS = [
   ],
   "held": {
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCX7Q6jojfNZRoFv_5E_kU2Q",
@@ -1658,7 +1714,8 @@ window.CHANNELS = [
    "Short 11 Oct 12:30",
    "Short 7 Oct 12:15",
    "Short 4 Oct 12:15"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UC9emOOJQ5lubEv1yO1Dc22g",
@@ -1695,7 +1752,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 1,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCvve4YQVyrtKBfIkkjBgYfQ",
@@ -1737,7 +1795,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC4DActPsR40DnXI0ddimcTw",
@@ -1778,7 +1837,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCeGjzfSB8WOTxIfCmEbZw6w",
@@ -1821,7 +1881,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 1,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCYCzijWg4FhrgjUwp7Jz-rg",
@@ -1871,7 +1932,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 3,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCJqd0Dwj5RqUle6pAqjXiIw",
@@ -1908,7 +1970,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC1uUXYBUkV1qGkjTTn1mZ1Q",
@@ -1929,7 +1992,8 @@ window.CHANNELS = [
    "23 Nov 08:00",
    "26 Nov 15:40, Short 26 Nov 18:40",
    "Short 13 Oct 12:20"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCh9LrG3xmcTZx8ZR27SEQcw",
@@ -1951,7 +2015,8 @@ window.CHANNELS = [
    "26 Nov 06:30, Short 26 Nov 09:30",
    "2 Dec 13:50, Short 2 Dec 16:50",
    "Short 13 Oct 12:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCmBRBScg2QpeFlk6ANrc4_g",
@@ -1973,7 +2038,8 @@ window.CHANNELS = [
    "22 Nov 17:30, Short 22 Nov 20:30",
    "30 Nov 13:20, Short 30 Nov 16:20",
    "Short 13 Oct 12:25"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCZsr2b_3jpgQU59p9KR0fIQ",
@@ -2013,7 +2079,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 2,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCUfWqZvR9c5DrrFSseAgy9Q",
@@ -2040,7 +2107,8 @@ window.CHANNELS = [
    "Short 15 Oct 12:05",
    "Short 14 Oct 12:05",
    "Short 13 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCLewGJrNiNKIQipXMhvALqw",
@@ -2063,7 +2131,8 @@ window.CHANNELS = [
    "2 Dec 13:00, Short 2 Dec 16:00",
    "Short 14 Oct 12:25",
    "Short 13 Oct 12:25"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCnj7fTOK5O52DBzmPVNsIOQ",
@@ -2096,7 +2165,8 @@ window.CHANNELS = [
    "Short 21 Oct 14:32",
    "Short 23 Oct 12:25",
    "Short 24 Oct 12:25"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UC7EFk8jWkRXrdn6WigkIy7w",
@@ -2115,7 +2185,8 @@ window.CHANNELS = [
    "8 Oct 18:40",
    "Short 19 Oct 11:00",
    "Short 8 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCxKB9I2slB5B31fkvHVCoiw",
@@ -2147,7 +2218,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCETD8PXm7fHA8lG_Xr_F7wQ",
@@ -2188,7 +2260,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 7,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCcu1T5GNjhaUXKabA5bt7bw",
@@ -2211,7 +2284,8 @@ window.CHANNELS = [
    "29 Nov 13:40, Short 29 Nov 16:40",
    "1 Dec 15:30, Short 1 Dec 18:30",
    "Short 13 Oct 12:55"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCLtIgnw6E5K4ayEsm1y013g",
@@ -2234,7 +2308,8 @@ window.CHANNELS = [
    "30 Nov 17:50, Short 30 Nov 20:50",
    "Short 14 Oct 12:00",
    "Short 13 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCoB8oVgQNXl6fVcIzbF6Qnw",
@@ -2272,7 +2347,8 @@ window.CHANNELS = [
   ],
   "held": {
    "on hold": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCRc1CmMmE7F8rE7JJsQs9eg",
@@ -2319,7 +2395,8 @@ window.CHANNELS = [
    "Short 6 Oct 12:05",
    "Short 5 Oct 12:05",
    "Short 4 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCCCitMAYc8scmhEPXOLjYZQ",
@@ -2343,7 +2420,8 @@ window.CHANNELS = [
    "15 Nov 16:20, Short 15 Nov 19:20",
    "Short 14 Oct 12:55",
    "Short 8 Oct 12:30"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCu2GBbTaTPeQYvP1iuZCuNg",
@@ -2376,7 +2454,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 3,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCqirT0hiSPSdZ3CgfRR2YBg",
@@ -2414,7 +2493,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 3,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC7dc1lgTHG5iq1Pt2UCDO-w",
@@ -2440,7 +2520,8 @@ window.CHANNELS = [
    "2 Dec 19:20, Short 2 Dec 21:30",
    "Short 14 Oct 12:40",
    "Short 5 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCMRV5FZtVgphJSMiu1-1MGA",
@@ -2486,7 +2567,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 7,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCyAPgTnb4byLqUOMKNwuoJQ",
@@ -2524,7 +2606,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 2,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-19"
  },
  {
   "id": "UCnvdBWxKHvRbD4QCeI1GhAw",
@@ -2549,7 +2632,8 @@ window.CHANNELS = [
    "30 Nov 19:20, Short 30 Nov 21:30",
    "2 Dec 11:10, Short 2 Dec 14:10",
    "Short 13 Oct 12:35"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCN_7a1S4ndChKhKSICyzpuw",
@@ -2575,7 +2659,8 @@ window.CHANNELS = [
    "Short 13 Oct 12:00",
    "Short 11 Oct 12:00",
    "Short 7 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCG5dpgsrODzadYVQkr0ksRQ",
@@ -2592,7 +2677,8 @@ window.CHANNELS = [
    "29 Sep 17:25, Short 29 Sep 12:25",
    "1 Oct 18:35",
    "22 Oct 17:25, Short 22 Oct 12:25"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCzlixWBwUdM4T9C5BBbvgJA",
@@ -2636,7 +2722,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 3,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCJj9efuamSzj2TzKpEmKhig",
@@ -2671,7 +2758,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCuvLgKLvC5hRCE-jjIfQrCA",
@@ -2693,7 +2781,8 @@ window.CHANNELS = [
    "30 Nov 20:00, Short 30 Nov 21:30",
    "2 Dec 11:50, Short 2 Dec 14:50",
    "Short 13 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCl_j55iXxnpNi_Z4uEdI7lA",
@@ -2719,7 +2808,8 @@ window.CHANNELS = [
   ],
   "held": {
    "on hold": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCH2yIb-eVyu5KUK_VYegDCg",
@@ -2750,7 +2840,8 @@ window.CHANNELS = [
   ],
   "held": {
    "on hold": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCJyzxreFT24CEHok1TftYEQ",
@@ -2793,7 +2884,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCkCXs9ZQsUnOwlc3a1rgiKA",
@@ -2828,7 +2920,8 @@ window.CHANNELS = [
    "Short 13 Oct 12:15",
    "Short 11 Oct 12:15",
    "Short 8 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCsl3JzHZ9U-SgYoNf2P3S_g",
@@ -2854,7 +2947,8 @@ window.CHANNELS = [
   "held": {
    "phone check": 3,
    "on hold": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCjHDxgNoYiOwxkkkOPfgufA",
@@ -2889,7 +2983,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC1SiLLOg-Z0wCShPfmTyK5A",
@@ -2920,7 +3015,8 @@ window.CHANNELS = [
    "Short 10 Oct 12:45",
    "Short 9 Oct 12:45",
    "Short 5 Oct 12:45"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCUrF3UkPZ8-dNKhrYwfYiwQ",
@@ -2959,7 +3055,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 7,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCkluW19my6p6WUPkAQi1hzw",
@@ -3002,7 +3099,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 7,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UClgznoK6GiXG3MnqTGIVzzg",
@@ -3042,7 +3140,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 5,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCCZ81Jq1jCb_FpKkJSy08Qw",
@@ -3082,7 +3181,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 7,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCgz0rsDnCiwa2RqbIG8Zzqg",
@@ -3120,7 +3220,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCSgzV0zNwKyKhHi_Z5sFXQQ",
@@ -3143,7 +3244,8 @@ window.CHANNELS = [
    "29 Nov 15:20, Short 29 Nov 18:20",
    "Short 15 Oct 12:55",
    "Short 14 Oct 12:55"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCU3MQPjCztWLUU5p3knoDAg",
@@ -3183,7 +3285,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCgEYbIlNlgucGWggZfHlPoQ",
@@ -3228,7 +3331,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCqdqkn8sk9wcyArLekInuDg",
@@ -3258,7 +3362,8 @@ window.CHANNELS = [
   ],
   "held": {
    "on hold": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC6F3FNyZM177Ut8dxJrloIg",
@@ -3279,7 +3384,8 @@ window.CHANNELS = [
    "25 Nov 12:00, Short 25 Nov 15:00",
    "29 Nov 17:30, Short 29 Nov 20:30",
    "Short 14 Oct 12:45"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC8LcWYcQB5AVlZBFhgwspVQ",
@@ -3313,7 +3419,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 1,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCU4Cwb4wSw4JxfEsRiQPy4w",
@@ -3340,7 +3447,8 @@ window.CHANNELS = [
   ],
   "held": {
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCLxEQsh4HPWnpBJS4bERfvw",
@@ -3366,7 +3474,8 @@ window.CHANNELS = [
    "28 Nov 14:50, Short 28 Nov 17:50",
    "Short 19 Oct 14:56",
    "Short 14 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC8HIr9LUylQgfNlbBp_eMZA",
@@ -3417,7 +3526,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 3,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCjoZvQSwQs_-fU-VddJRjSQ",
@@ -3455,7 +3565,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC1k4IfyG-VVb2lzy8xGcM2w",
@@ -3489,7 +3600,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 2,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCIqCGNokiCBmrnOT6lP1Rjg",
@@ -3526,7 +3638,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 7,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCbdAO9JMi4rXLkB9qxvH0KA",
@@ -3557,7 +3670,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 5
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCRrrnyLsItFiMxWotjYYamQ",
@@ -3597,7 +3711,8 @@ window.CHANNELS = [
   ],
   "held": {
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCghaZkuoAmT9eCqH7ZqIZVw",
@@ -3633,7 +3748,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 5
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCnXlIxU_2ygQbQdEIKSA3ZA",
@@ -3657,7 +3773,8 @@ window.CHANNELS = [
    "Short 19 Oct 13:00",
    "Short 14 Oct 12:00",
    "Short 13 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCc-z7-CbymF_pT8pc6aGHww",
@@ -3701,7 +3818,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 2,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCbnqQHj36QEOz9MjSDcLu6A",
@@ -3730,7 +3848,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:05",
    "Short 13 Oct 12:05",
    "Short 3 Oct 12:05"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCPz3_gEHfzA9Sn8E8f94Jyg",
@@ -3772,7 +3891,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 5,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCu84DpIdJgJVN1aXJR07OAw",
@@ -3800,7 +3920,8 @@ window.CHANNELS = [
    "Short 14 Oct 12:50",
    "Short 11 Oct 12:50",
    "Short 23 Oct 12:50"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCb4HJearfsYyBJOsYzCWnYg",
@@ -3821,7 +3942,8 @@ window.CHANNELS = [
    "30 Nov 14:10, Short 30 Nov 17:10",
    "2 Dec 15:05, Short 2 Dec 18:05",
    "Short 14 Oct 12:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCY9RWBe1mODX-DjyUEcOysw",
@@ -3865,7 +3987,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 8,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCRoo-Yq6C02P1cJV-P4ZPoA",
@@ -3915,7 +4038,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 6,
    "phone check": 5
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC1QaoeOM3Cp0Uz_v_MDI_NQ",
@@ -3949,7 +4073,8 @@ window.CHANNELS = [
    "Short 5 Oct 12:25",
    "Short 4 Oct 12:20",
    "Short 23 Oct 12:20"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCr55ZNc0vEtWxGHH346saqA",
@@ -3991,7 +4116,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 3,
    "phone check": 4
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC0DO7CpQIstt8QUuCgzmkKg",
@@ -4031,7 +4157,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCz55KZaI7A0SgfcEV4EjhIw",
@@ -4075,7 +4202,8 @@ window.CHANNELS = [
   "held": {
    "phone check": 3,
    "on hold": 6
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCv1P5sFtBWu3UNddL6yy8-g",
@@ -4108,7 +4236,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 4,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCJ72KGNnboZWSydvoFVwWgA",
@@ -4148,7 +4277,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 5,
    "phone check": 3
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC0G9vrl4JkPTpPC_fgCHtgg",
@@ -4169,7 +4299,8 @@ window.CHANNELS = [
    "30 Nov 14:30, Short 30 Nov 17:30",
    "2 Dec 15:40, Short 2 Dec 18:40",
    "Short 13 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCOKsWL6ojvz7Kf0UV3W6CMg",
@@ -4195,7 +4326,8 @@ window.CHANNELS = [
    "1 Dec 08:50, Short 1 Dec 11:50",
    "Short 13 Oct 12:45",
    "Short 5 Oct 12:50"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCgBxekiShvetV56-BBpuodg",
@@ -4227,7 +4359,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 1,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UC6JtZEveraf2WlBFXrtrG8g",
@@ -4263,7 +4396,8 @@ window.CHANNELS = [
   ],
   "held": {
    "on hold": 5
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCeLwsPeJPjrIXArGJRpzhaw",
@@ -4305,7 +4439,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 2,
    "phone check": 2
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCbggtYpVkLBSN7trwOY6fFw",
@@ -4331,7 +4466,8 @@ window.CHANNELS = [
    "Short 6 Oct 12:15",
    "Short 5 Oct 12:15",
    "Short 4 Oct 12:15"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCfpx07Yl7lXRd7zsGWt5b4w",
@@ -4362,7 +4498,8 @@ window.CHANNELS = [
   "held": {
    "on hold": 2,
    "phone check": 1
-  }
+  },
+  "created": "2026-09-27"
  },
  {
   "id": "UCeFDdX1wr5_5okK-oWoyZqw",
@@ -4380,7 +4517,8 @@ window.CHANNELS = [
    "29 Nov 18:30, Short 29 Nov 21:30",
    "2 Dec 16:50, Short 2 Dec 19:50",
    "Short 14 Oct 12:10"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCkir5kIPuQOjc3WDjJrQU3Q",
@@ -4411,7 +4549,8 @@ window.CHANNELS = [
    "Short 7 Oct 12:55",
    "Short 6 Oct 12:55",
    "Short 5 Oct 12:55"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC6kk-PKl_MrnghH861qbWVA",
@@ -4435,7 +4574,8 @@ window.CHANNELS = [
    "Short 15 Oct 12:40",
    "Short 14 Oct 12:40",
    "Short 22 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCEgHX6qqtRJVJJ7b3hhQkXg",
@@ -4453,7 +4593,8 @@ window.CHANNELS = [
    "6 Oct 18:20",
    "5 Oct 18:20",
    "Short 5 Oct 12:20"
-  ]
+  ],
+  "created": "2023-09-08"
  },
  {
   "id": "UC4cQYQXml6h1V1BNODKszsw",
@@ -4505,7 +4646,8 @@ window.CHANNELS = [
    "Short 6 Oct 12:35",
    "Short 5 Oct 12:35",
    "Short 22 Oct 12:35"
-  ]
+  ],
+  "created": "2023-09-10"
  },
  {
   "id": "UCREVctOlfCOQCKhK2uhDDPg",
@@ -4517,7 +4659,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 1,
   "week": 0,
-  "added": 140
+  "added": 140,
+  "created": "2026-11-18"
  },
  {
   "id": "UClVnd976LV-TNgBajrYSuaw",
@@ -4560,7 +4703,8 @@ window.CHANNELS = [
    "Short 13 Oct 12:35",
    "Short 11 Oct 12:10",
    "Short 8 Oct 12:10"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCSowZNxUnxXxQjk4DtCqi1A",
@@ -4581,7 +4725,8 @@ window.CHANNELS = [
    "19 Nov 07:00, Short 19 Nov 10:00",
    "20 Nov 16:10, Short 20 Nov 19:10",
    "23 Nov 15:20, Short 23 Nov 18:20"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCnhgeTPmXsG2E9xXc0h56LQ",
@@ -4607,7 +4752,8 @@ window.CHANNELS = [
    "Short 15 Oct 12:40",
    "Short 14 Oct 12:40",
    "Short 22 Oct 12:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCKzD1RcWFLKLqJCUXYryztQ",
@@ -4647,7 +4793,8 @@ window.CHANNELS = [
    "Short 7 Oct 12:00",
    "Short 6 Oct 12:00",
    "Short 22 Oct 12:08"
-  ]
+  ],
+  "created": "2023-09-07"
  },
  {
   "id": "UCZOePeQWUz8itr3a2YE3gXA",
@@ -4684,7 +4831,8 @@ window.CHANNELS = [
    "Short 7 Oct 12:10",
    "Short 6 Oct 12:10",
    "Short 5 Oct 12:10"
-  ]
+  ],
+  "created": "2023-09-07"
  },
  {
   "id": "UCGUA84cap7WXEb6gVySjOaA",
@@ -4702,7 +4850,8 @@ window.CHANNELS = [
    "10 Oct 18:10",
    "21 Oct 18:20",
    "19 Nov 11:00, Short 19 Nov 14:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC4yLnebcaIINeMUhhkfYntw",
@@ -4741,7 +4890,8 @@ window.CHANNELS = [
    "Short 7 Oct 12:30",
    "Short 6 Oct 12:30",
    "Short 5 Oct 12:30"
-  ]
+  ],
+  "created": "2023-09-07"
  },
  {
   "id": "UC4kZIrxs5mEBIfSkdz3cUXg",
@@ -4768,7 +4918,8 @@ window.CHANNELS = [
    "Short 16 Oct 12:20",
    "Short 15 Oct 12:20",
    "Short 14 Oct 12:20"
-  ]
+  ],
+  "created": "2023-09-07"
  },
  {
   "id": "UC9EMXFQuoOosiQdylFxG0Zw",
@@ -4810,7 +4961,8 @@ window.CHANNELS = [
    "Short 7 Oct 12:45",
    "Short 6 Oct 12:45",
    "Short 4 Oct 12:45"
-  ]
+  ],
+  "created": "2023-10-20"
  },
  {
   "id": "UC1RNdblJ5syOc2BVIZKZjQg",
@@ -4830,7 +4982,8 @@ window.CHANNELS = [
    "30 Nov 12:40, Short 30 Nov 15:40",
    "Short 14 Oct 12:10",
    "Short 6 Oct 12:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCmKNVqfTfJDfpi5_OM-PKiw",
@@ -4852,7 +5005,8 @@ window.CHANNELS = [
    "2 Dec 17:50, Short 2 Dec 20:50",
    "Short 15 Oct 12:20",
    "Short 14 Oct 12:20"
-  ]
+  ],
+  "created": "2023-08-11"
  },
  {
   "id": "UC8vlcurnavd6nHAq8Dws4lA",
@@ -4876,7 +5030,8 @@ window.CHANNELS = [
    "Short 13 Oct 12:20",
    "Short 10 Oct 12:20",
    "Short 9 Oct 12:20"
-  ]
+  ],
+  "created": "2023-09-07"
  },
  {
   "id": "UC_11VSJAwIYXxig8hH3Y0JQ",
@@ -4907,7 +5062,8 @@ window.CHANNELS = [
    "Short 6 Oct 12:20",
    "Short 5 Oct 12:20",
    "Short 3 Oct 12:20"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UChcMOYcInENxNGIKvDZQZiQ",
@@ -4930,7 +5086,8 @@ window.CHANNELS = [
    "24 Nov 17:45",
    "Short 11 Oct 12:55",
    "Short 5 Oct 12:55"
-  ]
+  ],
+  "created": "2026-09-27"
  },
  {
   "id": "UCBmT9qt1e0y3Tr5SpNrqRww",
@@ -4950,7 +5107,8 @@ window.CHANNELS = [
    "28 Nov 11:30, Short 28 Nov 14:30",
    "2 Dec 06:30, Short 2 Dec 09:30",
    "Short 6 Oct 12:40"
-  ]
+  ],
+  "created": "2023-08-19"
  },
  {
   "id": "UCHn9k1fAwZ7sTXYJq591lTA",
@@ -4965,7 +5123,8 @@ window.CHANNELS = [
   "added": 156,
   "scheduled": [
    "29 Sep 18:40"
-  ]
+  ],
+  "created": "2023-09-07"
  },
  {
   "id": "UCzx288MCYqzPuiF4oTnCYQg",
@@ -4994,7 +5153,8 @@ window.CHANNELS = [
    "29 Nov 10:00",
    "30 Nov 10:00",
    "2 Dec 12:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCyi4IEdtALgUNfn6j-T2mGA",
@@ -5023,7 +5183,8 @@ window.CHANNELS = [
    "29 Nov 10:00",
    "30 Nov 10:00",
    "2 Dec 12:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UC_rTdOJHmT8ShcIqaWirEug",
@@ -5051,7 +5212,8 @@ window.CHANNELS = [
    "29 Nov 12:00",
    "30 Nov 12:00",
    "2 Dec 12:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UC6wFKzusNcSPLpfmBxWqeYQ",
@@ -5078,7 +5240,8 @@ window.CHANNELS = [
    "29 Nov 07:00",
    "30 Nov 12:00",
    "2 Dec 18:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCRCshNJyBNAQo30QvLRma7w",
@@ -5106,7 +5269,8 @@ window.CHANNELS = [
    "29 Nov 18:00",
    "30 Nov 12:00",
    "2 Dec 18:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCYftfFf2fl24jXxnbDnwFHA",
@@ -5132,7 +5296,8 @@ window.CHANNELS = [
    "27 Nov 07:30",
    "28 Nov 09:00",
    "29 Nov 07:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCmlsVIbja531hGrugGED4bA",
@@ -5157,7 +5322,8 @@ window.CHANNELS = [
    "28 Nov 10:00",
    "29 Nov 18:00",
    "2 Dec 10:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCOXmMApivtkYKdObRtz2yYw",
@@ -5185,7 +5351,8 @@ window.CHANNELS = [
    "28 Nov 12:00",
    "30 Nov 18:00",
    "2 Dec 18:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCzQyLW3Np6nAsuw6aaqvlwQ",
@@ -5210,7 +5377,8 @@ window.CHANNELS = [
    "30 Nov 10:00",
    "3 Dec 07:00",
    "14 Nov 18:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UC1bMuxakFefZpct_HMFD9Dg",
@@ -5234,7 +5402,8 @@ window.CHANNELS = [
    "29 Nov 12:00",
    "30 Nov 10:00",
    "2 Dec 18:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCZJ2UcLYH7XJNzw6fR-YBkg",
@@ -5257,7 +5426,8 @@ window.CHANNELS = [
    "28 Nov 09:00",
    "29 Nov 12:00",
    "2 Dec 10:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UC6im2UxUbXyB6dniNdrTPHQ",
@@ -5280,7 +5450,8 @@ window.CHANNELS = [
    "28 Nov 10:00",
    "30 Nov 07:40",
    "3 Dec 07:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCy47y8UZs82nj2jP5VK8o3w",
@@ -5303,7 +5474,8 @@ window.CHANNELS = [
    "28 Nov 09:00",
    "30 Nov 12:00",
    "2 Dec 10:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCQxHCe1ID7v-QqLHWTKAT1w",
@@ -5358,7 +5530,8 @@ window.CHANNELS = [
    "29 Nov 18:00",
    "30 Nov 18:00",
    "2 Dec 18:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCDgd9l-bVAwTixCOsfDyb-w",
@@ -5385,7 +5558,8 @@ window.CHANNELS = [
    "29 Nov 07:00",
    "30 Nov 07:40",
    "2 Dec 12:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCUn5BOikG5oF9RflXhXbAsg",
@@ -5410,7 +5584,8 @@ window.CHANNELS = [
    "28 Nov 10:00",
    "30 Nov 18:00",
    "2 Dec 12:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UC8RmfIlvsBhG6VQo2_EgL5A",
@@ -5438,7 +5613,8 @@ window.CHANNELS = [
    "28 Nov 10:00",
    "29 Nov 07:00",
    "2 Dec 10:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCls-W6EwKgRY7_4ctdMY5tQ",
@@ -5463,7 +5639,8 @@ window.CHANNELS = [
    "29 Nov 10:00",
    "30 Nov 07:40",
    "3 Dec 07:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UC81p6dmw29Av54JMNa7EZuA",
@@ -5477,7 +5654,8 @@ window.CHANNELS = [
   "added": 176,
   "scheduled": [
    "au3; Crusade Classics or The Global Desk - unconfirmed"
-  ]
+  ],
+  "created": "2026-06-17"
  },
  {
   "id": "UCuBLv_Q6rUsL89vOqlg7xgA",
@@ -5521,7 +5699,8 @@ window.CHANNELS = [
    "23 Nov 19:55",
    "23 Nov 21:08",
    "24 Nov 22:00"
-  ]
+  ],
+  "created": "2026-09-17"
  },
  {
   "id": "UC0uzFufMIG-JJgASebbGKqA",
@@ -5536,7 +5715,8 @@ window.CHANNELS = [
   "added": 179,
   "scheduled": [
    "19 Nov 06:00, Short 19 Nov 09:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC5tKPAOeBrPh_m_FbYfYBXQ",
@@ -5551,7 +5731,8 @@ window.CHANNELS = [
   "added": 180,
   "scheduled": [
    "19 Nov 07:30, Short 19 Nov 10:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC2jPD0LYVnMd5_xuVSlk-4A",
@@ -5567,7 +5748,8 @@ window.CHANNELS = [
   "scheduled": [
    "19 Nov 08:00, Short 19 Nov 11:00",
    "Short 20 Nov 15:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCUTy6KRlWMVNfTvjRYpzPSA",
@@ -5582,7 +5764,8 @@ window.CHANNELS = [
   "added": 182,
   "scheduled": [
    "19 Nov 08:30, Short 19 Nov 11:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC2fl_FLPNSs5fgMtctlEoEg",
@@ -5597,7 +5780,8 @@ window.CHANNELS = [
   "added": 183,
   "scheduled": [
    "19 Nov 10:00, Short 19 Nov 13:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCtCcqt2QmezcP58LG_bC0GQ",
@@ -5612,7 +5796,8 @@ window.CHANNELS = [
   "added": 184,
   "scheduled": [
    "19 Nov 10:30, Short 19 Nov 13:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC0ycz5kPnTWlm8Bx--s7VRA",
@@ -5627,7 +5812,8 @@ window.CHANNELS = [
   "added": 185,
   "scheduled": [
    "Short 20 Nov 10:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCsELWY4qOjunIFfaTSqLU5w",
@@ -5642,7 +5828,8 @@ window.CHANNELS = [
   "added": 186,
   "scheduled": [
    "Short 20 Nov 10:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCLL3DxfCbatloF56doMR5gA",
@@ -5657,7 +5844,8 @@ window.CHANNELS = [
   "added": 187,
   "scheduled": [
    "Short 20 Nov 11:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCpXeBKWwIT4CNNpWNVSkb5g",
@@ -5672,7 +5860,8 @@ window.CHANNELS = [
   "added": 188,
   "scheduled": [
    "Short 20 Nov 11:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCmbbavhZR9-C9rSfXpN8KAA",
@@ -5688,7 +5877,8 @@ window.CHANNELS = [
   "scheduled": [
    "Short 20 Nov 13:00",
    "29 Nov 11:00, Short 29 Nov 14:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCX8B3eLB-WtNZgflYe9msfw",
@@ -5704,7 +5894,8 @@ window.CHANNELS = [
   "scheduled": [
    "Short 20 Nov 13:30",
    "29 Nov 11:30, Short 29 Nov 14:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCZCYExuDqlV_j8z0SCb9d8w",
@@ -5719,7 +5910,8 @@ window.CHANNELS = [
   "added": 191,
   "scheduled": [
    "Short 20 Nov 14:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCb7PQruB7jr-IvzgtphDYDQ",
@@ -5734,7 +5926,8 @@ window.CHANNELS = [
   "added": 192,
   "scheduled": [
    "Short 20 Nov 14:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC2V1xMo25X-0Cfgb4dSBogQ",
@@ -5750,7 +5943,8 @@ window.CHANNELS = [
   "scheduled": [
    "Short 20 Nov 15:00",
    "Short 21 Nov 17:15"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC3GDLUrwgpv2dtXgLM-0kbw",
@@ -5765,7 +5959,8 @@ window.CHANNELS = [
   "added": 194,
   "scheduled": [
    "Short 20 Nov 16:00"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCD1_-BxlMubpaKu9uxShpRw",
@@ -5780,7 +5975,8 @@ window.CHANNELS = [
   "added": 195,
   "scheduled": [
    "Short 20 Nov 18:40"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCXzc0QkrxzbwIRmulP91ipQ",
@@ -5795,7 +5991,8 @@ window.CHANNELS = [
   "added": 196,
   "scheduled": [
    "Short 20 Nov 18:50"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCvnbsE2fugFRIFX0xjrQUGg",
@@ -5810,7 +6007,8 @@ window.CHANNELS = [
   "added": 197,
   "scheduled": [
    "Short 20 Nov 21:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCkcpDnYNClbcdiL2c0fK4fw",
@@ -5826,7 +6024,8 @@ window.CHANNELS = [
   "scheduled": [
    "Short 20 Nov 21:30",
    "29 Nov 10:45, Short 29 Nov 13:45"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCVQcIMocwhGGRz_WGF0eOMw",
@@ -5843,7 +6042,8 @@ window.CHANNELS = [
    "Short 20 Nov 21:30",
    "Short 22 Nov 17:15",
    "23 Nov 07:30"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCPfEgeLY3qawAh2BQ63lYBA",
@@ -5858,7 +6058,8 @@ window.CHANNELS = [
   "added": 200,
   "scheduled": [
    "Short 20 Nov 18:02"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCaVQQZavhWK0XBoIX3OcJQA",
@@ -5873,7 +6074,8 @@ window.CHANNELS = [
   "added": 201,
   "scheduled": [
    "Short 20 Nov 18:13"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC666T1iW8jZoxLeVgHP8XAA",
@@ -5888,7 +6090,8 @@ window.CHANNELS = [
   "added": 202,
   "scheduled": [
    "Short 20 Nov 18:24"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC4ohennwGIOMZSSP9etnOIg",
@@ -5903,7 +6106,8 @@ window.CHANNELS = [
   "added": 203,
   "scheduled": [
    "Short 20 Nov 18:36"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCv6MAV3a1SQf4O7Sx-Nb7xQ",
@@ -5918,7 +6122,8 @@ window.CHANNELS = [
   "added": 204,
   "scheduled": [
    "Short 20 Nov 18:46"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCUkxxzA36D2KrV1_uJDw9ew",
@@ -5933,7 +6138,8 @@ window.CHANNELS = [
   "added": 205,
   "scheduled": [
    "Short 20 Nov 18:57"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCbmBsmumns8sQtnmDjL31mA",
@@ -5948,7 +6154,8 @@ window.CHANNELS = [
   "added": 206,
   "scheduled": [
    "Short 20 Nov 19:08"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UC3TuyKP1A32XxjVjwy1Dopw",
@@ -5963,7 +6170,8 @@ window.CHANNELS = [
   "added": 207,
   "scheduled": [
    "Short 20 Nov 19:19"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCPVj1fH6Dh1Ahty-5HxX2Dw",
@@ -5982,7 +6190,8 @@ window.CHANNELS = [
    "26 Nov 16:00, Short 26 Nov 19:00",
    "28 Nov 13:30, Short 28 Nov 16:30",
    "30 Nov 17:30, Short 30 Nov 20:30"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UClNATa0IRpLkNprWW9n06yQ",
@@ -5999,7 +6208,8 @@ window.CHANNELS = [
    "22 Nov 11:30, Short 22 Nov 14:30",
    "29 Nov 12:15, Short 29 Nov 15:15",
    "1 Dec 14:40, Short 1 Dec 17:40"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCJVkM1JI1ufia2sGQKAMnMg",
@@ -6017,7 +6227,8 @@ window.CHANNELS = [
    "23 Nov 18:00, Short 24 Nov 09:00",
    "29 Nov 15:30, Short 29 Nov 18:30",
    "1 Dec 15:40, Short 1 Dec 18:40"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCYnNrA8eyn1xWCy03cmvWsQ",
@@ -6035,7 +6246,8 @@ window.CHANNELS = [
    "23 Nov 18:15, Short 24 Nov 09:15",
    "28 Nov 10:45, Short 28 Nov 13:45",
    "30 Nov 16:10, Short 30 Nov 19:10"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCMuUfzWaIKbWrAGfZMnGLZQ",
@@ -6053,7 +6265,8 @@ window.CHANNELS = [
    "23 Nov 18:30, Short 24 Nov 09:30",
    "28 Nov 15:10, Short 28 Nov 18:10",
    "30 Nov 19:40, Short 30 Nov 21:30"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCc7-EOYc_JaV3LqiIxUACCQ",
@@ -6070,7 +6283,8 @@ window.CHANNELS = [
    "22 Nov 13:00, Short 22 Nov 16:00",
    "23 Nov 19:00, Short 24 Nov 09:45",
    "28 Nov 15:50, Short 28 Nov 18:50"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCkC6zPd1i2ekFBAG3mEOccg",
@@ -6088,7 +6302,8 @@ window.CHANNELS = [
    "23 Nov 19:30, Short 24 Nov 10:00",
    "29 Nov 14:40, Short 29 Nov 17:40",
    "1 Dec 16:10, Short 1 Dec 19:10"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCtDveNF81LugH7HCpo47h7w",
@@ -6106,7 +6321,8 @@ window.CHANNELS = [
    "23 Nov 20:00, Short 24 Nov 10:15",
    "29 Nov 13:10, Short 29 Nov 16:10",
    "1 Dec 15:20, Short 1 Dec 18:20"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCn6LOqCpKASNMcMW_fJZP5A",
@@ -6123,7 +6339,8 @@ window.CHANNELS = [
    "22 Nov 13:30, Short 22 Nov 16:30",
    "23 Nov 17:40, Short 24 Nov 10:30",
    "29 Nov 14:20, Short 29 Nov 17:20"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCiJsDUNuluAfRRgWyvecegQ",
@@ -6141,7 +6358,8 @@ window.CHANNELS = [
    "23 Nov 17:50, Short 24 Nov 10:45",
    "29 Nov 16:10, Short 29 Nov 19:10",
    "1 Dec 16:30, Short 1 Dec 19:30"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCX2X6huiLLxqMuG6zH6XVUQ",
@@ -6158,7 +6376,8 @@ window.CHANNELS = [
    "22 Nov 13:50, Short 22 Nov 16:50",
    "29 Nov 11:45, Short 29 Nov 14:45",
    "1 Dec 14:20, Short 1 Dec 17:20"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCiYupMFN-TYAyCalpP8Xmfg",
@@ -6175,7 +6394,8 @@ window.CHANNELS = [
    "23 Nov 11:30, Short 23 Nov 14:30",
    "28 Nov 14:30, Short 28 Nov 17:30",
    "30 Nov 19:00, Short 30 Nov 21:30"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UC_SokwH0yIMPYE07FNm-Pjw",
@@ -6192,7 +6412,8 @@ window.CHANNELS = [
    "23 Nov 12:00, Short 23 Nov 15:00",
    "29 Nov 16:20, Short 29 Nov 19:20",
    "1 Dec 14:50, Short 1 Dec 17:50"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCQ8m5jDBvcBxTia3MFDsW2Q",
@@ -6209,7 +6430,8 @@ window.CHANNELS = [
    "23 Nov 12:15, Short 23 Nov 15:15",
    "29 Nov 16:30, Short 29 Nov 19:30",
    "1 Dec 17:20, Short 1 Dec 20:20"
-  ]
+  ],
+  "created": "2026-09-23"
  },
  {
   "id": "UCphWqNZ7BMta5d1J-48U2Eg",
@@ -6226,7 +6448,8 @@ window.CHANNELS = [
    "29 Nov 10:00",
    "30 Nov 07:40",
    "3 Dec 07:00"
-  ]
+  ],
+  "created": "2026-10-06"
  },
  {
   "id": "UCnOJnMgfHlBYAZt-IXMOUsg",
@@ -6241,7 +6464,8 @@ window.CHANNELS = [
   "added": 223,
   "scheduled": [
    "1 Dec 13:50, Short 1 Dec 16:50"
-  ]
+  ],
+  "created": "2026-09-19"
  },
  {
   "id": "UCpgHE7sK6YEVwKt7IyQlSBQ",
@@ -6252,7 +6476,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 224
+  "added": 224,
+  "created": "2026-09-17"
  },
  {
   "id": "UChAcCPVwHES8nJf7Kk2p57A",
@@ -6263,7 +6488,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 225
+  "added": 225,
+  "created": "2026-09-17"
  },
  {
   "id": "UCP_E2esfxZ_uCOJxwz6xqsg",
@@ -6274,7 +6500,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 226
+  "added": 226,
+  "created": "2026-09-17"
  },
  {
   "id": "UC9qpNVx6pPnlNk0EQl8RNDA",
@@ -6285,7 +6512,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 227
+  "added": 227,
+  "created": "2026-09-17"
  },
  {
   "id": "UC_rBJ6m9a0mc0ywEqlQFXPw",
@@ -6296,7 +6524,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 228
+  "added": 228,
+  "created": "2026-09-17"
  },
  {
   "id": "UCrhezfAlcOxXQ1o9dByozFQ",
@@ -6307,7 +6536,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 229
+  "added": 229,
+  "created": "2026-09-17"
  },
  {
   "id": "UCQmX0l0R4gs9TabnW8BPkVQ",
@@ -6318,7 +6548,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 230
+  "added": 230,
+  "created": "2026-09-17"
  },
  {
   "id": "UCrzkeuYTiuqGf754MYthliw",
@@ -6329,7 +6560,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 231
+  "added": 231,
+  "created": "2026-09-17"
  },
  {
   "id": "UCKjeDhw37nVvnTFrwMv4u7Q",
@@ -6340,7 +6572,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 232
+  "added": 232,
+  "created": "2026-09-17"
  },
  {
   "id": "UCa6xuwvhICLmZ0AxR6h42Vg",
@@ -6351,7 +6584,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 233
+  "added": 233,
+  "created": "2026-09-17"
  },
  {
   "id": "UCBJac-E8rhX08ixu1Npo2bA",
@@ -6362,7 +6596,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 234
+  "added": 234,
+  "created": "2026-09-17"
  },
  {
   "id": "UC1b7qThonWQ4zBG0NBOMAvQ",
@@ -6373,7 +6608,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 235
+  "added": 235,
+  "created": "2026-09-17"
  },
  {
   "id": "UChm11PMgdz1rgAnQyH0VxDQ",
@@ -6384,7 +6620,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 236
+  "added": 236,
+  "created": "2026-09-17"
  },
  {
   "id": "UC57e7FUbns-7hjp2SEPYu5g",
@@ -6395,7 +6632,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 237
+  "added": 237,
+  "created": "2026-09-23"
  },
  {
   "id": "UCtbVSZqNvACoHNtGMZruWuQ",
@@ -6406,7 +6644,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 238
+  "added": 238,
+  "created": "2026-09-17"
  },
  {
   "id": "UCacTX254VHJwq3RfFwGkMrg",
@@ -6418,7 +6657,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 239
+  "added": 239,
+  "created": "2026-09-19"
  },
  {
   "id": "UCe5tcUnPx2GTaXffqFxLYjg",
@@ -6430,7 +6670,8 @@ window.CHANNELS = [
   "views": 2,
   "subs": 0,
   "week": 0,
-  "added": 240
+  "added": 240,
+  "created": "2026-09-19"
  },
  {
   "id": "UCCpRiEzwMxxs78jiyETKp3A",
@@ -6442,7 +6683,8 @@ window.CHANNELS = [
   "views": 70,
   "subs": 0,
   "week": 0,
-  "added": 241
+  "added": 241,
+  "created": "2026-09-19"
  },
  {
   "id": "UCUCPz4XJrwSf_Pu0H4wwQDA",
@@ -6453,7 +6695,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 242
+  "added": 242,
+  "created": "2026-09-27"
  },
  {
   "id": "UCkKhRgGU0SMLUg5ugr_8K1A",
@@ -6464,7 +6707,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 243
+  "added": 243,
+  "created": "2026-09-27"
  },
  {
   "id": "UCfqT5ySpWEoO3U7DIyPifZg",
@@ -6475,7 +6719,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 244
+  "added": 244,
+  "created": "2026-09-27"
  },
  {
   "id": "UCl4_8BjtcsejVRIU0EX1PDQ",
@@ -6487,7 +6732,8 @@ window.CHANNELS = [
   "views": 213,
   "subs": 2,
   "week": 30,
-  "added": 245
+  "added": 245,
+  "created": "2026-09-17"
  },
  {
   "id": "UC8QBY6nBohgZXwfylk8G5lQ",
@@ -6498,7 +6744,8 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 246
+  "added": 246,
+  "created": "2026-09-27"
  },
  {
   "id": "UCD5aPN9phbY_RUk21Sk1dSA",
@@ -6509,7 +6756,8 @@ window.CHANNELS = [
   "views": 42539,
   "subs": 1700,
   "week": 0,
-  "added": 247
+  "added": 247,
+  "created": "2023-02-09"
  },
  {
   "id": "UCG04MGVqWh1fdGTrCxRQYoA",
@@ -6520,7 +6768,8 @@ window.CHANNELS = [
   "views": 16067,
   "subs": 1340,
   "week": 0,
-  "added": 249
+  "added": 249,
+  "created": "2025-04-02"
  },
  {
   "id": "UCFGyvU-4dEcgj-sHucJC3iQ",
@@ -6531,7 +6780,8 @@ window.CHANNELS = [
   "views": 4834,
   "subs": 1120,
   "week": 0,
-  "added": 250
+  "added": 250,
+  "created": "2025-04-02"
  },
  {
   "id": "UCqCPZBYsAPQmy3OpjXbpPew",
@@ -6542,7 +6792,8 @@ window.CHANNELS = [
   "views": 33286,
   "subs": 9650,
   "week": 0,
-  "added": 251
+  "added": 251,
+  "created": "2023-08-11"
  },
  {
   "id": "UCtWPGWebBFM3kwz5C9319Bg",
@@ -6554,7 +6805,8 @@ window.CHANNELS = [
   "views": 1671,
   "subs": 33,
   "week": 0,
-  "added": 252
+  "added": 252,
+  "created": "2024-01-26"
  },
  {
   "id": "UCDuBqDQ3LXblWciwvWeDt4Q",
@@ -6565,7 +6817,8 @@ window.CHANNELS = [
   "views": 1851,
   "subs": 41,
   "week": 0,
-  "added": 253
+  "added": 253,
+  "created": "2021-11-26"
  },
  {
   "id": "UCKdSWu35fDrLuKZq8PE0ETw",
@@ -6576,6 +6829,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 1,
   "week": 0,
-  "added": 254
+  "added": 254,
+  "created": "2026-09-27"
  }
 ];

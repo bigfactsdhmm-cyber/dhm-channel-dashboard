@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T05:52:34.931Z",
- "data_updated": "2026-12-03T05:52:34.810Z",
+ "generated": "2026-12-03T06:12:31.509Z",
+ "data_updated": "2026-12-03T06:12:31.402Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,8 +10,8 @@
   "subscribers": 543565,
   "views": 20793042,
   "videos": 12774,
-  "videos_this_week": 758,
-  "videos_scheduled": 110
+  "videos_this_week": 757,
+  "videos_scheduled": 109
  },
  "channels": [
   {
@@ -478,7 +478,7 @@
    "subscribers": 9,
    "views": 3123,
    "videos": 23,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1931,7 +1931,7 @@
    "views": 3913,
    "videos": 46,
    "videos_this_week": 8,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {

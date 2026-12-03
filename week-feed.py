@@ -9,7 +9,7 @@ taken at `api_at`) plus the feed videos published since then, so the total grows
 API refreshes.
 Prints "changed: N" (channels whose number moved).
 """
-import json, os, re, urllib.request
+import html, json, os, re, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
@@ -28,9 +28,15 @@ def feed_week(cid):
         return None
     entries = re.findall(r"<entry>.*?<published>([^<]+)</published>", xml, re.S)
     times = [datetime.fromisoformat(t) for t in entries]
+    # each video's id, title, publish time and views, for the "Most viewed videos" tab
+    vids = [dict(id=v, title=html.unescape(t), at=p[:10], views=int(n)) for v, t, p, n in re.findall(
+        r"<entry>.*?<yt:videoId>([^<]+)</yt:videoId>.*?<title>([^<]*)</title>.*?<published>([^<]+)</published>"
+        r".*?<media:statistics views=\"(\d+)\"", xml, re.S)]
+    FEEDVIDS[cid] = vids
     return sum(since <= t <= now for t in times), len(times), times
 
 
+FEEDVIDS = {}
 stats = json.load(open(STATS))
 official = json.load(open(OFFICIAL))
 ids = [i for i in stats if re.fullmatch(r"UC[\w-]{22}", i)] + [o["id"] for o in official]
@@ -75,6 +81,13 @@ for o in official:
     update(o, o["id"])
 json.dump(stats, open(STATS, "w"), indent=1)
 json.dump(official, open(OFFICIAL, "w"), indent=1)
+# feed videos per channel; a channel whose feed could not be read keeps its last list
+try:
+    keep = json.load(open(os.path.join(HERE, "data/feed-videos.json")))
+except Exception:
+    keep = {}
+keep.update(FEEDVIDS)
+json.dump(keep, open(os.path.join(HERE, "data/feed-videos.json"), "w"))
 total = sum(r.get("week") or 0 for r in stats.values()) + sum(o.get("week") or 0 for o in official)
 vids = sum(r.get("videos") or 0 for r in stats.values()) + sum(o.get("videos") or 0 for o in official)
 print(f"week from feeds: {len(ids) - failed} channels read, {failed} failed, total {total}, videos published {vids}")

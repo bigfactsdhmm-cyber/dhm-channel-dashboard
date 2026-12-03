@@ -11,3 +11,7 @@
 /all         /#all                          302
 /tv          /?tv                           302
 /verified    /#verified-channels             302
+/subscribers /#most-subscribers             302
+/top-videos  /#most-viewed-videos           302
+/monetization /#monetization                 302
+/newest      /#newest-channels              302

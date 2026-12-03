@@ -290,6 +290,30 @@ const keysOf = c => [c.id, (c.url.match(/@[^/?]+/) || [''])[0]].filter(Boolean).
 const notInGrok = createdCount(grok) ? channels.filter(c => !keysOf(c).some(k => grokKeys.has(k))) : [];
 const createdTotal = Math.max(created + notInGrok.length, channels.length);
 if (notInGrok.length) console.error(`  + ${notInGrok.length} channels not in Grok's list counted as created: ${notInGrok.map(c => c.name.trim()).join(', ')}`);
+// Most viewed videos, monetized channels and channel join dates (Most viewed videos / Monetization /
+// Newest channels tabs). data/live/ copies win, as above, for copies that keep their own data files.
+const createdAt = { ...await readJson('./data/created.json', {}), ...await readJson('./data/live/created.json', {}) };
+const monet = await readJson('./data/live/monetized.json', null) || await readJson('./data/monetized.json', { checked: '', seen: {} });
+const feedVids = await readJson('./data/live/feed-videos.json', null) || await readJson('./data/feed-videos.json', {});
+const chanInfo = new Map([
+  ...channels.map(c => [c.id, { name: c.name.trim(), official: false }]),
+  ...officialList.map(o => [o.id, { name: o.name.trim(), official: true }]),
+]);
+const vidBest = new Map();
+const addVid = (cid, v) => {
+  const info = chanInfo.get(cid);
+  if (!info || !v?.id) return;
+  const old = vidBest.get(v.id);
+  if (!old || v.views > old.views) vidBest.set(v.id, { id: v.id, title: v.title, views: v.views, at: v.at, channel: info.name, official: info.official });
+};
+for (const [cid, list] of Object.entries(feedVids)) for (const v of list) addVid(cid, v);
+for (const [cid, r] of Object.entries(apiStats)) for (const v of r.top || []) addVid(cid, v);
+for (const o of officialList) for (const v of o.top || []) addVid(o.id, v);
+const ranked = [...vidBest.values()].sort((a, b) => b.views - a.views);
+const topVideos = [...ranked.filter(v => !v.official).slice(0, 50), ...ranked.filter(v => v.official).slice(0, 20)];
+for (const c of channels) { const d = apiStats[c.id]?.created || createdAt[c.id]; if (d) c.created = d; }
+for (const o of officialList) { const d = o.created || createdAt[o.id]; if (d) o.created = d; delete o.top; }
+const monetized = { checked: monet.checked, ids: Object.keys(monet.seen || {}) };
 // "Verified channels" tab: YouTube's tick (verified.py), the hand-kept phone-verified list, and the
 // channels whose uploads Grok's sheet records as blocked by YouTube's phone check.
 const tickData = await readJson('./data/live/verified.json', null) || await readJson('./data/verified.json', { checked: '', ids: {} });
@@ -302,7 +326,7 @@ const verified = {
   phoneCheck: Object.entries(held.channels).filter(([, why]) => why['phone check']).map(([name]) => name.trim()),
 };
 await writeFile(new URL('./channels.js', import.meta.url),
-  `window.CREATED = ${createdTotal};\nwindow.PLATFORMS = ${JSON.stringify(platformList)};\nwindow.OFFICIAL = ${JSON.stringify(officialList)};\nwindow.PENDING = [];\nwindow.VERIFIED = ${JSON.stringify(verified)};\nwindow.CATEGORIES = ${JSON.stringify(categories)};\nwindow.HELD = ${JSON.stringify(heldOnly)};\nwindow.UPDATED = ${JSON.stringify(new Date().toISOString())};\nwindow.LOG_UPDATED = ${JSON.stringify(held.updated || '')};\nwindow.CHANNELS = ${JSON.stringify(channels, null, 1)};\n`);
+  `window.CREATED = ${createdTotal};\nwindow.PLATFORMS = ${JSON.stringify(platformList)};\nwindow.OFFICIAL = ${JSON.stringify(officialList)};\nwindow.PENDING = [];\nwindow.VERIFIED = ${JSON.stringify(verified)};\nwindow.TOPVIDEOS = ${JSON.stringify(topVideos)};\nwindow.MONETIZED = ${JSON.stringify(monetized)};\nwindow.CATEGORIES = ${JSON.stringify(categories)};\nwindow.HELD = ${JSON.stringify(heldOnly)};\nwindow.UPDATED = ${JSON.stringify(new Date().toISOString())};\nwindow.LOG_UPDATED = ${JSON.stringify(held.updated || '')};\nwindow.CHANNELS = ${JSON.stringify(channels, null, 1)};\n`);
 const waiting = new Set([...order, ...Object.keys(held.channels)].map(norm));
 const unfiled = [...categoryOf.keys()].filter(k => !channels.some(c => norm(c.name) === k) && !waiting.has(k));
 if (unfiled.length) console.error(`  ! categories.txt names not on the page: ${unfiled.join(', ')}`);
