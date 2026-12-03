@@ -1,7 +1,7 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T09:46:08.944Z",
- "data_updated": "2026-12-03T09:46:08.816Z",
+ "generated": "2026-12-03T10:19:41.459Z",
+ "data_updated": "2026-12-03T10:19:41.309Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543708,
   "views": 20826820,
-  "videos": 12753,
-  "videos_this_week": 771,
+  "videos": 12755,
+  "videos_this_week": 767,
   "videos_scheduled": 99
  },
  "channels": [
@@ -538,7 +538,7 @@
    "subscribers": 313,
    "views": 72059,
    "videos": 28,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -802,7 +802,7 @@
    "subscribers": 11,
    "views": 2982,
    "videos": 24,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1041,8 +1041,8 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 32,
    "views": 9760,
-   "videos": 49,
-   "videos_this_week": 8,
+   "videos": 51,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1726,7 +1726,7 @@
    "subscribers": 48,
    "views": 7201,
    "videos": 47,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2230,7 +2230,7 @@
    "subscribers": 41,
    "views": 35705,
    "videos": 40,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2266,7 +2266,7 @@
    "subscribers": 2,
    "views": 2025,
    "videos": 30,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2410,7 +2410,7 @@
    "subscribers": 2,
    "views": 265,
    "videos": 21,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
