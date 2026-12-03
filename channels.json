@@ -1,17 +1,17 @@
 {
  "source": "https://dhmm-youtube-channels.netlify.app",
- "generated": "2026-12-03T10:52:59.426Z",
- "data_updated": "2026-12-03T10:52:59.283Z",
+ "generated": "2026-12-03T11:26:18.060Z",
+ "data_updated": "2026-12-03T11:26:17.920Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543708,
-  "views": 20826820,
-  "videos": 12760,
-  "videos_this_week": 769,
-  "videos_scheduled": 98
+  "views": 20826821,
+  "videos": 12761,
+  "videos_this_week": 766,
+  "videos_scheduled": 97
  },
  "channels": [
   {
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1930,
+   "views": 1931,
    "videos": 199,
    "videos_this_week": 1,
    "scheduled": 0,
@@ -826,7 +826,7 @@
    "subscribers": 24,
    "views": 7738,
    "videos": 57,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 85,
    "views": 53766,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 11,
-   "scheduled": 10,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -1630,7 +1630,7 @@
    "subscribers": 16,
    "views": 6997,
    "videos": 58,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 10,
    "ministers": ""
   },
@@ -1762,7 +1762,7 @@
    "subscribers": 91,
    "views": 23264,
    "videos": 24,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
