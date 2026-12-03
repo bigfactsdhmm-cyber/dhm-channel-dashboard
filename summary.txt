@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://dhmm-youtube-channels.netlify.app   (full data: https://dhmm-youtube-channels.netlify.app/channels.json , spreadsheet: https://dhmm-youtube-channels.netlify.app/channels.csv)
-Generated: 2026-12-03T03:07:27.574Z   Numbers refreshed: 2026-12-03T03:07:27.451Z   Upload log: 2026-12-03 01:08 Accra
+Generated: 2026-12-03T03:40:24.480Z   Numbers refreshed: 2026-12-03T03:40:24.363Z   Upload log: 2026-12-03 01:08 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,565
   Views: 20,793,041
-  Videos on YouTube: 12,756
-  Videos posted in the last 7 days: 741
+  Videos on YouTube: 12,761
+  Videos posted in the last 7 days: 746
   Videos scheduled (go-live time still ahead): 48
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,040 subscribers, 18,972,165 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,603 views, 1 videos this week
-  Fan channels: 145 channels, 48,939 subscribers, 1,577,634 views, 496 videos this week
+  Fan channels: 145 channels, 48,939 subscribers, 1,577,634 views, 501 videos this week
   Men of God channels: 12 channels, 154 subscribers, 44,653 views, 45 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,026 subscribers, 57,321 views, 33 videos this week
   Camps channels: 40 channels, 29 subscribers, 4,936 views, 18 videos this week
@@ -49,13 +49,13 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Lovely Diamond (Lovely Diamond channels): 30
   2. Dag Heward-Mills (Official YouTube channels): 14
   3. Glorious Impartation (Fan channels): 11
-  4. Evangelism By Fire (Fan channels): 10
-  5. Word Signs Wonders (Fan channels): 10
-  6. Called and Chosen (Fan channels): 10
+  4. Called and Chosen (Fan channels): 11
+  5. Evangelism By Fire (Fan channels): 10
+  6. Word Signs Wonders (Fan channels): 10
   7. Many Are Called (Fan channels): 10
   8. Revival Watch TV (Fan channels): 10
   9. WorldScope News (Christian Gist channels): 10
-  10. Rock of Ages TV (Fan channels): 9
+  10. Eagles Rising (Fan channels): 9
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
