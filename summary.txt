@@ -1,20 +1,20 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-03T14:37:55.176Z   Numbers refreshed: 2026-12-03T14:37:55.031Z   Upload log: 2026-12-03 05:11 Accra
+Generated: 2026-12-03T15:13:23.533Z   Numbers refreshed: 2026-12-03T15:13:23.382Z   Upload log: 2026-12-03 05:11 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,712
-  Views: 20,829,768
+  Views: 20,829,771
   Videos on YouTube: 12,773
-  Videos posted in the last 7 days: 756
+  Videos posted in the last 7 days: 753
   Videos scheduled (go-live time still ahead): 90
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,160 subscribers, 18,989,437 views, 13 videos this week
-  Alternative Platforms: 19 channels, 2,308 subscribers, 88,612 views, 1 videos this week
-  Fan channels: 145 channels, 48,960 subscribers, 1,593,504 views, 515 videos this week
-  Men of God channels: 12 channels, 159 subscribers, 46,570 views, 43 videos this week
+  Alternative Platforms: 19 channels, 2,308 subscribers, 88,615 views, 1 videos this week
+  Fan channels: 145 channels, 48,960 subscribers, 1,593,504 views, 513 videos this week
+  Men of God channels: 12 channels, 159 subscribers, 46,570 views, 42 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,801 views, 36 videos this week
   Camps channels: 40 channels, 29 subscribers, 5,000 views, 18 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 393 views, 24 videos this week
@@ -51,11 +51,11 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   3. Glorious Impartation (Fan channels): 12
   4. Eagles Rising (Fan channels): 12
   5. Pastors and Leaders Channel (Fan channels): 12
-  6. Word Alive Daily (Fan channels): 11
-  7. Revival Watch TV (Fan channels): 11
-  8. Evangelism By Fire (Fan channels): 10
-  9. Kingdom Minded (Fan channels): 10
-  10. Let It Flow (FLOW Prayer Meeting channels): 10
+  6. Revival Watch TV (Fan channels): 11
+  7. Evangelism By Fire (Fan channels): 10
+  8. Kingdom Minded (Fan channels): 10
+  9. Let It Flow (FLOW Prayer Meeting channels): 10
+  10. Word Signs Wonders (Fan channels): 10
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)

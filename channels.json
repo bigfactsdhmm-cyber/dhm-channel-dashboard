@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-03T14:37:55.176Z",
- "data_updated": "2026-12-03T14:37:55.031Z",
+ "generated": "2026-12-03T15:13:23.533Z",
+ "data_updated": "2026-12-03T15:13:23.382Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543712,
-  "views": 20829768,
+  "views": 20829771,
   "videos": 12773,
-  "videos_this_week": 756,
+  "videos_this_week": 753,
   "videos_scheduled": 90
  },
  "channels": [
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1932,
+   "views": 1933,
    "videos": 199,
    "videos_this_week": 1,
    "scheduled": 0,
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11556,
+   "views": 11558,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -346,7 +346,7 @@
    "subscribers": 32,
    "views": 8627,
    "videos": 56,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -694,7 +694,7 @@
    "subscribers": 24,
    "views": 5343,
    "videos": 27,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -2038,7 +2038,7 @@
    "subscribers": 14,
    "views": 5020,
    "videos": 52,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 6,
    "ministers": ""
   },
