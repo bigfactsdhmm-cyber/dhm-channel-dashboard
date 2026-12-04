@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T20:04:05.100Z",
- "data_updated": "2026-12-04T20:04:04.967Z",
- "upload_log_updated": "2026-12-04 19:22 Accra",
+ "generated": "2026-12-04T20:37:10.209Z",
+ "data_updated": "2026-12-04T20:37:10.074Z",
+ "upload_log_updated": "2026-12-04 20:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543754,
   "views": 20887817,
-  "videos": 12904,
-  "videos_this_week": 831,
-  "videos_scheduled": 177
+  "videos": 12909,
+  "videos_this_week": 833,
+  "videos_scheduled": 174
  },
  "channels": [
   {
@@ -550,7 +550,7 @@
    "subscribers": 2860,
    "views": 4617,
    "videos": 69,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 10,
    "ministers": ""
   },
@@ -669,9 +669,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 28,
    "views": 12053,
-   "videos": 21,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 22,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 2,
    "views": 1580,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 8,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -729,9 +729,9 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1130,
    "views": 5238,
-   "videos": 38,
-   "videos_this_week": 5,
-   "scheduled": 5,
+   "videos": 39,
+   "videos_this_week": 6,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1281,9 +1281,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1006,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1377,9 +1377,9 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 1,
    "views": 2889,
-   "videos": 16,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2015,7 +2015,7 @@
    "views": 8250,
    "videos": 103,
    "videos_this_week": 14,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {

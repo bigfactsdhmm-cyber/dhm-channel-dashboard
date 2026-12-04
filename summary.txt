@@ -1,21 +1,21 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-04T20:04:05.100Z   Numbers refreshed: 2026-12-04T20:04:04.967Z   Upload log: 2026-12-04 19:22 Accra
+Generated: 2026-12-04T20:37:10.209Z   Numbers refreshed: 2026-12-04T20:37:10.074Z   Upload log: 2026-12-04 20:21 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,754
   Views: 20,887,817
-  Videos on YouTube: 12,904
-  Videos posted in the last 7 days: 831
-  Videos scheduled (go-live time still ahead): 177
+  Videos on YouTube: 12,909
+  Videos posted in the last 7 days: 833
+  Videos scheduled (go-live time still ahead): 174
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,180 subscribers, 19,017,594 views, 15 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,634 views, 0 videos this week
-  Fan channels: 145 channels, 48,968 subscribers, 1,614,873 views, 580 videos this week
+  Fan channels: 145 channels, 48,968 subscribers, 1,614,873 views, 583 videos this week
   Men of God channels: 12 channels, 172 subscribers, 52,765 views, 46 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,945 views, 45 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,945 views, 44 videos this week
   Camps channels: 40 channels, 29 subscribers, 5,022 views, 29 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 416 views, 18 videos this week
   Christian Gist channels: 12 channels, 51 subscribers, 37,943 views, 32 videos this week
@@ -53,9 +53,9 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   5. Pastors and Leaders Channel (Fan channels): 13
   6. The Art Of Ministry (Fan channels): 13
   7. Glorious Impartation (Fan channels): 12
-  8. Let It Flow (FLOW Prayer Meeting channels): 12
-  9. Word Signs Wonders (Fan channels): 12
-  10. Stir It Up Official (Fan channels): 12
+  8. Word Signs Wonders (Fan channels): 12
+  9. Stir It Up Official (Fan channels): 12
+  10. Kingdom Minded (Fan channels): 11
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
