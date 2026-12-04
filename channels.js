@@ -1,13 +1,13 @@
 window.CREATED = 254;
 window.PLATFORMS = [{"platform":"Odysee","week":0,"views":1296,"name":"Pastors Conferences - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillspastorsconferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCKzD1RcWFLKLqJCUXYryztQ","videos":332,"followers":89,"latest":"2026-08-26"},{"platform":"Odysee","week":0,"views":200,"name":"Dag Heward-Mills - Revival at 7 ","url":"https://odysee.com/@daghewardmillsrevivalat7","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC4kZIrxs5mEBIfSkdz3cUXg","videos":65,"followers":38,"latest":"2024-05-16"},{"platform":"Odysee","week":0,"views":182,"name":"Impartation Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsimpartationservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCvUCYkSiLBDvk6mN9T0jKBg","videos":57,"followers":75,"latest":"2024-05-16"},{"platform":"Odysee","week":0,"views":1935,"name":"Dag Heward-Mills Flow Prayer Meetings","url":"https://odysee.com/@FlowChurchServices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g","videos":199,"followers":80,"latest":"2026-11-27"},{"platform":"Odysee","week":0,"views":83,"name":"Dag Heward-Mills GTWC International Conferences","url":"https://odysee.com/@GiveThyselfWhollyInternationalConferences","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/5be70208f1d3a9b50c1252ac7171acce.webp","videos":58,"followers":34,"latest":"2024-05-22"},{"platform":"Odysee","week":0,"views":598,"name":"Flow Church Services - Dag Heward-Mills","url":"https://odysee.com/@daghewardmillsflowchurchservices","icon":"https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/1230442043d11f6c6776c26fbe0bfcc2.webp","videos":185,"followers":49,"latest":"2026-08-19"},{"platform":"Rumble","url":"https://rumble.com/c/DagHewardMills","videos":1,"views":64,"latest":"2026-05-06","name":"Dag Heward-Mills","icon":"https://hugh.cdn.rumble.cloud/video/z8/j/N/x/D/jNxDa.baa-DagHewardMills-svh1xh.jpeg","followers":205},{"platform":"Rumble","url":"https://rumble.com/c/c-6260523","videos":127,"views":47950,"latest":"2026-11-11","name":"Dag Heward-Mills Conventions","icon":"https://hugh.cdn.rumble.cloud/video/z8/R/C/4/x/RC4xa.baa-DagHewardMillsConventions-sdk0es.jpeg","followers":620},{"platform":"Rumble","url":"https://rumble.com/c/c-6116724","videos":8,"views":1862,"latest":"","name":"Dag Heward-Mills Shepherds' Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg","followers":273},{"platform":"Rumble","url":"https://rumble.com/c/daghewardmillstuesdayservices","videos":125,"views":3339,"latest":"","name":"Dag Heward-Mills Tuesday Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/Q/E/5/x/QE5xa.baa-DagHewardMillsTuesdayServ-sdl899.jpeg","followers":254},{"platform":"Rumble","url":"https://rumble.com/c/c-6264812","videos":273,"views":4227,"latest":"","name":"Dag Heward-Mills Korle Gonno","icon":"https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg","followers":239},{"platform":"Rumble","url":"https://rumble.com/c/c-6257904","videos":29,"views":2514,"latest":"","name":"Dag Heward-Mills Wisdom Impartation Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/W/Z/3/x/WZ3xa.baa-WisdomImpartationDagHewar-sdjbxq.jpeg","followers":254},{"platform":"Rumble","url":"https://rumble.com/c/c-7805020","videos":20,"views":1208,"latest":"2026-09-11","name":"Dag Heward-Mills Love First Church Services","icon":"https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg","followers":69},{"platform":"BitChute","url":"https://www.bitchute.com/channel/Mg7id7fz3eCF/","name":"Dag Heward-Mills Qodesh","icon":"https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg","followers":5,"videos":131,"views":5609,"week":0,"latest":"2025-11-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/4MgIaXadefNI/","name":"Dag Heward-Mills Iron Sharpeneth Iron","icon":"https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg","followers":5,"videos":142,"views":11560,"week":0,"latest":"2024-07-03"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/11UXeAys0iQY/","name":"Dag Heward-Mills Miracle Wave Conventions","icon":"https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg","followers":5,"videos":19,"views":5153,"week":0,"latest":"2024-06-14"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/0PiH10KPVZix/","name":"Dag Heward-Mills Overcomers Services","icon":"https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg","followers":5,"videos":11,"views":184,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/zVljk4VmyC9q/","name":"Dag Heward-Mills Leaders Services","icon":"https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg","followers":5,"videos":10,"views":241,"week":0,"latest":"2024-06-12"},{"platform":"BitChute","url":"https://www.bitchute.com/channel/kwaYujwB7XMk/","name":"Dag Heward-Mills Unquenchable Fire Services","icon":"https://static-3.bitchute.com/live/channel_images/kwaYujwB7XMk/qgyjIBDToylbdJrx8NoKJ2ll_large.jpg","followers":4,"videos":32,"views":429,"week":0,"latest":"2024-06-13"}];
-window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","url":"https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A","icon":"https://yt3.ggpht.com/e5VUjC_1AfYQvBzY43JZNi2MCfqGqLWi4yJ1v7kd6f-xSuamh78Z0BXPs2ZUj35BBhCqgLrc6A=s176-c-k-c0x00ffffff-no-rj","subs":389000,"videos":2211,"views":16347846,"week":14,"videos_api":2211,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2014-07-09"},{"id":"UCVzCxR3llvWZ_CMwI9m4KsQ","name":"Dag Heward-Mills Books Channel","url":"https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ","icon":"https://yt3.ggpht.com/s59XaBmk0vJM_kI1kBV8Bh4VsRQ0lPz1nQdqV8MdvU5lkOTF32dt3fDBHKHQmfp8JWbPzw-wDSc=s176-c-k-c0x00ffffff-no-rj","subs":8710,"videos":826,"views":74446,"week":0,"videos_api":826,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2025-12-10"},{"id":"UCqCPZBYsAPQmy3OpjXbpPew","name":"Dag Heward-Mills Loyalty Channel","url":"https://www.youtube.com/channel/UCqCPZBYsAPQmy3OpjXbpPew","icon":"https://yt3.ggpht.com/eUDB8fKdaJU598OQfQh0pfLuZVBDzChYLqQpYgna5m_NvYXGiDsPaJGZPQ--q9AtxedleVOX=s176-c-k-c0x00ffffff-no-rj","subs":9660,"videos":115,"views":33354,"week":0,"videos_api":115,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-08-11"},{"id":"UCkzOt9a_U5VnikkQ0lcmN9w","name":"Dag Heward-Mills Camps Channel","url":"https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w","icon":"https://yt3.ggpht.com/YGgxlEQVonz5WWrwNsVYGmJ1x0DNYVFGJGVcio4xo_doobofTCxTwwUkUW2WTYL5R3atL2urRw=s176-c-k-c0x00ffffff-no-rj","subs":27000,"videos":1763,"views":1721996,"week":0,"videos_api":1763,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2024-01-30"},{"id":"UChldDpbRRb5tSvmS7S1oNMw","name":"Dag Heward-Mills Conference (GTWC) Channel","url":"https://www.youtube.com/channel/UChldDpbRRb5tSvmS7S1oNMw","icon":"https://yt3.ggpht.com/lbjQyRHToD1FpaQu6IjD9izhS3ExJtA1tRUEKM5p-qUFxBR0V32SQBWl8huMEVWvA4bNvoYd=s176-c-k-c0x00ffffff-no-rj","subs":15900,"videos":475,"views":544137,"week":0,"videos_api":475,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-09-07"},{"id":"UCYYQSrD0b_1jtYN649pJOUQ","name":"Dag Heward-Mills Nations Channel","url":"https://www.youtube.com/channel/UCYYQSrD0b_1jtYN649pJOUQ","icon":"https://yt3.ggpht.com/XGmfsgzYcNPd8YvrJ3yGvMRCFq-jan5jUq98twMtmeT7ZrTe_ZqmC1yrmJEyn33JevRl0OmyYA=s176-c-k-c0x00ffffff-no-rj","subs":13500,"videos":237,"views":150812,"week":0,"videos_api":237,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-09-28"},{"id":"UCptt7A7_dtkFvYzDNFnufvQ","name":"Dag Heward-Mills Crusades","url":"https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ","icon":"https://yt3.ggpht.com/Xp7qi1i0KAKP41qERvNqqWVGyaMZWOuovjdARdjOMfHLPRWlxWemeU8OXXFqMYf7GnJ4i2LTVg=s176-c-k-c0x00ffffff-no-rj","subs":14300,"videos":484,"views":110956,"week":0,"videos_api":484,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-11-06"},{"id":"UCx0MhYkyJZ-bElQhu1Z43qQ","name":"Dag Heward-Mills Docufilms Channel","url":"https://www.youtube.com/channel/UCx0MhYkyJZ-bElQhu1Z43qQ","icon":"https://yt3.ggpht.com/4L3v2RoUlAe0LCX90Jxpz5246fvU2RvFuIyChOUDEG92r1C1gCanvARkps-t3x9mF4bxrrxH8Q=s176-c-k-c0x00ffffff-no-rj","subs":11100,"videos":49,"views":22500,"week":0,"videos_api":49,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2024-01-09"}];
+window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","url":"https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A","icon":"https://yt3.ggpht.com/e5VUjC_1AfYQvBzY43JZNi2MCfqGqLWi4yJ1v7kd6f-xSuamh78Z0BXPs2ZUj35BBhCqgLrc6A=s176-c-k-c0x00ffffff-no-rj","subs":389000,"videos":2212,"views":16347846,"week":15,"videos_api":2211,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2014-07-09"},{"id":"UCVzCxR3llvWZ_CMwI9m4KsQ","name":"Dag Heward-Mills Books Channel","url":"https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ","icon":"https://yt3.ggpht.com/s59XaBmk0vJM_kI1kBV8Bh4VsRQ0lPz1nQdqV8MdvU5lkOTF32dt3fDBHKHQmfp8JWbPzw-wDSc=s176-c-k-c0x00ffffff-no-rj","subs":8710,"videos":826,"views":74446,"week":0,"videos_api":826,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2025-12-10"},{"id":"UCqCPZBYsAPQmy3OpjXbpPew","name":"Dag Heward-Mills Loyalty Channel","url":"https://www.youtube.com/channel/UCqCPZBYsAPQmy3OpjXbpPew","icon":"https://yt3.ggpht.com/eUDB8fKdaJU598OQfQh0pfLuZVBDzChYLqQpYgna5m_NvYXGiDsPaJGZPQ--q9AtxedleVOX=s176-c-k-c0x00ffffff-no-rj","subs":9660,"videos":115,"views":33354,"week":0,"videos_api":115,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-08-11"},{"id":"UCkzOt9a_U5VnikkQ0lcmN9w","name":"Dag Heward-Mills Camps Channel","url":"https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w","icon":"https://yt3.ggpht.com/YGgxlEQVonz5WWrwNsVYGmJ1x0DNYVFGJGVcio4xo_doobofTCxTwwUkUW2WTYL5R3atL2urRw=s176-c-k-c0x00ffffff-no-rj","subs":27000,"videos":1763,"views":1721996,"week":0,"videos_api":1763,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2024-01-30"},{"id":"UChldDpbRRb5tSvmS7S1oNMw","name":"Dag Heward-Mills Conference (GTWC) Channel","url":"https://www.youtube.com/channel/UChldDpbRRb5tSvmS7S1oNMw","icon":"https://yt3.ggpht.com/lbjQyRHToD1FpaQu6IjD9izhS3ExJtA1tRUEKM5p-qUFxBR0V32SQBWl8huMEVWvA4bNvoYd=s176-c-k-c0x00ffffff-no-rj","subs":15900,"videos":475,"views":544137,"week":0,"videos_api":475,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-09-07"},{"id":"UCYYQSrD0b_1jtYN649pJOUQ","name":"Dag Heward-Mills Nations Channel","url":"https://www.youtube.com/channel/UCYYQSrD0b_1jtYN649pJOUQ","icon":"https://yt3.ggpht.com/XGmfsgzYcNPd8YvrJ3yGvMRCFq-jan5jUq98twMtmeT7ZrTe_ZqmC1yrmJEyn33JevRl0OmyYA=s176-c-k-c0x00ffffff-no-rj","subs":13500,"videos":237,"views":150812,"week":0,"videos_api":237,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-09-28"},{"id":"UCptt7A7_dtkFvYzDNFnufvQ","name":"Dag Heward-Mills Crusades","url":"https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ","icon":"https://yt3.ggpht.com/Xp7qi1i0KAKP41qERvNqqWVGyaMZWOuovjdARdjOMfHLPRWlxWemeU8OXXFqMYf7GnJ4i2LTVg=s176-c-k-c0x00ffffff-no-rj","subs":14300,"videos":484,"views":110956,"week":0,"videos_api":484,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2023-11-06"},{"id":"UCx0MhYkyJZ-bElQhu1Z43qQ","name":"Dag Heward-Mills Docufilms Channel","url":"https://www.youtube.com/channel/UCx0MhYkyJZ-bElQhu1Z43qQ","icon":"https://yt3.ggpht.com/4L3v2RoUlAe0LCX90Jxpz5246fvU2RvFuIyChOUDEG92r1C1gCanvARkps-t3x9mF4bxrrxH8Q=s176-c-k-c0x00ffffff-no-rj","subs":11100,"videos":49,"views":22500,"week":0,"videos_api":49,"api_at":"2026-12-04T11:05:34.562684+00:00","created":"2024-01-09"}];
 window.PENDING = [];
 window.VERIFIED = {"checked":"2026-12-04T11:10:10.490647+00:00","ticks":["UCmpJUHS40NNiHGCV_K7ya-A"],"checkedCount":261,"phone":[],"phoneCheck":["The Covenant Keeper","Salt and Light TV","Treasures of Wisdom","Voice of the Cross","Overflowing Cup","Daily Bread Word","The Golden Lampstand","The Remnant Voice","Upper Room Fire","Rooted in Christ","The Prayer Closet","Pillars of Faith","Kingdom Notes","The Watchman's Call","Saints in Training","Everlasting Arms","Spirit Led Living","Refiner's Fire","The Shepherd's Staff","The Faith Walk","Zion's Trumpet","Deep Calls to Deep","Peace Like a River","The Believer's Walk","Rock of Ages TV","The Vine and Branches","The Lord's Army","Crowned With Glory","Good Soil Teachings","Kingdom Minded","The Harvest Field","Voice in the Wilderness","The Potter's House Clips","Trumpet Call Daily","Kingdom Builders","Sword of the Spirit","Ambassadors for Christ","Arise and Shine","Doers of the Word","The Burning Bush","Grace Unfolding","The Daily Wave","Faith Foundations","Mighty Warriors TV","Faithful Servant","Glory to Glory","Holy Ground Moments","Mercy Endures","Shout of Victory","Eagles Rising","Hope Anchored","The Narrow Way","Called and Chosen","Wise Master Builder","The Great Commission","The Anointed Word","Crossroads of Faith"]};
-window.TOPVIDEOS = [{"id":"BUf1rAbokOI","title":"What I Discovered When I Started Praying More in the Night | Dag Heward-Mills","views":120202,"at":"2026-10-16","channel":"Quiet Fire","official":false},{"id":"vjG38He38qI","title":"I Don't Have an Office, I Don't Have a Desk - All I Do Is Pray | Dag Heward-Mills","views":68460,"at":"2026-10-03","channel":"Kruptos Channel","official":false},{"id":"4mkf5TS9AL4","title":"WHEN MY SON DIED I NOTICED WHO SHOWED UP AND WHO DIDN'T | Dag Heward-Mills","views":57495,"at":"2026-10-13","channel":"Ambassadors for Christ","official":false},{"id":"5paffcdeN8k","title":"A 19 YEAR OLD BECOMES A PASTOR ON THE SPOT | Bishop Dag Heward-Mills","views":49049,"at":"2026-11-14","channel":"Eagles Rising","official":false},{"id":"vMwKiyIo2oE","title":"24/7 TONGUES OF  FIRE!!!! || PROPHET DAG HEWARD-MILLS","views":33149,"at":"2023-03-17","channel":"Called2Ministry","official":false},{"id":"oCVDIN19XiA","title":"I Told My Wife Her Hairstyle Was Wrong and It Changed Everything | Dag Heward-Mills","views":32665,"at":"2026-09-29","channel":"Love, God's Way","official":false},{"id":"C7BEGTRwwrY","title":"WATCH WHAT THEY SAID BEFORE THEY TURNED ON DAG HEWARD-MILLS | Their Own Words Exposed","views":28090,"at":"2026-10-25","channel":"WorldScope News","official":false},{"id":"nboyY7PaSJM","title":"He Married a Virgin Then Understood Why His Father Strayed | Dag Heward-Mills","views":27835,"at":"2026-10-03","channel":"Before You Say I Do","official":false},{"id":"NKrQyAiQpE0","title":"A PRINTING MISTAKE NAMED OUR CHURCH | Dag Heward-Mills","views":26891,"at":"2026-10-11","channel":"Kingdom Minded","official":false},{"id":"kjlalqEgFhk","title":"I USED TO GET RUNNING STOMACH EVERY SATURDAY BEFORE CHURCH | Dag Heward-Mills","views":23169,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"Tli6xctA7wI","title":"ALCOHOL IS DEMONS IN SOLUTION | Bishop Dag Heward-Mills #Shorts","views":21012,"at":"2026-11-08","channel":"Rooted in Christ","official":false},{"id":"lgRJOF9Eb6k","title":"Praying Like a Bear: When Nobody in Your Family Is Saved | Dag Heward-Mills","views":20974,"at":"2026-09-26","channel":"Witness","official":false},{"id":"gcn7Jv2ohX4","title":"IF THE LIE IS HERE THE FATHER MUST BE NEARBY | Dag Heward-Mills #Shorts","views":20608,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"rUfbwqYjPew","title":"ONLY SPIRITUAL GIRLS GET MARRIED | Dag Heward-Mills","views":18508,"at":"2026-10-06","channel":"Psalm 23","official":false},{"id":"lSauzpyMQj0","title":"Kenneth Hagin's Real Secret of Success Will Surprise You | Dag Heward-Mills","views":17236,"at":"2026-10-11","channel":"The Prayer Corner","official":false},{"id":"oIeegg1nUSc","title":"The Danger Of Backsliding & How To Escape It| Love First Church | Dag Heward-Mills","views":16340,"at":"2025-08-27","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"__AZllvvitw","title":"HIS WIFE SLAPPED A CHURCH MEMBER AND 25 YEARS ENDED IN ONE DAY | Bishop Dag Heward-Mills","views":16104,"at":"2026-11-28","channel":"Faithful Servant","official":false},{"id":"UPCakaNp7rQ","title":"THE PROBLEM WITH GOOD PEOPLE | FIRST LOVE LONDON | LOVELY VOICE SERVICE | DAG HEWARD-MILLS | 2026","views":15009,"at":"2026-06-17","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"4r0mRqMqf_M","title":"The Secret to Obedience, Honor, and Long Life (Ephesians 6 Teaching) // Dag Heward-Mills:","views":14516,"at":"2025-09-10","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"Z5lF0WCXi58","title":"HE LEFT MEDICINE AND THEY ALL SAID HE WAS WASTING HIS LIFE | Dag Heward-Mills","views":14225,"at":"2026-10-13","channel":"The Lord's Army","official":false},{"id":"T1nxEuccppo","title":"20 YEARS IN MINISTRY WITH ONLY 20 MEMBERS | Dag Heward-Mills","views":13411,"at":"2026-10-01","channel":"TrendSphere","official":false},{"id":"8cnXzv-mu5o","title":"THE HOLY OIL | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":12200,"at":"2023-09-18","channel":"Psalm 23","official":false},{"id":"ZF8Z3mDOzts","title":"RIVERS YOU MUST CROSS | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":11885,"at":"2023-11-29","channel":"Glorious Impartation","official":false},{"id":"hCDCAE0_yzQ","title":"Every Church I Built Was Born in Travailing Prayer | Dag Heward-Mills","views":11205,"at":"2026-10-15","channel":"Quiet Fire","official":false},{"id":"kfmZRxZPmhE","title":"Never Marry Someone Who Gets Hurt Easily — Bishop Dag Heward-Mills","views":11104,"at":"2026-09-21","channel":"Before You Say I Do","official":false},{"id":"d6tXzgPlQHE","title":"Love First: The Greatest Commandment Explained! | Love First Church| Dag Heward-Mills","views":10496,"at":"2025-06-19","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"MOt9NqLOxGI","title":"LOVE AND THE PRESENCE OF GOD | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":10374,"at":"2023-11-22","channel":"Glorious Impartation","official":false},{"id":"GTH6PY2vBvM","title":"I Was Despised But I Kept Coming Back for 20 Years | Dag Heward-Mills","views":10315,"at":"2026-10-13","channel":"Saint & Stories","official":false},{"id":"7xgi4HMXjhs","title":"Your Calling Is Special  | The Qodesh |  Dag Heward-Mills","views":10031,"at":"2025-07-18","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"WGAFRvRvppg","title":"CHURCH GROWTH IS A SPIRITUAL BATTLE  | ACCRA, GHANA | DAG HEWARD-MILLS","views":9917,"at":"2025-05-06","channel":"Dag Heward-Mills Church Growth Channel","official":false},{"id":"p-PyE1fKA9M","title":"MEETING GOD | IMPARTATION SERVICES |  DAG HEWARD-MILLS","views":9631,"at":"2023-09-08","channel":"Glorious Impartation","official":false},{"id":"b3U6bu3KjbA","title":"WHEN GOD STARTS TEXTING WHILE YOU ARE PRAYING | Dag Heward-Mills","views":9616,"at":"2026-10-09","channel":"Voice in the Wilderness","official":false},{"id":"om-_4eZt82w","title":"I FASTED UNTIL I COLLAPSED AND WAS DYING | Dag Heward-Mills","views":9585,"at":"2026-10-11","channel":"Rock of Ages TV","official":false},{"id":"zOQSTNeoXzM","title":"7 Great Principles for a Supernatural Life | Love First Service | Dag Heward-Mills","views":8651,"at":"2025-08-12","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"Yg9nKcG8bBk","title":"HAVE YOU SEEN HIM WHO MY SOUL LOVES | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":7983,"at":"2023-12-06","channel":"Glorious Impartation","official":false},{"id":"Grjek8dK1uw","title":"APOSTLE GENERAL SAM KORANKYE ANKRAH ON BISHOP DAG HEWARD-MILLS | What He Really Said","views":7216,"at":"2026-11-06","channel":"WorldScope News","official":false},{"id":"EGXv3OmzAPo","title":"THIS CHURCH EXISTS BECAUSE OF SEVEN HOURS OF PRAYER | Dag Heward-Mills","views":6687,"at":"2026-09-30","channel":"Trumpet Call Daily","official":false},{"id":"ZfCGwRUREB4","title":"A Great Change After Salvation | LOVE FIRST CHURCH //Dag Heward-Mills","views":6681,"at":"2025-06-20","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"6Zcloq_fPs0","title":"A CHURCH OF 3000 BECAME 16 IN SIX WEEKS | Dag Heward-Mills","views":6622,"at":"2026-10-27","channel":"Mighty Warriors TV","official":false},{"id":"eU_7i7_j_6Y","title":"A TIME FOR LOVE | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":6501,"at":"2023-12-06","channel":"Glorious Impartation","official":false},{"id":"rBrT22KZw-8","title":"How to Increase Your Money Beyond Salaries","views":6393,"at":"2026-09-23","channel":"A Voice in the Crowd","official":false},{"id":"_aLuxJWJcqg","title":"Why Your Salvation Is A Bigger Miracle Than You Think| Love First Church | Dag Heward-Mills","views":6171,"at":"2025-07-24","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"zRJ4ig-HuWA","title":"LEVELS OF SHEPHERDING ANOINTING | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":5893,"at":"2023-09-25","channel":"Psalm 23","official":false},{"id":"hbzKKtgkmT8","title":"WHEN YOU ARE COMING, COME ALONE | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":5442,"at":"2023-09-09","channel":"Glorious Impartation","official":false},{"id":"XS_18wKHj2c","title":"GOD LOVERS | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":5372,"at":"2023-12-07","channel":"Glorious Impartation","official":false},{"id":"iAkj6n2GPRM","title":"THE BURNING FIRE | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":5194,"at":"2023-12-07","channel":"Glorious Impartation","official":false},{"id":"jB_gz0bvcMM","title":"HE ONLY PRAYED FOR 100 MEMBERS | Dag Heward-Mills #Shorts","views":5024,"at":"2026-10-16","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"5y89hjXoorY","title":"MY TIME, YOUR TIME, THE TIME | TUESDAY SERVICE | DAG HEWARD-MILLS","views":4809,"at":"2023-12-06","channel":"Stir It Up Official","official":false},{"id":"r4kLd4wnbco","title":"BEING FILLED WITH THE SPIRIT | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":4783,"at":"2023-12-07","channel":"Glorious Impartation","official":false},{"id":"bIbomsUEbS4","title":"DON’T MAKE LIGHT OF YOUR CALLING | QODESH CITY CHURCHES | DAG HEWARD-MILLS","views":4752,"at":"2025-07-05","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"LkXCntwn474","title":"Dag Heward-Mills Teaches on the Anointing","views":1724478,"at":"2025-05-02","channel":"Dag Heward-Mills","official":true},{"id":"QBzmRl3nmDc","title":"God Is About to Move!","views":745380,"at":"2025-04-29","channel":"Dag Heward-Mills","official":true},{"id":"_6uLyOhGZIA","title":"How To Wait On God","views":452095,"at":"2021-03-25","channel":"Dag Heward-Mills","official":true},{"id":"Ive5TiaCpT0","title":"Rose of Sharon Song | The Living Waters Singers | HomeComing 2025","views":263175,"at":"2025-11-08","channel":"Dag Heward-Mills","official":true},{"id":"q6bWnhFJIqk","title":"Good Friday Miracle Service with renowned evangelist Dag Heward-Mills #accra #ghana #fyp #Jesus","views":190801,"at":"2024-03-23","channel":"Dag Heward-Mills","official":true},{"id":"ojM9ws2PFCU","title":"Benny Hinn Prophecies over Africa at GTW!","views":167389,"at":"2025-08-06","channel":"Dag Heward-Mills","official":true},{"id":"3R70kvkTAB0","title":"The fastest way you can marry //  Dag Heward-Mills","views":148052,"at":"2024-09-17","channel":"Dag Heward-Mills","official":true},{"id":"vPedeFWiExg","title":"Recieve Resurrection Power!","views":147788,"at":"2025-05-01","channel":"Dag Heward-Mills","official":true},{"id":"9sz9Ux7Ixes","title":"He Was Warned in a Dream but Still Betrayed Jesus","views":140597,"at":"2025-05-16","channel":"Dag Heward-Mills","official":true},{"id":"hPdSEvrONqI","title":"AidaLive - Favourite Child","views":138335,"at":"2019-08-15","channel":"Dag Heward-Mills","official":true},{"id":"oViP2S-0qRs","title":"The Mindset of Church Planters | Mampong, Ghana | Dag Heward-Mills | 2025","views":27103,"at":"2025-08-15","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"21u4_ei0Rbc","title":"WHY IS THIS CHURCH NOT GROWING | MAMPONG, GHANA | DAG HEWARD-MILLS | 2023","views":25861,"at":"2024-02-08","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"Cl6Ok7OWLSQ","title":"The Four Pillars of Self-Education: Day 1, Session 1 with Dag Heward-Mills | Now We Are At War","views":25156,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"UNDe-D60gHM","title":"Y Elements Introduction | Belmopan, Belize | Dag Heward-Mills | 2024","views":24367,"at":"2024-10-26","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"91fAa3-M3q0","title":"SPIRITUAL THINGS THAT LEAD TO RICHES | MAMPONG, GHANA | DAG HEWARD-MILLS | 2017","views":22525,"at":"2024-02-12","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"r5ZDPZL6eh8","title":"The Anointing through the Word of God: Day 1, Session 9 with Benny Hinn | Now We Are At War","views":20543,"at":"2025-08-07","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"B9J5-J6W1go","title":"Rich and Deeply Spiritual | LABBLAM Conference | Dag Heward-Mills | 2026","views":19858,"at":"2026-11-29","channel":"Dag Heward-Mills","official":true},{"id":"NRrZdSKSFGk","title":"FLOW AWAKE WITH DAG HEWARD-MILLS S13 EP 31 |  FRIDAY 27TH NOV 2026","views":19816,"at":"2026-11-28","channel":"Dag Heward-Mills","official":true},{"id":"_wtOXQFG04k","title":"The Anointing and the Holy Spirit: Day 2, Session 7 with Benny Hinn | Now We Are At War","views":17319,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"eC8BKDF3Wyg","title":"There Is No Salvation in Any Other Name Part 1 | Day 1 | West Bromwich, UK | Dag Heward-Mills | 2026","views":16434,"at":"2026-10-10","channel":"Dag Heward-Mills Camps Channel","official":true}];
+window.TOPVIDEOS = [{"id":"BUf1rAbokOI","title":"What I Discovered When I Started Praying More in the Night | Dag Heward-Mills","views":120202,"at":"2026-10-16","channel":"Quiet Fire","official":false},{"id":"vjG38He38qI","title":"I Don't Have an Office, I Don't Have a Desk - All I Do Is Pray | Dag Heward-Mills","views":68460,"at":"2026-10-03","channel":"Kruptos Channel","official":false},{"id":"4mkf5TS9AL4","title":"WHEN MY SON DIED I NOTICED WHO SHOWED UP AND WHO DIDN'T | Dag Heward-Mills","views":57495,"at":"2026-10-13","channel":"Ambassadors for Christ","official":false},{"id":"5paffcdeN8k","title":"A 19 YEAR OLD BECOMES A PASTOR ON THE SPOT | Bishop Dag Heward-Mills","views":49049,"at":"2026-11-14","channel":"Eagles Rising","official":false},{"id":"vMwKiyIo2oE","title":"24/7 TONGUES OF  FIRE!!!! || PROPHET DAG HEWARD-MILLS","views":33149,"at":"2023-03-17","channel":"Called2Ministry","official":false},{"id":"oCVDIN19XiA","title":"I Told My Wife Her Hairstyle Was Wrong and It Changed Everything | Dag Heward-Mills","views":32665,"at":"2026-09-29","channel":"Love, God's Way","official":false},{"id":"C7BEGTRwwrY","title":"WATCH WHAT THEY SAID BEFORE THEY TURNED ON DAG HEWARD-MILLS | Their Own Words Exposed","views":28090,"at":"2026-10-25","channel":"WorldScope News","official":false},{"id":"nboyY7PaSJM","title":"He Married a Virgin Then Understood Why His Father Strayed | Dag Heward-Mills","views":27836,"at":"2026-10-03","channel":"Before You Say I Do","official":false},{"id":"NKrQyAiQpE0","title":"A PRINTING MISTAKE NAMED OUR CHURCH | Dag Heward-Mills","views":26891,"at":"2026-10-11","channel":"Kingdom Minded","official":false},{"id":"kjlalqEgFhk","title":"I USED TO GET RUNNING STOMACH EVERY SATURDAY BEFORE CHURCH | Dag Heward-Mills","views":23169,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"Tli6xctA7wI","title":"ALCOHOL IS DEMONS IN SOLUTION | Bishop Dag Heward-Mills #Shorts","views":21012,"at":"2026-11-08","channel":"Rooted in Christ","official":false},{"id":"lgRJOF9Eb6k","title":"Praying Like a Bear: When Nobody in Your Family Is Saved | Dag Heward-Mills","views":20974,"at":"2026-09-26","channel":"Witness","official":false},{"id":"gcn7Jv2ohX4","title":"IF THE LIE IS HERE THE FATHER MUST BE NEARBY | Dag Heward-Mills #Shorts","views":20608,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"rUfbwqYjPew","title":"ONLY SPIRITUAL GIRLS GET MARRIED | Dag Heward-Mills","views":18508,"at":"2026-10-06","channel":"Psalm 23","official":false},{"id":"lSauzpyMQj0","title":"Kenneth Hagin's Real Secret of Success Will Surprise You | Dag Heward-Mills","views":17236,"at":"2026-10-11","channel":"The Prayer Corner","official":false},{"id":"__AZllvvitw","title":"HIS WIFE SLAPPED A CHURCH MEMBER AND 25 YEARS ENDED IN ONE DAY | Bishop Dag Heward-Mills","views":16468,"at":"2026-11-28","channel":"Faithful Servant","official":false},{"id":"oIeegg1nUSc","title":"The Danger Of Backsliding & How To Escape It| Love First Church | Dag Heward-Mills","views":16340,"at":"2025-08-27","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"UPCakaNp7rQ","title":"THE PROBLEM WITH GOOD PEOPLE | FIRST LOVE LONDON | LOVELY VOICE SERVICE | DAG HEWARD-MILLS | 2026","views":15009,"at":"2026-06-17","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"4r0mRqMqf_M","title":"The Secret to Obedience, Honor, and Long Life (Ephesians 6 Teaching) // Dag Heward-Mills:","views":14516,"at":"2025-09-10","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"Z5lF0WCXi58","title":"HE LEFT MEDICINE AND THEY ALL SAID HE WAS WASTING HIS LIFE | Dag Heward-Mills","views":14225,"at":"2026-10-13","channel":"The Lord's Army","official":false},{"id":"T1nxEuccppo","title":"20 YEARS IN MINISTRY WITH ONLY 20 MEMBERS | Dag Heward-Mills","views":13411,"at":"2026-10-01","channel":"TrendSphere","official":false},{"id":"8cnXzv-mu5o","title":"THE HOLY OIL | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":12200,"at":"2023-09-18","channel":"Psalm 23","official":false},{"id":"ZF8Z3mDOzts","title":"RIVERS YOU MUST CROSS | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":11885,"at":"2023-11-29","channel":"Glorious Impartation","official":false},{"id":"hCDCAE0_yzQ","title":"Every Church I Built Was Born in Travailing Prayer | Dag Heward-Mills","views":11211,"at":"2026-10-15","channel":"Quiet Fire","official":false},{"id":"kfmZRxZPmhE","title":"Never Marry Someone Who Gets Hurt Easily — Bishop Dag Heward-Mills","views":11104,"at":"2026-09-21","channel":"Before You Say I Do","official":false},{"id":"d6tXzgPlQHE","title":"Love First: The Greatest Commandment Explained! | Love First Church| Dag Heward-Mills","views":10496,"at":"2025-06-19","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"MOt9NqLOxGI","title":"LOVE AND THE PRESENCE OF GOD | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":10374,"at":"2023-11-22","channel":"Glorious Impartation","official":false},{"id":"GTH6PY2vBvM","title":"I Was Despised But I Kept Coming Back for 20 Years | Dag Heward-Mills","views":10317,"at":"2026-10-13","channel":"Saint & Stories","official":false},{"id":"7xgi4HMXjhs","title":"Your Calling Is Special  | The Qodesh |  Dag Heward-Mills","views":10031,"at":"2025-07-18","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"WGAFRvRvppg","title":"CHURCH GROWTH IS A SPIRITUAL BATTLE  | ACCRA, GHANA | DAG HEWARD-MILLS","views":9917,"at":"2025-05-06","channel":"Dag Heward-Mills Church Growth Channel","official":false},{"id":"p-PyE1fKA9M","title":"MEETING GOD | IMPARTATION SERVICES |  DAG HEWARD-MILLS","views":9631,"at":"2023-09-08","channel":"Glorious Impartation","official":false},{"id":"b3U6bu3KjbA","title":"WHEN GOD STARTS TEXTING WHILE YOU ARE PRAYING | Dag Heward-Mills","views":9616,"at":"2026-10-09","channel":"Voice in the Wilderness","official":false},{"id":"om-_4eZt82w","title":"I FASTED UNTIL I COLLAPSED AND WAS DYING | Dag Heward-Mills","views":9585,"at":"2026-10-11","channel":"Rock of Ages TV","official":false},{"id":"zOQSTNeoXzM","title":"7 Great Principles for a Supernatural Life | Love First Service | Dag Heward-Mills","views":8651,"at":"2025-08-12","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"Yg9nKcG8bBk","title":"HAVE YOU SEEN HIM WHO MY SOUL LOVES | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":7983,"at":"2023-12-06","channel":"Glorious Impartation","official":false},{"id":"Grjek8dK1uw","title":"APOSTLE GENERAL SAM KORANKYE ANKRAH ON BISHOP DAG HEWARD-MILLS | What He Really Said","views":7216,"at":"2026-11-06","channel":"WorldScope News","official":false},{"id":"EGXv3OmzAPo","title":"THIS CHURCH EXISTS BECAUSE OF SEVEN HOURS OF PRAYER | Dag Heward-Mills","views":6687,"at":"2026-09-30","channel":"Trumpet Call Daily","official":false},{"id":"ZfCGwRUREB4","title":"A Great Change After Salvation | LOVE FIRST CHURCH //Dag Heward-Mills","views":6681,"at":"2025-06-20","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"6Zcloq_fPs0","title":"A CHURCH OF 3000 BECAME 16 IN SIX WEEKS | Dag Heward-Mills","views":6622,"at":"2026-10-27","channel":"Mighty Warriors TV","official":false},{"id":"eU_7i7_j_6Y","title":"A TIME FOR LOVE | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":6501,"at":"2023-12-06","channel":"Glorious Impartation","official":false},{"id":"rBrT22KZw-8","title":"How to Increase Your Money Beyond Salaries","views":6393,"at":"2026-09-23","channel":"A Voice in the Crowd","official":false},{"id":"_aLuxJWJcqg","title":"Why Your Salvation Is A Bigger Miracle Than You Think| Love First Church | Dag Heward-Mills","views":6171,"at":"2025-07-24","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"zRJ4ig-HuWA","title":"LEVELS OF SHEPHERDING ANOINTING | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":5897,"at":"2023-09-25","channel":"Psalm 23","official":false},{"id":"hbzKKtgkmT8","title":"WHEN YOU ARE COMING, COME ALONE | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":5442,"at":"2023-09-09","channel":"Glorious Impartation","official":false},{"id":"XS_18wKHj2c","title":"GOD LOVERS | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":5372,"at":"2023-12-07","channel":"Glorious Impartation","official":false},{"id":"iAkj6n2GPRM","title":"THE BURNING FIRE | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":5194,"at":"2023-12-07","channel":"Glorious Impartation","official":false},{"id":"jB_gz0bvcMM","title":"HE ONLY PRAYED FOR 100 MEMBERS | Dag Heward-Mills #Shorts","views":5024,"at":"2026-10-16","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"5y89hjXoorY","title":"MY TIME, YOUR TIME, THE TIME | TUESDAY SERVICE | DAG HEWARD-MILLS","views":4809,"at":"2023-12-06","channel":"Stir It Up Official","official":false},{"id":"r4kLd4wnbco","title":"BEING FILLED WITH THE SPIRIT | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":4783,"at":"2023-12-07","channel":"Glorious Impartation","official":false},{"id":"bIbomsUEbS4","title":"DON’T MAKE LIGHT OF YOUR CALLING | QODESH CITY CHURCHES | DAG HEWARD-MILLS","views":4752,"at":"2025-07-05","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"LkXCntwn474","title":"Dag Heward-Mills Teaches on the Anointing","views":1724478,"at":"2025-05-02","channel":"Dag Heward-Mills","official":true},{"id":"QBzmRl3nmDc","title":"God Is About to Move!","views":745380,"at":"2025-04-29","channel":"Dag Heward-Mills","official":true},{"id":"_6uLyOhGZIA","title":"How To Wait On God","views":452095,"at":"2021-03-25","channel":"Dag Heward-Mills","official":true},{"id":"Ive5TiaCpT0","title":"Rose of Sharon Song | The Living Waters Singers | HomeComing 2025","views":263175,"at":"2025-11-08","channel":"Dag Heward-Mills","official":true},{"id":"q6bWnhFJIqk","title":"Good Friday Miracle Service with renowned evangelist Dag Heward-Mills #accra #ghana #fyp #Jesus","views":190801,"at":"2024-03-23","channel":"Dag Heward-Mills","official":true},{"id":"ojM9ws2PFCU","title":"Benny Hinn Prophecies over Africa at GTW!","views":167389,"at":"2025-08-06","channel":"Dag Heward-Mills","official":true},{"id":"3R70kvkTAB0","title":"The fastest way you can marry //  Dag Heward-Mills","views":148052,"at":"2024-09-17","channel":"Dag Heward-Mills","official":true},{"id":"vPedeFWiExg","title":"Recieve Resurrection Power!","views":147788,"at":"2025-05-01","channel":"Dag Heward-Mills","official":true},{"id":"9sz9Ux7Ixes","title":"He Was Warned in a Dream but Still Betrayed Jesus","views":140597,"at":"2025-05-16","channel":"Dag Heward-Mills","official":true},{"id":"hPdSEvrONqI","title":"AidaLive - Favourite Child","views":138335,"at":"2019-08-15","channel":"Dag Heward-Mills","official":true},{"id":"oViP2S-0qRs","title":"The Mindset of Church Planters | Mampong, Ghana | Dag Heward-Mills | 2025","views":27103,"at":"2025-08-15","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"21u4_ei0Rbc","title":"WHY IS THIS CHURCH NOT GROWING | MAMPONG, GHANA | DAG HEWARD-MILLS | 2023","views":25861,"at":"2024-02-08","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"Cl6Ok7OWLSQ","title":"The Four Pillars of Self-Education: Day 1, Session 1 with Dag Heward-Mills | Now We Are At War","views":25156,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"UNDe-D60gHM","title":"Y Elements Introduction | Belmopan, Belize | Dag Heward-Mills | 2024","views":24367,"at":"2024-10-26","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"91fAa3-M3q0","title":"SPIRITUAL THINGS THAT LEAD TO RICHES | MAMPONG, GHANA | DAG HEWARD-MILLS | 2017","views":22525,"at":"2024-02-12","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"r5ZDPZL6eh8","title":"The Anointing through the Word of God: Day 1, Session 9 with Benny Hinn | Now We Are At War","views":20543,"at":"2025-08-07","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"B9J5-J6W1go","title":"Rich and Deeply Spiritual | LABBLAM Conference | Dag Heward-Mills | 2026","views":19918,"at":"2026-11-29","channel":"Dag Heward-Mills","official":true},{"id":"NRrZdSKSFGk","title":"FLOW AWAKE WITH DAG HEWARD-MILLS S13 EP 31 |  FRIDAY 27TH NOV 2026","views":19816,"at":"2026-11-28","channel":"Dag Heward-Mills","official":true},{"id":"_wtOXQFG04k","title":"The Anointing and the Holy Spirit: Day 2, Session 7 with Benny Hinn | Now We Are At War","views":17319,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"eC8BKDF3Wyg","title":"There Is No Salvation in Any Other Name Part 1 | Day 1 | West Bromwich, UK | Dag Heward-Mills | 2026","views":16434,"at":"2026-10-10","channel":"Dag Heward-Mills Camps Channel","official":true}];
 window.MONETIZED = {"checked":"2026-12-04T02:34:56.788523+00:00","ids":["UCmpJUHS40NNiHGCV_K7ya-A","UCkzOt9a_U5VnikkQ0lcmN9w","UChldDpbRRb5tSvmS7S1oNMw","UCptt7A7_dtkFvYzDNFnufvQ","UCx0MhYkyJZ-bElQhu1Z43qQ","UCvUCYkSiLBDvk6mN9T0jKBg","UCEgHX6qqtRJVJJ7b3hhQkXg","UC4kZIrxs5mEBIfSkdz3cUXg","UCKzD1RcWFLKLqJCUXYryztQ","UC9EMXFQuoOosiQdylFxG0Zw","UCZOePeQWUz8itr3a2YE3gXA"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-04T17:13:08.454Z";
+window.UPDATED = "2026-12-04T17:46:15.261Z";
 window.LOG_UPDATED = "2026-12-04 05:46 Accra";
 window.CHANNELS = [
  {
@@ -362,10 +362,10 @@ window.CHANNELS = [
   "name": "Grace Unfolding",
   "url": "https://www.youtube.com/@GraceUnfolding-y5x",
   "icon": "https://yt3.googleusercontent.com/GD4YQZ3FuH3SlVHuHb6LBrTrDhozPFyGBo8ec_j9dGkc2yhT1udpHWjUtJ2KpeMoCvdVl90SFA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 42,
+  "videos": 43,
   "views": 5349,
   "subs": 22,
-  "week": 5,
+  "week": 6,
   "added": 10,
   "scheduled": [
    "28 Sep 17:55",
@@ -596,7 +596,7 @@ window.CHANNELS = [
   "videos": 67,
   "views": 4536,
   "subs": 2860,
-  "week": 10,
+  "week": 9,
   "added": 17,
   "scheduled": [
    "29 Sep 17:30",
@@ -621,7 +621,7 @@ window.CHANNELS = [
   "name": "Love, God's Way",
   "url": "https://www.youtube.com/@LoveGodsWay-x8i",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kGbzuHsf8CGdiFeKVM3TKi9r4JmymtqTsx0WMjsLQvZuItYdhl3_7MMdXoz9-I9Xxg9g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 28,
+  "videos": 29,
   "views": 39951,
   "subs": 93,
   "week": 5,
@@ -854,7 +854,7 @@ window.CHANNELS = [
   "name": "Saint & Stories",
   "url": "https://www.youtube.com/@SaintandStories",
   "icon": "https://yt3.googleusercontent.com/YshqkCIf1qWRxH3JBug-64t0wUbV8LTI_NkvtWOhcVMG72vuxmRvTHO0n2aue8TEG8BND9ooN3E=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 21,
+  "videos": 22,
   "views": 12049,
   "subs": 28,
   "week": 6,
@@ -1023,7 +1023,7 @@ window.CHANNELS = [
   "name": "The Overcomers Channel",
   "url": "https://www.youtube.com/@TheOvercomersChannel1",
   "icon": "https://yt3.googleusercontent.com/VJwH9LxOJYcG9rmDDm4E1kGzhiEwv7lCk0t8nGZdt4eZ5EbMkM24EY7sZImiGWUomzhV9_L-Tg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 38,
+  "videos": 39,
   "views": 5232,
   "subs": 1130,
   "week": 5,
@@ -1751,10 +1751,10 @@ window.CHANNELS = [
   "name": "Crossroads of Faith",
   "url": "https://www.youtube.com/@CrossroadsofFaith-w1k",
   "icon": "https://yt3.googleusercontent.com/BvgwCHBlCBGRcFtmAojdIwJifWllaJbA7Nv2DWUo9Mv-QgHUxX5kXdxOHmchjaHR1lO0e0ysbw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 45,
+  "videos": 46,
   "views": 3339,
   "subs": 15,
-  "week": 7,
+  "week": 8,
   "added": 55,
   "scheduled": [
    "5 Nov 16:46",
@@ -2360,10 +2360,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@HeavensPerspective-p5s",
   "icon": "https://yt3.googleusercontent.com/_3CH8qdewg0eW0ggA7ad7EPWaj3Ix1rWmFLNikefx1JD2LuJt86w-9wqBZYk8WjaNsUm6OOmaw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 35,
+  "videos": 36,
   "views": 1244,
   "subs": 2,
-  "week": 7,
+  "week": 8,
   "added": 73,
   "scheduled": [
    "29 Sep 17:40, Short 29 Sep 12:40",
@@ -2400,10 +2400,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@HiddenManna-j4h",
   "icon": "https://yt3.googleusercontent.com/yFUvatFGJcOQ-41nJhrjoRrpl63js6_8SJWYJfIMC_heJtNSE5Ue5GgULL_i3b8gv-t1MGcOFw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 62,
+  "videos": 63,
   "views": 4121,
   "subs": 7,
-  "week": 7,
+  "week": 8,
   "added": 74,
   "scheduled": [
    "29 Sep 17:05, Short 29 Sep 12:05",
@@ -2507,10 +2507,10 @@ window.CHANNELS = [
   "name": "Hope Anchored",
   "url": "https://www.youtube.com/@HopeAnchored-d7w",
   "icon": "https://yt3.googleusercontent.com/mea9Jp0OW7iU3MK0s-WJd1YuKFyUagKFEnq959jnT4wMWLHZJShLDbFLqj9HzOGlNZVE7KLMSw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 38,
+  "videos": 39,
   "views": 2046,
   "subs": 9,
-  "week": 3,
+  "week": 4,
   "added": 77,
   "scheduled": [
    "29 Sep 17:55, Short 29 Sep 12:55",
@@ -2665,7 +2665,7 @@ window.CHANNELS = [
   "name": "Letters to the Church",
   "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
   "icon": "https://yt3.googleusercontent.com/YaEM0naNLrflUBrolQF7XJGm45unVgXqAsHP4GmtW_HQ2DalMWk_lzdxgwopKr1RL4cNODDOZ8E=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 24,
+  "videos": 25,
   "views": 1580,
   "subs": 4,
   "week": 8,
@@ -2819,7 +2819,7 @@ window.CHANNELS = [
   "name": "Model Marriage",
   "url": "https://www.youtube.com/@ModelMarriage-k2k",
   "icon": "https://yt3.googleusercontent.com/GSacAz9_Fny8ZNaBKLa8rTkxDxWoFEeKERcJJJoe7cTW58MoxIfxMeX_uXrF2p7VmmV8lNMUjw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 16,
+  "videos": 17,
   "views": 2835,
   "subs": 1,
   "week": 7,
@@ -2903,10 +2903,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@OverflowingCup-o4e",
   "icon": "https://yt3.googleusercontent.com/BCQDgcZeHnvpiLXb3j5V13S8eFSOZC57lJbD6YiT1vdpoO1fgn6ln4Ee3Z1zhD3zrB1Km6TxBA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 49,
+  "videos": 50,
   "views": 6288,
   "subs": 13,
-  "week": 5,
+  "week": 6,
   "added": 89,
   "scheduled": [
    "29 Sep 17:00, Short 29 Sep 12:00",
@@ -3011,10 +3011,10 @@ window.CHANNELS = [
   "name": "Pillars of Faith",
   "url": "https://www.youtube.com/@PillarsofFaith-d1k",
   "icon": "https://yt3.googleusercontent.com/rn5EQkqQhHlzWXCmdipaGqJ4xqvpDBIVng_tS4DtZLKR7SBqE7GeprgwbHqq8qC8qOuM0RRR_LY=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 47,
+  "videos": 48,
   "views": 3898,
   "subs": 11,
-  "week": 6,
+  "week": 7,
   "added": 92,
   "scheduled": [
    "8 Nov 04:52",
@@ -3165,10 +3165,10 @@ window.CHANNELS = [
   "name": "Rooted in Christ",
   "url": "https://www.youtube.com/@RootedinChrist-i8x",
   "icon": "https://yt3.googleusercontent.com/bkDaZytfwlRkc-Q5ZNuf_YaPCq9iswuYZTF3HqCvtm6IJQjzLj5DjNt22SLKKkGxtfe23FdpmuI=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 57,
+  "videos": 58,
   "views": 29134,
   "subs": 62,
-  "week": 6,
+  "week": 7,
   "added": 96,
   "scheduled": [
    "6 Nov 01:10, Short 6 Nov 01:13",
@@ -3208,10 +3208,10 @@ window.CHANNELS = [
   "name": "Saints in Training",
   "url": "https://www.youtube.com/@SaintsinTraining-x1p",
   "icon": "https://yt3.googleusercontent.com/dyMjae1DqtAyoPWCAP-kb9GmkUndB69FgEUe7In60jKdOYnda_2o86RacO6jOWC1_uLDMxnx=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 50,
+  "videos": 51,
   "views": 3865,
   "subs": 15,
-  "week": 6,
+  "week": 7,
   "added": 97,
   "scheduled": [
    "30 Oct 04:16",
@@ -3492,10 +3492,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@TheAnointedWord-p8u",
   "icon": "https://yt3.googleusercontent.com/rKAsKfr6oWKQsOFxSixiM3qewIIHE9LTAAEzMnusgqrwN1hSwo-YK-a1axERbvFbrwEqT3JPFg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 29,
+  "videos": 30,
   "views": 1609,
   "subs": 8,
-  "week": 1,
+  "week": 2,
   "added": 105,
   "scheduled": [
    "30 Oct 07:03, Short 30 Oct 07:04",
@@ -3848,10 +3848,10 @@ window.CHANNELS = [
   "name": "The Narrow Way",
   "url": "https://www.youtube.com/@TheNarrowWay-j1w",
   "icon": "https://yt3.googleusercontent.com/ttypZpogEIY4tUi4QzoDdS5lvSb0ezsdolR2dzBKX38wcfjyLN0utSCLLKtLp6JITB7Aj8BUpE4=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 49,
+  "videos": 50,
   "views": 7241,
   "subs": 48,
-  "week": 4,
+  "week": 5,
   "added": 115,
   "scheduled": [
    "28 Sep 18:25, Short 28 Sep 12:25",
@@ -4024,10 +4024,10 @@ window.CHANNELS = [
   "name": "The Remnant Voice",
   "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
   "icon": "https://yt3.googleusercontent.com/P6XPltYxVuKp6aXfPIz4gYP7OQ4ir8DrdLiorcHO2fPakkHfcJ9FAo0ZEajp7LB89q9_2_z7Hw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 53,
+  "videos": 54,
   "views": 4222,
   "subs": 12,
-  "week": 5,
+  "week": 6,
   "added": 120,
   "scheduled": [
    "28 Sep 18:00, Short 28 Sep 12:00",
@@ -4070,10 +4070,10 @@ window.CHANNELS = [
   "name": "The Shepherd's Staff",
   "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
   "icon": "https://yt3.googleusercontent.com/m0WWJd-MQKSvdoL0FDl2svBTBWTufgUNxtcgcOX3xTQfPaKWPm3cbC0IQ0yIvqr2wFeR7uI71Tk=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 58,
+  "videos": 59,
   "views": 7381,
   "subs": 38,
-  "week": 9,
+  "week": 10,
   "added": 121,
   "scheduled": [
    "1 Nov 04:56, Short 1 Nov 04:59",
@@ -4748,10 +4748,10 @@ window.CHANNELS = [
   "name": "Word Alive Daily",
   "url": "https://www.youtube.com/@WordAliveDaily-y9l",
   "icon": "https://yt3.googleusercontent.com/fL45TcYN-RAs6VthYb7MAXCPxACHP7tyXZFJcM5m7xo-PbCt-8wFOQT8i7FAt8UsDr6LhO7t1Hk=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 53,
+  "videos": 54,
   "views": 5041,
   "subs": 14,
-  "week": 9,
+  "week": 10,
   "added": 141,
   "scheduled": [
    "8 Nov 05:50, Short 8 Nov 05:53",
@@ -4814,7 +4814,7 @@ window.CHANNELS = [
   "name": "Listen Again",
   "url": "https://www.youtube.com/@listenagain-r4k",
   "icon": "https://yt3.googleusercontent.com/2-NJ6D-XRKQ73ynZ5CZ0eS4Kpq-LgiCYC9eVJFK32nGNRjtyZvd-APVplYDcHCJl9uqY6b_A=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 18,
+  "videos": 19,
   "views": 2444,
   "subs": 12,
   "week": 6,
@@ -5228,7 +5228,7 @@ window.CHANNELS = [
   "videos": 40,
   "views": 35723,
   "subs": 41,
-  "week": 7,
+  "week": 3,
   "added": 157,
   "scheduled": [
    "10 Nov 12:00",
@@ -5915,7 +5915,7 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@LayPowergh",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nbpIyw9RERWWeYVcxAB1eIBIpGS09nJ0NDBVgNNe0nbEppDM0SbBGcKOhumeWeRWLvPA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 9,
   "subs": 1,
   "week": 1,
@@ -6129,7 +6129,7 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@IComeSeekingFruits",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_l01BbL5lABX-SbH32JPbtxYFTw0q_8IG6OWmxVRCh7FG4ikXjaFwgCw3dicMdaW20FGg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 5,
+  "videos": 6,
   "views": 341,
   "subs": 1,
   "week": 2,
@@ -6549,7 +6549,7 @@ window.CHANNELS = [
   "videos": 11,
   "views": 1641,
   "subs": 2,
-  "week": 7,
+  "week": 4,
   "added": 222,
   "scheduled": [
    "27 Nov 18:00",

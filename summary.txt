@@ -1,24 +1,24 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-04T17:13:08.578Z   Numbers refreshed: 2026-12-04T17:13:08.454Z   Upload log: 2026-12-04 05:46 Accra
+Generated: 2026-12-04T17:46:15.409Z   Numbers refreshed: 2026-12-04T17:46:15.261Z   Upload log: 2026-12-04 05:46 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,729
   Views: 20,867,044
-  Videos on YouTube: 12,891
-  Videos posted in the last 7 days: 807
-  Videos scheduled (go-live time still ahead): 203
+  Videos on YouTube: 12,914
+  Videos posted in the last 7 days: 814
+  Videos scheduled (go-live time still ahead): 196
 
 SECTIONS
-  Official YouTube channels: 8 channels, 489,170 subscribers, 19,006,047 views, 14 videos this week
+  Official YouTube channels: 8 channels, 489,170 subscribers, 19,006,047 views, 15 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,634 views, 0 videos this week
-  Fan channels: 145 channels, 48,957 subscribers, 1,609,114 views, 560 videos this week
+  Fan channels: 145 channels, 48,957 subscribers, 1,609,114 views, 567 videos this week
   Men of God channels: 12 channels, 168 subscribers, 51,238 views, 46 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,806 views, 40 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,806 views, 43 videos this week
   Camps channels: 40 channels, 29 subscribers, 5,012 views, 26 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 416 views, 18 videos this week
-  Christian Gist channels: 12 channels, 51 subscribers, 37,935 views, 37 videos this week
+  Christian Gist channels: 12 channels, 51 subscribers, 37,935 views, 33 videos this week
   People channels: 14 channels, 15 subscribers, 10,842 views, 66 videos this week
 
 TOP 10 BY SUBSCRIBERS
@@ -47,7 +47,7 @@ TOP 10 BY VIEWS
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Lovely Diamond (Lovely Diamond channels): 18
-  2. Dag Heward-Mills (Official YouTube channels): 14
+  2. Dag Heward-Mills (Official YouTube channels): 15
   3. Eagles Rising (Fan channels): 13
   4. Pastors and Leaders Channel (Fan channels): 13
   5. Glorious Impartation (Fan channels): 12
