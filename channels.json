@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T07:31:24.327Z",
- "data_updated": "2026-12-04T07:31:24.159Z",
+ "generated": "2026-12-04T08:04:46.908Z",
+ "data_updated": "2026-12-04T08:04:46.758Z",
  "upload_log_updated": "2026-12-04 05:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543704,
   "views": 20862438,
-  "videos": 12849,
-  "videos_this_week": 808,
-  "videos_scheduled": 280
+  "videos": 12858,
+  "videos_this_week": 804,
+  "videos_scheduled": 275
  },
  "channels": [
   {
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 9,
    "views": 3049,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 4272,
-   "videos": 62,
+   "videos": 63,
    "videos_this_week": 11,
    "scheduled": 1,
    "ministers": ""
@@ -1941,7 +1941,7 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 3,
    "views": 1107,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": "Femi Lazarus (teaching for a younger church)"
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 12273,
-   "videos": 153,
+   "videos": 154,
    "videos_this_week": 11,
    "scheduled": 5,
    "ministers": ""
@@ -2290,7 +2290,7 @@
    "subscribers": 1,
    "views": 81,
    "videos": 28,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2326,7 +2326,7 @@
    "subscribers": 0,
    "views": 128,
    "videos": 19,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2362,7 +2362,7 @@
    "subscribers": 0,
    "views": 127,
    "videos": 13,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2446,7 +2446,7 @@
    "subscribers": 0,
    "views": 390,
    "videos": 20,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2829,9 +2829,9 @@
    "url": "https://www.youtube.com/@FatimaBello-x3w",
    "subscribers": 1,
    "views": 1065,
-   "videos": 11,
+   "videos": 12,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2841,9 +2841,9 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 3,
    "views": 2046,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2865,9 +2865,9 @@
    "url": "https://www.youtube.com/@ChineduOkafor-o3h",
    "subscribers": 1,
    "views": 610,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2913,7 +2913,7 @@
    "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
    "subscribers": 7,
    "views": 2944,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
@@ -2949,9 +2949,9 @@
    "url": "https://www.youtube.com/@AminaHassanAli-z6j",
    "subscribers": 1,
    "views": 1143,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {

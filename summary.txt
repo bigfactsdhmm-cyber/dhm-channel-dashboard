@@ -1,24 +1,24 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-04T07:31:24.327Z   Numbers refreshed: 2026-12-04T07:31:24.159Z   Upload log: 2026-12-04 05:46 Accra
+Generated: 2026-12-04T08:04:46.908Z   Numbers refreshed: 2026-12-04T08:04:46.758Z   Upload log: 2026-12-04 05:46 Accra
 
 TOTALS
   Channels tracked: 279 (260 on YouTube)
   Subscribers/followers: 543,704
   Views: 20,862,438
-  Videos on YouTube: 12,849
-  Videos posted in the last 7 days: 808
-  Videos scheduled (go-live time still ahead): 280
+  Videos on YouTube: 12,858
+  Videos posted in the last 7 days: 804
+  Videos scheduled (go-live time still ahead): 275
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,160 subscribers, 19,005,290 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,626 views, 1 videos this week
-  Fan channels: 145 channels, 48,945 subscribers, 1,606,218 views, 551 videos this week
+  Fan channels: 145 channels, 48,945 subscribers, 1,606,218 views, 550 videos this week
   Men of God channels: 12 channels, 166 subscribers, 50,451 views, 45 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 57,753 views, 41 videos this week
   Camps channels: 40 channels, 29 subscribers, 5,008 views, 26 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 414 views, 24 videos this week
-  Christian Gist channels: 12 channels, 51 subscribers, 37,909 views, 47 videos this week
+  Christian Gist channels: 12 channels, 51 subscribers, 37,909 views, 44 videos this week
   People channels: 14 channels, 14 subscribers, 10,769 views, 59 videos this week
 
 TOP 10 BY SUBSCRIBERS
