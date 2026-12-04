@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T17:46:15.409Z",
- "data_updated": "2026-12-04T17:46:15.261Z",
+ "generated": "2026-12-04T18:19:23.682Z",
+ "data_updated": "2026-12-04T18:19:23.510Z",
  "upload_log_updated": "2026-12-04 05:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543729,
   "views": 20867044,
-  "videos": 12914,
+  "videos": 12920,
   "videos_this_week": 814,
-  "videos_scheduled": 196
+  "videos_scheduled": 190
  },
  "channels": [
   {
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2860,
    "views": 4536,
-   "videos": 67,
-   "videos_this_week": 9,
-   "scheduled": 7,
+   "videos": 68,
+   "videos_this_week": 10,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 33,
    "views": 9494,
-   "videos": 27,
-   "videos_this_week": 4,
-   "scheduled": 3,
+   "videos": 28,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 38,
    "views": 20562,
-   "videos": 52,
-   "videos_this_week": 8,
-   "scheduled": 7,
+   "videos": 53,
+   "videos_this_week": 9,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 2,
    "views": 1667,
-   "videos": 25,
+   "videos": 26,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1761,9 +1761,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 91,
    "views": 23296,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2314,7 +2314,7 @@
    "subscribers": 1,
    "views": 718,
    "videos": 31,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2410,7 +2410,7 @@
    "subscribers": 2,
    "views": 269,
    "videos": 21,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2805,9 +2805,9 @@
    "url": "https://www.youtube.com/@TheChurchMustSendOrItWillEnd",
    "subscribers": 0,
    "views": 9,
-   "videos": 2,
+   "videos": 3,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2998,7 +2998,7 @@
    "subscribers": 2,
    "views": 1641,
    "videos": 11,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
