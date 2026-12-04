@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T11:47:05.459Z",
- "data_updated": "2026-12-04T11:47:05.336Z",
+ "generated": "2026-12-04T12:20:21.016Z",
+ "data_updated": "2026-12-04T12:20:20.901Z",
  "upload_log_updated": "2026-12-04 05:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543729,
   "views": 20867041,
-  "videos": 12856,
-  "videos_this_week": 809,
-  "videos_scheduled": 255
+  "videos": 12857,
+  "videos_this_week": 805,
+  "videos_scheduled": 254
  },
  "channels": [
   {
@@ -154,7 +154,7 @@
    "subscribers": 80,
    "views": 1935,
    "videos": 199,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 67,
    "views": 35728,
-   "videos": 58,
-   "videos_this_week": 10,
-   "scheduled": 7,
+   "videos": 59,
+   "videos_this_week": 11,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2230,7 +2230,7 @@
    "subscribers": 41,
    "views": 35723,
    "videos": 40,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2302,7 +2302,7 @@
    "subscribers": 3,
    "views": 172,
    "videos": 20,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2398,7 +2398,7 @@
    "subscribers": 2,
    "views": 550,
    "videos": 31,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2434,7 +2434,7 @@
    "subscribers": 1,
    "views": 415,
    "videos": 29,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
