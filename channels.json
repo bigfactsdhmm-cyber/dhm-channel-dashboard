@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T02:04:01.184Z",
- "data_updated": "2026-12-04T02:04:01.038Z",
+ "generated": "2026-12-04T02:37:19.092Z",
+ "data_updated": "2026-12-04T02:37:18.939Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543713,
   "views": 20852203,
-  "videos": 12805,
-  "videos_this_week": 772,
+  "videos": 12813,
+  "videos_this_week": 780,
   "videos_scheduled": 74
  },
  "channels": [
@@ -357,8 +357,8 @@
    "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
    "subscribers": 1,
    "views": 393,
-   "videos": 14,
-   "videos_this_week": 4,
+   "videos": 15,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -417,8 +417,8 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1060,
-   "videos": 18,
-   "videos_this_week": 4,
+   "videos": 19,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -429,8 +429,8 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 29,
    "views": 6772,
-   "videos": 18,
-   "videos_this_week": 4,
+   "videos": 19,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1101,8 +1101,8 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 4,
    "views": 1595,
-   "videos": 17,
-   "videos_this_week": 2,
+   "videos": 18,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1965,8 +1965,8 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 0,
    "views": 510,
-   "videos": 10,
-   "videos_this_week": 4,
+   "videos": 11,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,8 +2085,8 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 12200,
-   "videos": 147,
-   "videos_this_week": 8,
+   "videos": 148,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2157,8 +2157,8 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 16,
    "views": 912,
-   "videos": 18,
-   "videos_this_week": 6,
+   "videos": 19,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2205,8 +2205,8 @@
    "url": "https://www.youtube.com/@CharisTV_",
    "subscribers": 10,
    "views": 497,
-   "videos": 17,
-   "videos_this_week": 4,
+   "videos": 18,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
