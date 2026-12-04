@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T00:22:05.586Z",
- "data_updated": "2026-12-04T00:22:05.449Z",
+ "generated": "2026-12-04T00:53:48.794Z",
+ "data_updated": "2026-12-04T00:53:48.643Z",
  "upload_log_updated": "2026-12-03 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543720,
   "views": 20846229,
-  "videos": 12797,
-  "videos_this_week": 762,
+  "videos": 12799,
+  "videos_this_week": 764,
   "videos_scheduled": 74
  },
  "channels": [
@@ -561,8 +561,8 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 92,
    "views": 39931,
-   "videos": 27,
-   "videos_this_week": 6,
+   "videos": 28,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1377,8 +1377,8 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 0,
    "views": 2815,
-   "videos": 15,
-   "videos_this_week": 6,
+   "videos": 16,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
