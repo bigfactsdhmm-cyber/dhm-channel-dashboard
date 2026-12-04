@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T03:43:15.814Z",
- "data_updated": "2026-12-04T03:43:15.668Z",
+ "generated": "2026-12-04T04:16:57.482Z",
+ "data_updated": "2026-12-04T04:16:57.341Z",
  "upload_log_updated": "2026-12-04 03:36 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543713,
   "views": 20852205,
-  "videos": 12823,
-  "videos_this_week": 790,
+  "videos": 12826,
+  "videos_this_week": 793,
   "videos_scheduled": 253
  },
  "channels": [
@@ -1305,8 +1305,8 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 7,
    "views": 1295,
-   "videos": 34,
-   "videos_this_week": 6,
+   "videos": 35,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1317,8 +1317,8 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 4,
    "views": 1565,
-   "videos": 23,
-   "videos_this_week": 7,
+   "videos": 24,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2721,8 +2721,8 @@
    "url": "https://www.youtube.com/@IComeSeekingFruits",
    "subscribers": 1,
    "views": 341,
-   "videos": 4,
-   "videos_this_week": 1,
+   "videos": 5,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
   },
