@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T22:16:37.722Z",
- "data_updated": "2026-12-04T22:16:37.585Z",
+ "generated": "2026-12-04T22:50:23.351Z",
+ "data_updated": "2026-12-04T22:50:23.213Z",
  "upload_log_updated": "2026-12-04 22:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
