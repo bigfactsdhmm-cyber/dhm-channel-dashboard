@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T21:10:10.876Z",
- "data_updated": "2026-12-04T21:10:10.767Z",
+ "generated": "2026-12-04T21:43:28.912Z",
+ "data_updated": "2026-12-04T21:43:28.786Z",
  "upload_log_updated": "2026-12-04 20:59 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543754,
   "views": 20887817,
-  "videos": 12911,
-  "videos_this_week": 835,
-  "videos_scheduled": 174
+  "videos": 12930,
+  "videos_this_week": 854,
+  "videos_scheduled": 156
  },
  "channels": [
   {
@@ -357,9 +357,9 @@
    "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
    "subscribers": 1,
    "views": 394,
-   "videos": 15,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 16,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 6507,
-   "videos": 47,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 48,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1062,
-   "videos": 20,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -429,9 +429,9 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 29,
    "views": 6776,
-   "videos": 20,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -633,9 +633,9 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 28,
    "views": 8692,
-   "videos": 30,
-   "videos_this_week": 9,
-   "scheduled": 5,
+   "videos": 31,
+   "videos_this_week": 10,
+   "scheduled": 4,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 2,
    "views": 1580,
-   "videos": 27,
-   "videos_this_week": 8,
-   "scheduled": 7,
+   "videos": 28,
+   "videos_this_week": 9,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -765,9 +765,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1421,
-   "videos": 19,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 20,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1041,9 +1041,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 32,
    "views": 9776,
-   "videos": 52,
-   "videos_this_week": 9,
-   "scheduled": 9,
+   "videos": 53,
+   "videos_this_week": 10,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -1101,9 +1101,9 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 4,
    "views": 1603,
-   "videos": 19,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 20,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1281,9 +1281,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1006,
-   "videos": 18,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1737,8 +1737,8 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 2,
    "views": 1668,
-   "videos": 25,
-   "videos_this_week": 6,
+   "videos": 26,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1761,9 +1761,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 91,
    "views": 23309,
-   "videos": 26,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 27,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1114,
-   "videos": 17,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 18,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1809,9 +1809,9 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 3,
    "views": 1269,
-   "videos": 32,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 33,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1965,9 +1965,9 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 0,
    "views": 510,
-   "videos": 11,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 12,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 12360,
-   "videos": 150,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 151,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2157,9 +2157,9 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 16,
    "views": 934,
-   "videos": 19,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 20,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2205,9 +2205,9 @@
    "url": "https://www.youtube.com/@CharisTV_",
    "subscribers": 10,
    "views": 593,
-   "videos": 19,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 20,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2505,9 +2505,9 @@
    "url": "https://www.youtube.com/@Volanteusma",
    "subscribers": 0,
    "views": 337,
-   "videos": 4,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 5,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
