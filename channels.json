@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T13:39:22.676Z",
- "data_updated": "2026-12-04T13:39:22.568Z",
+ "generated": "2026-12-04T14:12:37.005Z",
+ "data_updated": "2026-12-04T14:12:36.881Z",
  "upload_log_updated": "2026-12-04 05:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543729,
   "views": 20867043,
-  "videos": 12865,
+  "videos": 12871,
   "videos_this_week": 806,
-  "videos_scheduled": 246
+  "videos_scheduled": 239
  },
  "channels": [
   {
@@ -1007,7 +1007,7 @@
    "views": 3339,
    "videos": 44,
    "videos_this_week": 7,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1221,9 +1221,9 @@
    "url": "https://www.youtube.com/@HeavensPerspective-p5s",
    "subscribers": 2,
    "views": 1244,
-   "videos": 34,
+   "videos": 35,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1233,9 +1233,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 7,
    "views": 4121,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1269,9 +1269,9 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 9,
    "views": 2046,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1413,9 +1413,9 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 13,
    "views": 6288,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1497,9 +1497,9 @@
    "url": "https://www.youtube.com/@RootedinChrist-i8x",
    "subscribers": 62,
    "views": 29134,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 38,
    "views": 7381,
-   "videos": 57,
+   "videos": 58,
    "videos_this_week": 9,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
