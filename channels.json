@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T11:13:51.530Z",
- "data_updated": "2026-12-04T11:13:51.375Z",
+ "generated": "2026-12-04T11:47:05.459Z",
+ "data_updated": "2026-12-04T11:47:05.336Z",
  "upload_log_updated": "2026-12-04 05:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543729,
-  "views": 20867040,
-  "videos": 12855,
-  "videos_this_week": 808,
-  "videos_scheduled": 256
+  "views": 20867041,
+  "videos": 12856,
+  "videos_this_week": 809,
+  "videos_scheduled": 255
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47948,
+   "views": 47949,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2985,9 +2985,9 @@
    "url": "https://www.youtube.com/@YawOfori-y1g",
    "subscribers": 0,
    "views": 171,
-   "videos": 7,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 8,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
