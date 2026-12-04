@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T14:12:37.005Z",
- "data_updated": "2026-12-04T14:12:36.881Z",
+ "generated": "2026-12-04T14:52:34.687Z",
+ "data_updated": "2026-12-04T14:52:34.423Z",
  "upload_log_updated": "2026-12-04 05:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 279,
   "youtube_channels": 260,
   "subscribers": 543729,
-  "views": 20867043,
-  "videos": 12871,
+  "views": 20867044,
+  "videos": 12877,
   "videos_this_week": 806,
-  "videos_scheduled": 239
+  "videos_scheduled": 234
  },
  "channels": [
   {
@@ -224,7 +224,7 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 254,
-   "views": 3338,
+   "views": 3339,
    "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1005,7 +1005,7 @@
    "url": "https://www.youtube.com/@CrossroadsofFaith-w1k",
    "subscribers": 15,
    "views": 3339,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 7,
    "scheduled": 5,
    "ministers": ""
@@ -1509,9 +1509,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 15,
    "views": 3865,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1605,9 +1605,9 @@
    "url": "https://www.youtube.com/@TheAnointedWord-p8u",
    "subscribers": 8,
    "views": 1609,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 48,
    "views": 7241,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1785,9 +1785,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 12,
    "views": 4222,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2037,9 +2037,9 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 14,
    "views": 5041,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 9,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
