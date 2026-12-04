@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T04:16:57.482Z",
- "data_updated": "2026-12-04T04:16:57.341Z",
+ "generated": "2026-12-04T04:50:06.857Z",
+ "data_updated": "2026-12-04T04:50:06.704Z",
  "upload_log_updated": "2026-12-04 03:36 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 260,
   "subscribers": 543713,
   "views": 20852205,
-  "videos": 12826,
-  "videos_this_week": 793,
+  "videos": 12833,
+  "videos_this_week": 800,
   "videos_scheduled": 253
  },
  "channels": [
@@ -609,8 +609,8 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 5,
    "views": 1537,
-   "videos": 17,
-   "videos_this_week": 2,
+   "videos": 18,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -669,8 +669,8 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 28,
    "views": 12037,
-   "videos": 20,
-   "videos_this_week": 5,
+   "videos": 21,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1533,8 +1533,8 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 3,
    "views": 1579,
-   "videos": 18,
-   "videos_this_week": 2,
+   "videos": 19,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1581,8 +1581,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 6,
    "views": 1970,
-   "videos": 17,
-   "videos_this_week": 2,
+   "videos": 18,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1617,8 +1617,8 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 12,
    "views": 3015,
-   "videos": 25,
-   "videos_this_week": 2,
+   "videos": 26,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2061,8 +2061,8 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2444,
-   "videos": 17,
-   "videos_this_week": 5,
+   "videos": 18,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2589,8 +2589,8 @@
    "url": "https://www.youtube.com/@MosesAndAssociates",
    "subscribers": 1,
    "views": 50,
-   "videos": 1,
-   "videos_this_week": 0,
+   "videos": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
