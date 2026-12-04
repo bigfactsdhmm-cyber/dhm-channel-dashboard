@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T19:30:50.625Z",
- "data_updated": "2026-12-04T19:30:50.497Z",
+ "generated": "2026-12-04T20:04:05.100Z",
+ "data_updated": "2026-12-04T20:04:04.967Z",
  "upload_log_updated": "2026-12-04 19:22 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543754,
   "views": 20887817,
-  "videos": 12891,
-  "videos_this_week": 824,
-  "videos_scheduled": 186
+  "videos": 12904,
+  "videos_this_week": 831,
+  "videos_scheduled": 177
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16358428,
-   "videos": 2212,
+   "videos": 2213,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1062,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -429,9 +429,9 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 29,
    "views": 6776,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 93,
    "views": 39961,
-   "videos": 28,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 29,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1041,9 +1041,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 32,
    "views": 9776,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 9,
-   "scheduled": 10,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -1101,7 +1101,7 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 4,
    "views": 1603,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 7,
    "views": 1304,
-   "videos": 35,
-   "videos_this_week": 7,
-   "scheduled": 3,
+   "videos": 36,
+   "videos_this_week": 8,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1317,9 +1317,9 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 4,
    "views": 1588,
-   "videos": 24,
-   "videos_this_week": 8,
-   "scheduled": 3,
+   "videos": 25,
+   "videos_this_week": 9,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2013,8 +2013,8 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 8250,
-   "videos": 102,
-   "videos_this_week": 13,
+   "videos": 103,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2061,9 +2061,9 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2444,
-   "videos": 18,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 19,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 12360,
-   "videos": 149,
+   "videos": 150,
    "videos_this_week": 10,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2565,9 +2565,9 @@
    "url": "https://www.youtube.com/@LayPowergh",
    "subscribers": 1,
    "views": 9,
-   "videos": 2,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 3,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2721,8 +2721,8 @@
    "url": "https://www.youtube.com/@IComeSeekingFruits",
    "subscribers": 1,
    "views": 341,
-   "videos": 5,
-   "videos_this_week": 2,
+   "videos": 6,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
