@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-04T14:52:34.687Z",
- "data_updated": "2026-12-04T14:52:34.423Z",
+ "generated": "2026-12-04T15:53:02.046Z",
+ "data_updated": "2026-12-04T15:53:01.900Z",
  "upload_log_updated": "2026-12-04 05:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 260,
   "subscribers": 543729,
   "views": 20867044,
-  "videos": 12877,
-  "videos_this_week": 806,
-  "videos_scheduled": 234
+  "videos": 12880,
+  "videos_this_week": 805,
+  "videos_scheduled": 227
  },
  "channels": [
   {
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2860,
    "views": 4536,
-   "videos": 66,
+   "videos": 67,
    "videos_this_week": 10,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -863,7 +863,7 @@
    "views": 23180,
    "videos": 20,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 33,
    "views": 9494,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 907,
    "videos": 18,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 38,
    "views": 20562,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 8,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -1234,7 +1234,7 @@
    "subscribers": 7,
    "views": 4121,
    "videos": 62,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1487,7 +1487,7 @@
    "views": 16672,
    "videos": 56,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 232376,
    "videos": 344,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
