@@ -1,2 +1,5 @@
 # Channels that have passed YouTube's phone verification (one channel name per line, as on the dashboard).
 # The "Verified channels" tab counts them. Grok's sheet does not record this yet, so it is kept by hand here.
+Everyday Wonders
+Fresh Frame
+Little Big Ideas Hub
