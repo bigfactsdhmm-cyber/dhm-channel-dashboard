@@ -495,9 +495,12 @@
         + head('No ads seen', offNo.length) + offNo.map(tile).join('');
     },
     [NEW]: tile => {
-      const list = everyone().filter(c => c.created).sort((a, b) => b.created.localeCompare(a.created)).slice(0, 50)
-        .map(c => ({ ...c, note: `Joined ${day(c.created)}` }));
-      return head('Newest channels · latest 50', list.length, 'by the date YouTube shows the channel was created') + list.map(tile).join('');
+      // Newest first by the date the channel was added to the dashboard; channels that were already
+      // here when tracking began (19 Nov 2026) go by the date they joined YouTube.
+      const when = c => c.addedOn || c.created || '';
+      const list = everyone().filter(when).sort((a, b) => when(b).localeCompare(when(a)) || a.name.localeCompare(b.name)).slice(0, 50)
+        .map(c => ({ ...c, note: c.addedOn ? `Added ${day(c.addedOn)}` : `Joined YouTube ${day(c.created)}`, noteClass: c.addedOn ? 'ok' : '' }));
+      return head('Newest channels · latest 50', list.length, 'by the date added to the dashboard, or joined YouTube') + list.map(tile).join('');
     },
   };
   const render = () => {

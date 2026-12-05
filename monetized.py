@@ -8,7 +8,7 @@ not served on every view, so a channel stays "monetized" for 14 days after ads w
 -> data/monetized.json {"checked": ISO, "seen": {channel id: ISO time ads were last seen}}
 
 Join dates: channels missing from data/created.json get the "Joined <date>" from their About page.
-Runs at most once every 20 hours unless --force.
+The join dates are filled on every run; the ads check runs at most once every 20 hours unless --force.
 """
 import json, os, re, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -24,9 +24,7 @@ try:
     prev = json.load(open(OUT))
 except Exception:
     prev = {"checked": "", "seen": {}}
-if "--force" not in sys.argv and prev.get("checked") and now - datetime.fromisoformat(prev["checked"]) < timedelta(hours=20):
-    print(f"monetized: checked {prev['checked'][:16]}, not due")
-    sys.exit(0)
+
 
 
 def get(url):
@@ -63,6 +61,20 @@ def joined(cid):
     return f"{m.group(3)}-{MONTHS.index(m.group(1)) + 1:02d}-{int(m.group(2)):02d}" if m else None
 
 
+# join dates for new channels: every run (only channels without one are looked up)
+created = json.load(open(CREATED)) if os.path.exists(CREATED) else {}
+missing = [i for i in chans if i not in created]
+with ThreadPoolExecutor(4) as ex:
+    for i, d in zip(missing, ex.map(joined, missing)):
+        if d:
+            created[i] = d
+json.dump(created, open(CREATED, "w"), indent=1)
+print(f"join dates: {len(missing)} missing, {sum(i in created for i in missing)} found")
+
+if "--force" not in sys.argv and prev.get("checked") and now - datetime.fromisoformat(prev["checked"]) < timedelta(hours=20):
+    print(f"monetized: checked {prev['checked'][:16]}, not due")
+    sys.exit(0)
+
 check = [i for i, s in chans.items() if s >= 500]
 with ThreadPoolExecutor(4) as ex:
     got = dict(zip(check, ex.map(ads, check)))
@@ -74,11 +86,3 @@ json.dump({"checked": now.isoformat(), "seen": seen}, open(OUT, "w"), indent=1)
 print(f"monetized: ads on {sum(bool(v) for v in got.values())} of {len(check)} channels with 500+ subscribers "
       f"({sum(v is None for v in got.values())} not read); {len(seen)} counted as monetized")
 
-created = json.load(open(CREATED)) if os.path.exists(CREATED) else {}
-missing = [i for i in chans if i not in created]
-with ThreadPoolExecutor(4) as ex:
-    for i, d in zip(missing, ex.map(joined, missing)):
-        if d:
-            created[i] = d
-json.dump(created, open(CREATED, "w"), indent=1)
-print(f"join dates: {len(missing)} missing, {sum(i in created for i in missing)} found")

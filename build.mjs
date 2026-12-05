@@ -312,6 +312,12 @@ for (const o of officialList) for (const v of o.top || []) addVid(o.id, v);
 const ranked = [...vidBest.values()].sort((a, b) => b.views - a.views);
 const topVideos = [...ranked.filter(v => !v.official).slice(0, 50), ...ranked.filter(v => v.official).slice(0, 20)];
 for (const c of channels) { const d = apiStats[c.id]?.created || createdAt[c.id]; if (d) c.created = d; }
+// Date each channel was added to the dashboard (Newest channels tab), recorded by record-added.py
+// (data/added.json; channels here before 19 Nov 2026 are not in it and go by their YouTube join date).
+{
+  const added = await readJson('./data/live/added.json', null) || await readJson('./data/added.json', {});
+  for (const c of channels) if (c.id && added[c.id]) c.addedOn = added[c.id];
+}
 for (const o of officialList) { const d = o.created || createdAt[o.id]; if (d) o.created = d; delete o.top; }
 const monetized = { checked: monet.checked, ids: Object.keys(monet.seen || {}) };
 // "Verified channels" tab: YouTube's tick (verified.py), the hand-kept phone-verified list, and the

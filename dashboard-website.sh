@@ -20,6 +20,7 @@ python3 week-feed.py | head -1 || echo "!! weekly counts from feeds failed - kee
 python3 verified.py || echo "!! verified ticks not checked - keeping the last answers"
 python3 monetized.py || echo "!! monetization / join dates not checked - keeping the last answers"
 python3 fetch-platforms.py || echo "!! Rumble/Odysee not refreshed - keeping the last numbers"
+python3 record-added.py || echo "!! new-channel dates not recorded"
 node build.mjs 2>&1 | grep -E 'unresolved|live ->' || true
 node check.mjs
 # channel list for the live-numbers function (/api/stats)
