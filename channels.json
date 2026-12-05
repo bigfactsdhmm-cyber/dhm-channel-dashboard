@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T05:34:01.471Z",
- "data_updated": "2026-12-05T05:34:01.338Z",
+ "generated": "2026-12-05T06:07:10.500Z",
+ "data_updated": "2026-12-05T06:07:10.336Z",
  "upload_log_updated": "2026-12-05 04:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543798,
   "views": 20909605,
-  "videos": 12947,
-  "videos_this_week": 865,
-  "videos_scheduled": 166
+  "videos": 12949,
+  "videos_this_week": 864,
+  "videos_scheduled": 164
  },
  "channels": [
   {
@@ -658,7 +658,7 @@
    "subscribers": 602,
    "views": 136027,
    "videos": 21,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1485,9 +1485,9 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 62,
    "views": 17127,
-   "videos": 57,
+   "videos": 58,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 8281,
-   "videos": 104,
+   "videos": 105,
    "videos_this_week": 15,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
