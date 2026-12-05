@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T15:43:42.281Z",
- "data_updated": "2026-12-05T15:43:42.133Z",
+ "generated": "2026-12-05T16:16:55.563Z",
+ "data_updated": "2026-12-05T16:16:55.357Z",
  "upload_log_updated": "2026-12-05 15:30 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543807,
   "views": 20917486,
-  "videos": 12982,
-  "videos_this_week": 808,
-  "videos_scheduled": 129
+  "videos": 12990,
+  "videos_this_week": 805,
+  "videos_scheduled": 120
  },
  "channels": [
   {
@@ -345,9 +345,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 32,
    "views": 8694,
-   "videos": 58,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 59,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -765,9 +765,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1708,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -803,7 +803,7 @@
    "views": 2991,
    "videos": 25,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -850,7 +850,7 @@
    "subscribers": 3,
    "views": 794,
    "videos": 14,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -981,9 +981,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 6,
    "views": 2064,
-   "videos": 42,
-   "videos_this_week": 11,
-   "scheduled": 1,
+   "videos": 43,
+   "videos_this_week": 12,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1006,7 +1006,7 @@
    "subscribers": 16,
    "views": 3691,
    "videos": 45,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1318,7 +1318,7 @@
    "subscribers": 4,
    "views": 2132,
    "videos": 26,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1713,9 +1713,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 8,
    "views": 1585,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 2,
    "views": 1699,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1761,9 +1761,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 91,
    "views": 23372,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1118,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1809,9 +1809,9 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 3,
    "views": 1286,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 4940,
    "views": 79834,
    "videos": 257,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2890,7 +2890,7 @@
    "subscribers": 0,
    "views": 127,
    "videos": 6,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
