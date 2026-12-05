@@ -316,7 +316,12 @@ for (const c of channels) { const d = apiStats[c.id]?.created || createdAt[c.id]
 // (data/added.json; channels here before 19 Nov 2026 are not in it and go by their YouTube join date).
 {
   const added = await readJson('./data/live/added.json', null) || await readJson('./data/added.json', {});
-  for (const c of channels) if (c.id && added[c.id]) c.addedOn = added[c.id];
+  // a channel that is neither recorded nor on the before-19-Nov list is new right now: date it today so
+  // it tops Newest straight away, even before record-added.py has stored its date
+  const known = new Set(await readJson('./data/known-before-2026-11-19.json', []));
+  const today = new Date().toISOString().slice(0, 10);
+  for (const c of channels) c.addedOn = (c.id && added[c.id]) || (known.size && c.id && !known.has(c.id) ? today : undefined);
+  for (const c of channels) if (!c.addedOn) delete c.addedOn;
 }
 for (const o of officialList) { const d = o.created || createdAt[o.id]; if (d) o.created = d; delete o.top; }
 const monetized = { checked: monet.checked, ids: Object.keys(monet.seen || {}) };

@@ -22,6 +22,8 @@ python3 monetized.py || echo "!! monetization / join dates not checked - keeping
 python3 fetch-platforms.py || echo "!! Rumble/Odysee not refreshed - keeping the last numbers"
 python3 record-added.py || echo "!! new-channel dates not recorded"
 node build.mjs 2>&1 | grep -E 'unresolved|live ->' || true
+# channels whose YouTube id the build just found get their added date now (and the page is rebuilt with it)
+if python3 record-added.py | tee /dev/stderr | grep -q 'new channels recorded'; then node build.mjs >/dev/null 2>&1; fi
 node check.mjs
 # channel list for the live-numbers function (/api/stats)
 node -e '
