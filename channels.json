@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T09:00:42.263Z",
- "data_updated": "2026-12-05T09:00:42.128Z",
+ "generated": "2026-12-05T09:33:46.102Z",
+ "data_updated": "2026-12-05T09:33:45.904Z",
  "upload_log_updated": "2026-12-05 04:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543814,
   "views": 20912988,
-  "videos": 12947,
-  "videos_this_week": 855,
-  "videos_scheduled": 158
+  "videos": 12951,
+  "videos_this_week": 853,
+  "videos_scheduled": 157
  },
  "channels": [
   {
@@ -658,7 +658,7 @@
    "subscribers": 602,
    "views": 136035,
    "videos": 21,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -729,7 +729,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1130,
    "views": 5537,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 6,
    "scheduled": 3,
    "ministers": ""
@@ -1234,7 +1234,7 @@
    "subscribers": 7,
    "views": 4130,
    "videos": 62,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1306,7 +1306,7 @@
    "subscribers": 8,
    "views": 1554,
    "videos": 36,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1485,8 +1485,8 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 62,
    "views": 17156,
-   "videos": 57,
-   "videos_this_week": 9,
+   "videos": 58,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1558,7 +1558,7 @@
    "subscribers": 11,
    "views": 4984,
    "videos": 52,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 8287,
-   "videos": 104,
+   "videos": 105,
    "videos_this_week": 15,
    "scheduled": 4,
    "ministers": ""
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1270,
    "views": 12472,
-   "videos": 156,
-   "videos_this_week": 14,
-   "scheduled": 7,
+   "videos": 157,
+   "videos_this_week": 15,
+   "scheduled": 6,
    "ministers": ""
   },
   {
