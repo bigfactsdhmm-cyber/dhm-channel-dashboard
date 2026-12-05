@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-05T10:39:56.901Z   Numbers refreshed: 2026-12-05T10:39:56.706Z   Upload log: 2026-12-05 04:10 Accra
+Generated: 2026-12-05T11:13:13.722Z   Numbers refreshed: 2026-12-05T11:13:13.528Z   Upload log: 2026-12-05 04:10 Accra
 
 TOTALS
   Channels tracked: 308 (289 on YouTube)
   Subscribers/followers: 543,814
   Views: 20,912,988
-  Videos on YouTube: 12,953
-  Videos posted in the last 7 days: 840
-  Videos scheduled (go-live time still ahead): 155
+  Videos on YouTube: 12,954
+  Videos posted in the last 7 days: 838
+  Videos scheduled (go-live time still ahead): 154
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,190 subscribers, 19,026,390 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,643 views, 0 videos this week
-  Fan channels: 174 channels, 49,010 subscribers, 1,626,745 views, 599 videos this week
+  Fan channels: 174 channels, 49,010 subscribers, 1,626,745 views, 598 videos this week
   Men of God channels: 12 channels, 178 subscribers, 55,449 views, 49 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 58,300 views, 41 videos this week
   Camps channels: 40 channels, 30 subscribers, 6,033 views, 32 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 423 views, 13 videos this week
   Christian Gist channels: 12 channels, 51 subscribers, 37,975 views, 25 videos this week
-  People channels: 14 channels, 16 subscribers, 13,030 views, 67 videos this week
+  People channels: 14 channels, 16 subscribers, 13,030 views, 66 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -48,9 +48,9 @@ TOP 10 BY VIEWS
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Many Are Called (Fan channels): 15
   2. The Art Of Ministry (Fan channels): 15
-  3. Dag Heward-Mills (Official YouTube channels): 14
-  4. Evangelism By Fire (Fan channels): 14
-  5. Stir It Up Official (Fan channels): 14
+  3. Stir It Up Official (Fan channels): 15
+  4. Dag Heward-Mills (Official YouTube channels): 14
+  5. Evangelism By Fire (Fan channels): 14
   6. Eagles Rising (Fan channels): 13
   7. Pastors and Leaders Channel (Fan channels): 13
   8. Lovely Diamond (Lovely Diamond channels): 13

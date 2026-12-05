@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T10:39:56.901Z",
- "data_updated": "2026-12-05T10:39:56.706Z",
+ "generated": "2026-12-05T11:13:13.722Z",
+ "data_updated": "2026-12-05T11:13:13.528Z",
  "upload_log_updated": "2026-12-05 04:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543814,
   "views": 20912988,
-  "videos": 12953,
-  "videos_this_week": 840,
-  "videos_scheduled": 155
+  "videos": 12954,
+  "videos_this_week": 838,
+  "videos_scheduled": 154
  },
  "channels": [
   {
@@ -346,7 +346,7 @@
    "subscribers": 32,
    "views": 8691,
    "videos": 58,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1738,7 +1738,7 @@
    "subscribers": 2,
    "views": 1697,
    "videos": 26,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1390,
    "views": 19419,
-   "videos": 162,
-   "videos_this_week": 14,
-   "scheduled": 7,
+   "videos": 163,
+   "videos_this_week": 15,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2866,7 +2866,7 @@
    "subscribers": 1,
    "views": 783,
    "videos": 10,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
