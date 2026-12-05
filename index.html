@@ -219,6 +219,7 @@
       <button data-view="Most subscribers" aria-pressed="false">Most subscribers</button>
       <button data-view="Most viewed videos" aria-pressed="false">Most viewed videos</button>
       <button data-view="Monetization" aria-pressed="false">Monetization</button>
+      <button data-view="Verified channels" aria-pressed="false">Verified channels</button>
       <button data-view="Newest channels" aria-pressed="false">Newest channels</button>
     </div>
   </div>
@@ -595,7 +596,7 @@
     const cats = window.CATEGORIES || [];
     if (!['all', 'grouped', 'official', ALT, OTHER, ...Object.keys(SPECIAL), ...cats].includes(view)) view = 'official';
     views.hidden = !cats.length;
-    views.innerHTML = [['official', 'Official YouTube Channels'], [ALT, ALT], [OTHER, OTHER], ...cats.map(c => [c, c]), [VER, VER], ['all', 'All channels']]
+    views.innerHTML = [['official', 'Official YouTube Channels'], [ALT, ALT], [OTHER, OTHER], ...cats.map(c => [c, c]), ['all', 'All channels']]
       .map(([v, label]) => `<button data-view="${v}" aria-pressed="${v === view}">${label}</button>`).join('');
     document.querySelectorAll('#ranks button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === view));
   };
