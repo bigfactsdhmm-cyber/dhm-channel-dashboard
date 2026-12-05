@@ -1,17 +1,17 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-05T05:00:52.740Z   Numbers refreshed: 2026-12-05T05:00:52.593Z   Upload log: 2026-12-05 04:10 Accra
+Generated: 2026-12-05T05:34:01.471Z   Numbers refreshed: 2026-12-05T05:34:01.338Z   Upload log: 2026-12-05 04:10 Accra
 
 TOTALS
   Channels tracked: 308 (289 on YouTube)
   Subscribers/followers: 543,798
   Views: 20,909,605
   Videos on YouTube: 12,947
-  Videos posted in the last 7 days: 866
+  Videos posted in the last 7 days: 865
   Videos scheduled (go-live time still ahead): 166
 
 SECTIONS
-  Official YouTube channels: 8 channels, 489,190 subscribers, 19,025,762 views, 15 videos this week
+  Official YouTube channels: 8 channels, 489,190 subscribers, 19,025,762 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,643 views, 0 videos this week
   Fan channels: 174 channels, 48,997 subscribers, 1,624,696 views, 609 videos this week
   Men of God channels: 12 channels, 175 subscribers, 54,938 views, 49 videos this week
@@ -47,8 +47,8 @@ TOP 10 BY VIEWS
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Lovely Diamond (Lovely Diamond channels): 18
-  2. Dag Heward-Mills (Official YouTube channels): 15
-  3. Many Are Called (Fan channels): 15
+  2. Many Are Called (Fan channels): 15
+  3. Dag Heward-Mills (Official YouTube channels): 14
   4. Evangelism By Fire (Fan channels): 14
   5. The Art Of Ministry (Fan channels): 14
   6. Stir It Up Official (Fan channels): 14
