@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T00:57:50.641Z",
- "data_updated": "2026-12-05T00:57:50.507Z",
+ "generated": "2026-12-05T01:37:45.293Z",
+ "data_updated": "2026-12-05T01:37:45.159Z",
  "upload_log_updated": "2026-12-04 23:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 281,
-  "youtube_channels": 262,
-  "subscribers": 543760,
-  "views": 20899702,
-  "videos": 12929,
+  "channels": 282,
+  "youtube_channels": 263,
+  "subscribers": 543791,
+  "views": 20899864,
+  "videos": 12936,
   "videos_this_week": 858,
   "videos_scheduled": 164
  },
@@ -3382,6 +3382,18 @@
    "subscribers": 0,
    "views": 0,
    "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "FLOWmatic",
+   "url": "https://www.youtube.com/@FLOWmatic-123",
+   "subscribers": 31,
+   "views": 162,
+   "videos": 7,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
