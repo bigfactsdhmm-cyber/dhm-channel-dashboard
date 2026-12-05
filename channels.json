@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T13:31:12.245Z",
- "data_updated": "2026-12-05T13:31:11.992Z",
+ "generated": "2026-12-05T14:04:18.926Z",
+ "data_updated": "2026-12-05T14:04:18.779Z",
  "upload_log_updated": "2026-12-05 04:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543807,
   "views": 20917486,
-  "videos": 12954,
-  "videos_this_week": 825,
-  "videos_scheduled": 145
+  "videos": 12960,
+  "videos_this_week": 819,
+  "videos_scheduled": 142
  },
  "channels": [
   {
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 10,
    "views": 3170,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -525,7 +525,7 @@
    "url": "https://www.youtube.com/@KingdomSpotlight-j4n",
    "subscribers": 3,
    "views": 1778,
-   "videos": 25,
+   "videos": 26,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -633,7 +633,7 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 30,
    "views": 9282,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 10,
    "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
@@ -802,7 +802,7 @@
    "subscribers": 11,
    "views": 2991,
    "videos": 25,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1018,7 +1018,7 @@
    "subscribers": 20,
    "views": 7237,
    "videos": 53,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1497,8 +1497,8 @@
    "url": "https://www.youtube.com/@RootedinChrist-i8x",
    "subscribers": 62,
    "views": 29591,
-   "videos": 57,
-   "videos_this_week": 7,
+   "videos": 58,
+   "videos_this_week": 6,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1509,9 +1509,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 15,
    "views": 4117,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1738,7 +1738,7 @@
    "subscribers": 2,
    "views": 1699,
    "videos": 26,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1821,9 +1821,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 11,
    "views": 3920,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2830,7 +2830,7 @@
    "subscribers": 1,
    "views": 1074,
    "videos": 12,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2866,7 +2866,7 @@
    "subscribers": 1,
    "views": 805,
    "videos": 10,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
