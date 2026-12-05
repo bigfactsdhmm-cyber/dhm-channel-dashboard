@@ -1,20 +1,20 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-05T20:14:51.355Z   Numbers refreshed: 2026-12-05T20:14:51.202Z   Upload log: 2026-12-05 16:56 Accra
+Generated: 2026-12-05T20:47:49.270Z   Numbers refreshed: 2026-12-05T20:47:49.115Z   Upload log: 2026-12-05 16:56 Accra
 
 TOTALS
   Channels tracked: 308 (289 on YouTube)
   Subscribers/followers: 543,828
   Views: 20,927,077
-  Videos on YouTube: 13,005
-  Videos posted in the last 7 days: 811
-  Videos scheduled (go-live time still ahead): 80
+  Videos on YouTube: 13,007
+  Videos posted in the last 7 days: 809
+  Videos scheduled (go-live time still ahead): 78
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,200 subscribers, 19,033,093 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,645 views, 0 videos this week
-  Fan channels: 174 channels, 49,009 subscribers, 1,632,624 views, 583 videos this week
-  Men of God channels: 12 channels, 183 subscribers, 56,758 views, 47 videos this week
+  Fan channels: 174 channels, 49,009 subscribers, 1,632,624 views, 582 videos this week
+  Men of God channels: 12 channels, 183 subscribers, 56,758 views, 46 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,027 subscribers, 58,364 views, 39 videos this week
   Camps channels: 40 channels, 30 subscribers, 6,076 views, 34 videos this week
   Lovely Diamond channels: 3 channels, 4 subscribers, 425 views, 12 videos this week
@@ -54,8 +54,8 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   6. Kingdom Minded (Fan channels): 12
   7. Word Signs Wonders (Fan channels): 12
   8. Eagles Rising (Fan channels): 12
-  9. Lovely Diamond (Lovely Diamond channels): 12
-  10. Let It Flow (FLOW Prayer Meeting channels): 11
+  9. Holy Hill (Fan channels): 12
+  10. Lovely Diamond (Lovely Diamond channels): 12
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
