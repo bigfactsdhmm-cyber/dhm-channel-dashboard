@@ -324,7 +324,11 @@ for (const c of channels) { const d = apiStats[c.id]?.created || createdAt[c.id]
   for (const c of channels) if (!c.addedOn) delete c.addedOn;
 }
 for (const o of officialList) { const d = o.created || createdAt[o.id]; if (d) o.created = d; delete o.top; }
-const monetized = { checked: monet.checked, ids: Object.keys(monet.seen || {}) };
+// plus channels confirmed by hand in data/monetized-confirmed.txt (names as on the dashboard)
+const monConfirmed = (await readFile(new URL('./data/monetized-confirmed.txt', import.meta.url), 'utf8').catch(() => ''))
+  .split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'))
+  .map(name => channels.find(c => c.name.trim() === name)?.id || officialList.find(o => o.name.trim() === name)?.id).filter(Boolean);
+const monetized = { checked: monet.checked, ids: [...new Set([...Object.keys(monet.seen || {}), ...monConfirmed])] };
 // "Verified channels" tab: YouTube's tick (verified.py), the hand-kept phone-verified list, and the
 // channels whose uploads Grok's sheet records as blocked by YouTube's phone check.
 const tickData = await readJson('./data/live/verified.json', null) || await readJson('./data/verified.json', { checked: '', ids: {} });

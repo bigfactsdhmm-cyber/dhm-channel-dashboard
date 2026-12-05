@@ -1,0 +1,3 @@
+# Channels confirmed monetised (in the YouTube Partner Program) even when no ads were seen on their
+# latest videos. One channel name per line, as on the dashboard. The Monetization tab always counts them.
+Dag Heward-Mills Books Channel
