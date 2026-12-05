@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T19:41:43.157Z",
- "data_updated": "2026-12-05T19:41:42.996Z",
+ "generated": "2026-12-05T20:14:51.355Z",
+ "data_updated": "2026-12-05T20:14:51.202Z",
  "upload_log_updated": "2026-12-05 16:56 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543828,
   "views": 20927077,
-  "videos": 13000,
-  "videos_this_week": 812,
-  "videos_scheduled": 84
+  "videos": 13005,
+  "videos_this_week": 811,
+  "videos_scheduled": 80
  },
  "channels": [
   {
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2860,
    "views": 4933,
-   "videos": 69,
+   "videos": 70,
    "videos_this_week": 11,
-   "scheduled": 10,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -862,7 +862,7 @@
    "subscribers": 94,
    "views": 23282,
    "videos": 21,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -982,7 +982,7 @@
    "subscribers": 6,
    "views": 2121,
    "videos": 43,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 89,
    "views": 57160,
-   "videos": 60,
-   "videos_this_week": 11,
-   "scheduled": 5,
+   "videos": 61,
+   "videos_this_week": 12,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 50,
    "views": 27715,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 8,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1449,9 +1449,9 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4011,
-   "videos": 47,
-   "videos_this_week": 6,
-   "scheduled": 1,
+   "videos": 48,
+   "videos_this_week": 7,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1798,7 +1798,7 @@
    "subscribers": 40,
    "views": 7976,
    "videos": 59,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 3,
    "ministers": ""
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3951,
-   "videos": 47,
-   "videos_this_week": 8,
+   "videos": 48,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2158,7 +2158,7 @@
    "subscribers": 16,
    "views": 958,
    "videos": 20,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
