@@ -44,7 +44,14 @@ def ads(cid):
         feed = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}")
         ents = re.findall(r"<yt:videoId>([^<]+)</yt:videoId>.*?<media:title>([^<]*)</media:title>.*?views=\"(\d+)\"", feed, re.S)
         longs = sorted([e for e in ents if "#short" not in e[1].lower()] or ents, key=lambda e: -int(e[2]))
-        for vid, _, _ in longs[:3]:
+        # the channel's most-viewed videos of all time (refresh-stats.py) first, then the newest uploads
+        top = [(v["id"], v.get("title", ""), str(v.get("views", 0))) for v in (stats.get(cid, {}).get("top") or [])
+               if "#short" not in v.get("title", "").lower()][:3]
+        seen_ids = set()
+        for vid, _, _ in top + longs[:3]:
+            if vid in seen_ids:
+                continue
+            seen_ids.add(vid)
             h = get(f"https://www.youtube.com/watch?v={vid}")
             if '"adPlacements"' in h or '"playerAds"' in h:
                 return True
