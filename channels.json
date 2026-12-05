@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T12:19:53.529Z",
- "data_updated": "2026-12-05T12:19:53.337Z",
+ "generated": "2026-12-05T12:53:02.481Z",
+ "data_updated": "2026-12-05T12:53:02.290Z",
  "upload_log_updated": "2026-12-05 04:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543815,
   "views": 20915808,
-  "videos": 12953,
-  "videos_this_week": 833,
-  "videos_scheduled": 152
+  "videos": 12954,
+  "videos_this_week": 830,
+  "videos_scheduled": 151
  },
  "channels": [
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 2,
    "views": 1628,
-   "videos": 27,
-   "videos_this_week": 9,
-   "scheduled": 6,
+   "videos": 28,
+   "videos_this_week": 8,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1306,7 +1306,7 @@
    "subscribers": 8,
    "views": 1554,
    "videos": 36,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1318,7 +1318,7 @@
    "subscribers": 4,
    "views": 2109,
    "videos": 25,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
