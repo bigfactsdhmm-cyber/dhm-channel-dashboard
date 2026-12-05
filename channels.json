@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T18:34:54.296Z",
- "data_updated": "2026-12-05T18:34:54.138Z",
+ "generated": "2026-12-05T19:08:44.025Z",
+ "data_updated": "2026-12-05T19:08:43.883Z",
  "upload_log_updated": "2026-12-05 16:56 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543828,
   "views": 20927077,
-  "videos": 12988,
-  "videos_this_week": 809,
-  "videos_scheduled": 97
+  "videos": 12995,
+  "videos_this_week": 811,
+  "videos_scheduled": 89
  },
  "channels": [
   {
@@ -526,7 +526,7 @@
    "subscribers": 3,
    "views": 1800,
    "videos": 26,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -767,7 +767,7 @@
    "views": 1721,
    "videos": 20,
    "videos_this_week": 7,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1005,9 +1005,9 @@
    "url": "https://www.youtube.com/@CrossroadsofFaith-w1k",
    "subscribers": 16,
    "views": 3752,
-   "videos": 45,
-   "videos_this_week": 7,
-   "scheduled": 4,
+   "videos": 46,
+   "videos_this_week": 6,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1450,7 +1450,7 @@
    "subscribers": 11,
    "views": 4011,
    "videos": 47,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1581,9 +1581,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 6,
    "views": 1972,
-   "videos": 18,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1617,9 +1617,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 12,
    "views": 3029,
-   "videos": 26,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1713,9 +1713,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 8,
    "views": 1585,
-   "videos": 16,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 2,
    "views": 1708,
-   "videos": 26,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1761,9 +1761,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 91,
    "views": 23373,
-   "videos": 27,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 28,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1119,
-   "videos": 18,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 19,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2890,7 +2890,7 @@
    "subscribers": 0,
    "views": 127,
    "videos": 6,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
