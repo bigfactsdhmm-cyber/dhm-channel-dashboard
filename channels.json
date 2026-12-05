@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T14:04:18.926Z",
- "data_updated": "2026-12-05T14:04:18.779Z",
+ "generated": "2026-12-05T14:37:28.283Z",
+ "data_updated": "2026-12-05T14:37:28.133Z",
  "upload_log_updated": "2026-12-05 04:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543807,
   "views": 20917486,
-  "videos": 12960,
-  "videos_this_week": 819,
-  "videos_scheduled": 142
+  "videos": 12966,
+  "videos_this_week": 817,
+  "videos_scheduled": 138
  },
  "channels": [
   {
@@ -789,7 +789,7 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 32,
    "views": 14535,
-   "videos": 13,
+   "videos": 14,
    "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 33,
    "views": 9623,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -933,9 +933,9 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 3,
    "views": 971,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1041,9 +1041,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 32,
    "views": 9792,
-   "videos": 52,
-   "videos_this_week": 10,
-   "scheduled": 7,
+   "videos": 53,
+   "videos_this_week": 11,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1378,7 +1378,7 @@
    "subscribers": 1,
    "views": 3058,
    "videos": 17,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1845,9 +1845,9 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2746,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2206,7 +2206,7 @@
    "subscribers": 10,
    "views": 805,
    "videos": 20,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2637,7 +2637,7 @@
    "url": "https://www.youtube.com/@BarrenessAndFruitfulness",
    "subscribers": 0,
    "views": 3,
-   "videos": 2,
+   "videos": 3,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -2962,7 +2962,7 @@
    "subscribers": 0,
    "views": 883,
    "videos": 6,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
