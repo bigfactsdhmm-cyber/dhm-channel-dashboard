@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T11:53:05.262Z",
- "data_updated": "2026-12-05T11:53:05.082Z",
+ "generated": "2026-12-05T12:19:53.529Z",
+ "data_updated": "2026-12-05T12:19:53.337Z",
  "upload_log_updated": "2026-12-05 04:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543815,
   "views": 20915808,
-  "videos": 12952,
-  "videos_this_week": 836,
-  "videos_scheduled": 153
+  "videos": 12953,
+  "videos_this_week": 833,
+  "videos_scheduled": 152
  },
  "channels": [
   {
@@ -406,7 +406,7 @@
    "subscribers": 10,
    "views": 3170,
    "videos": 31,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -729,9 +729,9 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1130,
    "views": 5550,
-   "videos": 39,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 40,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "subscribers": 89,
    "views": 56920,
    "videos": 60,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 6,
    "ministers": ""
   },
@@ -1558,7 +1558,7 @@
    "subscribers": 11,
    "views": 4984,
    "videos": 52,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2314,7 +2314,7 @@
    "subscribers": 1,
    "views": 718,
    "videos": 31,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
