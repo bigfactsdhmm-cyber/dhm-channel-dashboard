@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T01:37:45.293Z",
- "data_updated": "2026-12-05T01:37:45.159Z",
+ "generated": "2026-12-05T02:10:52.896Z",
+ "data_updated": "2026-12-05T02:10:52.754Z",
  "upload_log_updated": "2026-12-04 23:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 263,
   "subscribers": 543791,
   "views": 20899864,
-  "videos": 12936,
-  "videos_this_week": 858,
+  "videos": 12937,
+  "videos_this_week": 859,
   "videos_scheduled": 164
  },
  "channels": [
@@ -2637,8 +2637,8 @@
    "url": "https://www.youtube.com/@BarrenessAndFruitfulness",
    "subscribers": 0,
    "views": 3,
-   "videos": 1,
-   "videos_this_week": 0,
+   "videos": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
