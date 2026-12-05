@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T16:50:32.991Z",
- "data_updated": "2026-12-05T16:50:32.811Z",
- "upload_log_updated": "2026-12-05 15:30 Accra",
+ "generated": "2026-12-05T17:23:42.646Z",
+ "data_updated": "2026-12-05T17:23:42.505Z",
+ "upload_log_updated": "2026-12-05 16:56 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 308,
   "youtube_channels": 289,
   "subscribers": 543807,
-  "views": 20917487,
-  "videos": 12998,
-  "videos_this_week": 804,
-  "videos_scheduled": 114
+  "views": 20917488,
+  "videos": 13006,
+  "videos_this_week": 803,
+  "videos_scheduled": 110
  },
  "channels": [
   {
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1936,
+   "views": 1937,
    "videos": 199,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 10,
    "views": 3170,
-   "videos": 32,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 33,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -634,7 +634,7 @@
    "subscribers": 30,
    "views": 9282,
    "videos": 32,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 33,
    "views": 9623,
-   "videos": 28,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 29,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -982,7 +982,7 @@
    "subscribers": 6,
    "views": 2064,
    "videos": 43,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 89,
    "views": 57028,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 11,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1378,7 +1378,7 @@
    "subscribers": 1,
    "views": 3058,
    "videos": 17,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1449,9 +1449,9 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4010,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1498,7 +1498,7 @@
    "subscribers": 62,
    "views": 29591,
    "videos": 59,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1810,7 +1810,7 @@
    "subscribers": 3,
    "views": 1286,
    "videos": 34,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1821,9 +1821,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 11,
    "views": 3920,
-   "videos": 43,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 44,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1845,9 +1845,9 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2746,
-   "videos": 53,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 54,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1130,
    "views": 8456,
-   "videos": 105,
+   "videos": 106,
    "videos_this_week": 16,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2158,7 +2158,7 @@
    "subscribers": 16,
    "views": 952,
    "videos": 20,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2637,8 +2637,8 @@
    "url": "https://www.youtube.com/@BarrenessAndFruitfulness",
    "subscribers": 0,
    "views": 3,
-   "videos": 3,
-   "videos_this_week": 1,
+   "videos": 4,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
