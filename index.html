@@ -407,26 +407,31 @@
   // Grok's sheet records as blocked by YouTube's phone check.
   const VER = 'Verified channels';
   const verifiedHtml = (tile, sorted) => {
-    const v = window.VERIFIED || { ticks: [], phone: [], phoneCheck: [], checkedCount: 0 };
+    const v = window.VERIFIED || { ticks: [], phone: {}, checkedCount: 0 };
     const offNames = new Set((window.OFFICIAL || []).map(o => o.name.trim().toLowerCase()));
     const everyone = [...(window.OFFICIAL || []).map(o => ({ ...o, official: true })),
       ...chs.filter(c => !offNames.has(c.name.trim().toLowerCase()))];
-    const byName = new Map(everyone.map(c => [c.name.trim().toLowerCase(), c]));
-    const pick = names => names.map(x => byName.get(x.trim().toLowerCase())).filter(Boolean);
+    const phone = v.phone || {};
+    // "Verified (Studio)" -> kind "Verified", detail "Studio"
+    const kind = c => (phone[c.id] || '').split(' (')[0];
+    const detail = c => (/\((.*)\)/.exec(phone[c.id] || '') || [])[1] || '';
+    const group = (k, cls) => sorted(everyone.filter(c => kind(c) === k)).map(c => ({ ...c, note: `${k}${detail(c) ? ` · ${detail(c)}` : ''}`, noteClass: cls }));
+    const yes = group('Verified', 'ok'), no = group('Not verified', 'held'), unk = group('Unknown', ''), gone = group('Removed by YouTube', 'held');
     const ticks = sorted(everyone.filter(c => v.ticks.includes(c.id)));
-    const phone = sorted(pick(v.phone));
-    const blocked = sorted(pick(v.phoneCheck));
     const when = v.checked ? new Date(v.checked).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '';
     const head = (t, k, note) => `<h2 class="group">${t}<small>${plural(k, 'channel')}${note ? ` · ${note}` : ''}</small></h2>`;
     return `<div class="stats ver">${[
-        [ticks.length, 'verified on YouTube (tick)', `of ${n(v.checkedCount)} channels checked${when ? ` ${when}` : ''}`],
-        [phone.length, 'phone verified', v.phone.length ? '' : 'list not recorded yet'],
-        [blocked.length, 'blocked by phone check', "from Grok's sheet"],
+        [yes.length, 'phone verified', "from Grok's sheet"],
+        [no.length, 'not verified', 'custom thumbnails blocked'],
+        [unk.length, 'status unknown', "not checked yet in Grok's sheet"],
+        [ticks.length, 'YouTube grey tick', `of ${n(v.checkedCount)} channels checked${when ? ` ${when}` : ''}`],
       ].map(([x, label, note]) => `<div class="stat"><b>${n(x)}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('')}</div>`
-      + head('Verified on YouTube', ticks.length, 'grey tick next to the name') + ticks.map(tile).join('')
-      + head('Phone verified', phone.length) + (phone.length ? phone.map(tile).join('')
-        : '<p class="none">Not recorded yet: Grok\'s sheet does not say which channels have passed the phone check.</p>')
-      + head('Uploads blocked by YouTube\'s phone check', blocked.length, "as recorded in Grok's sheet") + blocked.map(tile).join('');
+      + `<p class="lead">Phone verification unlocks custom thumbnails and videos longer than 15 minutes. The status comes from the "Verified (custom thumbnails)" column of Grok's sheet: checked in YouTube Studio, or worked out from whether a custom thumbnail or long upload went through.</p>`
+      + head('Phone verified', yes.length) + yes.map(tile).join('')
+      + head('Not verified', no.length, 'needs the phone check') + no.map(tile).join('')
+      + head('Status unknown', unk.length) + unk.map(tile).join('')
+      + (gone.length ? head('Removed by YouTube', gone.length, 'was verified') + gone.map(tile).join('') : '')
+      + head('YouTube grey tick', ticks.length, 'the badge next to the channel name') + ticks.map(tile).join('');
   };
   // Rankings tabs: Most subscribers, Most viewed videos, Monetization, Newest channels.
   const TOPSUBS = 'Most subscribers', TOPVID = 'Most viewed videos', MONET = 'Monetization', NEW = 'Newest channels';

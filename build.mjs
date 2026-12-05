@@ -322,7 +322,12 @@ const verified = {
   checked: tickData.checked,
   ticks: Object.keys(tickData.ids).filter(id => tickData.ids[id]),
   checkedCount: Object.keys(tickData.ids).length,
-  phone: phoneText.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#')),
+  // Grok's "Verified (custom thumbnails)" column, per channel id (data/phone-status.json), plus any
+  // names in the hand-kept data/phone-verified.txt.
+  phone: Object.fromEntries([
+    ...Object.entries(await readJson('./data/live/phone-status.json', null) || await readJson('./data/phone-status.json', {})).map(([name, st]) => [cache.channels[name]?.id, st]),
+    ...phoneText.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#')).map(name => [cache.channels[name]?.id, 'Verified (listed)']),
+  ].filter(([id]) => id)),
   phoneCheck: Object.entries(held.channels).filter(([, why]) => why['phone check']).map(([name]) => name.trim()),
 };
 await writeFile(new URL('./channels.js', import.meta.url),
