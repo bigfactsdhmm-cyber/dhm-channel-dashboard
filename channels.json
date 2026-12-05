@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T02:10:52.896Z",
- "data_updated": "2026-12-05T02:10:52.754Z",
+ "generated": "2026-12-05T02:44:13.128Z",
+ "data_updated": "2026-12-05T02:44:12.985Z",
  "upload_log_updated": "2026-12-04 23:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 282,
   "youtube_channels": 263,
   "subscribers": 543791,
-  "views": 20899864,
-  "videos": 12937,
-  "videos_this_week": 859,
+  "views": 20899865,
+  "videos": 12938,
+  "videos_this_week": 860,
   "videos_scheduled": 164
  },
  "channels": [
@@ -188,7 +188,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5610,
+   "views": 5611,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -525,8 +525,8 @@
    "url": "https://www.youtube.com/@KingdomSpotlight-j4n",
    "subscribers": 3,
    "views": 1777,
-   "videos": 24,
-   "videos_this_week": 4,
+   "videos": 25,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
