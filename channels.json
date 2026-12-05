@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T19:08:44.025Z",
- "data_updated": "2026-12-05T19:08:43.883Z",
+ "generated": "2026-12-05T19:41:43.157Z",
+ "data_updated": "2026-12-05T19:41:42.996Z",
  "upload_log_updated": "2026-12-05 16:56 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543828,
   "views": 20927077,
-  "videos": 12995,
-  "videos_this_week": 811,
-  "videos_scheduled": 89
+  "videos": 13000,
+  "videos_this_week": 812,
+  "videos_scheduled": 84
  },
  "channels": [
   {
@@ -538,7 +538,7 @@
    "subscribers": 315,
    "views": 72468,
    "videos": 30,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -765,8 +765,8 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1721,
-   "videos": 20,
-   "videos_this_week": 7,
+   "videos": 21,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -801,9 +801,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 2991,
-   "videos": 25,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 26,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -850,7 +850,7 @@
    "subscribers": 3,
    "views": 794,
    "videos": 14,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1486,7 +1486,7 @@
    "subscribers": 63,
    "views": 17244,
    "videos": 58,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1809,9 +1809,9 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 3,
    "views": 1286,
-   "videos": 33,
-   "videos_this_week": 6,
-   "scheduled": 1,
+   "videos": 34,
+   "videos_this_week": 7,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1931,7 +1931,7 @@
    "views": 3951,
    "videos": 47,
    "videos_this_week": 8,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2037,9 +2037,9 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 15,
    "views": 5589,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 10,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2817,9 +2817,9 @@
    "url": "https://www.youtube.com/@WiseAsSerpentsgh",
    "subscribers": 0,
    "views": 33,
-   "videos": 2,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 3,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
