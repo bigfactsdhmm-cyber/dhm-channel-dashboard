@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-05T03:42:47.467Z",
- "data_updated": "2026-12-05T03:42:47.347Z",
+ "generated": "2026-12-05T03:50:31.970Z",
+ "data_updated": "2026-12-05T03:50:31.796Z",
  "upload_log_updated": "2026-12-04 23:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,7 +10,7 @@
   "subscribers": 543797,
   "views": 20909117,
   "videos": 12945,
-  "videos_this_week": 863,
+  "videos_this_week": 864,
   "videos_scheduled": 164
  },
  "channels": [
@@ -790,7 +790,7 @@
    "subscribers": 32,
    "views": 14528,
    "videos": 13,
-   "videos_this_week": 2,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
