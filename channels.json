@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T14:59:31.207Z",
- "data_updated": "2026-12-06T14:59:31.068Z",
- "upload_log_updated": "2026-12-06 13:21 Accra",
+ "generated": "2026-12-06T15:07:56.021Z",
+ "data_updated": "2026-12-06T15:07:55.917Z",
+ "upload_log_updated": "2026-12-06 14:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 345,
-  "youtube_channels": 326,
+  "channels": 360,
+  "youtube_channels": 341,
   "subscribers": 543901,
-  "views": 20955801,
+  "views": 20955802,
   "videos": 13033,
-  "videos_this_week": 768,
-  "videos_scheduled": 64
+  "videos_this_week": 766,
+  "videos_scheduled": 70
  },
  "channels": [
   {
@@ -188,7 +188,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5622,
+   "views": 5623,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -418,7 +418,7 @@
    "subscribers": 2,
    "views": 1067,
    "videos": 20,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -431,7 +431,7 @@
    "views": 7255,
    "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -670,7 +670,7 @@
    "subscribers": 29,
    "views": 12358,
    "videos": 23,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -839,7 +839,7 @@
    "views": 61,
    "videos": 10,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 3390,
    "videos": 19,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2207,7 +2207,7 @@
    "views": 819,
    "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2891,7 +2891,7 @@
    "views": 127,
    "videos": 7,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -4147,6 +4147,186 @@
    "platform": "YouTube",
    "name": "The Everyday Scene",
    "url": "https://www.youtube.com/@everydaysceneq65a",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Open Sky Notes",
+   "url": "https://www.youtube.com/@openskynotesq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Tidy Thought Studio",
+   "url": "https://www.youtube.com/@tidythoughtstudioq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Good Living Guide",
+   "url": "https://www.youtube.com/@goodlivingguideq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Tiny Wins Daily",
+   "url": "https://www.youtube.com/@tinywinsdailyq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Fresh Idea Journal",
+   "url": "https://www.youtube.com/@freshideajournalq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Happy Little Discoveries",
+   "url": "https://www.youtube.com/@happylittlediscoveriesq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Bright Day Finds",
+   "url": "https://www.youtube.com/@brightdayfindsq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Curious Pathways",
+   "url": "https://www.youtube.com/@curiouspathwaysq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Practical Joy Notes",
+   "url": "https://www.youtube.com/@practicaljoynotesq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Thoughtful Edit",
+   "url": "https://www.youtube.com/@thoughtfuleditq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Moment Makers Hub",
+   "url": "https://www.youtube.com/@momentmakershubq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Northstar Stories",
+   "url": "https://www.youtube.com/@northstarstoriesq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Better Corner",
+   "url": "https://www.youtube.com/@thebettercornerq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "One Good Idea Daily",
+   "url": "https://www.youtube.com/@onegoodideadailyq15",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Simple Spark",
+   "url": "https://www.youtube.com/@simplesparkstudioq15",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
