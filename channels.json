@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T15:07:56.021Z",
- "data_updated": "2026-12-06T15:07:55.917Z",
+ "generated": "2026-12-06T15:23:17.526Z",
+ "data_updated": "2026-12-06T15:23:17.370Z",
  "upload_log_updated": "2026-12-06 14:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 543901,
-  "views": 20955802,
+  "views": 20955804,
   "videos": 13033,
-  "videos_this_week": 766,
-  "videos_scheduled": 70
+  "videos_this_week": 764,
+  "videos_scheduled": 69
  },
  "channels": [
   {
@@ -188,7 +188,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5623,
+   "views": 5625,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -635,7 +635,7 @@
    "views": 13002,
    "videos": 32,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -1510,7 +1510,7 @@
    "subscribers": 15,
    "views": 4170,
    "videos": 51,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2842,7 +2842,7 @@
    "subscribers": 5,
    "views": 3775,
    "videos": 8,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
