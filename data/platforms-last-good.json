@@ -19,7 +19,8 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC4kZIrxs5mEBIfSkdz3cUXg",
   "videos": 65,
   "followers": 38,
-  "latest": "2024-05-16"
+  "latest": "2024-05-16",
+  "stale": true
  },
  {
   "platform": "Odysee",
@@ -142,7 +143,7 @@
   "icon": "https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg",
   "followers": 5,
   "videos": 131,
-  "views": 5620,
+  "views": 5622,
   "week": 0,
   "latest": "2025-11-12"
  },

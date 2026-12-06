@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T13:51:49.638Z",
- "data_updated": "2026-12-06T13:51:49.429Z",
+ "generated": "2026-12-06T14:12:55.761Z",
+ "data_updated": "2026-12-06T14:12:55.571Z",
  "upload_log_updated": "2026-12-06 13:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 345,
   "youtube_channels": 326,
   "subscribers": 543901,
-  "views": 20955799,
-  "videos": 13026,
-  "videos_this_week": 776,
-  "videos_scheduled": 70
+  "views": 20955801,
+  "videos": 13029,
+  "videos_this_week": 775,
+  "videos_scheduled": 67
  },
  "channels": [
   {
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16376492,
    "videos": 2215,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -188,7 +188,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5620,
+   "views": 5622,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -429,8 +429,8 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 29,
    "views": 7255,
-   "videos": 20,
-   "videos_this_week": 4,
+   "videos": 21,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -502,7 +502,7 @@
    "subscribers": 69,
    "views": 36736,
    "videos": 60,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 4,
    "ministers": ""
   },
@@ -515,7 +515,7 @@
    "views": 1779,
    "videos": 28,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1294,7 +1294,7 @@
    "subscribers": 38,
    "views": 10397,
    "videos": 58,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1715,7 +1715,7 @@
    "views": 1596,
    "videos": 18,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1989,8 +1989,8 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 3390,
-   "videos": 18,
-   "videos_this_week": 4,
+   "videos": 19,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2037,9 +2037,9 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 15,
    "views": 5690,
-   "videos": 54,
-   "videos_this_week": 11,
-   "scheduled": 1,
+   "videos": 55,
+   "videos_this_week": 12,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2602,7 +2602,7 @@
    "subscribers": 0,
    "views": 41,
    "videos": 4,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
   },
