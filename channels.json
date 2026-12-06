@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T21:30:36.458Z",
- "data_updated": "2026-12-06T21:30:36.282Z",
+ "generated": "2026-12-06T22:02:33.865Z",
+ "data_updated": "2026-12-06T22:02:33.711Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 543901,
   "views": 20955812,
-  "videos": 13072,
-  "videos_this_week": 745,
+  "videos": 13078,
+  "videos_this_week": 747,
   "videos_scheduled": 58
  },
  "channels": [
@@ -345,8 +345,8 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 32,
    "views": 8816,
-   "videos": 60,
-   "videos_this_week": 9,
+   "videos": 61,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -501,8 +501,8 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 69,
    "views": 36736,
-   "videos": 63,
-   "videos_this_week": 12,
+   "videos": 64,
+   "videos_this_week": 13,
    "scheduled": 6,
    "ministers": ""
   },
@@ -981,8 +981,8 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 8,
    "views": 2354,
-   "videos": 44,
-   "videos_this_week": 11,
+   "videos": 45,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1222,7 +1222,7 @@
    "subscribers": 2,
    "views": 1286,
    "videos": 35,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1725,7 +1725,7 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 49,
    "views": 7344,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -1845,8 +1845,8 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2818,
-   "videos": 54,
-   "videos_this_week": 7,
+   "videos": 55,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1966,7 +1966,7 @@
    "subscribers": 0,
    "views": 590,
    "videos": 12,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1990,7 +1990,7 @@
    "subscribers": 12,
    "views": 3390,
    "videos": 20,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3297,8 +3297,8 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 42619,
-   "videos": 22,
-   "videos_this_week": 0,
+   "videos": 23,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
