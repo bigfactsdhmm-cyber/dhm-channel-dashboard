@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T12:12:00.940Z",
- "data_updated": "2026-12-06T12:12:00.736Z",
+ "generated": "2026-12-06T12:34:34.093Z",
+ "data_updated": "2026-12-06T12:34:33.900Z",
  "upload_log_updated": "2026-12-06 12:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 345,
   "youtube_channels": 326,
   "subscribers": 543901,
-  "views": 20955797,
-  "videos": 13015,
+  "views": 20955798,
+  "videos": 13018,
   "videos_this_week": 782,
-  "videos_scheduled": 63
+  "videos_scheduled": 62
  },
  "channels": [
   {
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1943,
+   "views": 1944,
    "videos": 199,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -550,7 +550,7 @@
    "subscribers": 2860,
    "views": 5053,
    "videos": 70,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 7,
    "ministers": ""
   },
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 40,
    "views": 8212,
-   "videos": 59,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 60,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1822,7 +1822,7 @@
    "subscribers": 11,
    "views": 3939,
    "videos": 43,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 4,
    "views": 2537,
-   "videos": 13,
-   "videos_this_week": 4,
+   "videos": 14,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2601,8 +2601,8 @@
    "url": "https://www.youtube.com/@Predestinationus",
    "subscribers": 0,
    "views": 41,
-   "videos": 3,
-   "videos_this_week": 1,
+   "videos": 4,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2842,7 +2842,7 @@
    "subscribers": 5,
    "views": 3775,
    "videos": 8,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
