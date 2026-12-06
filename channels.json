@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T09:35:56.710Z",
- "data_updated": "2026-12-06T09:35:56.521Z",
+ "generated": "2026-12-06T10:09:15.631Z",
+ "data_updated": "2026-12-06T10:09:15.439Z",
  "upload_log_updated": "2026-12-06 08:29 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 289,
   "subscribers": 543855,
   "views": 20950860,
-  "videos": 13015,
-  "videos_this_week": 800,
-  "videos_scheduled": 65
+  "videos": 13016,
+  "videos_this_week": 794,
+  "videos_scheduled": 64
  },
  "channels": [
   {
@@ -394,7 +394,7 @@
    "subscribers": 1270,
    "views": 10238,
    "videos": 59,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1005,9 +1005,9 @@
    "url": "https://www.youtube.com/@CrossroadsofFaith-w1k",
    "subscribers": 16,
    "views": 4311,
-   "videos": 46,
+   "videos": 47,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2134,7 +2134,7 @@
    "subscribers": 14400,
    "views": 233947,
    "videos": 347,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2230,7 +2230,7 @@
    "subscribers": 41,
    "views": 35760,
    "videos": 40,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2242,7 +2242,7 @@
    "subscribers": 0,
    "views": 547,
    "videos": 29,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2446,7 +2446,7 @@
    "subscribers": 0,
    "views": 409,
    "videos": 20,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2998,7 +2998,7 @@
    "subscribers": 2,
    "views": 1642,
    "videos": 11,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
