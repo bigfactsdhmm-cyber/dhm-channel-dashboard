@@ -8,8 +8,7 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCKzD1RcWFLKLqJCUXYryztQ",
   "videos": 332,
   "followers": 89,
-  "latest": "2026-08-26",
-  "stale": true
+  "latest": "2026-08-26"
  },
  {
   "platform": "Odysee",
@@ -20,7 +19,8 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC4kZIrxs5mEBIfSkdz3cUXg",
   "videos": 65,
   "followers": 38,
-  "latest": "2024-05-16"
+  "latest": "2024-05-16",
+  "stale": true
  },
  {
   "platform": "Odysee",
@@ -31,7 +31,8 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCvUCYkSiLBDvk6mN9T0jKBg",
   "videos": 57,
   "followers": 75,
-  "latest": "2024-05-16"
+  "latest": "2024-05-16",
+  "stale": true
  },
  {
   "platform": "Odysee",
@@ -42,8 +43,7 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g",
   "videos": 199,
   "followers": 80,
-  "latest": "2026-11-27",
-  "stale": true
+  "latest": "2026-11-27"
  },
  {
   "platform": "Odysee",
@@ -54,7 +54,8 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/5be70208f1d3a9b50c1252ac7171acce.webp",
   "videos": 58,
   "followers": 34,
-  "latest": "2024-05-22"
+  "latest": "2024-05-22",
+  "stale": true
  },
  {
   "platform": "Odysee",
@@ -65,8 +66,7 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/1230442043d11f6c6776c26fbe0bfcc2.webp",
   "videos": 185,
   "followers": 49,
-  "latest": "2026-08-19",
-  "stale": true
+  "latest": "2026-08-19"
  },
  {
   "platform": "BitChute",
