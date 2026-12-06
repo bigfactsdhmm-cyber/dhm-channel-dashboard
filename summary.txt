@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-06T02:42:35.335Z   Numbers refreshed: 2026-12-06T02:42:35.192Z   Upload log: 2026-12-05 16:56 Accra
+Generated: 2026-12-06T06:20:57.076Z   Numbers refreshed: 2026-12-06T06:20:56.902Z   Upload log: 2026-12-05 16:56 Accra
 
 TOTALS
   Channels tracked: 308 (289 on YouTube)
   Subscribers/followers: 543,855
-  Views: 20,940,989
-  Videos on YouTube: 13,006
-  Videos posted in the last 7 days: 812
-  Videos scheduled (go-live time still ahead): 72
+  Views: 20,940,991
+  Videos on YouTube: 13,010
+  Videos posted in the last 7 days: 811
+  Videos scheduled (go-live time still ahead): 68
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,210 subscribers, 19,034,496 views, 15 videos this week
-  Alternative Platforms: 19 channels, 2,308 subscribers, 88,647 views, 0 videos this week
-  Fan channels: 174 channels, 49,018 subscribers, 1,640,996 views, 584 videos this week
+  Alternative Platforms: 19 channels, 2,308 subscribers, 88,649 views, 0 videos this week
+  Fan channels: 174 channels, 49,018 subscribers, 1,640,996 views, 583 videos this week
   Men of God channels: 12 channels, 188 subscribers, 60,247 views, 45 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,028 subscribers, 58,493 views, 40 videos this week
   Camps channels: 40 channels, 32 subscribers, 6,494 views, 34 videos this week
@@ -53,9 +53,9 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   5. Dag Heward-Mills (Official YouTube channels): 14
   6. Kingdom Minded (Fan channels): 12
   7. Let It Flow (FLOW Prayer Meeting channels): 12
-  8. Word Signs Wonders (Fan channels): 12
-  9. Eagles Rising (Fan channels): 12
-  10. Holy Hill (Fan channels): 12
+  8. Eagles Rising (Fan channels): 12
+  9. Holy Hill (Fan channels): 12
+  10. Lovely Diamond (Lovely Diamond channels): 12
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
