@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T17:41:59.053Z",
- "data_updated": "2026-12-06T17:41:58.881Z",
+ "generated": "2026-12-06T18:23:06.436Z",
+ "data_updated": "2026-12-06T18:23:06.232Z",
  "upload_log_updated": "2026-12-06 14:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 20955804,
   "videos": 13046,
   "videos_this_week": 747,
-  "videos_scheduled": 57
+  "videos_scheduled": 56
  },
  "channels": [
   {
@@ -635,7 +635,7 @@
    "views": 13002,
    "videos": 33,
    "videos_this_week": 9,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
