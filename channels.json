@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T13:26:00.684Z",
- "data_updated": "2026-12-06T13:26:00.463Z",
+ "generated": "2026-12-06T13:45:23.879Z",
+ "data_updated": "2026-12-06T13:45:23.672Z",
  "upload_log_updated": "2026-12-06 13:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 345,
   "youtube_channels": 326,
   "subscribers": 543901,
-  "views": 20955798,
-  "videos": 13023,
-  "videos_this_week": 778,
-  "videos_scheduled": 73
+  "views": 20955799,
+  "videos": 13026,
+  "videos_this_week": 777,
+  "videos_scheduled": 71
  },
  "channels": [
   {
@@ -188,7 +188,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5619,
+   "views": 5620,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -358,7 +358,7 @@
    "subscribers": 1,
    "views": 396,
    "videos": 16,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -430,7 +430,7 @@
    "subscribers": 29,
    "views": 7255,
    "videos": 20,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -837,8 +837,8 @@
    "url": "https://www.youtube.com/@WarfareKeys",
    "subscribers": 0,
    "views": 61,
-   "videos": 9,
-   "videos_this_week": 2,
+   "videos": 10,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1198,7 +1198,7 @@
    "subscribers": 5,
    "views": 1703,
    "videos": 17,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 7305,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1883,7 +1883,7 @@
    "views": 2537,
    "videos": 14,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2205,8 +2205,8 @@
    "url": "https://www.youtube.com/@CharisTV_",
    "subscribers": 10,
    "views": 819,
-   "videos": 20,
-   "videos_this_week": 4,
+   "videos": 21,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
