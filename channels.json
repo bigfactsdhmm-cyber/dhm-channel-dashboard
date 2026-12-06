@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-06T20:47:32.753Z",
- "data_updated": "2026-12-06T20:47:32.614Z",
+ "generated": "2026-12-06T20:53:32.795Z",
+ "data_updated": "2026-12-06T20:53:32.602Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 543901,
-  "views": 20955810,
-  "videos": 13071,
+  "views": 20955811,
+  "videos": 13072,
   "videos_this_week": 746,
   "videos_scheduled": 63
  },
@@ -188,7 +188,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5629,
+   "views": 5630,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -489,8 +489,8 @@
    "url": "https://www.youtube.com/@KingdomFocus-r5o",
    "subscribers": 7,
    "views": 1693,
-   "videos": 21,
-   "videos_this_week": 3,
+   "videos": 22,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1582,7 +1582,7 @@
    "subscribers": 6,
    "views": 2043,
    "videos": 19,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
