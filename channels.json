@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T18:07:06.502Z",
- "data_updated": "2026-12-07T18:07:06.359Z",
+ "generated": "2026-12-07T18:36:58.815Z",
+ "data_updated": "2026-12-07T18:36:58.639Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544054,
   "views": 21001799,
-  "videos": 13105,
-  "videos_this_week": 692,
+  "videos": 13109,
+  "videos_this_week": 690,
   "videos_scheduled": 33
  },
  "channels": [
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16393679,
-   "videos": 2217,
+   "videos": 2218,
    "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
@@ -57,8 +57,8 @@
    "url": "https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w",
    "subscribers": 27000,
    "views": 1728602,
-   "videos": 1763,
-   "videos_this_week": 0,
+   "videos": 1764,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -562,7 +562,7 @@
    "subscribers": 94,
    "views": 40076,
    "videos": 29,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 25,
    "views": 6052,
-   "videos": 27,
-   "videos_this_week": 2,
+   "videos": 28,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -778,7 +778,7 @@
    "subscribers": 33,
    "views": 2496,
    "videos": 21,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -826,7 +826,7 @@
    "subscribers": 24,
    "views": 7885,
    "videos": 59,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1306,7 +1306,7 @@
    "subscribers": 8,
    "views": 1846,
    "videos": 37,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1989,8 +1989,8 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 3422,
-   "videos": 20,
-   "videos_this_week": 4,
+   "videos": 21,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2038,7 +2038,7 @@
    "subscribers": 16,
    "views": 5803,
    "videos": 55,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
