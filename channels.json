@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T12:02:13.009Z",
- "data_updated": "2026-12-07T12:02:12.831Z",
+ "generated": "2026-12-07T12:32:05.234Z",
+ "data_updated": "2026-12-07T12:32:05.097Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544044,
-  "views": 20994818,
+  "views": 20994821,
   "videos": 13088,
-  "videos_this_week": 736,
+  "videos_this_week": 731,
   "videos_scheduled": 48
  },
  "channels": [
@@ -116,7 +116,7 @@
    "name": "Pastors Conferences - Dag Heward-Mills",
    "url": "https://odysee.com/@daghewardmillspastorsconferences",
    "subscribers": 89,
-   "views": 1296,
+   "views": 1298,
    "videos": 332,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11568,
+   "views": 11569,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2074,7 +2074,7 @@
    "subscribers": 4950,
    "views": 80499,
    "videos": 259,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2254,7 +2254,7 @@
    "subscribers": 1,
    "views": 339,
    "videos": 27,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2266,7 +2266,7 @@
    "subscribers": 2,
    "views": 2062,
    "videos": 30,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2278,7 +2278,7 @@
    "subscribers": 1,
    "views": 419,
    "videos": 30,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2374,7 +2374,7 @@
    "subscribers": 0,
    "views": 74,
    "videos": 10,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
