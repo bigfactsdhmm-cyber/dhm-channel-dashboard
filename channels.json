@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T21:21:35.065Z",
- "data_updated": "2026-12-07T21:21:34.898Z",
+ "generated": "2026-12-07T21:45:09.672Z",
+ "data_updated": "2026-12-07T21:45:09.518Z",
  "upload_log_updated": "2026-12-07 20:34 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 21020065,
   "videos": 13135,
   "videos_this_week": 703,
-  "videos_scheduled": 60
+  "videos_scheduled": 54
  },
  "channels": [
   {
@@ -455,7 +455,7 @@
    "views": 5856,
    "videos": 28,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -695,7 +695,7 @@
    "views": 6062,
    "videos": 28,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -887,7 +887,7 @@
    "views": 1737,
    "videos": 17,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1199,7 +1199,7 @@
    "views": 1706,
    "videos": 18,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 3427,
    "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2675,7 +2675,7 @@
    "views": 18,
    "videos": 2,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
