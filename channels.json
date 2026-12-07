@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T18:36:58.815Z",
- "data_updated": "2026-12-07T18:36:58.639Z",
- "upload_log_updated": "2026-12-06 18:11 Accra",
+ "generated": "2026-12-07T19:00:58.933Z",
+ "data_updated": "2026-12-07T19:00:58.767Z",
+ "upload_log_updated": "2026-12-07 18:59 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544054,
   "views": 21001799,
-  "videos": 13109,
+  "videos": 13112,
   "videos_this_week": 690,
-  "videos_scheduled": 33
+  "videos_scheduled": 43
  },
  "channels": [
   {
@@ -453,9 +453,9 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 13,
    "views": 5851,
-   "videos": 27,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 28,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -538,7 +538,7 @@
    "subscribers": 315,
    "views": 72526,
    "videos": 30,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -551,7 +551,7 @@
    "views": 5497,
    "videos": 73,
    "videos_this_week": 13,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -695,7 +695,7 @@
    "views": 6052,
    "videos": 28,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -717,9 +717,9 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 16,
    "views": 3197,
-   "videos": 17,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 18,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -970,7 +970,7 @@
    "subscribers": 219,
    "views": 43140,
    "videos": 21,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -982,7 +982,7 @@
    "subscribers": 8,
    "views": 2431,
    "videos": 45,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1893,9 +1893,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 9,
    "views": 1689,
-   "videos": 16,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 17,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 3422,
    "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2675,7 +2675,7 @@
    "views": 18,
    "videos": 2,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
