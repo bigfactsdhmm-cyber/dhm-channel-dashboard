@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T22:54:18.414Z",
- "data_updated": "2026-12-07T22:54:18.248Z",
+ "generated": "2026-12-07T23:24:01.325Z",
+ "data_updated": "2026-12-07T23:24:01.167Z",
  "upload_log_updated": "2026-12-07 22:38 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544175,
   "views": 21020065,
-  "videos": 13155,
-  "videos_this_week": 717,
+  "videos": 13159,
+  "videos_this_week": 721,
   "videos_scheduled": 88
  },
  "channels": [
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 25,
    "views": 6062,
-   "videos": 29,
-   "videos_this_week": 4,
+   "videos": 30,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -789,8 +789,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 32,
    "views": 14621,
-   "videos": 14,
-   "videos_this_week": 4,
+   "videos": 15,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -813,8 +813,8 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 11,
    "views": 2995,
-   "videos": 31,
-   "videos_this_week": 3,
+   "videos": 32,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 4,
    "views": 2751,
-   "videos": 15,
-   "videos_this_week": 4,
+   "videos": 16,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
