@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T23:37:30.603Z",
- "data_updated": "2026-12-07T23:37:30.446Z",
+ "generated": "2026-12-07T23:52:26.576Z",
+ "data_updated": "2026-12-07T23:52:26.419Z",
  "upload_log_updated": "2026-12-07 23:30 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544175,
   "views": 21020065,
-  "videos": 13160,
-  "videos_this_week": 722,
+  "videos": 13163,
+  "videos_this_week": 725,
   "videos_scheduled": 100
  },
  "channels": [
@@ -585,8 +585,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 0,
    "views": 286,
-   "videos": 17,
-   "videos_this_week": 3,
+   "videos": 18,
+   "videos_this_week": 4,
    "scheduled": 4,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 8,
    "views": 1737,
-   "videos": 18,
-   "videos_this_week": 2,
+   "videos": 19,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1941,8 +1941,8 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 3,
    "views": 1519,
-   "videos": 16,
-   "videos_this_week": 2,
+   "videos": 17,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
