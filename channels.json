@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T19:38:42.722Z",
- "data_updated": "2026-12-07T19:38:42.582Z",
- "upload_log_updated": "2026-12-07 19:03 Accra",
+ "generated": "2026-12-07T19:56:25.862Z",
+ "data_updated": "2026-12-07T19:56:25.705Z",
+ "upload_log_updated": "2026-12-07 19:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544054,
   "views": 21001799,
-  "videos": 13124,
-  "videos_this_week": 697,
-  "videos_scheduled": 44
+  "videos": 13128,
+  "videos_this_week": 698,
+  "videos_scheduled": 54
  },
  "channels": [
   {
@@ -346,7 +346,7 @@
    "subscribers": 33,
    "views": 8981,
    "videos": 61,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -695,7 +695,7 @@
    "views": 6052,
    "videos": 28,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 11,
    "views": 2993,
-   "videos": 30,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 31,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -887,7 +887,7 @@
    "views": 1724,
    "videos": 17,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1199,7 +1199,7 @@
    "views": 1706,
    "videos": 18,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1209,9 +1209,9 @@
    "url": "https://www.youtube.com/@HappyMarriage-n7j",
    "subscribers": 11,
    "views": 1275,
-   "videos": 15,
-   "videos_this_week": 1,
-   "scheduled": 0,
+   "videos": 16,
+   "videos_this_week": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2158,7 +2158,7 @@
    "subscribers": 16,
    "views": 995,
    "videos": 20,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2589,9 +2589,9 @@
    "url": "https://www.youtube.com/@MosesAndAssociates",
    "subscribers": 1,
    "views": 89,
-   "videos": 3,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 4,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2769,9 +2769,9 @@
    "url": "https://www.youtube.com/@LordIKnowYouNeedSomebody",
    "subscribers": 0,
    "views": 65,
-   "videos": 1,
-   "videos_this_week": 0,
-   "scheduled": 0,
+   "videos": 2,
+   "videos_this_week": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2878,7 +2878,7 @@
    "subscribers": 0,
    "views": 341,
    "videos": 10,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
