@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-07T19:04:50.465Z   Numbers refreshed: 2026-12-07T19:04:50.309Z   Upload log: 2026-12-07 18:59 Accra
+Generated: 2026-12-07T19:10:24.671Z   Numbers refreshed: 2026-12-07T19:10:24.501Z   Upload log: 2026-12-07 19:03 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,054
   Views: 21,001,799
-  Videos on YouTube: 13,117
-  Videos posted in the last 7 days: 694
-  Videos scheduled (go-live time still ahead): 45
+  Videos on YouTube: 13,116
+  Videos posted in the last 7 days: 693
+  Videos scheduled (go-live time still ahead): 44
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,260 subscribers, 19,062,417 views, 16 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,722 views, 0 videos this week
-  Fan channels: 226 channels, 49,140 subscribers, 1,660,361 views, 522 videos this week
+  Fan channels: 226 channels, 49,140 subscribers, 1,660,361 views, 521 videos this week
   Men of God channels: 12 channels, 211 subscribers, 72,452 views, 37 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,030 subscribers, 59,240 views, 38 videos this week
   Camps channels: 40 channels, 32 subscribers, 6,675 views, 31 videos this week
@@ -55,7 +55,7 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   7. Eagles Rising (Fan channels): 13
   8. Evangelism By Fire (Fan channels): 12
   9. Pastors and Leaders Channel (Fan channels): 12
-  10. Holy Hill (Fan channels): 11
+  10. Holy Hill (Fan channels): 12
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)

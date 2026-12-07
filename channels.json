@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T19:04:50.465Z",
- "data_updated": "2026-12-07T19:04:50.309Z",
- "upload_log_updated": "2026-12-07 18:59 Accra",
+ "generated": "2026-12-07T19:10:24.671Z",
+ "data_updated": "2026-12-07T19:10:24.501Z",
+ "upload_log_updated": "2026-12-07 19:03 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544054,
   "views": 21001799,
-  "videos": 13117,
-  "videos_this_week": 694,
-  "videos_scheduled": 45
+  "videos": 13116,
+  "videos_this_week": 693,
+  "videos_scheduled": 44
  },
  "channels": [
   {
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 130485,
-   "videos": 90,
-   "videos_this_week": 10,
+   "videos": 89,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1115,7 +1115,7 @@
    "views": 33343,
    "videos": 54,
    "videos_this_week": 8,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2085,8 +2085,8 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 13121,
-   "videos": 154,
-   "videos_this_week": 11,
+   "videos": 155,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,8 +2133,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 235165,
-   "videos": 351,
-   "videos_this_week": 10,
+   "videos": 350,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
