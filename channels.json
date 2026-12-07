@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T09:54:28.207Z",
- "data_updated": "2026-12-07T09:54:28.039Z",
+ "generated": "2026-12-07T10:26:22.005Z",
+ "data_updated": "2026-12-07T10:26:21.841Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544044,
   "views": 20994816,
-  "videos": 13084,
-  "videos_this_week": 749,
+  "videos": 13085,
+  "videos_this_week": 743,
   "videos_scheduled": 50
  },
  "channels": [
@@ -549,8 +549,8 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2860,
    "views": 5405,
-   "videos": 72,
-   "videos_this_week": 12,
+   "videos": 73,
+   "videos_this_week": 13,
    "scheduled": 6,
    "ministers": ""
   },
@@ -2122,7 +2122,7 @@
    "subscribers": 2230,
    "views": 32556,
    "videos": 99,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2230,7 +2230,7 @@
    "subscribers": 41,
    "views": 35788,
    "videos": 40,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2242,7 +2242,7 @@
    "subscribers": 0,
    "views": 548,
    "videos": 29,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2326,7 +2326,7 @@
    "subscribers": 0,
    "views": 135,
    "videos": 19,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2338,7 +2338,7 @@
    "subscribers": 0,
    "views": 242,
    "videos": 13,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3274,7 +3274,7 @@
    "subscribers": 3,
    "views": 300,
    "videos": 91,
-   "videos_this_week": 6,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
