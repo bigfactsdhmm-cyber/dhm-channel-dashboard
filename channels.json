@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T17:54:18.211Z",
- "data_updated": "2026-12-07T17:54:18.022Z",
+ "generated": "2026-12-07T18:07:06.502Z",
+ "data_updated": "2026-12-07T18:07:06.359Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 341,
   "subscribers": 544054,
   "views": 21001799,
-  "videos": 13095,
+  "videos": 13105,
   "videos_this_week": 692,
   "videos_scheduled": 33
  },
@@ -21,8 +21,8 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16393679,
-   "videos": 2216,
-   "videos_this_week": 12,
+   "videos": 2217,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 130485,
-   "videos": 88,
-   "videos_this_week": 8,
+   "videos": 89,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1053,8 +1053,8 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 94,
    "views": 58838,
-   "videos": 62,
-   "videos_this_week": 12,
+   "videos": 63,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 61,
    "views": 33343,
    "videos": 54,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1210,7 +1210,7 @@
    "subscribers": 11,
    "views": 1275,
    "videos": 15,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1629,7 +1629,7 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 7644,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 9,
    "scheduled": 1,
    "ministers": ""
@@ -1846,7 +1846,7 @@
    "subscribers": 9,
    "views": 2852,
    "videos": 55,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1882,7 +1882,7 @@
    "subscribers": 4,
    "views": 2747,
    "videos": 15,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1942,7 +1942,7 @@
    "subscribers": 3,
    "views": 1519,
    "videos": 16,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
@@ -2001,8 +2001,8 @@
    "url": "https://www.youtube.com/@LeadershipInternational",
    "subscribers": 1230,
    "views": 3578,
-   "videos": 28,
-   "videos_this_week": 2,
+   "videos": 29,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2073,8 +2073,8 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4950,
    "views": 80561,
-   "videos": 259,
-   "videos_this_week": 11,
+   "videos": 260,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,8 +2085,8 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 13121,
-   "videos": 153,
-   "videos_this_week": 10,
+   "videos": 154,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2121,8 +2121,8 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2230,
    "views": 32598,
-   "videos": 99,
-   "videos_this_week": 8,
+   "videos": 100,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,8 +2133,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 235165,
-   "videos": 349,
-   "videos_this_week": 8,
+   "videos": 350,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2314,7 +2314,7 @@
    "subscribers": 1,
    "views": 721,
    "videos": 31,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2398,7 +2398,7 @@
    "subscribers": 2,
    "views": 573,
    "videos": 31,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2422,7 +2422,7 @@
    "subscribers": 0,
    "views": 84,
    "videos": 19,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2673,8 +2673,8 @@
    "url": "https://www.youtube.com/@AwakeOSleeperSA",
    "subscribers": 0,
    "views": 18,
-   "videos": 1,
-   "videos_this_week": 0,
+   "videos": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2830,7 +2830,7 @@
    "subscribers": 1,
    "views": 1080,
    "videos": 12,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
