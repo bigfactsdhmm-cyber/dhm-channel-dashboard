@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T23:24:01.325Z",
- "data_updated": "2026-12-07T23:24:01.167Z",
+ "generated": "2026-12-07T23:32:59.138Z",
+ "data_updated": "2026-12-07T23:32:58.976Z",
  "upload_log_updated": "2026-12-07 22:38 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 21020065,
   "videos": 13159,
   "videos_this_week": 721,
-  "videos_scheduled": 88
+  "videos_scheduled": 100
  },
  "channels": [
   {
@@ -587,7 +587,7 @@
    "views": 286,
    "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -695,7 +695,7 @@
    "views": 6062,
    "videos": 30,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -791,7 +791,7 @@
    "views": 14621,
    "videos": 15,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -815,7 +815,7 @@
    "views": 2995,
    "videos": 32,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -1883,7 +1883,7 @@
    "views": 2751,
    "videos": 16,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1895,7 +1895,7 @@
    "views": 1690,
    "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
