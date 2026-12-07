@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T16:56:29.625Z",
- "data_updated": "2026-12-07T16:56:29.466Z",
+ "generated": "2026-12-07T17:25:57.168Z",
+ "data_updated": "2026-12-07T17:25:56.992Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544054,
   "views": 21001799,
-  "videos": 13094,
-  "videos_this_week": 698,
-  "videos_scheduled": 36
+  "videos": 13095,
+  "videos_this_week": 692,
+  "videos_scheduled": 34
  },
  "channels": [
   {
@@ -346,7 +346,7 @@
    "subscribers": 33,
    "views": 8981,
    "videos": 61,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -586,7 +586,7 @@
    "subscribers": 0,
    "views": 285,
    "videos": 16,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -718,7 +718,7 @@
    "subscribers": 16,
    "views": 3197,
    "videos": 17,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -825,9 +825,9 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 7885,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "subscribers": 33,
    "views": 9844,
    "videos": 55,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1054,8 +1054,8 @@
    "subscribers": 94,
    "views": 58838,
    "videos": 62,
-   "videos_this_week": 13,
-   "scheduled": 1,
+   "videos_this_week": 12,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1774,7 +1774,7 @@
    "subscribers": 7,
    "views": 1126,
    "videos": 19,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
