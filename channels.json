@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T20:08:27.905Z",
- "data_updated": "2026-12-07T20:08:27.748Z",
+ "generated": "2026-12-07T20:22:43.723Z",
+ "data_updated": "2026-12-07T20:22:43.578Z",
  "upload_log_updated": "2026-12-07 19:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544054,
   "views": 21001799,
-  "videos": 13128,
-  "videos_this_week": 696,
-  "videos_scheduled": 52
+  "videos": 13131,
+  "videos_this_week": 698,
+  "videos_scheduled": 51
  },
  "channels": [
   {
@@ -477,8 +477,8 @@
    "url": "https://www.youtube.com/@ImpactWorld-o1f",
    "subscribers": 39,
    "views": 16726,
-   "videos": 22,
-   "videos_this_week": 2,
+   "videos": 23,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -489,8 +489,8 @@
    "url": "https://www.youtube.com/@KingdomFocus-r5o",
    "subscribers": 8,
    "views": 2114,
-   "videos": 22,
-   "videos_this_week": 4,
+   "videos": 23,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -825,9 +825,9 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 7885,
-   "videos": 59,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 60,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "subscribers": 94,
    "views": 58838,
    "videos": 63,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
