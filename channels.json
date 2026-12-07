@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T12:42:17.980Z",
- "data_updated": "2026-12-07T12:42:17.848Z",
+ "generated": "2026-12-07T13:04:21.205Z",
+ "data_updated": "2026-12-07T13:04:18.151Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544050,
-  "views": 20998747,
+  "views": 20998748,
   "videos": 13087,
-  "videos_this_week": 728,
+  "videos_this_week": 727,
   "videos_scheduled": 48
  },
  "channels": [
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16393679,
    "videos": 2216,
-   "videos_this_week": 12,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1946,
+   "views": 1947,
    "videos": 199,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -382,7 +382,7 @@
    "subscribers": 31,
    "views": 8267,
    "videos": 50,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2146,7 +2146,7 @@
    "subscribers": 0,
    "views": 48,
    "videos": 8,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
