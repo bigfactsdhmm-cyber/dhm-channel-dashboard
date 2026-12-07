@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-07T15:41:20.715Z   Numbers refreshed: 2026-12-07T15:41:20.546Z   Upload log: 2026-12-06 18:11 Accra
+Generated: 2026-12-07T16:13:32.163Z   Numbers refreshed: 2026-12-07T16:13:31.998Z   Upload log: 2026-12-06 18:11 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,050
   Views: 20,998,752
-  Videos on YouTube: 13,094
-  Videos posted in the last 7 days: 708
-  Videos scheduled (go-live time still ahead): 42
+  Videos on YouTube: 13,096
+  Videos posted in the last 7 days: 701
+  Videos scheduled (go-live time still ahead): 40
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,260 subscribers, 19,062,417 views, 14 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,720 views, 0 videos this week
-  Fan channels: 226 channels, 49,136 subscribers, 1,658,579 views, 537 videos this week
+  Fan channels: 226 channels, 49,136 subscribers, 1,658,579 views, 531 videos this week
   Men of God channels: 12 channels, 211 subscribers, 71,351 views, 39 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,030 subscribers, 59,153 views, 36 videos this week
   Camps channels: 40 channels, 32 subscribers, 6,662 views, 30 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 451 views, 0 videos this week
   Christian Gist channels: 12 channels, 51 subscribers, 38,095 views, 11 videos this week
-  People channels: 14 channels, 17 subscribers, 13,324 views, 41 videos this week
+  People channels: 14 channels, 17 subscribers, 13,324 views, 40 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -54,7 +54,7 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   6. Eagles Rising (Fan channels): 13
   7. Dag Heward-Mills (Official YouTube channels): 12
   8. Evangelism By Fire (Fan channels): 12
-  9. Called and Chosen (Fan channels): 12
+  9. Called and Chosen (Fan channels): 11
   10. Doers of the Word (Fan channels): 11
 
 MEN OF GOD CHANNELS
