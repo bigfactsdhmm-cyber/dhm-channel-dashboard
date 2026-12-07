@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T13:34:47.341Z",
- "data_updated": "2026-12-07T13:34:46.950Z",
+ "generated": "2026-12-07T14:04:56.716Z",
+ "data_updated": "2026-12-07T14:04:56.575Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544050,
   "views": 20998749,
-  "videos": 13090,
-  "videos_this_week": 723,
-  "videos_scheduled": 45
+  "videos": 13093,
+  "videos_this_week": 720,
+  "videos_scheduled": 43
  },
  "channels": [
   {
@@ -370,7 +370,7 @@
    "subscribers": 1130,
    "views": 7146,
    "videos": 52,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 1,
    "ministers": ""
   },
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 69,
    "views": 37140,
-   "videos": 63,
-   "videos_this_week": 13,
-   "scheduled": 5,
+   "videos": 64,
+   "videos_this_week": 14,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -586,7 +586,7 @@
    "subscribers": 0,
    "views": 285,
    "videos": 16,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -718,7 +718,7 @@
    "subscribers": 16,
    "views": 3194,
    "videos": 17,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -814,7 +814,7 @@
    "subscribers": 11,
    "views": 2991,
    "videos": 30,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -2086,7 +2086,7 @@
    "subscribers": 1160,
    "views": 13047,
    "videos": 153,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2889,9 +2889,9 @@
    "url": "https://www.youtube.com/@ZawadiMuthoni-d3u",
    "subscribers": 0,
    "views": 131,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3297,8 +3297,8 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 42643,
-   "videos": 26,
-   "videos_this_week": 4,
+   "videos": 27,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
