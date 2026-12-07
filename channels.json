@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T23:32:59.138Z",
- "data_updated": "2026-12-07T23:32:58.976Z",
- "upload_log_updated": "2026-12-07 22:38 Accra",
+ "generated": "2026-12-07T23:37:30.603Z",
+ "data_updated": "2026-12-07T23:37:30.446Z",
+ "upload_log_updated": "2026-12-07 23:30 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544175,
   "views": 21020065,
-  "videos": 13159,
-  "videos_this_week": 721,
+  "videos": 13160,
+  "videos_this_week": 722,
   "videos_scheduled": 100
  },
  "channels": [
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 9,
    "views": 1690,
-   "videos": 17,
-   "videos_this_week": 3,
+   "videos": 18,
+   "videos_this_week": 4,
    "scheduled": 4,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
