@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T13:04:21.205Z",
- "data_updated": "2026-12-07T13:04:18.151Z",
+ "generated": "2026-12-07T13:34:47.341Z",
+ "data_updated": "2026-12-07T13:34:46.950Z",
  "upload_log_updated": "2026-12-06 18:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544050,
-  "views": 20998748,
-  "videos": 13087,
-  "videos_this_week": 727,
-  "videos_scheduled": 48
+  "views": 20998749,
+  "videos": 13090,
+  "videos_this_week": 723,
+  "videos_scheduled": 45
  },
  "channels": [
   {
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1947,
+   "views": 1948,
    "videos": 199,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -609,9 +609,9 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 5,
    "views": 1583,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1102,7 +1102,7 @@
    "subscribers": 5,
    "views": 1652,
    "videos": 19,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1282,7 +1282,7 @@
    "subscribers": 7,
    "views": 1104,
    "videos": 18,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
@@ -1426,7 +1426,7 @@
    "subscribers": 17,
    "views": 3859,
    "videos": 43,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1917,9 +1917,9 @@
    "url": "https://www.youtube.com/@WellsofSalvation-p5p",
    "subscribers": 0,
    "views": 596,
-   "videos": 35,
+   "videos": 36,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2122,7 +2122,7 @@
    "subscribers": 2230,
    "views": 32598,
    "videos": 99,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2853,9 +2853,9 @@
    "url": "https://www.youtube.com/@TanWeiMing9",
    "subscribers": 0,
    "views": 179,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
