@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-07T20:54:08.893Z",
- "data_updated": "2026-12-07T20:54:08.737Z",
+ "generated": "2026-12-07T21:21:35.065Z",
+ "data_updated": "2026-12-07T21:21:34.898Z",
  "upload_log_updated": "2026-12-07 20:34 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544175,
   "views": 21020065,
-  "videos": 13133,
-  "videos_this_week": 701,
+  "videos": 13135,
+  "videos_this_week": 703,
   "videos_scheduled": 60
  },
  "channels": [
@@ -357,8 +357,8 @@
    "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
    "subscribers": 1,
    "views": 399,
-   "videos": 16,
-   "videos_this_week": 4,
+   "videos": 17,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -585,8 +585,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 0,
    "views": 286,
-   "videos": 16,
-   "videos_this_week": 2,
+   "videos": 17,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
