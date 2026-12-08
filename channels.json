@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T19:32:11.509Z",
- "data_updated": "2026-12-08T19:32:11.358Z",
+ "generated": "2026-12-08T20:02:22.547Z",
+ "data_updated": "2026-12-08T20:02:22.364Z",
  "upload_log_updated": "2026-12-08 16:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544328,
   "views": 21053825,
-  "videos": 13228,
-  "videos_this_week": 719,
-  "videos_scheduled": 93
+  "videos": 13230,
+  "videos_this_week": 715,
+  "videos_scheduled": 91
  },
  "channels": [
   {
@@ -717,9 +717,9 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 17,
    "views": 3210,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -1762,7 +1762,7 @@
    "subscribers": 93,
    "views": 23550,
    "videos": 28,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1786,7 +1786,7 @@
    "subscribers": 13,
    "views": 4545,
    "videos": 54,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1893,9 +1893,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 9,
    "views": 1694,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 2,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -1990,7 +1990,7 @@
    "subscribers": 12,
    "views": 3470,
    "videos": 23,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2938,7 +2938,7 @@
    "subscribers": 0,
    "views": 516,
    "videos": 8,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
