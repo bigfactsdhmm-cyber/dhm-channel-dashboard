@@ -7,8 +7,8 @@ window.TOPVIDEOS = [{"id":"BUf1rAbokOI","title":"What I Discovered When I Starte
 window.MONETIZED = {"checked":"2026-12-07T15:02:00.424184+00:00","ids":["UCmpJUHS40NNiHGCV_K7ya-A","UCkzOt9a_U5VnikkQ0lcmN9w","UChldDpbRRb5tSvmS7S1oNMw","UCptt7A7_dtkFvYzDNFnufvQ","UCx0MhYkyJZ-bElQhu1Z43qQ","UCvUCYkSiLBDvk6mN9T0jKBg","UCEgHX6qqtRJVJJ7b3hhQkXg","UC4kZIrxs5mEBIfSkdz3cUXg","UCKzD1RcWFLKLqJCUXYryztQ","UC9EMXFQuoOosiQdylFxG0Zw","UCZOePeQWUz8itr3a2YE3gXA","UCVzCxR3llvWZ_CMwI9m4KsQ"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-08T02:35:35.584Z";
-window.LOG_UPDATED = "2026-12-08 01:32 Accra";
+window.UPDATED = "2026-12-08T02:40:05.682Z";
+window.LOG_UPDATED = "2026-12-08 02:34 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -49,6 +49,7 @@ window.CHANNELS = [
    "4 Dec 13:10, Short 4 Dec 16:10",
    "5 Dec 13:10, Short 5 Dec 16:10",
    "6 Dec 19:05, Short 6 Dec 21:30",
+   "9 Dec 06:35, Short 9 Dec 09:35",
    "Short 13 Oct 12:40",
    "Short 11 Oct 12:40",
    "Short 8 Oct 12:40"
@@ -1564,6 +1565,7 @@ window.CHANNELS = [
    "29 Nov 13:00, Short 29 Nov 16:00",
    "1 Dec 15:50, Short 1 Dec 18:50",
    "8 Dec 15:15, Short 8 Dec 18:15",
+   "9 Dec 06:50, Short 9 Dec 09:50",
    "Short 13 Oct 12:25",
    "Short 8 Oct 12:00"
   ],
@@ -1757,6 +1759,7 @@ window.CHANNELS = [
    "4 Dec 06:00, Short 4 Dec 09:00",
    "5 Dec 13:00, Short 5 Dec 16:00",
    "6 Dec 19:00, Short 6 Dec 21:30",
+   "9 Dec 06:25, Short 9 Dec 09:25",
    "Short 13 Oct 12:45",
    "Short 11 Oct 12:45",
    "Short 5 Oct 12:45"
@@ -3937,6 +3940,7 @@ window.CHANNELS = [
    "1 Dec 18:50",
    "4 Dec 14:25, Short 4 Dec 17:25",
    "6 Dec 18:55, Short 6 Dec 21:30",
+   "9 Dec 06:40",
    "Short 17 Oct 21:05",
    "Short 11 Oct 12:25",
    "Short 8 Oct 12:25",
@@ -4331,6 +4335,7 @@ window.CHANNELS = [
    "2 Dec 15:30, Short 2 Dec 18:30",
    "5 Dec 14:05, Short 5 Dec 17:05",
    "6 Dec 18:50, Short 6 Dec 21:30",
+   "9 Dec 06:45, Short 9 Dec 09:45",
    "Short 17 Oct 21:20",
    "Short 13 Oct 13:00",
    "Short 11 Oct 12:40",
@@ -4721,6 +4726,7 @@ window.CHANNELS = [
    "1 Dec 16:40, Short 1 Dec 19:40",
    "6 Dec 14:20, Short 6 Dec 17:20",
    "7 Dec 20:25, Short 7 Dec 21:30",
+   "9 Dec 06:30",
    "Short 15 Oct 12:40",
    "Short 14 Oct 12:40",
    "Short 22 Oct 12:40"
