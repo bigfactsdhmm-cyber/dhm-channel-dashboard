@@ -1,21 +1,21 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-08T12:52:52.007Z   Numbers refreshed: 2026-12-08T12:52:51.864Z   Upload log: 2026-12-08 03:11 Accra
+Generated: 2026-12-08T13:18:45.199Z   Numbers refreshed: 2026-12-08T13:18:45.049Z   Upload log: 2026-12-08 03:11 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,314
   Views: 21,049,951
-  Videos on YouTube: 13,165
-  Videos posted in the last 7 days: 732
-  Videos scheduled (go-live time still ahead): 125
+  Videos on YouTube: 13,171
+  Videos posted in the last 7 days: 731
+  Videos scheduled (go-live time still ahead): 121
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,480 subscribers, 19,096,735 views, 15 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,744 views, 0 videos this week
-  Fan channels: 226 channels, 49,163 subscribers, 1,669,134 views, 541 videos this week
+  Fan channels: 226 channels, 49,163 subscribers, 1,669,134 views, 538 videos this week
   Men of God channels: 12 channels, 226 subscribers, 76,467 views, 53 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,031 subscribers, 59,934 views, 41 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,031 subscribers, 59,934 views, 43 videos this week
   Camps channels: 40 channels, 32 subscribers, 6,873 views, 37 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 521 views, 0 videos this week
   Christian Gist channels: 12 channels, 52 subscribers, 38,151 views, 10 videos this week
@@ -50,8 +50,8 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   2. Let It Flow (FLOW Prayer Meeting channels): 16
   3. Stir It Up Official (Fan channels): 16
   4. The Art Of Ministry (Fan channels): 15
-  5. Many Are Called (Fan channels): 14
-  6. Pulse Nation (Men of God channels): 13
+  5. Pulse Nation (Men of God channels): 13
+  6. Many Are Called (Fan channels): 13
   7. Pastors and Leaders Channel (Fan channels): 13
   8. Dag Heward-Mills (Official YouTube channels): 12
   9. Evangelism By Fire (Fan channels): 12
