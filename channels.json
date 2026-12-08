@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T17:30:28.696Z",
- "data_updated": "2026-12-08T17:30:28.535Z",
+ "generated": "2026-12-08T17:52:49.729Z",
+ "data_updated": "2026-12-08T17:52:49.606Z",
  "upload_log_updated": "2026-12-08 16:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 21053825,
   "videos": 13199,
   "videos_this_week": 715,
-  "videos_scheduled": 105
+  "videos_scheduled": 101
  },
  "channels": [
   {
@@ -791,7 +791,7 @@
    "views": 14654,
    "videos": 15,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -815,7 +815,7 @@
    "views": 3006,
    "videos": 32,
    "videos_this_week": 4,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -1883,7 +1883,7 @@
    "views": 2755,
    "videos": 16,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2771,7 +2771,7 @@
    "views": 65,
    "videos": 2,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
