@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T14:19:17.142Z",
- "data_updated": "2026-12-08T14:19:16.964Z",
- "upload_log_updated": "2026-12-08 03:11 Accra",
+ "generated": "2026-12-08T14:49:05.424Z",
+ "data_updated": "2026-12-08T14:49:05.273Z",
+ "upload_log_updated": "2026-12-08 14:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544314,
   "views": 21049951,
-  "videos": 13185,
-  "videos_this_week": 726,
-  "videos_scheduled": 110
+  "videos": 13194,
+  "videos_this_week": 724,
+  "videos_scheduled": 119
  },
  "channels": [
   {
@@ -430,7 +430,7 @@
    "subscribers": 28,
    "views": 7732,
    "videos": 22,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -513,9 +513,9 @@
    "url": "https://www.youtube.com/@KingdomPulse-j3w",
    "subscribers": 2,
    "views": 1783,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -525,9 +525,9 @@
    "url": "https://www.youtube.com/@KingdomSpotlight-j4n",
    "subscribers": 3,
    "views": 2259,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 26,
    "views": 6199,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -755,7 +755,7 @@
    "views": 2604,
    "videos": 33,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -789,9 +789,9 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 33,
    "views": 14648,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -1017,9 +1017,9 @@
    "url": "https://www.youtube.com/@CrownedWithGlory-l1f",
    "subscribers": 20,
    "views": 7285,
-   "videos": 53,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 54,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1259,7 +1259,7 @@
    "views": 3224,
    "videos": 34,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1355,7 +1355,7 @@
    "views": 2548,
    "videos": 47,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1425,9 +1425,9 @@
    "url": "https://www.youtube.com/@PathwayofLight-o5k",
    "subscribers": 17,
    "views": 3863,
-   "videos": 43,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 44,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1475,7 +1475,7 @@
    "views": 2033,
    "videos": 48,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1559,7 +1559,7 @@
    "views": 4997,
    "videos": 53,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1667,7 +1667,7 @@
    "views": 5917,
    "videos": 45,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1703,7 +1703,7 @@
    "views": 18339,
    "videos": 39,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePottersHouseClips",
    "subscribers": 18,
    "views": 5725,
-   "videos": 41,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 42,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1835,7 +1835,7 @@
    "views": 3524,
    "videos": 37,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1881,9 +1881,9 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 4,
    "views": 2751,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2110,7 +2110,7 @@
    "subscribers": 1280,
    "views": 13366,
    "videos": 162,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 4,
    "ministers": ""
   },
@@ -2122,7 +2122,7 @@
    "subscribers": 2230,
    "views": 32639,
    "videos": 101,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2769,9 +2769,9 @@
    "url": "https://www.youtube.com/@LordIKnowYouNeedSomebody",
    "subscribers": 0,
    "views": 65,
-   "videos": 2,
+   "videos": 3,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2842,7 +2842,7 @@
    "subscribers": 5,
    "views": 3781,
    "videos": 8,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2950,7 +2950,7 @@
    "subscribers": 1,
    "views": 1147,
    "videos": 8,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },

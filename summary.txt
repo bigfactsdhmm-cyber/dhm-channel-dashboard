@@ -1,14 +1,14 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-08T14:19:17.142Z   Numbers refreshed: 2026-12-08T14:19:16.964Z   Upload log: 2026-12-08 03:11 Accra
+Generated: 2026-12-08T14:49:05.424Z   Numbers refreshed: 2026-12-08T14:49:05.273Z   Upload log: 2026-12-08 14:45 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,314
   Views: 21,049,951
-  Videos on YouTube: 13,185
-  Videos posted in the last 7 days: 726
-  Videos scheduled (go-live time still ahead): 110
+  Videos on YouTube: 13,194
+  Videos posted in the last 7 days: 724
+  Videos scheduled (go-live time still ahead): 119
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,480 subscribers, 19,096,735 views, 15 videos this week
@@ -19,7 +19,7 @@ SECTIONS
   Camps channels: 40 channels, 32 subscribers, 6,873 views, 36 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 521 views, 0 videos this week
   Christian Gist channels: 12 channels, 52 subscribers, 38,151 views, 10 videos this week
-  People channels: 14 channels, 17 subscribers, 13,392 views, 35 videos this week
+  People channels: 14 channels, 17 subscribers, 13,392 views, 33 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -49,7 +49,7 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Kingdom Minded (Fan channels): 16
   2. Let It Flow (FLOW Prayer Meeting channels): 16
   3. Stir It Up Official (Fan channels): 16
-  4. The Art Of Ministry (Fan channels): 15
+  4. The Art Of Ministry (Fan channels): 14
   5. Many Are Called (Fan channels): 13
   6. Dag Heward-Mills (Official YouTube channels): 12
   7. Evangelism By Fire (Fan channels): 12
