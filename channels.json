@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T01:53:09.960Z",
- "data_updated": "2026-12-08T01:53:09.822Z",
+ "generated": "2026-12-08T02:35:35.772Z",
+ "data_updated": "2026-12-08T02:35:35.584Z",
  "upload_log_updated": "2026-12-08 01:32 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544188,
   "views": 21024934,
-  "videos": 13170,
-  "videos_this_week": 734,
+  "videos": 13176,
+  "videos_this_week": 740,
   "videos_scheduled": 117
  },
  "channels": [
@@ -345,8 +345,8 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 33,
    "views": 8987,
-   "videos": 61,
-   "videos_this_week": 8,
+   "videos": 62,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 1888,
-   "videos": 22,
-   "videos_this_week": 3,
+   "videos": 23,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -981,8 +981,8 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 8,
    "views": 2431,
-   "videos": 45,
-   "videos_this_week": 10,
+   "videos": 46,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1725,8 +1725,8 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 50,
    "views": 7413,
-   "videos": 51,
-   "videos_this_week": 5,
+   "videos": 52,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1845,8 +1845,8 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2858,
-   "videos": 55,
-   "videos_this_week": 6,
+   "videos": 56,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1989,8 +1989,8 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 3457,
-   "videos": 21,
-   "videos_this_week": 6,
+   "videos": 22,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
