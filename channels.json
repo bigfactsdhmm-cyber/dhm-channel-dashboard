@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T00:28:44.669Z",
- "data_updated": "2026-12-08T00:28:44.520Z",
- "upload_log_updated": "2026-12-07 23:30 Accra",
+ "generated": "2026-12-08T00:34:18.900Z",
+ "data_updated": "2026-12-08T00:34:18.743Z",
+ "upload_log_updated": "2026-12-08 00:29 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
@@ -11,7 +11,7 @@
   "views": 21020065,
   "videos": 13164,
   "videos_this_week": 726,
-  "videos_scheduled": 100
+  "videos_scheduled": 107
  },
  "channels": [
   {
@@ -407,7 +407,7 @@
    "views": 3258,
    "videos": 34,
    "videos_this_week": 10,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 19313,
    "videos": 33,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -887,7 +887,7 @@
    "views": 1737,
    "videos": 19,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1943,7 +1943,7 @@
    "views": 1519,
    "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
   {
