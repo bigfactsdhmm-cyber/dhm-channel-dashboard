@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T18:29:55.042Z",
- "data_updated": "2026-12-08T18:29:54.874Z",
+ "generated": "2026-12-08T19:01:26.639Z",
+ "data_updated": "2026-12-08T19:01:26.449Z",
  "upload_log_updated": "2026-12-08 16:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544328,
   "views": 21053825,
-  "videos": 13219,
-  "videos_this_week": 723,
-  "videos_scheduled": 95
+  "videos": 13221,
+  "videos_this_week": 718,
+  "videos_scheduled": 93
  },
  "channels": [
   {
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 10,
    "views": 3270,
-   "videos": 35,
-   "videos_this_week": 9,
-   "scheduled": 5,
+   "videos": 36,
+   "videos_this_week": 10,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -489,9 +489,9 @@
    "url": "https://www.youtube.com/@KingdomFocus-r5o",
    "subscribers": 8,
    "views": 2109,
-   "videos": 23,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 24,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -802,7 +802,7 @@
    "subscribers": 11,
    "views": 3095,
    "videos": 28,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -910,7 +910,7 @@
    "subscribers": 1,
    "views": 1888,
    "videos": 24,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1198,7 +1198,7 @@
    "subscribers": 5,
    "views": 1825,
    "videos": 21,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1222,7 +1222,7 @@
    "subscribers": 2,
    "views": 1309,
    "videos": 36,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1450,7 +1450,7 @@
    "subscribers": 11,
    "views": 4110,
    "videos": 48,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1726,7 +1726,7 @@
    "subscribers": 50,
    "views": 7497,
    "videos": 52,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2854,7 +2854,7 @@
    "subscribers": 0,
    "views": 181,
    "videos": 10,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
