@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-08T17:16:17.259Z   Numbers refreshed: 2026-12-08T17:16:17.083Z   Upload log: 2026-12-08 14:45 Accra
+Generated: 2026-12-08T17:30:28.696Z   Numbers refreshed: 2026-12-08T17:30:28.535Z   Upload log: 2026-12-08 16:58 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,328
-  Views: 21,049,751
-  Videos on YouTube: 13,189
-  Videos posted in the last 7 days: 702
-  Videos scheduled (go-live time still ahead): 96
+  Views: 21,053,825
+  Videos on YouTube: 13,199
+  Videos posted in the last 7 days: 715
+  Videos scheduled (go-live time still ahead): 105
 
 SECTIONS
-  Official YouTube channels: 8 channels, 489,490 subscribers, 19,093,870 views, 2 videos this week
+  Official YouTube channels: 8 channels, 489,490 subscribers, 19,097,551 views, 15 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,744 views, 0 videos this week
-  Fan channels: 226 channels, 49,167 subscribers, 1,670,901 views, 529 videos this week
-  Men of God channels: 12 channels, 226 subscribers, 77,213 views, 52 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,031 subscribers, 60,051 views, 44 videos this week
-  Camps channels: 40 channels, 32 subscribers, 6,883 views, 37 videos this week
+  Fan channels: 226 channels, 49,167 subscribers, 1,671,165 views, 533 videos this week
+  Men of God channels: 12 channels, 226 subscribers, 77,330 views, 52 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,031 subscribers, 60,058 views, 43 videos this week
+  Camps channels: 40 channels, 32 subscribers, 6,884 views, 36 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 524 views, 0 videos this week
   Christian Gist channels: 12 channels, 52 subscribers, 38,161 views, 10 videos this week
-  People channels: 14 channels, 17 subscribers, 13,404 views, 28 videos this week
+  People channels: 14 channels, 17 subscribers, 13,408 views, 26 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -35,27 +35,27 @@ TOP 10 BY SUBSCRIBERS
 
 TOP 10 BY VIEWS
   1. Dag Heward-Mills (Official YouTube channels): 16,422,645
-  2. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,729,781
-  3. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 546,212
-  4. Dag Heward-Mills Church Channel (Fan channels): 235,920
+  2. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,732,771
+  3. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 546,674
+  4. Dag Heward-Mills Church Channel (Fan channels): 235,921
   5. Dag Heward-Mills Nations Channel (Official YouTube channels): 152,284
-  6. Quiet Fire (Fan channels): 136,332
-  7. Glorious Impartation (Fan channels): 130,847
+  6. Quiet Fire (Fan channels): 136,349
+  7. Glorious Impartation (Fan channels): 130,852
   8. Dag Heward-Mills Crusades (Official YouTube channels): 111,517
   9. Pastors and Leaders Channel (Fan channels): 80,945
-  10. Dag Heward-Mills Books Channel (Official YouTube channels): 75,301
+  10. Dag Heward-Mills Books Channel (Official YouTube channels): 75,471
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Let It Flow (FLOW Prayer Meeting channels): 16
   2. Kingdom Minded (Fan channels): 15
   3. Stir It Up Official (Fan channels): 15
   4. The Art Of Ministry (Fan channels): 14
-  5. Pulse Nation (Men of God channels): 12
+  5. Dag Heward-Mills (Official YouTube channels): 12
   6. Still Speaking (Fan channels): 12
   7. Eagles Rising (Fan channels): 12
   8. Many Are Called (Fan channels): 12
   9. Evangelism By Fire (Fan channels): 11
-  10. Called and Chosen (Fan channels): 11
+  10. Pulse Nation (Men of God channels): 11
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
