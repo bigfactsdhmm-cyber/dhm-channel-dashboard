@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T13:49:16.711Z",
- "data_updated": "2026-12-08T13:49:16.574Z",
+ "generated": "2026-12-08T14:19:17.142Z",
+ "data_updated": "2026-12-08T14:19:16.964Z",
  "upload_log_updated": "2026-12-08 03:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544314,
   "views": 21049951,
-  "videos": 13178,
-  "videos_this_week": 729,
-  "videos_scheduled": 116
+  "videos": 13185,
+  "videos_this_week": 726,
+  "videos_scheduled": 110
  },
  "channels": [
   {
@@ -357,9 +357,9 @@
    "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
    "subscribers": 1,
    "views": 399,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1075,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -477,9 +477,9 @@
    "url": "https://www.youtube.com/@ImpactWorld-o1f",
    "subscribers": 44,
    "views": 18933,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 0,
    "views": 289,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -634,7 +634,7 @@
    "subscribers": 51,
    "views": 20346,
    "videos": 36,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 6,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -1101,9 +1101,9 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 1657,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1197,9 +1197,9 @@
    "url": "https://www.youtube.com/@GraceWaveTV-u5j",
    "subscribers": 5,
    "views": 1808,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1414,7 +1414,7 @@
    "subscribers": 14,
    "views": 6383,
    "videos": 50,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1510,7 +1510,7 @@
    "subscribers": 16,
    "views": 4182,
    "videos": 51,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1557,8 +1557,8 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 11,
    "views": 4997,
-   "videos": 52,
-   "videos_this_week": 2,
+   "videos": 53,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3010,7 +3010,7 @@
    "subscribers": 0,
    "views": 8,
    "videos": 4,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 1,
    "ministers": ""
   },
