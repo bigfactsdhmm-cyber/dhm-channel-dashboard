@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T21:19:56.489Z",
- "data_updated": "2026-12-08T21:19:56.346Z",
+ "generated": "2026-12-08T21:25:05.229Z",
+ "data_updated": "2026-12-08T21:25:05.098Z",
  "upload_log_updated": "2026-12-08 16:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,7 +10,7 @@
   "subscribers": 544328,
   "views": 21053825,
   "videos": 13230,
-  "videos_this_week": 709,
+  "videos_this_week": 704,
   "videos_scheduled": 91
  },
  "channels": [
@@ -58,7 +58,7 @@
    "subscribers": 27100,
    "views": 1732771,
    "videos": 1767,
-   "videos_this_week": 3,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -850,7 +850,7 @@
    "subscribers": 3,
    "views": 800,
    "videos": 14,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -862,7 +862,7 @@
    "subscribers": 94,
    "views": 23336,
    "videos": 21,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1234,7 +1234,7 @@
    "subscribers": 8,
    "views": 4199,
    "videos": 63,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1498,7 +1498,7 @@
    "subscribers": 62,
    "views": 29746,
    "videos": 58,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 16,
    "views": 7974,
    "videos": 61,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1798,7 +1798,7 @@
    "subscribers": 40,
    "views": 8458,
    "videos": 60,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
