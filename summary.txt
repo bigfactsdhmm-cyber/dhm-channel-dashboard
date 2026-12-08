@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-08T10:14:42.718Z   Numbers refreshed: 2026-12-08T10:14:42.525Z   Upload log: 2026-12-08 03:11 Accra
+Generated: 2026-12-08T10:44:35.429Z   Numbers refreshed: 2026-12-08T10:44:35.273Z   Upload log: 2026-12-08 03:11 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,287
-  Views: 21,046,671
+  Views: 21,046,672
   Videos on YouTube: 13,162
-  Videos posted in the last 7 days: 736
+  Videos posted in the last 7 days: 734
   Videos scheduled (go-live time still ahead): 125
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,470 subscribers, 19,095,967 views, 15 videos this week
-  Alternative Platforms: 19 channels, 2,308 subscribers, 88,743 views, 0 videos this week
-  Fan channels: 226 channels, 49,152 subscribers, 1,667,561 views, 546 videos this week
+  Alternative Platforms: 19 channels, 2,308 subscribers, 88,744 views, 0 videos this week
+  Fan channels: 226 channels, 49,152 subscribers, 1,667,561 views, 544 videos this week
   Men of God channels: 12 channels, 221 subscribers, 75,614 views, 54 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,030 subscribers, 59,875 views, 39 videos this week
   Camps channels: 40 channels, 32 subscribers, 6,863 views, 37 videos this week
