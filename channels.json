@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T13:18:45.199Z",
- "data_updated": "2026-12-08T13:18:45.049Z",
+ "generated": "2026-12-08T13:49:16.711Z",
+ "data_updated": "2026-12-08T13:49:16.574Z",
  "upload_log_updated": "2026-12-08 03:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544314,
   "views": 21049951,
-  "videos": 13171,
-  "videos_this_week": 731,
-  "videos_scheduled": 121
+  "videos": 13178,
+  "videos_this_week": 729,
+  "videos_scheduled": 116
  },
  "channels": [
   {
@@ -526,7 +526,7 @@
    "subscribers": 3,
    "views": 2259,
    "videos": 27,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -874,7 +874,7 @@
    "subscribers": 1070,
    "views": 4579,
    "videos": 63,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1041,9 +1041,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 33,
    "views": 9869,
-   "videos": 55,
+   "videos": 56,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1473,8 +1473,8 @@
    "url": "https://www.youtube.com/@RefinersFire-t1j",
    "subscribers": 3,
    "views": 2033,
-   "videos": 47,
-   "videos_this_week": 0,
+   "videos": 48,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1533,9 +1533,9 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 3,
    "views": 1597,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 3,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1581,9 +1581,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 6,
    "views": 2049,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1617,9 +1617,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 12,
    "views": 3090,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1665,8 +1665,8 @@
    "url": "https://www.youtube.com/@TheFaithWalk-p5z",
    "subscribers": 31,
    "views": 5917,
-   "videos": 44,
-   "videos_this_week": 0,
+   "videos": 45,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2074,7 +2074,7 @@
    "subscribers": 4950,
    "views": 80840,
    "videos": 261,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2134,7 +2134,7 @@
    "subscribers": 14400,
    "views": 235796,
    "videos": 351,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3009,9 +3009,9 @@
    "url": "https://www.youtube.com/@TheMessageOfSacrifice",
    "subscribers": 0,
    "views": 8,
-   "videos": 3,
+   "videos": 4,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
