@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T15:03:41.181Z",
- "data_updated": "2026-12-08T15:03:41.016Z",
+ "generated": "2026-12-08T15:25:33.810Z",
+ "data_updated": "2026-12-08T15:25:33.448Z",
  "upload_log_updated": "2026-12-08 14:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544314,
   "views": 21049951,
-  "videos": 13199,
-  "videos_this_week": 725,
-  "videos_scheduled": 116
+  "videos": 13204,
+  "videos_this_week": 722,
+  "videos_scheduled": 112
  },
  "channels": [
   {
@@ -370,7 +370,7 @@
    "subscribers": 1130,
    "views": 7297,
    "videos": 53,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -418,7 +418,7 @@
    "subscribers": 2,
    "views": 1075,
    "videos": 22,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -670,7 +670,7 @@
    "subscribers": 29,
    "views": 12433,
    "videos": 23,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -801,9 +801,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3095,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -909,9 +909,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 1888,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 8,
    "views": 4192,
-   "videos": 62,
-   "videos_this_week": 4,
+   "videos": 63,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2637,9 +2637,9 @@
    "url": "https://www.youtube.com/@BarrenessAndFruitfulness",
    "subscribers": 0,
    "views": 78,
-   "videos": 4,
+   "videos": 5,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2817,9 +2817,9 @@
    "url": "https://www.youtube.com/@WiseAsSerpentsgh",
    "subscribers": 0,
    "views": 146,
-   "videos": 4,
+   "videos": 5,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2914,7 +2914,7 @@
    "subscribers": 7,
    "views": 3000,
    "videos": 10,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
