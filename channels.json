@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T17:52:49.729Z",
- "data_updated": "2026-12-08T17:52:49.606Z",
+ "generated": "2026-12-08T17:58:57.414Z",
+ "data_updated": "2026-12-08T17:58:57.263Z",
  "upload_log_updated": "2026-12-08 16:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544328,
   "views": 21053825,
-  "videos": 13199,
+  "videos": 13206,
   "videos_this_week": 715,
-  "videos_scheduled": 101
+  "videos_scheduled": 100
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16422645,
-   "videos": 2197,
+   "videos": 2198,
    "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
@@ -430,7 +430,7 @@
    "subscribers": 28,
    "views": 7801,
    "videos": 22,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 26,
    "views": 6205,
-   "videos": 30,
-   "videos_this_week": 4,
+   "videos": 31,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -789,8 +789,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 33,
    "views": 14654,
-   "videos": 15,
-   "videos_this_week": 5,
+   "videos": 16,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -813,8 +813,8 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 11,
    "views": 3006,
-   "videos": 32,
-   "videos_this_week": 4,
+   "videos": 33,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -850,7 +850,7 @@
    "subscribers": 3,
    "views": 800,
    "videos": 14,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -862,7 +862,7 @@
    "subscribers": 94,
    "views": 23336,
    "videos": 21,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 16,
    "views": 7974,
    "videos": 61,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 4,
    "views": 2755,
-   "videos": 16,
-   "videos_this_week": 5,
+   "videos": 17,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2589,9 +2589,9 @@
    "url": "https://www.youtube.com/@MosesAndAssociates",
    "subscribers": 1,
    "views": 90,
-   "videos": 4,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 5,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2769,8 +2769,8 @@
    "url": "https://www.youtube.com/@LordIKnowYouNeedSomebody",
    "subscribers": 0,
    "views": 65,
-   "videos": 2,
-   "videos_this_week": 1,
+   "videos": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2842,7 +2842,7 @@
    "subscribers": 5,
    "views": 3782,
    "videos": 8,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2974,7 +2974,7 @@
    "subscribers": 0,
    "views": 317,
    "videos": 6,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
