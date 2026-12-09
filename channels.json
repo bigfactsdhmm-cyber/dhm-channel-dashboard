@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T11:27:46.896Z",
- "data_updated": "2026-12-09T11:27:46.706Z",
- "upload_log_updated": "2026-12-09 10:37 Accra",
+ "generated": "2026-12-09T11:39:32.816Z",
+ "data_updated": "2026-12-09T11:39:32.584Z",
+ "upload_log_updated": "2026-12-09 11:35 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544393,
-  "views": 20755932,
+  "views": 20755934,
   "videos": 13266,
   "videos_this_week": 730,
-  "videos_scheduled": 121
+  "videos_scheduled": 127
  },
  "channels": [
   {
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1949,
+   "views": 1950,
    "videos": 199,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47965,
+   "views": 47966,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -562,8 +562,8 @@
    "subscribers": 94,
    "views": 40145,
    "videos": 30,
-   "videos_this_week": 5,
-   "scheduled": 0,
+   "videos_this_week": 4,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -899,7 +899,7 @@
    "views": 10490,
    "videos": 29,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 2258,
    "videos": 21,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1307,7 +1307,7 @@
    "views": 1855,
    "videos": 38,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "subscribers": 4,
    "views": 2360,
    "videos": 26,
-   "videos_this_week": 5,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
