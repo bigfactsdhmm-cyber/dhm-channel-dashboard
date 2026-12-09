@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T16:34:02.073Z",
- "data_updated": "2026-12-09T16:34:01.922Z",
+ "generated": "2026-12-09T17:05:45.626Z",
+ "data_updated": "2026-12-09T17:05:45.465Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544399,
   "views": 20761119,
-  "videos": 13283,
+  "videos": 13287,
   "videos_this_week": 689,
-  "videos_scheduled": 116
+  "videos_scheduled": 111
  },
  "channels": [
   {
@@ -477,9 +477,9 @@
    "url": "https://www.youtube.com/@ImpactWorld-o1f",
    "subscribers": 49,
    "views": 21887,
-   "videos": 25,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 26,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -790,7 +790,7 @@
    "subscribers": 33,
    "views": 14694,
    "videos": 16,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -1090,7 +1090,7 @@
    "subscribers": 2,
    "views": 567,
    "videos": 16,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1126,7 +1126,7 @@
    "subscribers": 6,
    "views": 2468,
    "videos": 20,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1185,9 +1185,9 @@
    "url": "https://www.youtube.com/@GoodSoilTeachings",
    "subscribers": 20,
    "views": 5956,
-   "videos": 47,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 48,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1401,9 +1401,9 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 1827,
-   "videos": 36,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 37,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1511,7 +1511,7 @@
    "views": 4189,
    "videos": 52,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1893,9 +1893,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 9,
    "views": 1723,
-   "videos": 19,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 20,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -1966,7 +1966,7 @@
    "subscribers": 0,
    "views": 606,
    "videos": 12,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
