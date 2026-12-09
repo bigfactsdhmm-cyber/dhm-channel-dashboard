@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T16:04:00.014Z",
- "data_updated": "2026-12-09T16:03:59.881Z",
+ "generated": "2026-12-09T16:34:02.073Z",
+ "data_updated": "2026-12-09T16:34:01.922Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544399,
   "views": 20761119,
-  "videos": 13278,
+  "videos": 13283,
   "videos_this_week": 689,
-  "videos_scheduled": 121
+  "videos_scheduled": 116
  },
  "channels": [
   {
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 10,
    "views": 3420,
-   "videos": 36,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 37,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1432,
-   "videos": 19,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 20,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -717,9 +717,9 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 17,
    "views": 3237,
-   "videos": 20,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -766,7 +766,7 @@
    "subscribers": 7,
    "views": 1772,
    "videos": 21,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 11,
    "views": 3253,
-   "videos": 33,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 34,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -838,7 +838,7 @@
    "subscribers": 0,
    "views": 89,
    "videos": 11,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -898,7 +898,7 @@
    "subscribers": 36,
    "views": 10538,
    "videos": 29,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1462,7 +1462,7 @@
    "subscribers": 17,
    "views": 3811,
    "videos": 22,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
@@ -1750,7 +1750,7 @@
    "subscribers": 18,
    "views": 5743,
    "videos": 42,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1941,9 +1941,9 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 3,
    "views": 1523,
-   "videos": 16,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
   {
