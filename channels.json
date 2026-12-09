@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T10:42:05.484Z",
- "data_updated": "2026-12-09T10:42:05.074Z",
- "upload_log_updated": "2026-12-09 09:18 Accra",
+ "generated": "2026-12-09T10:54:11.079Z",
+ "data_updated": "2026-12-09T10:54:10.879Z",
+ "upload_log_updated": "2026-12-09 10:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544373,
   "views": 20752001,
-  "videos": 13257,
-  "videos_this_week": 723,
-  "videos_scheduled": 103
+  "videos": 13269,
+  "videos_this_week": 728,
+  "videos_scheduled": 121
  },
  "channels": [
   {
@@ -370,7 +370,7 @@
    "subscribers": 1130,
    "views": 7396,
    "videos": 53,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -453,8 +453,8 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 13,
    "views": 6137,
-   "videos": 33,
-   "videos_this_week": 7,
+   "videos": 34,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -551,7 +551,7 @@
    "views": 6358,
    "videos": 80,
    "videos_this_week": 15,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -561,8 +561,8 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 94,
    "views": 40142,
-   "videos": 29,
-   "videos_this_week": 4,
+   "videos": 30,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -659,7 +659,7 @@
    "views": 136388,
    "videos": 22,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -849,9 +849,9 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 3,
    "views": 801,
-   "videos": 14,
-   "videos_this_week": 0,
-   "scheduled": 0,
+   "videos": 15,
+   "videos_this_week": 1,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -897,8 +897,8 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 35,
    "views": 10443,
-   "videos": 28,
-   "videos_this_week": 6,
+   "videos": 29,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -933,8 +933,8 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 5,
    "views": 2257,
-   "videos": 20,
-   "videos_this_week": 6,
+   "videos": 21,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 43160,
-   "videos": 21,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 22,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1077,9 +1077,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1160,
-   "videos": 14,
-   "videos_this_week": 0,
-   "scheduled": 0,
+   "videos": 15,
+   "videos_this_week": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1305,8 +1305,8 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 8,
    "views": 1854,
-   "videos": 37,
-   "videos_this_week": 5,
+   "videos": 38,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1533,9 +1533,9 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 3,
    "views": 1597,
-   "videos": 23,
-   "videos_this_week": 5,
-   "scheduled": 2,
+   "videos": 24,
+   "videos_this_week": 6,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2015,7 +2015,7 @@
    "views": 8982,
    "videos": 110,
    "videos_this_week": 15,
-   "scheduled": 2,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2086,7 +2086,7 @@
    "subscribers": 1160,
    "views": 13844,
    "videos": 157,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 13661,
-   "videos": 163,
-   "videos_this_week": 14,
-   "scheduled": 2,
+   "videos": 164,
+   "videos_this_week": 15,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 22264,
-   "videos": 171,
+   "videos": 172,
    "videos_this_week": 15,
-   "scheduled": 2,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2181,9 +2181,9 @@
    "url": "https://www.youtube.com/@StirItUpEU",
    "subscribers": 3,
    "views": 165,
-   "videos": 8,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 9,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2302,7 +2302,7 @@
    "subscribers": 3,
    "views": 185,
    "videos": 20,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2350,7 +2350,7 @@
    "subscribers": 0,
    "views": 26,
    "videos": 10,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2374,7 +2374,7 @@
    "subscribers": 0,
    "views": 75,
    "videos": 10,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2434,7 +2434,7 @@
    "subscribers": 1,
    "views": 435,
    "videos": 29,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
