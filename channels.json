@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T08:28:25.497Z",
- "data_updated": "2026-12-09T08:28:25.328Z",
- "upload_log_updated": "2026-12-09 01:03 Accra",
+ "generated": "2026-12-09T08:49:30.345Z",
+ "data_updated": "2026-12-09T08:49:30.198Z",
+ "upload_log_updated": "2026-12-09 08:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544373,
-  "views": 20752000,
-  "videos": 13233,
-  "videos_this_week": 709,
-  "videos_scheduled": 93
+  "views": 20752001,
+  "videos": 13236,
+  "videos_this_week": 712,
+  "videos_scheduled": 103
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 254,
-   "views": 2529,
+   "views": 2530,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -683,7 +683,7 @@
    "views": 2792,
    "videos": 33,
    "videos_this_week": 13,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -803,7 +803,7 @@
    "views": 3184,
    "videos": 28,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1535,7 +1535,7 @@
    "views": 1597,
    "videos": 23,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1583,7 +1583,7 @@
    "views": 2104,
    "videos": 22,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1617,9 +1617,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 12,
    "views": 3214,
-   "videos": 29,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 30,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2673,9 +2673,9 @@
    "url": "https://www.youtube.com/@AwakeOSleeperSA",
    "subscribers": 0,
    "views": 154,
-   "videos": 3,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 4,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3009,9 +3009,9 @@
    "url": "https://www.youtube.com/@TheMessageOfSacrifice",
    "subscribers": 1,
    "views": 64,
-   "videos": 4,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 5,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
