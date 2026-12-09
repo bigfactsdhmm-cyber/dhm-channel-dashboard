@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T13:23:49.522Z",
- "data_updated": "2026-12-09T13:23:49.355Z",
+ "generated": "2026-12-09T13:50:45.124Z",
+ "data_updated": "2026-12-09T13:50:44.955Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544393,
-  "views": 20755935,
-  "videos": 13277,
-  "videos_this_week": 716,
-  "videos_scheduled": 131
+  "views": 20755937,
+  "videos": 13281,
+  "videos_this_week": 713,
+  "videos_scheduled": 127
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47967,
+   "views": 47969,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -477,9 +477,9 @@
    "url": "https://www.youtube.com/@ImpactWorld-o1f",
    "subscribers": 49,
    "views": 21466,
-   "videos": 25,
+   "videos": 26,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -717,9 +717,9 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 17,
    "views": 3233,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -790,7 +790,7 @@
    "subscribers": 33,
    "views": 14689,
    "videos": 16,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 11,
    "views": 3230,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -1462,7 +1462,7 @@
    "subscribers": 17,
    "views": 3796,
    "videos": 22,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
@@ -1893,9 +1893,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 9,
    "views": 1714,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -2086,7 +2086,7 @@
    "subscribers": 1160,
    "views": 13860,
    "videos": 157,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
