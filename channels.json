@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-08T21:56:11.870Z",
- "data_updated": "2026-12-08T21:56:11.734Z",
+ "generated": "2026-12-09T00:33:45.950Z",
+ "data_updated": "2026-12-09T00:33:45.808Z",
  "upload_log_updated": "2026-12-08 16:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544351,
-  "views": 21074847,
-  "videos": 13230,
-  "videos_this_week": 700,
+  "views": 21074848,
+  "videos": 13231,
+  "videos_this_week": 701,
   "videos_scheduled": 89
  },
  "channels": [
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47963,
+   "views": 47964,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1185,8 +1185,8 @@
    "url": "https://www.youtube.com/@GoodSoilTeachings",
    "subscribers": 20,
    "views": 5950,
-   "videos": 46,
-   "videos_this_week": 0,
+   "videos": 47,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
