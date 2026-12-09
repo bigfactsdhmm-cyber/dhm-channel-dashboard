@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T12:43:51.832Z",
- "data_updated": "2026-12-09T12:43:51.659Z",
- "upload_log_updated": "2026-12-09 12:25 Accra",
+ "generated": "2026-12-09T13:14:09.903Z",
+ "data_updated": "2026-12-09T13:14:09.734Z",
+ "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544393,
   "views": 20755935,
-  "videos": 13269,
-  "videos_this_week": 720,
+  "videos": 13275,
+  "videos_this_week": 718,
   "videos_scheduled": 133
  },
  "channels": [
@@ -441,9 +441,9 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 131219,
-   "videos": 92,
-   "videos_this_week": 9,
-   "scheduled": 0,
+   "videos": 93,
+   "videos_this_week": 10,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 70,
    "views": 37885,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 15,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1431,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -718,7 +718,7 @@
    "subscribers": 17,
    "views": 3233,
    "videos": 20,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -838,7 +838,7 @@
    "subscribers": 0,
    "views": 89,
    "videos": 11,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 8,
    "views": 1807,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1138,7 +1138,7 @@
    "subscribers": 1,
    "views": 1301,
    "videos": 16,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1353,9 +1353,9 @@
    "url": "https://www.youtube.com/@MercyEndures",
    "subscribers": 5,
    "views": 2550,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2122,7 +2122,7 @@
    "subscribers": 2230,
    "views": 32861,
    "videos": 103,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2157,9 +2157,9 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 16,
    "views": 1014,
-   "videos": 20,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 21,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
