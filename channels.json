@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T17:05:45.626Z",
- "data_updated": "2026-12-09T17:05:45.465Z",
+ "generated": "2026-12-09T17:37:46.996Z",
+ "data_updated": "2026-12-09T17:37:46.827Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544399,
   "views": 20761119,
-  "videos": 13287,
-  "videos_this_week": 689,
+  "videos": 13289,
+  "videos_this_week": 686,
   "videos_scheduled": 111
  },
  "channels": [
@@ -21,8 +21,8 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16105784,
-   "videos": 2198,
-   "videos_this_week": 11,
+   "videos": 2199,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -454,7 +454,7 @@
    "subscribers": 13,
    "views": 6388,
    "videos": 33,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -478,7 +478,7 @@
    "subscribers": 49,
    "views": 21887,
    "videos": 26,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -970,7 +970,7 @@
    "subscribers": 219,
    "views": 43162,
    "videos": 22,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -982,7 +982,7 @@
    "subscribers": 8,
    "views": 2499,
    "videos": 47,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1509,8 +1509,8 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 16,
    "views": 4189,
-   "videos": 52,
-   "videos_this_week": 5,
+   "videos": 53,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1930,7 +1930,7 @@
    "subscribers": 9,
    "views": 3982,
    "videos": 49,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
