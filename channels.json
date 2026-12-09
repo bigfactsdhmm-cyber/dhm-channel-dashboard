@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T13:50:45.124Z",
- "data_updated": "2026-12-09T13:50:44.955Z",
+ "generated": "2026-12-09T14:21:28.084Z",
+ "data_updated": "2026-12-09T14:21:27.904Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544393,
   "views": 20755937,
-  "videos": 13281,
-  "videos_this_week": 713,
-  "videos_scheduled": 127
+  "videos": 13285,
+  "videos_this_week": 709,
+  "videos_scheduled": 124
  },
  "channels": [
   {
@@ -621,8 +621,8 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1490,
    "views": 51265,
-   "videos": 22,
-   "videos_this_week": 6,
+   "videos": 23,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1090,7 +1090,7 @@
    "subscribers": 2,
    "views": 567,
    "videos": 16,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1126,7 +1126,7 @@
    "subscribers": 6,
    "views": 2468,
    "videos": 20,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1185,9 +1185,9 @@
    "url": "https://www.youtube.com/@GoodSoilTeachings",
    "subscribers": 20,
    "views": 5956,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "subscribers": 4,
    "views": 2360,
    "videos": 26,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1401,9 +1401,9 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 7,
    "views": 1823,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1509,9 +1509,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 16,
    "views": 4189,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1930,7 +1930,7 @@
    "subscribers": 9,
    "views": 3982,
    "videos": 49,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2014,7 +2014,7 @@
    "subscribers": 1140,
    "views": 9068,
    "videos": 110,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 6,
    "ministers": ""
   },
