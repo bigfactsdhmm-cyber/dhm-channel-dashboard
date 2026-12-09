@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T11:58:56.919Z",
- "data_updated": "2026-12-09T11:58:56.759Z",
+ "generated": "2026-12-09T12:19:44.733Z",
+ "data_updated": "2026-12-09T12:19:44.017Z",
  "upload_log_updated": "2026-12-09 11:35 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544393,
   "views": 20755934,
-  "videos": 13266,
-  "videos_this_week": 727,
+  "videos": 13269,
+  "videos_this_week": 723,
   "videos_scheduled": 127
  },
  "channels": [
@@ -586,7 +586,7 @@
    "subscribers": 2,
    "views": 1431,
    "videos": 19,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -621,8 +621,8 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1490,
    "views": 51265,
-   "videos": 21,
-   "videos_this_week": 5,
+   "videos": 22,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2061,8 +2061,8 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2503,
-   "videos": 20,
-   "videos_this_week": 4,
+   "videos": 21,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 13699,
-   "videos": 164,
+   "videos": 165,
    "videos_this_week": 15,
    "scheduled": 4,
    "ministers": ""
@@ -2230,7 +2230,7 @@
    "subscribers": 42,
    "views": 35842,
    "videos": 40,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2242,7 +2242,7 @@
    "subscribers": 0,
    "views": 552,
    "videos": 29,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2254,7 +2254,7 @@
    "subscribers": 1,
    "views": 343,
    "videos": 27,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2410,7 +2410,7 @@
    "subscribers": 2,
    "views": 287,
    "videos": 21,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2422,7 +2422,7 @@
    "subscribers": 0,
    "views": 92,
    "videos": 19,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
