@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T09:22:31.955Z",
- "data_updated": "2026-12-09T09:22:31.790Z",
+ "generated": "2026-12-09T09:29:37.861Z",
+ "data_updated": "2026-12-09T09:29:37.686Z",
  "upload_log_updated": "2026-12-09 09:18 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544373,
   "views": 20752001,
-  "videos": 13246,
-  "videos_this_week": 718,
-  "videos_scheduled": 108
+  "videos": 13248,
+  "videos_this_week": 720,
+  "videos_scheduled": 107
  },
  "channels": [
   {
@@ -489,8 +489,8 @@
    "url": "https://www.youtube.com/@KingdomFocus-r5o",
    "subscribers": 8,
    "views": 2360,
-   "videos": 24,
-   "videos_this_week": 4,
+   "videos": 25,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -981,9 +981,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 8,
    "views": 2438,
-   "videos": 45,
-   "videos_this_week": 11,
-   "scheduled": 1,
+   "videos": 46,
+   "videos_this_week": 12,
+   "scheduled": 0,
    "ministers": ""
   },
   {
