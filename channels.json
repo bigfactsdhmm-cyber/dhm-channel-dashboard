@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T15:37:43.856Z",
- "data_updated": "2026-12-09T15:37:43.699Z",
+ "generated": "2026-12-09T16:04:00.014Z",
+ "data_updated": "2026-12-09T16:03:59.881Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544399,
   "views": 20761119,
-  "videos": 13275,
-  "videos_this_week": 695,
-  "videos_scheduled": 124
+  "videos": 13278,
+  "videos_this_week": 689,
+  "videos_scheduled": 121
  },
  "channels": [
   {
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 70,
    "views": 37904,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 15,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -657,9 +657,9 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 603,
    "views": 136426,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -718,7 +718,7 @@
    "subscribers": 17,
    "views": 3237,
    "videos": 20,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -814,7 +814,7 @@
    "subscribers": 11,
    "views": 3253,
    "videos": 33,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -1138,7 +1138,7 @@
    "subscribers": 1,
    "views": 1301,
    "videos": 16,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1701,9 +1701,9 @@
    "url": "https://www.youtube.com/@TheLordsArmy-c8d",
    "subscribers": 55,
    "views": 18402,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1882,7 +1882,7 @@
    "subscribers": 5,
    "views": 2948,
    "videos": 17,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1978,7 +1978,7 @@
    "subscribers": 4,
    "views": 1125,
    "videos": 28,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2182,7 +2182,7 @@
    "subscribers": 3,
    "views": 165,
    "videos": 9,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 1,
    "ministers": ""
   },
