@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T09:15:54.056Z",
- "data_updated": "2026-12-09T09:15:53.887Z",
- "upload_log_updated": "2026-12-09 08:45 Accra",
+ "generated": "2026-12-09T09:22:31.955Z",
+ "data_updated": "2026-12-09T09:22:31.790Z",
+ "upload_log_updated": "2026-12-09 09:18 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544373,
   "views": 20752001,
-  "videos": 13245,
-  "videos_this_week": 717,
-  "videos_scheduled": 99
+  "videos": 13246,
+  "videos_this_week": 718,
+  "videos_scheduled": 108
  },
  "channels": [
   {
@@ -359,7 +359,7 @@
    "views": 399,
    "videos": 19,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -369,8 +369,8 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 7396,
-   "videos": 52,
-   "videos_this_week": 11,
+   "videos": 53,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -419,7 +419,7 @@
    "views": 1076,
    "videos": 23,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -491,7 +491,7 @@
    "views": 2360,
    "videos": 24,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -551,7 +551,7 @@
    "views": 6358,
    "videos": 78,
    "videos_this_week": 15,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1103,7 +1103,7 @@
    "views": 2071,
    "videos": 22,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1199,7 +1199,7 @@
    "views": 2347,
    "videos": 22,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
