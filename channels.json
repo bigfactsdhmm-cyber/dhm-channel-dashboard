@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T09:34:20.908Z",
- "data_updated": "2026-12-09T09:34:20.741Z",
+ "generated": "2026-12-09T10:00:09.755Z",
+ "data_updated": "2026-12-09T10:00:09.603Z",
  "upload_log_updated": "2026-12-09 09:18 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544373,
   "views": 20752001,
-  "videos": 13249,
-  "videos_this_week": 718,
-  "videos_scheduled": 107
+  "videos": 13257,
+  "videos_this_week": 723,
+  "videos_scheduled": 104
  },
  "channels": [
   {
@@ -345,9 +345,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 33,
    "views": 8993,
-   "videos": 61,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 62,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 6358,
-   "videos": 79,
+   "videos": 80,
    "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
@@ -657,8 +657,8 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 603,
    "views": 136388,
-   "videos": 21,
-   "videos_this_week": 0,
+   "videos": 22,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -909,9 +909,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 1893,
-   "videos": 24,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1845,9 +1845,9 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2866,
-   "videos": 55,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 56,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2013,8 +2013,8 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 8982,
-   "videos": 108,
-   "videos_this_week": 13,
+   "videos": 110,
+   "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2122,7 +2122,7 @@
    "subscribers": 2230,
    "views": 32861,
    "videos": 103,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 22264,
-   "videos": 170,
+   "videos": 171,
    "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
