@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-09T11:39:32.816Z   Numbers refreshed: 2026-12-09T11:39:32.584Z   Upload log: 2026-12-09 11:35 Accra
+Generated: 2026-12-09T11:48:23.516Z   Numbers refreshed: 2026-12-09T11:48:23.356Z   Upload log: 2026-12-09 11:35 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,393
   Views: 20,755,934
   Videos on YouTube: 13,266
-  Videos posted in the last 7 days: 730
+  Videos posted in the last 7 days: 729
   Videos scheduled (go-live time still ahead): 127
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,510 subscribers, 18,785,574 views, 17 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,756 views, 0 videos this week
-  Fan channels: 226 channels, 49,192 subscribers, 1,679,215 views, 548 videos this week
+  Fan channels: 226 channels, 49,192 subscribers, 1,679,215 views, 547 videos this week
   Men of God channels: 12 channels, 235 subscribers, 81,914 views, 56 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,041 subscribers, 60,517 views, 42 videos this week
   Camps channels: 40 channels, 33 subscribers, 7,752 views, 42 videos this week
@@ -52,9 +52,9 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   4. The Art Of Ministry (Fan channels): 15
   5. Many Are Called (Fan channels): 14
   6. Still Speaking (Fan channels): 13
-  7. Pastors and Leaders Channel (Fan channels): 13
-  8. Called and Chosen (Fan channels): 12
-  9. Eagles Rising (Fan channels): 12
+  7. Called and Chosen (Fan channels): 12
+  8. Eagles Rising (Fan channels): 12
+  9. Pastors and Leaders Channel (Fan channels): 12
   10. Dag Heward-Mills (Official YouTube channels): 11
 
 MEN OF GOD CHANNELS
