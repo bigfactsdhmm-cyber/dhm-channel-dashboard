@@ -1,22 +1,22 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-09T18:39:34.940Z   Numbers refreshed: 2026-12-09T18:39:34.798Z   Upload log: 2026-12-09 13:10 Accra
+Generated: 2026-12-09T19:09:20.335Z   Numbers refreshed: 2026-12-09T19:09:20.180Z   Upload log: 2026-12-09 13:10 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,399
   Views: 20,761,121
-  Videos on YouTube: 13,296
-  Videos posted in the last 7 days: 678
-  Videos scheduled (go-live time still ahead): 111
+  Videos on YouTube: 13,307
+  Videos posted in the last 7 days: 682
+  Videos scheduled (go-live time still ahead): 109
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,510 subscribers, 18,786,913 views, 18 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,761 views, 0 videos this week
-  Fan channels: 226 channels, 49,197 subscribers, 1,681,822 views, 505 videos this week
-  Men of God channels: 12 channels, 235 subscribers, 82,584 views, 51 videos this week
+  Fan channels: 226 channels, 49,197 subscribers, 1,681,822 views, 511 videos this week
+  Men of God channels: 12 channels, 235 subscribers, 82,584 views, 50 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,042 subscribers, 60,837 views, 44 videos this week
-  Camps channels: 40 channels, 33 subscribers, 7,970 views, 39 videos this week
+  Camps channels: 40 channels, 33 subscribers, 7,970 views, 38 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 541 views, 0 videos this week
   Christian Gist channels: 12 channels, 52 subscribers, 38,207 views, 2 videos this week
   People channels: 14 channels, 17 subscribers, 13,486 views, 19 videos this week
@@ -51,11 +51,11 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   3. Kingdom Minded (Fan channels): 15
   4. The Art Of Ministry (Fan channels): 15
   5. Many Are Called (Fan channels): 13
-  6. Dag Heward-Mills (Official YouTube channels): 12
-  7. Pastors and Leaders Channel (Fan channels): 12
-  8. Fresh Impact TV (Fan channels): 11
-  9. Pulse Nation (Men of God channels): 11
-  10. Still Speaking (Fan channels): 11
+  6. Pastors and Leaders Channel (Fan channels): 13
+  7. Dag Heward-Mills (Official YouTube channels): 12
+  8. Holy Hill (Fan channels): 12
+  9. Called2Ministry (Fan channels): 12
+  10. Fresh Impact TV (Fan channels): 11
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)

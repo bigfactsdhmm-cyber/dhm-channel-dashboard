@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T18:39:34.940Z",
- "data_updated": "2026-12-09T18:39:34.798Z",
+ "generated": "2026-12-09T19:09:20.335Z",
+ "data_updated": "2026-12-09T19:09:20.180Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544399,
   "views": 20761121,
-  "videos": 13296,
-  "videos_this_week": 678,
-  "videos_scheduled": 111
+  "videos": 13307,
+  "videos_this_week": 682,
+  "videos_scheduled": 109
  },
  "channels": [
   {
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 131249,
-   "videos": 94,
-   "videos_this_week": 10,
+   "videos": 95,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 6804,
-   "videos": 81,
+   "videos": 82,
    "videos_this_week": 19,
    "scheduled": 4,
    "ministers": ""
@@ -621,8 +621,8 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1490,
    "views": 51290,
-   "videos": 23,
-   "videos_this_week": 7,
+   "videos": 24,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -753,9 +753,9 @@
    "url": "https://www.youtube.com/@ThePrayerCloset-m9n",
    "subscribers": 9,
    "views": 2607,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -814,7 +814,7 @@
    "subscribers": 11,
    "views": 3253,
    "videos": 34,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -826,7 +826,7 @@
    "subscribers": 24,
    "views": 7975,
    "videos": 58,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1701,9 +1701,9 @@
    "url": "https://www.youtube.com/@TheLordsArmy-c8d",
    "subscribers": 55,
    "views": 18402,
-   "videos": 40,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 41,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1882,7 +1882,7 @@
    "subscribers": 5,
    "views": 2948,
    "videos": 17,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2001,8 +2001,8 @@
    "url": "https://www.youtube.com/@LeadershipInternational",
    "subscribers": 1230,
    "views": 3929,
-   "videos": 33,
-   "videos_this_week": 7,
+   "videos": 34,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2038,7 +2038,7 @@
    "subscribers": 16,
    "views": 5844,
    "videos": 55,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2073,8 +2073,8 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4950,
    "views": 81224,
-   "videos": 264,
-   "videos_this_week": 12,
+   "videos": 265,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,8 +2085,8 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 13882,
-   "videos": 158,
-   "videos_this_week": 11,
+   "videos": 159,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2121,8 +2121,8 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2230,
    "views": 32861,
-   "videos": 104,
-   "videos_this_week": 9,
+   "videos": 105,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,8 +2133,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 236226,
-   "videos": 353,
-   "videos_this_week": 10,
+   "videos": 354,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2182,7 +2182,7 @@
    "subscribers": 3,
    "views": 165,
    "videos": 9,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
   },
@@ -3297,8 +3297,8 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 42788,
-   "videos": 33,
-   "videos_this_week": 11,
+   "videos": 34,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
