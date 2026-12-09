@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T13:19:14.005Z",
- "data_updated": "2026-12-09T13:19:13.852Z",
+ "generated": "2026-12-09T13:23:49.522Z",
+ "data_updated": "2026-12-09T13:23:49.355Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544393,
   "views": 20755935,
-  "videos": 13276,
-  "videos_this_week": 718,
-  "videos_scheduled": 132
+  "videos": 13277,
+  "videos_this_week": 716,
+  "videos_scheduled": 131
  },
  "channels": [
   {
@@ -370,7 +370,7 @@
    "subscribers": 1130,
    "views": 7443,
    "videos": 54,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 10,
    "views": 3403,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 10,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -898,7 +898,7 @@
    "subscribers": 36,
    "views": 10490,
    "videos": 29,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 1,
    "ministers": ""
   },
