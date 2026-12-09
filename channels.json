@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T21:16:34.806Z",
- "data_updated": "2026-12-09T21:16:34.661Z",
+ "generated": "2026-12-09T21:46:52.212Z",
+ "data_updated": "2026-12-09T21:46:52.026Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,7 +10,7 @@
   "subscribers": 544409,
   "views": 20772832,
   "videos": 13304,
-  "videos_this_week": 674,
+  "videos_this_week": 668,
   "videos_scheduled": 109
  },
  "channels": [
@@ -538,7 +538,7 @@
    "subscribers": 315,
    "views": 72627,
    "videos": 30,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -826,7 +826,7 @@
    "subscribers": 24,
    "views": 7975,
    "videos": 58,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1054,7 +1054,7 @@
    "subscribers": 95,
    "views": 60243,
    "videos": 63,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1282,7 +1282,7 @@
    "subscribers": 7,
    "views": 1124,
    "videos": 18,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
@@ -1306,7 +1306,7 @@
    "subscribers": 8,
    "views": 1855,
    "videos": 38,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2038,7 +2038,7 @@
    "subscribers": 16,
    "views": 5847,
    "videos": 55,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
