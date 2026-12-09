@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-09T13:14:09.903Z",
- "data_updated": "2026-12-09T13:14:09.734Z",
+ "generated": "2026-12-09T13:19:14.005Z",
+ "data_updated": "2026-12-09T13:19:13.852Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544393,
   "views": 20755935,
-  "videos": 13275,
+  "videos": 13276,
   "videos_this_week": 718,
-  "videos_scheduled": 133
+  "videos_scheduled": 132
  },
  "channels": [
   {
@@ -1941,9 +1941,9 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 3,
    "views": 1523,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
   {
