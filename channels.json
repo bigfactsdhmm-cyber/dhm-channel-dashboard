@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T09:20:10.857Z",
- "data_updated": "2026-12-10T09:20:10.701Z",
+ "generated": "2026-12-10T09:52:09.328Z",
+ "data_updated": "2026-12-10T09:52:09.170Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544445,
   "views": 20790671,
-  "videos": 13324,
-  "videos_this_week": 667,
-  "videos_scheduled": 85
+  "videos": 13330,
+  "videos_this_week": 669,
+  "videos_scheduled": 80
  },
  "channels": [
   {
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1084,
-   "videos": 23,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 24,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -442,7 +442,7 @@
    "subscribers": 7760,
    "views": 131486,
    "videos": 95,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -489,9 +489,9 @@
    "url": "https://www.youtube.com/@KingdomFocus-r5o",
    "subscribers": 8,
    "views": 2352,
-   "videos": 25,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 26,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 7179,
-   "videos": 83,
+   "videos": 84,
    "videos_this_week": 20,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1101,9 +1101,9 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2134,
-   "videos": 22,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1197,9 +1197,9 @@
    "url": "https://www.youtube.com/@GraceWaveTV-u5j",
    "subscribers": 7,
    "views": 2359,
-   "videos": 22,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1798,7 +1798,7 @@
    "subscribers": 40,
    "views": 8516,
    "videos": 60,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 22549,
-   "videos": 172,
+   "videos": 173,
    "videos_this_week": 16,
    "scheduled": 4,
    "ministers": ""
