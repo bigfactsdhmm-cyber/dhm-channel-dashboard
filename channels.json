@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T17:12:44.952Z",
- "data_updated": "2026-12-10T17:12:44.774Z",
+ "generated": "2026-12-10T17:43:08.435Z",
+ "data_updated": "2026-12-10T17:43:08.267Z",
  "upload_log_updated": "2026-12-10 15:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544462,
   "views": 20805100,
-  "videos": 13384,
-  "videos_this_week": 713,
-  "videos_scheduled": 91
+  "videos": 13388,
+  "videos_this_week": 715,
+  "videos_scheduled": 87
  },
  "channels": [
   {
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16128022,
    "videos": 2199,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -634,7 +634,7 @@
    "subscribers": 59,
    "views": 22767,
    "videos": 38,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 6,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 8,
    "views": 1861,
-   "videos": 40,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 41,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1317,9 +1317,9 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 4,
    "views": 2374,
-   "videos": 28,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 29,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2015,7 +2015,7 @@
    "views": 9447,
    "videos": 110,
    "videos_this_week": 13,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2061,9 +2061,9 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2505,
-   "videos": 22,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 23,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3309,8 +3309,8 @@
    "url": "https://www.youtube.com/@DagChurchGrowthChannel",
    "subscribers": 1350,
    "views": 17032,
-   "videos": 44,
-   "videos_this_week": 0,
+   "videos": 45,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
