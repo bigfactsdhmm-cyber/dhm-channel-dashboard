@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T16:01:09.227Z",
- "data_updated": "2026-12-10T16:01:09.058Z",
+ "generated": "2026-12-10T16:08:15.819Z",
+ "data_updated": "2026-12-10T16:08:15.559Z",
  "upload_log_updated": "2026-12-10 15:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544462,
   "views": 20805099,
-  "videos": 13371,
-  "videos_this_week": 706,
-  "videos_scheduled": 102
+  "videos": 13374,
+  "videos_this_week": 707,
+  "videos_scheduled": 101
  },
  "channels": [
   {
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 70,
    "views": 38105,
-   "videos": 68,
+   "videos": 69,
    "videos_this_week": 16,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1221,8 +1221,8 @@
    "url": "https://www.youtube.com/@HeavensPerspective-p5s",
    "subscribers": 2,
    "views": 1325,
-   "videos": 36,
-   "videos_this_week": 3,
+   "videos": 37,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1486,7 +1486,7 @@
    "subscribers": 65,
    "views": 17705,
    "videos": 59,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2925,8 +2925,8 @@
    "url": "https://www.youtube.com/@NgoziEze-p9x",
    "subscribers": 0,
    "views": 453,
-   "videos": 7,
-   "videos_this_week": 1,
+   "videos": 8,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
