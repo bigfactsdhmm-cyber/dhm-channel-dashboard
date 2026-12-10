@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T14:06:03.997Z",
- "data_updated": "2026-12-10T14:06:03.825Z",
- "upload_log_updated": "2026-12-10 13:18 Accra",
+ "generated": "2026-12-10T14:12:56.396Z",
+ "data_updated": "2026-12-10T14:12:56.241Z",
+ "upload_log_updated": "2026-12-10 14:09 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544447,
-  "views": 20793122,
-  "videos": 13379,
-  "videos_this_week": 700,
-  "videos_scheduled": 103
+  "views": 20793124,
+  "videos": 13381,
+  "videos_this_week": 701,
+  "videos_scheduled": 106
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5644,
+   "views": 5646,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -849,7 +849,7 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 3,
    "views": 805,
-   "videos": 17,
+   "videos": 16,
    "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 94,
    "views": 23395,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 38,
    "views": 10711,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 6,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1307,7 +1307,7 @@
    "views": 1860,
    "videos": 40,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1319,7 +1319,7 @@
    "views": 2369,
    "videos": 28,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2061,8 +2061,8 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2505,
-   "videos": 21,
-   "videos_this_week": 5,
+   "videos": 22,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
