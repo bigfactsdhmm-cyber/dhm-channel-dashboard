@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T11:58:00.168Z",
- "data_updated": "2026-12-10T11:58:00.008Z",
- "upload_log_updated": "2026-12-10 11:31 Accra",
+ "generated": "2026-12-10T12:02:29.205Z",
+ "data_updated": "2026-12-10T12:02:29.059Z",
+ "upload_log_updated": "2026-12-10 11:57 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544447,
   "views": 20793121,
-  "videos": 13354,
-  "videos_this_week": 698,
-  "videos_scheduled": 103
+  "videos": 13355,
+  "videos_this_week": 699,
+  "videos_scheduled": 113
  },
  "channels": [
   {
@@ -1007,7 +1007,7 @@
    "views": 4704,
    "videos": 48,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1041,8 +1041,8 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 34,
    "views": 9937,
-   "videos": 56,
-   "videos_this_week": 10,
+   "videos": 57,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1055,7 +1055,7 @@
    "views": 60366,
    "videos": 64,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1115,7 +1115,7 @@
    "views": 39235,
    "videos": 56,
    "videos_this_week": 9,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1799,7 +1799,7 @@
    "views": 8519,
    "videos": 61,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1931,7 +1931,7 @@
    "views": 3982,
    "videos": 50,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
