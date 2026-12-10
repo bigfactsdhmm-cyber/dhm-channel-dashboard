@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T14:21:53.298Z",
- "data_updated": "2026-12-10T14:21:53.130Z",
+ "generated": "2026-12-10T14:35:24.803Z",
+ "data_updated": "2026-12-10T14:35:24.639Z",
  "upload_log_updated": "2026-12-10 14:09 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544447,
   "views": 20793128,
-  "videos": 13383,
-  "videos_this_week": 701,
-  "videos_scheduled": 104
+  "videos": 13386,
+  "videos_this_week": 700,
+  "videos_scheduled": 101
  },
  "channels": [
   {
@@ -634,7 +634,7 @@
    "subscribers": 59,
    "views": 22469,
    "videos": 38,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 7,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 8,
    "views": 1860,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1317,9 +1317,9 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 4,
    "views": 2369,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1977,7 +1977,7 @@
    "url": "https://www.youtube.com/@KeepThisWord",
    "subscribers": 4,
    "views": 1125,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
@@ -2063,7 +2063,7 @@
    "views": 2505,
    "videos": 22,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
