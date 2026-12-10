@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T11:21:59.542Z",
- "data_updated": "2026-12-10T11:21:59.404Z",
+ "generated": "2026-12-10T11:27:00.946Z",
+ "data_updated": "2026-12-10T11:27:00.791Z",
  "upload_log_updated": "2026-12-10 11:13 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544445,
   "views": 20790672,
-  "videos": 13350,
-  "videos_this_week": 684,
+  "videos": 13351,
+  "videos_this_week": 685,
   "videos_scheduled": 103
  },
  "channels": [
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 26,
    "views": 6595,
-   "videos": 31,
-   "videos_this_week": 4,
+   "videos": 32,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
