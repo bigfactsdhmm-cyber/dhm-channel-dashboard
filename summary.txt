@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-10T14:35:24.803Z   Numbers refreshed: 2026-12-10T14:35:24.639Z   Upload log: 2026-12-10 14:09 Accra
+Generated: 2026-12-10T15:02:55.162Z   Numbers refreshed: 2026-12-10T15:02:55.003Z   Upload log: 2026-12-10 14:58 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,447
   Views: 20,793,128
-  Videos on YouTube: 13,386
-  Videos posted in the last 7 days: 700
-  Videos scheduled (go-live time still ahead): 101
+  Videos on YouTube: 13,392
+  Videos posted in the last 7 days: 703
+  Videos scheduled (go-live time still ahead): 105
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,510 subscribers, 18,806,631 views, 21 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,779 views, 0 videos this week
-  Fan channels: 226 channels, 49,221 subscribers, 1,688,208 views, 518 videos this week
+  Fan channels: 226 channels, 49,221 subscribers, 1,688,208 views, 521 videos this week
   Men of God channels: 12 channels, 258 subscribers, 86,963 views, 51 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,042 subscribers, 61,450 views, 48 videos this week
   Camps channels: 40 channels, 34 subscribers, 8,767 views, 43 videos this week
@@ -50,9 +50,9 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   2. Stir It Up Official (Fan channels): 18
   3. Kingdom Minded (Fan channels): 16
   4. The Art Of Ministry (Fan channels): 16
-  5. Many Are Called (Fan channels): 13
-  6. Holy Hill (Fan channels): 13
-  7. Called2Ministry (Fan channels): 13
+  5. Called2Ministry (Fan channels): 14
+  6. Many Are Called (Fan channels): 13
+  7. Holy Hill (Fan channels): 13
   8. Dag Heward-Mills (Official YouTube channels): 12
   9. Dag Heward-Mills Church Channel (Fan channels): 12
   10. Fresh Impact TV (Fan channels): 11

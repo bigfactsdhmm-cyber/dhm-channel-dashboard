@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T14:35:24.803Z",
- "data_updated": "2026-12-10T14:35:24.639Z",
- "upload_log_updated": "2026-12-10 14:09 Accra",
+ "generated": "2026-12-10T15:02:55.162Z",
+ "data_updated": "2026-12-10T15:02:55.003Z",
+ "upload_log_updated": "2026-12-10 14:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544447,
   "views": 20793128,
-  "videos": 13386,
-  "videos_this_week": 700,
-  "videos_scheduled": 101
+  "videos": 13392,
+  "videos_this_week": 703,
+  "videos_scheduled": 105
  },
  "channels": [
   {
@@ -669,9 +669,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 29,
    "views": 12455,
-   "videos": 23,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 24,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1089,9 +1089,9 @@
    "url": "https://www.youtube.com/@FaithImpactTV-o3i",
    "subscribers": 2,
    "views": 570,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 3,
    "views": 1914,
-   "videos": 27,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 28,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 9427,
-   "videos": 110,
+   "videos": 111,
    "videos_this_week": 13,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2061,9 +2061,9 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2505,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 6,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -3297,8 +3297,8 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 42833,
-   "videos": 35,
-   "videos_this_week": 13,
+   "videos": 36,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
