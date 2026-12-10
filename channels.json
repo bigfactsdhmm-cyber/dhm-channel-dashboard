@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T11:44:46.315Z",
- "data_updated": "2026-12-10T11:44:46.163Z",
+ "generated": "2026-12-10T11:58:00.168Z",
+ "data_updated": "2026-12-10T11:58:00.008Z",
  "upload_log_updated": "2026-12-10 11:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544447,
   "views": 20793121,
-  "videos": 13348,
-  "videos_this_week": 694,
-  "videos_scheduled": 105
+  "videos": 13354,
+  "videos_this_week": 698,
+  "videos_scheduled": 103
  },
  "channels": [
   {
@@ -1053,8 +1053,8 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 96,
    "views": 60366,
-   "videos": 63,
-   "videos_this_week": 9,
+   "videos": 64,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1113,8 +1113,8 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 83,
    "views": 39235,
-   "videos": 55,
-   "videos_this_week": 8,
+   "videos": 56,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1797,8 +1797,8 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 40,
    "views": 8519,
-   "videos": 60,
-   "videos_this_week": 7,
+   "videos": 61,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3982,
-   "videos": 49,
-   "videos_this_week": 6,
+   "videos": 50,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2589,9 +2589,9 @@
    "url": "https://www.youtube.com/@MosesAndAssociates",
    "subscribers": 1,
    "views": 286,
-   "videos": 6,
+   "videos": 7,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2817,9 +2817,9 @@
    "url": "https://www.youtube.com/@WiseAsSerpentsgh",
    "subscribers": 1,
    "views": 1451,
-   "videos": 6,
+   "videos": 7,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
