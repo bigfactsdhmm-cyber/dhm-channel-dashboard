@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T16:08:15.819Z",
- "data_updated": "2026-12-10T16:08:15.559Z",
+ "generated": "2026-12-10T16:40:12.748Z",
+ "data_updated": "2026-12-10T16:40:12.589Z",
  "upload_log_updated": "2026-12-10 15:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544462,
-  "views": 20805099,
-  "videos": 13374,
-  "videos_this_week": 707,
-  "videos_scheduled": 101
+  "views": 20805100,
+  "videos": 13380,
+  "videos_this_week": 712,
+  "videos_scheduled": 94
  },
  "channels": [
   {
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4234,
+   "views": 4235,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 10,
    "views": 3484,
-   "videos": 37,
-   "videos_this_week": 11,
-   "scheduled": 1,
+   "videos": 38,
+   "videos_this_week": 12,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 22767,
    "videos": 37,
    "videos_this_week": 11,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -874,7 +874,7 @@
    "subscribers": 1070,
    "views": 4586,
    "videos": 64,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1077,9 +1077,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1165,
-   "videos": 15,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 16,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1269,9 +1269,9 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 9,
    "views": 2268,
-   "videos": 39,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 40,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1293,9 +1293,9 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 38,
    "views": 10465,
-   "videos": 59,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 60,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1413,9 +1413,9 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6426,
-   "videos": 51,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 52,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1785,9 +1785,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 13,
    "views": 4552,
-   "videos": 54,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 55,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
