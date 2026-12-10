@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T10:55:58.883Z",
- "data_updated": "2026-12-10T10:55:58.725Z",
- "upload_log_updated": "2026-12-09 13:10 Accra",
+ "generated": "2026-12-10T11:10:43.097Z",
+ "data_updated": "2026-12-10T11:10:42.940Z",
+ "upload_log_updated": "2026-12-10 11:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544445,
   "views": 20790672,
-  "videos": 13342,
-  "videos_this_week": 678,
-  "videos_scheduled": 78
+  "videos": 13350,
+  "videos_this_week": 684,
+  "videos_scheduled": 99
  },
  "channels": [
   {
@@ -525,8 +525,8 @@
    "url": "https://www.youtube.com/@KingdomSpotlight-j4n",
    "subscribers": 3,
    "views": 2330,
-   "videos": 28,
-   "videos_this_week": 4,
+   "videos": 29,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -647,7 +647,7 @@
    "views": 1133,
    "videos": 15,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -801,9 +801,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3190,
-   "videos": 28,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 29,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -863,7 +863,7 @@
    "views": 23385,
    "videos": 22,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -875,7 +875,7 @@
    "views": 4586,
    "videos": 64,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "subscribers": 96,
    "views": 60337,
    "videos": 63,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1091,7 +1091,7 @@
    "views": 570,
    "videos": 17,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1127,7 +1127,7 @@
    "views": 2469,
    "videos": 21,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1283,7 +1283,7 @@
    "views": 1127,
    "videos": 19,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1977,9 +1977,9 @@
    "url": "https://www.youtube.com/@KeepThisWord",
    "subscribers": 4,
    "views": 1125,
-   "videos": 28,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 29,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 81390,
    "videos": 265,
    "videos_this_week": 11,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 13967,
    "videos": 160,
    "videos_this_week": 13,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 32953,
    "videos": 106,
    "videos_this_week": 11,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 236488,
    "videos": 355,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 22549,
-   "videos": 173,
+   "videos": 174,
    "videos_this_week": 16,
    "scheduled": 4,
    "ministers": ""
@@ -2589,9 +2589,9 @@
    "url": "https://www.youtube.com/@MosesAndAssociates",
    "subscribers": 1,
    "views": 286,
-   "videos": 5,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 6,
+   "videos_this_week": 5,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2637,9 +2637,9 @@
    "url": "https://www.youtube.com/@BarrenessAndFruitfulness",
    "subscribers": 0,
    "views": 146,
-   "videos": 5,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 6,
+   "videos_this_week": 5,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2769,9 +2769,9 @@
    "url": "https://www.youtube.com/@LordIKnowYouNeedSomebody",
    "subscribers": 0,
    "views": 295,
-   "videos": 3,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 4,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2817,9 +2817,9 @@
    "url": "https://www.youtube.com/@WiseAsSerpentsgh",
    "subscribers": 1,
    "views": 1448,
-   "videos": 5,
-   "videos_this_week": 4,
-   "scheduled": 0,
+   "videos": 6,
+   "videos_this_week": 5,
+   "scheduled": 1,
    "ministers": ""
   },
   {
