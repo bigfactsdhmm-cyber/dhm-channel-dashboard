@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T14:12:56.396Z",
- "data_updated": "2026-12-10T14:12:56.241Z",
+ "generated": "2026-12-10T14:21:53.298Z",
+ "data_updated": "2026-12-10T14:21:53.130Z",
  "upload_log_updated": "2026-12-10 14:09 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544447,
-  "views": 20793124,
-  "videos": 13381,
+  "views": 20793128,
+  "videos": 13383,
   "videos_this_week": 701,
-  "videos_scheduled": 106
+  "videos_scheduled": 104
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5646,
+   "views": 5650,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -849,7 +849,7 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 3,
    "views": 805,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
@@ -933,9 +933,9 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 5,
    "views": 2271,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1979,7 +1979,7 @@
    "views": 1125,
    "videos": 29,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
