@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T13:32:03.547Z",
- "data_updated": "2026-12-10T13:32:03.397Z",
+ "generated": "2026-12-10T14:06:03.997Z",
+ "data_updated": "2026-12-10T14:06:03.825Z",
  "upload_log_updated": "2026-12-10 13:18 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544447,
   "views": 20793122,
-  "videos": 13368,
-  "videos_this_week": 699,
-  "videos_scheduled": 110
+  "videos": 13379,
+  "videos_this_week": 700,
+  "videos_scheduled": 103
  },
  "channels": [
   {
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 94,
    "views": 40201,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -621,8 +621,8 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1490,
    "views": 51409,
-   "videos": 25,
-   "videos_this_week": 9,
+   "videos": 26,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -730,7 +730,7 @@
    "subscribers": 1140,
    "views": 6776,
    "videos": 41,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -849,9 +849,9 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 3,
    "views": 805,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 2,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -863,7 +863,7 @@
    "views": 23395,
    "videos": 22,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 43165,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "subscribers": 96,
    "views": 60366,
    "videos": 64,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1077,9 +1077,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1165,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1125,9 +1125,9 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 6,
    "views": 2469,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 2,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1305,8 +1305,8 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 8,
    "views": 1860,
-   "videos": 39,
-   "videos_this_week": 5,
+   "videos": 40,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1317,8 +1317,8 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 4,
    "views": 2369,
-   "videos": 27,
-   "videos_this_week": 5,
+   "videos": 28,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1413,7 +1413,7 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6423,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
@@ -1485,7 +1485,7 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 65,
    "views": 17698,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
@@ -2181,9 +2181,9 @@
    "url": "https://www.youtube.com/@StirItUpEU",
    "subscribers": 3,
    "views": 165,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
