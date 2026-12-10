@@ -1,20 +1,20 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-10T10:23:57.930Z   Numbers refreshed: 2026-12-10T10:23:57.772Z   Upload log: 2026-12-09 13:10 Accra
+Generated: 2026-12-10T10:55:58.883Z   Numbers refreshed: 2026-12-10T10:55:58.725Z   Upload log: 2026-12-09 13:10 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,445
   Views: 20,790,672
-  Videos on YouTube: 13,332
-  Videos posted in the last 7 days: 670
-  Videos scheduled (go-live time still ahead): 80
+  Videos on YouTube: 13,342
+  Videos posted in the last 7 days: 678
+  Videos scheduled (go-live time still ahead): 78
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,510 subscribers, 18,806,250 views, 21 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,772 views, 0 videos this week
-  Fan channels: 226 channels, 49,219 subscribers, 1,686,946 views, 498 videos this week
-  Men of God channels: 12 channels, 258 subscribers, 86,286 views, 48 videos this week
+  Fan channels: 226 channels, 49,219 subscribers, 1,686,946 views, 505 videos this week
+  Men of God channels: 12 channels, 258 subscribers, 86,286 views, 49 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,042 subscribers, 61,347 views, 46 videos this week
   Camps channels: 40 channels, 34 subscribers, 8,757 views, 38 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 543 views, 0 videos this week
@@ -51,10 +51,10 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   3. Stir It Up Official (Fan channels): 16
   4. The Art Of Ministry (Fan channels): 15
   5. Many Are Called (Fan channels): 13
-  6. Pastors and Leaders Channel (Fan channels): 13
+  6. Holy Hill (Fan channels): 13
   7. Called2Ministry (Fan channels): 13
   8. Dag Heward-Mills (Official YouTube channels): 12
-  9. Holy Hill (Fan channels): 12
+  9. Dag Heward-Mills Church Channel (Fan channels): 12
   10. Fresh Impact TV (Fan channels): 11
 
 MEN OF GOD CHANNELS
