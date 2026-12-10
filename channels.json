@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T13:01:02.900Z",
- "data_updated": "2026-12-10T13:01:02.745Z",
- "upload_log_updated": "2026-12-10 11:57 Accra",
+ "generated": "2026-12-10T13:22:16.348Z",
+ "data_updated": "2026-12-10T13:22:16.201Z",
+ "upload_log_updated": "2026-12-10 13:18 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544447,
   "views": 20793122,
-  "videos": 13359,
-  "videos_this_week": 700,
-  "videos_scheduled": 111
+  "videos": 13367,
+  "videos_this_week": 699,
+  "videos_scheduled": 112
  },
  "channels": [
   {
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 10,
    "views": 3483,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 70,
    "views": 38077,
-   "videos": 68,
+   "videos": 69,
    "videos_this_week": 16,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -633,9 +633,9 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 59,
    "views": 22469,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 12,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -851,7 +851,7 @@
    "views": 805,
    "videos": 16,
    "videos_this_week": 2,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -899,7 +899,7 @@
    "views": 10711,
    "videos": 30,
    "videos_this_week": 6,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1043,7 +1043,7 @@
    "views": 9937,
    "videos": 57,
    "videos_this_week": 11,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1127,7 +1127,7 @@
    "views": 2469,
    "videos": 22,
    "videos_this_week": 2,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1221,7 +1221,7 @@
    "url": "https://www.youtube.com/@HeavensPerspective-p5s",
    "subscribers": 2,
    "views": 1321,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -1233,9 +1233,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 8,
    "views": 4226,
-   "videos": 63,
+   "videos": 64,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1269,9 +1269,9 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 9,
    "views": 2268,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1295,7 +1295,7 @@
    "views": 10461,
    "videos": 59,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1486,7 +1486,7 @@
    "subscribers": 65,
    "views": 17698,
    "videos": 59,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1785,9 +1785,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 13,
    "views": 4551,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2925,7 +2925,7 @@
    "url": "https://www.youtube.com/@NgoziEze-p9x",
    "subscribers": 0,
    "views": 453,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
