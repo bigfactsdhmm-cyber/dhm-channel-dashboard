@@ -1,20 +1,20 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-10T16:40:12.748Z   Numbers refreshed: 2026-12-10T16:40:12.589Z   Upload log: 2026-12-10 15:49 Accra
+Generated: 2026-12-10T17:12:44.952Z   Numbers refreshed: 2026-12-10T17:12:44.774Z   Upload log: 2026-12-10 15:49 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,462
   Views: 20,805,100
-  Videos on YouTube: 13,380
-  Videos posted in the last 7 days: 712
-  Videos scheduled (go-live time still ahead): 94
+  Videos on YouTube: 13,384
+  Videos posted in the last 7 days: 713
+  Videos scheduled (go-live time still ahead): 91
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,510 subscribers, 18,815,390 views, 21 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,780 views, 0 videos this week
   Fan channels: 226 channels, 49,233 subscribers, 1,690,398 views, 526 videos this week
-  Men of God channels: 12 channels, 261 subscribers, 87,721 views, 51 videos this week
+  Men of God channels: 12 channels, 261 subscribers, 87,721 views, 52 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,042 subscribers, 61,664 views, 51 videos this week
   Camps channels: 40 channels, 34 subscribers, 8,780 views, 43 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 546 views, 0 videos this week
@@ -54,7 +54,7 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   6. Many Are Called (Fan channels): 13
   7. Holy Hill (Fan channels): 13
   8. Dag Heward-Mills (Official YouTube channels): 12
-  9. Fresh Impact TV (Fan channels): 12
+  9. Pulse Nation (Men of God channels): 12
   10. Dag Heward-Mills Church Channel (Fan channels): 12
 
 MEN OF GOD CHANNELS

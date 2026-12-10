@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T16:40:12.748Z",
- "data_updated": "2026-12-10T16:40:12.589Z",
+ "generated": "2026-12-10T17:12:44.952Z",
+ "data_updated": "2026-12-10T17:12:44.774Z",
  "upload_log_updated": "2026-12-10 15:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544462,
   "views": 20805100,
-  "videos": 13380,
-  "videos_this_week": 712,
-  "videos_scheduled": 94
+  "videos": 13384,
+  "videos_this_week": 713,
+  "videos_scheduled": 91
  },
  "channels": [
   {
@@ -406,7 +406,7 @@
    "subscribers": 10,
    "views": 3484,
    "videos": 38,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 94,
    "views": 40227,
-   "videos": 30,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 31,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -633,8 +633,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 59,
    "views": 22767,
-   "videos": 37,
-   "videos_this_week": 11,
+   "videos": 38,
+   "videos_this_week": 12,
    "scheduled": 6,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -730,7 +730,7 @@
    "subscribers": 1140,
    "views": 6776,
    "videos": 41,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -861,9 +861,9 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 94,
    "views": 23405,
-   "videos": 22,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 219,
    "views": 43165,
-   "videos": 22,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -982,7 +982,7 @@
    "subscribers": 8,
    "views": 2542,
    "videos": 46,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
