@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T11:39:58.111Z",
- "data_updated": "2026-12-10T11:39:57.952Z",
+ "generated": "2026-12-10T11:44:46.315Z",
+ "data_updated": "2026-12-10T11:44:46.163Z",
  "upload_log_updated": "2026-12-10 11:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544447,
   "views": 20793121,
-  "videos": 13347,
-  "videos_this_week": 692,
+  "videos": 13348,
+  "videos_this_week": 694,
   "videos_scheduled": 105
  },
  "channels": [
@@ -790,7 +790,7 @@
    "subscribers": 33,
    "views": 14732,
    "videos": 17,
-   "videos_this_week": 4,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -1005,8 +1005,8 @@
    "url": "https://www.youtube.com/@CrossroadsofFaith-w1k",
    "subscribers": 17,
    "views": 4704,
-   "videos": 47,
-   "videos_this_week": 6,
+   "videos": 48,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
