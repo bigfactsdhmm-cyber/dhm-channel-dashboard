@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-10T08:16:20.819Z   Numbers refreshed: 2026-12-10T08:16:20.613Z   Upload log: 2026-12-09 13:10 Accra
+Generated: 2026-12-10T08:48:17.586Z   Numbers refreshed: 2026-12-10T08:48:17.437Z   Upload log: 2026-12-09 13:10 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,445
-  Views: 20,790,670
-  Videos on YouTube: 13,312
-  Videos posted in the last 7 days: 661
-  Videos scheduled (go-live time still ahead): 94
+  Views: 20,790,671
+  Videos on YouTube: 13,318
+  Videos posted in the last 7 days: 665
+  Videos scheduled (go-live time still ahead): 89
 
 SECTIONS
-  Official YouTube channels: 8 channels, 489,510 subscribers, 18,806,250 views, 18 videos this week
-  Alternative Platforms: 19 channels, 2,308 subscribers, 88,770 views, 0 videos this week
-  Fan channels: 226 channels, 49,219 subscribers, 1,686,946 views, 493 videos this week
+  Official YouTube channels: 8 channels, 489,510 subscribers, 18,806,250 views, 21 videos this week
+  Alternative Platforms: 19 channels, 2,308 subscribers, 88,771 views, 0 videos this week
+  Fan channels: 226 channels, 49,219 subscribers, 1,686,946 views, 494 videos this week
   Men of God channels: 12 channels, 258 subscribers, 86,286 views, 48 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,042 subscribers, 61,347 views, 45 videos this week
   Camps channels: 40 channels, 34 subscribers, 8,757 views, 38 videos this week
@@ -51,8 +51,8 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   3. Stir It Up Official (Fan channels): 16
   4. The Art Of Ministry (Fan channels): 15
   5. Many Are Called (Fan channels): 13
-  6. Dag Heward-Mills (Official YouTube channels): 12
-  7. Pastors and Leaders Channel (Fan channels): 12
+  6. Pastors and Leaders Channel (Fan channels): 13
+  7. Dag Heward-Mills (Official YouTube channels): 12
   8. Holy Hill (Fan channels): 12
   9. Called2Ministry (Fan channels): 12
   10. Fresh Impact TV (Fan channels): 11

@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T08:16:20.819Z",
- "data_updated": "2026-12-10T08:16:20.613Z",
+ "generated": "2026-12-10T08:48:17.586Z",
+ "data_updated": "2026-12-10T08:48:17.437Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544445,
-  "views": 20790670,
-  "videos": 13312,
-  "videos_this_week": 661,
-  "videos_scheduled": 94
+  "views": 20790671,
+  "videos": 13318,
+  "videos_this_week": 665,
+  "videos_scheduled": 89
  },
  "channels": [
   {
@@ -57,8 +57,8 @@
    "url": "https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w",
    "subscribers": 27100,
    "views": 1741210,
-   "videos": 1768,
-   "videos_this_week": 4,
+   "videos": 1769,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 254,
-   "views": 2532,
+   "views": 2533,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1017,9 +1017,9 @@
    "url": "https://www.youtube.com/@CrownedWithGlory-l1f",
    "subscribers": 20,
    "views": 7339,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1425,9 +1425,9 @@
    "url": "https://www.youtube.com/@PathwayofLight-o5k",
    "subscribers": 17,
    "views": 3864,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1557,9 +1557,9 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 11,
    "views": 5008,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePottersHouseClips",
    "subscribers": 17,
    "views": 5753,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 4950,
    "views": 81390,
    "videos": 265,
-   "videos_this_week": 12,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2673,9 +2673,9 @@
    "url": "https://www.youtube.com/@AwakeOSleeperSA",
    "subscribers": 0,
    "views": 156,
-   "videos": 3,
+   "videos": 4,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
