@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T15:52:08.623Z",
- "data_updated": "2026-12-10T15:52:08.441Z",
+ "generated": "2026-12-10T16:01:09.227Z",
+ "data_updated": "2026-12-10T16:01:09.058Z",
  "upload_log_updated": "2026-12-10 15:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544462,
   "views": 20805099,
-  "videos": 13370,
+  "videos": 13371,
   "videos_this_week": 706,
-  "videos_scheduled": 105
+  "videos_scheduled": 102
  },
  "channels": [
   {
@@ -1223,7 +1223,7 @@
    "views": 1325,
    "videos": 36,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1473,9 +1473,9 @@
    "url": "https://www.youtube.com/@RefinersFire-t1j",
    "subscribers": 3,
    "views": 2037,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2927,7 +2927,7 @@
    "views": 453,
    "videos": 7,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
