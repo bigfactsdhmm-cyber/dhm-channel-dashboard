@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-10T06:06:52.060Z",
- "data_updated": "2026-12-10T06:06:51.920Z",
+ "generated": "2026-12-10T06:38:38.013Z",
+ "data_updated": "2026-12-10T06:38:37.882Z",
  "upload_log_updated": "2026-12-09 13:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544434,
-  "views": 20779776,
-  "videos": 13306,
-  "videos_this_week": 667,
-  "videos_scheduled": 107
+  "views": 20779777,
+  "videos": 13311,
+  "videos_this_week": 666,
+  "videos_scheduled": 102
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 254,
-   "views": 2530,
+   "views": 2531,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -357,9 +357,9 @@
    "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
    "subscribers": 1,
    "views": 402,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -417,9 +417,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1084,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -442,7 +442,7 @@
    "subscribers": 7760,
    "views": 131404,
    "videos": 95,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 7131,
-   "videos": 82,
+   "videos": 83,
    "videos_this_week": 20,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1101,9 +1101,9 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2121,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 22512,
-   "videos": 172,
+   "videos": 173,
    "videos_this_week": 16,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
