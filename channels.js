@@ -7,8 +7,8 @@ window.TOPVIDEOS = [{"id":"BUf1rAbokOI","title":"What I Discovered When I Starte
 window.MONETIZED = {"checked":"2026-12-10T23:41:55.136803+00:00","ids":["UCmpJUHS40NNiHGCV_K7ya-A","UCkzOt9a_U5VnikkQ0lcmN9w","UChldDpbRRb5tSvmS7S1oNMw","UCptt7A7_dtkFvYzDNFnufvQ","UCx0MhYkyJZ-bElQhu1Z43qQ","UCvUCYkSiLBDvk6mN9T0jKBg","UCEgHX6qqtRJVJJ7b3hhQkXg","UC4kZIrxs5mEBIfSkdz3cUXg","UCKzD1RcWFLKLqJCUXYryztQ","UC9EMXFQuoOosiQdylFxG0Zw","UCZOePeQWUz8itr3a2YE3gXA","UCu_jf5ESKrqDfnxCnLlqAfw","UCPPvWFJ-LSyUhxSJN8v8-yA","UC8vlcurnavd6nHAq8Dws4lA","UC4yLnebcaIINeMUhhkfYntw","UCgogmelivB6Q-jPqNxr4zMQ","UCVzCxR3llvWZ_CMwI9m4KsQ"]};
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-11T05:11:21.174Z";
-window.LOG_UPDATED = "2026-12-11 04:44 Accra";
+window.UPDATED = "2026-12-11T05:20:13.399Z";
+window.LOG_UPDATED = "2026-12-11 05:16 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -1377,6 +1377,7 @@ window.CHANNELS = [
    "30 Nov 15:10, Short 30 Nov 18:10",
    "2 Dec 18:45, Short 2 Dec 21:30",
    "7 Dec 17:15, Short 7 Dec 20:15",
+   "12 Dec 15:45, Short 12 Dec 18:45",
    "Short 19 Oct 12:20",
    "Short 16 Oct 12:15",
    "Short 13 Oct 12:15",
@@ -4266,6 +4267,7 @@ window.CHANNELS = [
    "5 Dec 18:30, Short 5 Dec 21:30",
    "6 Dec 09:30, Short 6 Dec 12:30",
    "11 Dec 15:30, Short 11 Dec 18:30",
+   "12 Dec 15:30, Short 12 Dec 18:30",
    "Short 18 Oct 14:41",
    "Short 16 Oct 12:05",
    "Short 14 Oct 12:05",
@@ -4351,6 +4353,7 @@ window.CHANNELS = [
    "29 Nov 12:30, Short 29 Nov 15:30",
    "5 Dec 13:55, Short 5 Dec 16:55",
    "Short 11 Dec 18:05",
+   "12 Dec 15:35, Short 12 Dec 18:35",
    "Short 18 Oct 13:29",
    "Short 11 Oct 12:30",
    "Short 8 Oct 12:00",
@@ -4441,6 +4444,7 @@ window.CHANNELS = [
    "5 Dec 14:05, Short 5 Dec 17:05",
    "6 Dec 18:50, Short 6 Dec 21:30",
    "9 Dec 06:45, Short 9 Dec 09:45",
+   "12 Dec 15:40, Short 12 Dec 18:40",
    "Short 17 Oct 21:20",
    "Short 13 Oct 13:00",
    "Short 11 Oct 12:40",
@@ -4685,6 +4689,7 @@ window.CHANNELS = [
    "5 Dec 16:40, Short 5 Dec 19:40",
    "6 Dec 08:00, Short 6 Dec 11:00",
    "11 Dec 15:35, Short 11 Dec 18:35",
+   "12 Dec 15:50, Short 12 Dec 18:50",
    "Short 17 Oct 22:05",
    "Short 13 Oct 12:20",
    "Short 9 Oct 12:00",
