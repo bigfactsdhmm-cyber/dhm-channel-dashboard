@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T05:31:24.799Z",
- "data_updated": "2026-12-11T05:31:24.661Z",
+ "generated": "2026-12-11T06:14:05.159Z",
+ "data_updated": "2026-12-11T06:14:05.021Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544497,
   "views": 20822756,
-  "videos": 13453,
-  "videos_this_week": 774,
-  "videos_scheduled": 141
+  "videos": 13456,
+  "videos_this_week": 772,
+  "videos_scheduled": 138
  },
  "channels": [
   {
@@ -538,7 +538,7 @@
    "subscribers": 316,
    "views": 72663,
    "videos": 30,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -982,7 +982,7 @@
    "subscribers": 8,
    "views": 2553,
    "videos": 48,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1041,9 +1041,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 34,
    "views": 9955,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 12,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 9755,
-   "videos": 111,
+   "videos": 112,
    "videos_this_week": 12,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 14040,
-   "videos": 167,
+   "videos": 168,
    "videos_this_week": 17,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
