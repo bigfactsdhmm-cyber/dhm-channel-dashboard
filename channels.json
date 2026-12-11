@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T11:07:16.813Z",
- "data_updated": "2026-12-11T11:07:16.613Z",
+ "generated": "2026-12-11T11:36:01.155Z",
+ "data_updated": "2026-12-11T11:36:00.962Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544519,
-  "views": 20834237,
+  "views": 20834238,
   "videos": 13475,
-  "videos_this_week": 758,
+  "videos_this_week": 757,
   "videos_scheduled": 132
  },
  "channels": [
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11573,
+   "views": 11574,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2878,7 +2878,7 @@
    "subscribers": 0,
    "views": 375,
    "videos": 10,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
