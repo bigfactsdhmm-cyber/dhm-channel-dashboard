@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T10:01:11.064Z",
- "data_updated": "2026-12-11T10:01:10.884Z",
+ "generated": "2026-12-11T10:35:53.290Z",
+ "data_updated": "2026-12-11T10:35:53.140Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,7 +10,7 @@
   "subscribers": 544519,
   "views": 20834237,
   "videos": 13473,
-  "videos_this_week": 767,
+  "videos_this_week": 763,
   "videos_scheduled": 132
  },
  "channels": [
@@ -874,7 +874,7 @@
    "subscribers": 1070,
    "views": 4683,
    "videos": 65,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1942,7 +1942,7 @@
    "subscribers": 4,
    "views": 1876,
    "videos": 18,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
@@ -2014,7 +2014,7 @@
    "subscribers": 1140,
    "views": 9774,
    "videos": 112,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2914,7 +2914,7 @@
    "subscribers": 7,
    "views": 3020,
    "videos": 10,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
