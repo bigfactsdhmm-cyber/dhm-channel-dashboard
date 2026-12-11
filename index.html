@@ -251,12 +251,14 @@
   // which platforms the extra views / followers come from, e.g. "Rumble & BitChute"
   const altFrom = k => [...new Set((window.PLATFORMS || []).filter(p => p[k]).map(p => p.platform))].join(' & ');
   stats.innerHTML = [
-    [created, 'YouTube channels created', `${n(chs.length)} of ${n(created)} live`],
+    [created, 'total channels', 'YouTube channels created'],
+    [chs.length, 'channels live', created > chs.length ? `${n(created - chs.length)} not live` : 'all live'],
     [total('views') + altViews, 'total views', altViews ? `incl. ${n(altViews)} ${altFrom('views')} views` : ''],
     // Subscribers include the followers of the official channels on other platforms (Rumble; Odysee
     // does not publish follower counts).
     [total('subs') + altFollowers, 'total subscribers', altFollowers ? `incl. ${n(altFollowers)} ${altFrom('followers')} followers` : ''],
-    [total('videos'), 'videos published'],
+    [total('videos') + chs.reduce((a, c) => a + scheduledCount(c), 0), 'total videos', 'live + scheduled'],
+    [total('videos'), 'videos live', 'published on YouTube'],
     [total('week') + (window.PLATFORMS || []).reduce((a, p) => a + (p.week || 0), 0), 'videos this week', 'last 7 days'],
     [chs.reduce((a, c) => a + scheduledCount(c), 0), 'videos scheduled', `on ${n(chs.filter(c => scheduledCount(c)).length)} channels`],
   ].map(([v, label, note]) =>
