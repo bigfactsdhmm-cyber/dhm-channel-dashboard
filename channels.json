@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T16:17:33.029Z",
- "data_updated": "2026-12-11T16:17:32.813Z",
+ "generated": "2026-12-11T16:47:47.644Z",
+ "data_updated": "2026-12-11T16:47:47.468Z",
  "upload_log_updated": "2026-12-11 15:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544630,
-  "views": 20852588,
-  "videos": 13488,
-  "videos_this_week": 739,
-  "videos_scheduled": 107
+  "views": 20852589,
+  "videos": 13491,
+  "videos_this_week": 735,
+  "videos_scheduled": 105
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11577,
+   "views": 11578,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -345,8 +345,8 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 33,
    "views": 9280,
-   "videos": 64,
-   "videos_this_week": 7,
+   "videos": 65,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -466,7 +466,7 @@
    "subscribers": 23,
    "views": 5494,
    "videos": 42,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -849,9 +849,9 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 3,
    "views": 808,
-   "videos": 16,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 17,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "subscribers": 96,
    "views": 60519,
    "videos": 66,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 3,
    "ministers": ""
   },
@@ -1125,9 +1125,9 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 7,
    "views": 2470,
-   "videos": 22,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1222,7 +1222,7 @@
    "subscribers": 2,
    "views": 1338,
    "videos": 37,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1450,7 +1450,7 @@
    "subscribers": 11,
    "views": 4127,
    "videos": 50,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2194,7 +2194,7 @@
    "subscribers": 6,
    "views": 1223,
    "videos": 12,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2566,7 +2566,7 @@
    "subscribers": 1,
    "views": 337,
    "videos": 3,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2722,7 +2722,7 @@
    "subscribers": 1,
    "views": 1243,
    "videos": 7,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
