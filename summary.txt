@@ -1,21 +1,21 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-11T13:40:43.770Z   Numbers refreshed: 2026-12-11T13:40:43.547Z   Upload log: 2026-12-11 05:16 Accra
+Generated: 2026-12-11T14:10:16.020Z   Numbers refreshed: 2026-12-11T14:10:15.838Z   Upload log: 2026-12-11 05:16 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,527
   Views: 20,840,438
-  Videos on YouTube: 13,475
-  Videos posted in the last 7 days: 750
-  Videos scheduled (go-live time still ahead): 123
+  Videos on YouTube: 13,483
+  Videos posted in the last 7 days: 747
+  Videos scheduled (go-live time still ahead): 120
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,550 subscribers, 18,833,714 views, 27 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,792 views, 0 videos this week
   Fan channels: 226 channels, 49,247 subscribers, 1,703,545 views, 566 videos this week
   Men of God channels: 12 channels, 270 subscribers, 90,951 views, 49 videos this week
-  FLOW Prayer Meeting channels: 26 channels, 3,044 subscribers, 62,150 views, 59 videos this week
+  FLOW Prayer Meeting channels: 26 channels, 3,044 subscribers, 62,150 views, 56 videos this week
   Camps channels: 40 channels, 34 subscribers, 8,807 views, 43 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 552 views, 0 videos this week
   Christian Gist channels: 12 channels, 52 subscribers, 38,293 views, 0 videos this week
@@ -54,8 +54,8 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   6. Kingdom Minded (Fan channels): 15
   7. Dag Heward-Mills Church Channel (Fan channels): 15
   8. Dag Heward-Mills (Official YouTube channels): 13
-  9. Doers of the Word (Fan channels): 13
-  10. Dag Heward-Mills Camps Channel (Official YouTube channels): 12
+  9. Psalm 23 (Fan channels): 13
+  10. Doers of the Word (Fan channels): 13
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
