@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-11T08:57:20.712Z   Numbers refreshed: 2026-12-11T08:57:20.563Z   Upload log: 2026-12-11 05:16 Accra
+Generated: 2026-12-11T09:29:12.937Z   Numbers refreshed: 2026-12-11T09:29:12.784Z   Upload log: 2026-12-11 05:16 Accra
 
 TOTALS
   Channels tracked: 360 (341 on YouTube)
   Subscribers/followers: 544,519
   Views: 20,834,237
-  Videos on YouTube: 13,459
-  Videos posted in the last 7 days: 762
-  Videos scheduled (go-live time still ahead): 136
+  Videos on YouTube: 13,469
+  Videos posted in the last 7 days: 763
+  Videos scheduled (go-live time still ahead): 133
 
 SECTIONS
   Official YouTube channels: 8 channels, 489,550 subscribers, 18,831,183 views, 27 videos this week
   Alternative Platforms: 19 channels, 2,308 subscribers, 88,782 views, 0 videos this week
-  Fan channels: 226 channels, 49,242 subscribers, 1,700,651 views, 570 videos this week
+  Fan channels: 226 channels, 49,242 subscribers, 1,700,651 views, 571 videos this week
   Men of God channels: 12 channels, 268 subscribers, 90,129 views, 50 videos this week
   FLOW Prayer Meeting channels: 26 channels, 3,043 subscribers, 62,246 views, 59 videos this week
   Camps channels: 40 channels, 34 subscribers, 8,801 views, 43 videos this week
@@ -54,8 +54,8 @@ MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   6. Dag Heward-Mills Church Channel (Fan channels): 15
   7. Called2Ministry (Fan channels): 15
   8. Dag Heward-Mills (Official YouTube channels): 13
-  9. Pastors and Leaders Channel (Fan channels): 13
-  10. Revival Watch TV (Fan channels): 13
+  9. Doers of the Word (Fan channels): 13
+  10. Many Are Called (Fan channels): 13
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
