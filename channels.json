@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T14:42:36.513Z",
- "data_updated": "2026-12-11T14:42:36.327Z",
+ "generated": "2026-12-11T15:14:15.992Z",
+ "data_updated": "2026-12-11T15:14:15.816Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544527,
-  "views": 20840440,
-  "videos": 13490,
-  "videos_this_week": 743,
-  "videos_scheduled": 114
+  "views": 20840441,
+  "videos": 13496,
+  "videos_this_week": 740,
+  "videos_scheduled": 111
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11575,
+   "views": 11576,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 7724,
-   "videos": 87,
+   "videos": 88,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
@@ -765,9 +765,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1774,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -898,7 +898,7 @@
    "subscribers": 39,
    "views": 10958,
    "videos": 31,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 88,
    "views": 40845,
    "videos": 57,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 94,
    "views": 23664,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1133,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1809,9 +1809,9 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 3,
    "views": 1424,
-   "videos": 35,
+   "videos": 36,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2038,7 +2038,7 @@
    "subscribers": 17,
    "views": 5876,
    "videos": 55,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3297,7 +3297,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 43485,
-   "videos": 38,
+   "videos": 39,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
