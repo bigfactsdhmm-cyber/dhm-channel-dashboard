@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T06:14:05.159Z",
- "data_updated": "2026-12-11T06:14:05.021Z",
+ "generated": "2026-12-11T06:46:05.059Z",
+ "data_updated": "2026-12-11T06:46:04.920Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544497,
   "views": 20822756,
-  "videos": 13456,
-  "videos_this_week": 772,
-  "videos_scheduled": 138
+  "videos": 13457,
+  "videos_this_week": 770,
+  "videos_scheduled": 137
  },
  "channels": [
   {
@@ -1533,9 +1533,9 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 3,
    "views": 1637,
-   "videos": 25,
+   "videos": 26,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 4950,
    "views": 81687,
    "videos": 269,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2122,7 +2122,7 @@
    "subscribers": 2230,
    "views": 33317,
    "videos": 109,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
