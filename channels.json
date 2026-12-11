@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T04:40:30.837Z",
- "data_updated": "2026-12-11T04:40:30.698Z",
- "upload_log_updated": "2026-12-11 03:12 Accra",
+ "generated": "2026-12-11T04:47:08.404Z",
+ "data_updated": "2026-12-11T04:47:08.272Z",
+ "upload_log_updated": "2026-12-11 04:44 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
@@ -11,7 +11,7 @@
   "views": 20822756,
   "videos": 13448,
   "videos_this_week": 769,
-  "videos_scheduled": 113
+  "videos_scheduled": 131
  },
  "channels": [
   {
@@ -707,7 +707,7 @@
    "views": 3723,
    "videos": 33,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1415,7 +1415,7 @@
    "views": 6428,
    "videos": 53,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1427,7 +1427,7 @@
    "views": 3871,
    "videos": 45,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1451,7 +1451,7 @@
    "views": 4126,
    "videos": 50,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1487,7 +1487,7 @@
    "views": 17733,
    "videos": 60,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1511,7 +1511,7 @@
    "views": 4321,
    "videos": 54,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1559,7 +1559,7 @@
    "views": 5011,
    "videos": 54,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1631,7 +1631,7 @@
    "views": 8000,
    "videos": 62,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1655,7 +1655,7 @@
    "views": 744,
    "videos": 28,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1787,7 +1787,7 @@
    "views": 4612,
    "videos": 56,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
