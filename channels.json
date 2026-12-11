@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T17:45:25.870Z",
- "data_updated": "2026-12-11T17:45:25.696Z",
+ "generated": "2026-12-11T17:51:01.584Z",
+ "data_updated": "2026-12-11T17:51:01.406Z",
  "upload_log_updated": "2026-12-11 17:30 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544630,
   "views": 20852589,
-  "videos": 13503,
-  "videos_this_week": 729,
-  "videos_scheduled": 101
+  "videos": 13505,
+  "videos_this_week": 731,
+  "videos_scheduled": 100
  },
  "channels": [
   {
@@ -767,7 +767,7 @@
    "views": 1774,
    "videos": 22,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1761,8 +1761,8 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 94,
    "views": 23664,
-   "videos": 29,
-   "videos_this_week": 5,
+   "videos": 30,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1773,8 +1773,8 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1133,
-   "videos": 20,
-   "videos_this_week": 5,
+   "videos": 21,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
