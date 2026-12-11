@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T12:07:34.227Z",
- "data_updated": "2026-12-11T12:07:34.027Z",
+ "generated": "2026-12-11T12:40:18.246Z",
+ "data_updated": "2026-12-11T12:40:18.067Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544525,
-  "views": 20838526,
-  "videos": 13474,
+  "views": 20838088,
+  "videos": 13475,
   "videos_this_week": 758,
   "videos_scheduled": 129
  },
@@ -224,8 +224,8 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 254,
-   "views": 3344,
-   "videos": 125,
+   "views": 2901,
+   "videos": 96,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5653,
+   "views": 5658,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2769,7 +2769,7 @@
    "url": "https://www.youtube.com/@LordIKnowYouNeedSomebody",
    "subscribers": 0,
    "views": 308,
-   "videos": 4,
+   "videos": 5,
    "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
