@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T12:40:18.246Z",
- "data_updated": "2026-12-11T12:40:18.067Z",
+ "generated": "2026-12-11T13:09:25.545Z",
+ "data_updated": "2026-12-11T13:09:25.357Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544525,
-  "views": 20838088,
-  "videos": 13475,
-  "videos_this_week": 758,
-  "videos_scheduled": 129
+  "views": 20838533,
+  "videos": 13476,
+  "videos_this_week": 757,
+  "videos_scheduled": 127
  },
  "channels": [
   {
@@ -224,8 +224,8 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 254,
-   "views": 2901,
-   "videos": 96,
+   "views": 3344,
+   "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5658,
+   "views": 5660,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -633,9 +633,9 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 63,
    "views": 24445,
-   "videos": 38,
+   "videos": 39,
    "videos_this_week": 11,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -923,7 +923,7 @@
    "views": 62612,
    "videos": 35,
    "videos_this_week": 2,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1930,7 +1930,7 @@
    "subscribers": 9,
    "views": 3987,
    "videos": 51,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
