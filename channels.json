@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T18:21:24.714Z",
- "data_updated": "2026-12-11T18:21:24.569Z",
+ "generated": "2026-12-11T18:52:10.733Z",
+ "data_updated": "2026-12-11T18:52:10.596Z",
  "upload_log_updated": "2026-12-11 17:30 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544630,
-  "views": 20852589,
-  "videos": 13516,
-  "videos_this_week": 736,
-  "videos_scheduled": 97
+  "views": 20852590,
+  "videos": 13521,
+  "videos_this_week": 734,
+  "videos_scheduled": 91
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 620,
-   "views": 47970,
+   "views": 47971,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -611,7 +611,7 @@
    "views": 1694,
    "videos": 23,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -766,7 +766,7 @@
    "subscribers": 7,
    "views": 1774,
    "videos": 23,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -934,7 +934,7 @@
    "subscribers": 5,
    "views": 2286,
    "videos": 21,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 96,
    "views": 60519,
-   "videos": 66,
-   "videos_this_week": 9,
-   "scheduled": 3,
+   "videos": 67,
+   "videos_this_week": 10,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 88,
    "views": 40973,
-   "videos": 58,
-   "videos_this_week": 9,
-   "scheduled": 4,
+   "videos": 59,
+   "videos_this_week": 10,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1486,7 +1486,7 @@
    "subscribers": 65,
    "views": 17784,
    "videos": 60,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1713,9 +1713,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 9,
    "views": 1829,
-   "videos": 20,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1774,7 +1774,7 @@
    "subscribers": 7,
    "views": 1133,
    "videos": 21,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 42,
    "views": 8534,
-   "videos": 62,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 63,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1810,7 +1810,7 @@
    "subscribers": 3,
    "views": 1425,
    "videos": 36,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1929,9 +1929,9 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3987,
-   "videos": 51,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 52,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2134,7 +2134,7 @@
    "subscribers": 14400,
    "views": 237043,
    "videos": 359,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2506,7 +2506,7 @@
    "subscribers": 1,
    "views": 413,
    "videos": 5,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
