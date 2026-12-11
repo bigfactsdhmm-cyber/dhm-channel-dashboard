@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T19:59:53.864Z",
- "data_updated": "2026-12-11T19:59:53.643Z",
+ "generated": "2026-12-11T20:26:02.635Z",
+ "data_updated": "2026-12-11T20:26:02.454Z",
  "upload_log_updated": "2026-12-11 19:08 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544638,
   "views": 20859256,
-  "videos": 13536,
-  "videos_this_week": 730,
+  "videos": 13538,
+  "videos_this_week": 727,
   "videos_scheduled": 93
  },
  "channels": [
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16144715,
-   "videos": 2201,
+   "videos": 2202,
    "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
@@ -369,8 +369,8 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 7592,
-   "videos": 55,
-   "videos_this_week": 10,
+   "videos": 56,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -562,7 +562,7 @@
    "subscribers": 94,
    "views": 40407,
    "videos": 31,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1042,7 +1042,7 @@
    "subscribers": 34,
    "views": 9966,
    "videos": 60,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1282,7 +1282,7 @@
    "subscribers": 7,
    "views": 1146,
    "videos": 19,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
@@ -1378,7 +1378,7 @@
    "subscribers": 1,
    "views": 3260,
    "videos": 17,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
