@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T04:08:53.699Z",
- "data_updated": "2026-12-11T04:08:53.564Z",
+ "generated": "2026-12-11T04:40:30.837Z",
+ "data_updated": "2026-12-11T04:40:30.698Z",
  "upload_log_updated": "2026-12-11 03:12 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544497,
   "views": 20822756,
-  "videos": 13445,
-  "videos_this_week": 766,
+  "videos": 13448,
+  "videos_this_week": 769,
   "videos_scheduled": 113
  },
  "channels": [
@@ -705,8 +705,8 @@
    "url": "https://www.youtube.com/@TheHarvestField-o9l",
    "subscribers": 16,
    "views": 3723,
-   "videos": 32,
-   "videos_this_week": 0,
+   "videos": 33,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1653,8 +1653,8 @@
    "url": "https://www.youtube.com/@TheCovenantKeeper-g9v",
    "subscribers": 4,
    "views": 744,
-   "videos": 27,
-   "videos_this_week": 0,
+   "videos": 28,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1785,8 +1785,8 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 13,
    "views": 4612,
-   "videos": 55,
-   "videos_this_week": 4,
+   "videos": 56,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
