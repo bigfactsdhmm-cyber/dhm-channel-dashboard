@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T16:02:36.920Z",
- "data_updated": "2026-12-11T16:02:36.737Z",
+ "generated": "2026-12-11T16:11:59.147Z",
+ "data_updated": "2026-12-11T16:11:58.969Z",
  "upload_log_updated": "2026-12-11 15:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544630,
   "views": 20852588,
-  "videos": 13485,
-  "videos_this_week": 740,
-  "videos_scheduled": 109
+  "videos": 13487,
+  "videos_this_week": 739,
+  "videos_scheduled": 107
  },
  "channels": [
   {
@@ -633,8 +633,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 64,
    "views": 24804,
-   "videos": 38,
-   "videos_this_week": 11,
+   "videos": 39,
+   "videos_this_week": 12,
    "scheduled": 4,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -921,9 +921,9 @@
    "url": "https://www.youtube.com/@AmbassadorsforChrist-e8v",
    "subscribers": 135,
    "views": 62613,
-   "videos": 35,
-   "videos_this_week": 2,
-   "scheduled": 3,
+   "videos": 36,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -947,7 +947,7 @@
    "views": 2571,
    "videos": 36,
    "videos_this_week": 2,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1018,7 +1018,7 @@
    "subscribers": 22,
    "views": 7572,
    "videos": 56,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1294,7 +1294,7 @@
    "subscribers": 38,
    "views": 10539,
    "videos": 61,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1930,7 +1930,7 @@
    "subscribers": 9,
    "views": 3987,
    "videos": 51,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 3,
    "ministers": ""
   },
