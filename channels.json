@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T05:20:13.532Z",
- "data_updated": "2026-12-11T05:20:13.399Z",
+ "generated": "2026-12-11T05:31:24.799Z",
+ "data_updated": "2026-12-11T05:31:24.661Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544497,
   "views": 20822756,
-  "videos": 13452,
-  "videos_this_week": 773,
+  "videos": 13453,
+  "videos_this_week": 774,
   "videos_scheduled": 141
  },
  "channels": [
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 3986,
-   "videos": 50,
-   "videos_this_week": 7,
+   "videos": 51,
+   "videos_this_week": 8,
    "scheduled": 4,
    "ministers": ""
   },
