@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T16:11:59.147Z",
- "data_updated": "2026-12-11T16:11:58.969Z",
+ "generated": "2026-12-11T16:17:33.029Z",
+ "data_updated": "2026-12-11T16:17:32.813Z",
  "upload_log_updated": "2026-12-11 15:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 341,
   "subscribers": 544630,
   "views": 20852588,
-  "videos": 13487,
+  "videos": 13488,
   "videos_this_week": 739,
   "videos_scheduled": 107
  },
@@ -346,7 +346,7 @@
    "subscribers": 33,
    "views": 9280,
    "videos": 64,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -945,8 +945,8 @@
    "url": "https://www.youtube.com/@AriseandShine-p2r",
    "subscribers": 5,
    "views": 2571,
-   "videos": 36,
-   "videos_this_week": 2,
+   "videos": 37,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
