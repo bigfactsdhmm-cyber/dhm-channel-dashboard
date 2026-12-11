@@ -252,7 +252,9 @@
   const altFrom = k => [...new Set((window.PLATFORMS || []).filter(p => p[k]).map(p => p.platform))].join(' & ');
   stats.innerHTML = [
     [created, 'total channels', 'YouTube channels created'],
-    [chs.length, 'channels live', created > chs.length ? `${n(created - chs.length)} not live` : 'all live'],
+    // active = channels with at least one posted or scheduled video, over all channels
+    [`${n(chs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} / ${n(created)}`, 'channels active',
+      `${n(created - chs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} with no videos yet`],
     [total('views') + altViews, 'total views', altViews ? `incl. ${n(altViews)} ${altFrom('views')} views` : ''],
     // Subscribers include the followers of the official channels on other platforms (Rumble; Odysee
     // does not publish follower counts).
@@ -262,7 +264,7 @@
     [total('week') + (window.PLATFORMS || []).reduce((a, p) => a + (p.week || 0), 0), 'videos this week', 'last 7 days'],
     [chs.reduce((a, c) => a + scheduledCount(c), 0), 'videos scheduled', `on ${n(chs.filter(c => scheduledCount(c)).length)} channels`],
   ].map(([v, label, note]) =>
-    `<div class="stat"><b>${n(v)}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('');
+    `<div class="stat"><b>${typeof v === 'number' ? n(v) : v}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('');
   updated.textContent = [
     liveAt ? `Live · updated ${new Date(liveAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`
       : window.UPDATED && `Updated ${new Date(window.UPDATED).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}`,
