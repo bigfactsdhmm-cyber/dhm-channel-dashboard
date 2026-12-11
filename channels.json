@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T04:56:07.357Z",
- "data_updated": "2026-12-11T04:56:07.230Z",
+ "generated": "2026-12-11T05:11:21.304Z",
+ "data_updated": "2026-12-11T05:11:21.174Z",
  "upload_log_updated": "2026-12-11 04:44 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544497,
   "views": 20822756,
-  "videos": 13450,
-  "videos_this_week": 771,
+  "videos": 13452,
+  "videos_this_week": 773,
   "videos_scheduled": 131
  },
  "channels": [
@@ -825,8 +825,8 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 8004,
-   "videos": 59,
-   "videos_this_week": 2,
+   "videos": 60,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1845,8 +1845,8 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2907,
-   "videos": 56,
-   "videos_this_week": 6,
+   "videos": 57,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
