@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T14:10:16.020Z",
- "data_updated": "2026-12-11T14:10:15.838Z",
+ "generated": "2026-12-11T14:42:36.513Z",
+ "data_updated": "2026-12-11T14:42:36.327Z",
  "upload_log_updated": "2026-12-11 05:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544527,
-  "views": 20840438,
-  "videos": 13483,
-  "videos_this_week": 747,
-  "videos_scheduled": 120
+  "views": 20840440,
+  "videos": 13490,
+  "videos_this_week": 743,
+  "videos_scheduled": 114
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5660,
+   "views": 5661,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11574,
+   "views": 11575,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -669,9 +669,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 29,
    "views": 12465,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1006,7 +1006,7 @@
    "subscribers": 17,
    "views": 4709,
    "videos": 48,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1053,8 +1053,8 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 96,
    "views": 60517,
-   "videos": 65,
-   "videos_this_week": 9,
+   "videos": 66,
+   "videos_this_week": 10,
    "scheduled": 3,
    "ministers": ""
   },
@@ -1317,7 +1317,7 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 5,
    "views": 2569,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 7,
    "scheduled": 1,
    "ministers": ""
@@ -1449,9 +1449,9 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4127,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 5,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1497,9 +1497,9 @@
    "url": "https://www.youtube.com/@RootedinChrist-i8x",
    "subscribers": 63,
    "views": 29771,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1510,7 +1510,7 @@
    "subscribers": 16,
    "views": 4332,
    "videos": 54,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1606,7 +1606,7 @@
    "subscribers": 9,
    "views": 1660,
    "videos": 29,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1726,7 +1726,7 @@
    "subscribers": 51,
    "views": 7721,
    "videos": 52,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 3,
    "views": 1914,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1763,7 +1763,7 @@
    "views": 23664,
    "videos": 29,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1786,7 +1786,7 @@
    "subscribers": 13,
    "views": 4632,
    "videos": 56,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2061,9 +2061,9 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2528,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
