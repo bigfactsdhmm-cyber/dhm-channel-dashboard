@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T02:03:42.270Z",
- "data_updated": "2026-12-11T02:03:42.139Z",
+ "generated": "2026-12-11T02:35:41.271Z",
+ "data_updated": "2026-12-11T02:35:41.138Z",
  "upload_log_updated": "2026-12-11 01:09 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544506,
   "views": 20817407,
-  "videos": 13430,
-  "videos_this_week": 752,
+  "videos": 13432,
+  "videos_this_week": 754,
   "videos_scheduled": 95
  },
  "channels": [
@@ -1233,8 +1233,8 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 8,
    "views": 4229,
-   "videos": 63,
-   "videos_this_week": 3,
+   "videos": 64,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2193,8 +2193,8 @@
    "url": "https://www.youtube.com/@FireontheAltar-j1m",
    "subscribers": 5,
    "views": 1212,
-   "videos": 11,
-   "videos_this_week": 2,
+   "videos": 12,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
