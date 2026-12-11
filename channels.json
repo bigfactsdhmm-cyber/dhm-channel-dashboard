@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T22:49:03.831Z",
- "data_updated": "2026-12-11T22:49:03.635Z",
+ "generated": "2026-12-11T23:13:04.795Z",
+ "data_updated": "2026-12-11T23:13:04.596Z",
  "upload_log_updated": "2026-12-11 20:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544641,
   "views": 20861139,
-  "videos": 13540,
-  "videos_this_week": 707,
-  "videos_scheduled": 97
+  "videos": 13542,
+  "videos_this_week": 709,
+  "videos_scheduled": 100
  },
  "channels": [
   {
@@ -1401,9 +1401,9 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 1842,
-   "videos": 38,
-   "videos_this_week": 3,
-   "scheduled": 2,
+   "videos": 39,
+   "videos_this_week": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1413,9 +1413,9 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6437,
-   "videos": 53,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 54,
+   "videos_this_week": 6,
+   "scheduled": 3,
    "ministers": ""
   },
   {
