@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-11T17:18:07.292Z",
- "data_updated": "2026-12-11T17:18:07.115Z",
+ "generated": "2026-12-11T17:34:44.133Z",
+ "data_updated": "2026-12-11T17:34:43.948Z",
  "upload_log_updated": "2026-12-11 15:58 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544630,
   "views": 20852589,
-  "videos": 13496,
+  "videos": 13501,
   "videos_this_week": 729,
-  "videos_scheduled": 101
+  "videos_scheduled": 104
  },
  "channels": [
   {
@@ -347,7 +347,7 @@
    "views": 9280,
    "videos": 65,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -669,9 +669,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 29,
    "views": 12466,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -730,7 +730,7 @@
    "subscribers": 1140,
    "views": 6780,
    "videos": 41,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1233,9 +1233,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 8,
    "views": 4236,
-   "videos": 64,
-   "videos_this_week": 2,
-   "scheduled": 2,
+   "videos": 65,
+   "videos_this_week": 3,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1269,9 +1269,9 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 10,
    "views": 2997,
-   "videos": 41,
-   "videos_this_week": 3,
-   "scheduled": 2,
+   "videos": 42,
+   "videos_this_week": 4,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1449,9 +1449,9 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4127,
-   "videos": 50,
-   "videos_this_week": 4,
-   "scheduled": 2,
+   "videos": 51,
+   "videos_this_week": 5,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1497,9 +1497,9 @@
    "url": "https://www.youtube.com/@RootedinChrist-i8x",
    "subscribers": 63,
    "views": 29773,
-   "videos": 59,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 60,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1606,7 +1606,7 @@
    "subscribers": 9,
    "views": 1661,
    "videos": 29,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1726,7 +1726,7 @@
    "subscribers": 51,
    "views": 7723,
    "videos": 52,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1786,7 +1786,7 @@
    "subscribers": 13,
    "views": 4637,
    "videos": 56,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
