@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T13:03:31.370Z",
- "data_updated": "2026-12-12T13:03:31.228Z",
+ "generated": "2026-12-12T13:11:05.726Z",
+ "data_updated": "2026-12-12T13:11:05.594Z",
  "upload_log_updated": "2026-12-12 13:00 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13582,
+  "videos": 13583,
   "videos_this_week": 731,
-  "videos_scheduled": 139
+  "videos_scheduled": 137
  },
  "channels": [
   {
@@ -921,9 +921,9 @@
    "url": "https://www.youtube.com/@AmbassadorsforChrist-e8v",
    "subscribers": 135,
    "views": 62626,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -947,7 +947,7 @@
    "views": 2732,
    "videos": 37,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
