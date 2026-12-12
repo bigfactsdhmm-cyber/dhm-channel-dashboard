@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T13:11:05.726Z",
- "data_updated": "2026-12-12T13:11:05.594Z",
+ "generated": "2026-12-12T13:20:11.086Z",
+ "data_updated": "2026-12-12T13:20:10.922Z",
  "upload_log_updated": "2026-12-12 13:00 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13583,
-  "videos_this_week": 731,
-  "videos_scheduled": 137
+  "videos": 13585,
+  "videos_this_week": 730,
+  "videos_scheduled": 135
  },
  "channels": [
   {
@@ -346,7 +346,7 @@
    "subscribers": 33,
    "views": 9281,
    "videos": 67,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 8,
    "ministers": ""
   },
@@ -945,7 +945,7 @@
    "url": "https://www.youtube.com/@AriseandShine-p2r",
    "subscribers": 5,
    "views": 2732,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -957,9 +957,9 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3109,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -983,7 +983,7 @@
    "views": 2569,
    "videos": 51,
    "videos_this_week": 9,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
