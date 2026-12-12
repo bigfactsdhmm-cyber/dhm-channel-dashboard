@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T08:25:38.404Z",
- "data_updated": "2026-12-12T08:25:38.265Z",
- "upload_log_updated": "2026-12-11 20:45 Accra",
+ "generated": "2026-12-12T08:45:13.874Z",
+ "data_updated": "2026-12-12T08:45:13.701Z",
+ "upload_log_updated": "2026-12-12 08:40 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544768,
-  "views": 20881978,
-  "videos": 13545,
+  "views": 20881979,
+  "videos": 13547,
   "videos_this_week": 708,
-  "videos_scheduled": 96
+  "videos_scheduled": 97
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 254,
-   "views": 2533,
+   "views": 2534,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -693,7 +693,7 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 27,
    "views": 6628,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
@@ -789,9 +789,9 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 33,
    "views": 14805,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -1631,7 +1631,7 @@
    "views": 8006,
    "videos": 63,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
