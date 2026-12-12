@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T16:03:30.903Z",
- "data_updated": "2026-12-12T16:03:30.773Z",
+ "generated": "2026-12-12T16:19:10.898Z",
+ "data_updated": "2026-12-12T16:19:10.765Z",
  "upload_log_updated": "2026-12-12 15:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544793,
   "views": 20898541,
-  "videos": 13597,
-  "videos_this_week": 716,
-  "videos_scheduled": 121
+  "videos": 13599,
+  "videos_this_week": 713,
+  "videos_scheduled": 118
  },
  "channels": [
   {
@@ -346,7 +346,7 @@
    "subscribers": 33,
    "views": 9283,
    "videos": 67,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 7,
    "ministers": ""
   },
@@ -766,7 +766,7 @@
    "subscribers": 7,
    "views": 1775,
    "videos": 23,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -802,7 +802,7 @@
    "subscribers": 11,
    "views": 3236,
    "videos": 29,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -921,9 +921,9 @@
    "url": "https://www.youtube.com/@AmbassadorsforChrist-e8v",
    "subscribers": 135,
    "views": 62630,
-   "videos": 36,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 37,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -947,7 +947,7 @@
    "views": 2729,
    "videos": 37,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -957,9 +957,9 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3110,
-   "videos": 24,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -982,7 +982,7 @@
    "subscribers": 8,
    "views": 2574,
    "videos": 52,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 9,
    "ministers": ""
   },
@@ -1810,7 +1810,7 @@
    "subscribers": 3,
    "views": 1561,
    "videos": 36,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
