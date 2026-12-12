@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T04:00:33.344Z",
- "data_updated": "2026-12-12T04:00:33.191Z",
+ "generated": "2026-12-12T06:21:45.637Z",
+ "data_updated": "2026-12-12T06:21:45.487Z",
  "upload_log_updated": "2026-12-11 20:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544755,
-  "views": 20870909,
+  "views": 20870910,
   "videos": 13543,
-  "videos_this_week": 710,
-  "videos_scheduled": 100
+  "videos_this_week": 709,
+  "videos_scheduled": 99
  },
  "channels": [
   {
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 239,
-   "views": 4236,
+   "views": 4237,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1486,7 +1486,7 @@
    "subscribers": 65,
    "views": 17827,
    "videos": 60,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2171,7 +2171,7 @@
    "views": 22972,
    "videos": 178,
    "videos_this_week": 19,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
