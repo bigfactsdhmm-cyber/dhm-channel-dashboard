@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T17:21:17.697Z",
- "data_updated": "2026-12-12T17:21:17.569Z",
+ "generated": "2026-12-12T17:51:34.048Z",
+ "data_updated": "2026-12-12T17:51:33.915Z",
  "upload_log_updated": "2026-12-12 15:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544793,
-  "views": 20898541,
-  "videos": 13610,
-  "videos_this_week": 710,
-  "videos_scheduled": 107
+  "views": 20898542,
+  "videos": 13615,
+  "videos_this_week": 709,
+  "videos_scheduled": 103
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16157636,
-   "videos": 2202,
+   "videos": 2203,
    "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 69,
-   "views": 1208,
+   "views": 1209,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -370,7 +370,7 @@
    "subscribers": 1130,
    "views": 8729,
    "videos": 58,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -790,7 +790,7 @@
    "subscribers": 33,
    "views": 14819,
    "videos": 17,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -934,7 +934,7 @@
    "subscribers": 5,
    "views": 2297,
    "videos": 21,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1401,8 +1401,8 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 1843,
-   "videos": 39,
-   "videos_this_week": 4,
+   "videos": 40,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1425,9 +1425,9 @@
    "url": "https://www.youtube.com/@PathwayofLight-o5k",
    "subscribers": 17,
    "views": 3888,
-   "videos": 45,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 46,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1485,9 +1485,9 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 65,
    "views": 17849,
-   "videos": 60,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 61,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1509,9 +1509,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 16,
    "views": 4360,
-   "videos": 57,
-   "videos_this_week": 6,
-   "scheduled": 7,
+   "videos": 58,
+   "videos_this_week": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1559,7 +1559,7 @@
    "views": 5018,
    "videos": 55,
    "videos_this_week": 3,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1978,7 +1978,7 @@
    "subscribers": 4,
    "views": 1126,
    "videos": 29,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2638,7 +2638,7 @@
    "subscribers": 0,
    "views": 148,
    "videos": 6,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
