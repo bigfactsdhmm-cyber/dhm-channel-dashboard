@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T12:44:08.764Z",
- "data_updated": "2026-12-12T12:44:08.624Z",
- "upload_log_updated": "2026-12-12 12:23 Accra",
+ "generated": "2026-12-12T13:03:31.370Z",
+ "data_updated": "2026-12-12T13:03:31.228Z",
+ "upload_log_updated": "2026-12-12 13:00 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13578,
-  "videos_this_week": 730,
-  "videos_scheduled": 135
+  "videos": 13582,
+  "videos_this_week": 731,
+  "videos_scheduled": 139
  },
  "channels": [
   {
@@ -503,7 +503,7 @@
    "views": 38653,
    "videos": 74,
    "videos_this_week": 17,
-   "scheduled": 6,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -633,9 +633,9 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 71,
    "views": 26243,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 9,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -982,7 +982,7 @@
    "subscribers": 8,
    "views": 2569,
    "videos": 51,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 8,
    "ministers": ""
   },
@@ -1509,9 +1509,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 16,
    "views": 4356,
-   "videos": 56,
-   "videos_this_week": 7,
-   "scheduled": 6,
+   "videos": 57,
+   "videos_this_week": 8,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 8006,
-   "videos": 64,
-   "videos_this_week": 7,
-   "scheduled": 6,
+   "videos": 65,
+   "videos_this_week": 8,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -2109,9 +2109,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 14224,
-   "videos": 171,
+   "videos": 172,
    "videos_this_week": 17,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
