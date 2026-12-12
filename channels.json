@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T11:30:37.345Z",
- "data_updated": "2026-12-12T11:30:37.204Z",
+ "generated": "2026-12-12T11:37:53.077Z",
+ "data_updated": "2026-12-12T11:37:52.945Z",
  "upload_log_updated": "2026-12-12 11:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 341,
   "subscribers": 544768,
   "views": 20881980,
-  "videos": 13573,
+  "videos": 13574,
   "videos_this_week": 724,
   "videos_scheduled": 120
  },
@@ -1042,7 +1042,7 @@
    "subscribers": 34,
    "views": 9972,
    "videos": 61,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 6,
    "ministers": ""
   },
@@ -1785,8 +1785,8 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 13,
    "views": 4680,
-   "videos": 57,
-   "videos_this_week": 4,
+   "videos": 58,
+   "videos_this_week": 5,
    "scheduled": 4,
    "ministers": ""
   },
