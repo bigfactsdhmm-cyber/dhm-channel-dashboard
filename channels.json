@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T22:31:17.938Z",
- "data_updated": "2026-12-12T22:31:17.792Z",
- "upload_log_updated": "2026-12-12 15:02 Accra",
+ "generated": "2026-12-12T23:56:24.515Z",
+ "data_updated": "2026-12-12T23:56:24.375Z",
+ "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 363,
   "youtube_channels": 344,
   "subscribers": 596981,
-  "views": 23750313,
-  "videos": 15990,
-  "videos_this_week": 720,
-  "videos_scheduled": 94
+  "views": 23750314,
+  "videos": 15992,
+  "videos_this_week": 721,
+  "videos_scheduled": 96
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5662,
+   "views": 5663,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 8585,
-   "videos": 92,
+   "videos": 93,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 51,
    "views": 7824,
-   "videos": 52,
-   "videos_this_week": 3,
-   "scheduled": 0,
+   "videos": 53,
+   "videos_this_week": 4,
+   "scheduled": 2,
    "ministers": ""
   },
   {
