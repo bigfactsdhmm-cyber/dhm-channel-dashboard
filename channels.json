@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T11:19:21.853Z",
- "data_updated": "2026-12-12T11:19:21.721Z",
+ "generated": "2026-12-12T11:30:37.345Z",
+ "data_updated": "2026-12-12T11:30:37.204Z",
  "upload_log_updated": "2026-12-12 11:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544768,
   "views": 20881980,
-  "videos": 13570,
-  "videos_this_week": 721,
-  "videos_scheduled": 122
+  "videos": 13573,
+  "videos_this_week": 724,
+  "videos_scheduled": 120
  },
  "channels": [
   {
@@ -525,9 +525,9 @@
    "url": "https://www.youtube.com/@KingdomSpotlight-j4n",
    "subscribers": 3,
    "views": 2334,
-   "videos": 30,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 31,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 27,
    "views": 6628,
-   "videos": 33,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 34,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -1353,8 +1353,8 @@
    "url": "https://www.youtube.com/@MercyEndures",
    "subscribers": 5,
    "views": 2559,
-   "videos": 49,
-   "videos_this_week": 3,
+   "videos": 50,
+   "videos_this_week": 4,
    "scheduled": 5,
    "ministers": ""
   },
