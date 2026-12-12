@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T13:35:29.595Z",
- "data_updated": "2026-12-12T13:35:29.456Z",
+ "generated": "2026-12-12T13:43:38.822Z",
+ "data_updated": "2026-12-12T13:43:38.656Z",
  "upload_log_updated": "2026-12-12 13:32 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13591,
-  "videos_this_week": 729,
-  "videos_scheduled": 136
+  "videos": 13593,
+  "videos_this_week": 728,
+  "videos_scheduled": 135
  },
  "channels": [
   {
@@ -1041,7 +1041,7 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 34,
    "views": 9972,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 12,
    "scheduled": 5,
    "ministers": ""
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 98,
    "views": 60793,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 10,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1510,7 +1510,7 @@
    "subscribers": 16,
    "views": 4356,
    "videos": 57,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 8,
    "ministers": ""
   },
