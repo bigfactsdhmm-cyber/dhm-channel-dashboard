@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T08:03:53.514Z",
- "data_updated": "2026-12-12T08:03:53.376Z",
+ "generated": "2026-12-12T08:25:38.404Z",
+ "data_updated": "2026-12-12T08:25:38.265Z",
  "upload_log_updated": "2026-12-11 20:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544768,
   "views": 20881978,
-  "videos": 13544,
+  "videos": 13545,
   "videos_this_week": 708,
-  "videos_scheduled": 98
+  "videos_scheduled": 96
  },
  "channels": [
   {
@@ -525,9 +525,9 @@
    "url": "https://www.youtube.com/@KingdomSpotlight-j4n",
    "subscribers": 3,
    "views": 2334,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -695,7 +695,7 @@
    "views": 6628,
    "videos": 32,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
