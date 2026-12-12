@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T16:49:10.918Z",
- "data_updated": "2026-12-12T16:49:10.787Z",
+ "generated": "2026-12-12T17:21:17.697Z",
+ "data_updated": "2026-12-12T17:21:17.569Z",
  "upload_log_updated": "2026-12-12 15:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544793,
   "views": 20898541,
-  "videos": 13605,
-  "videos_this_week": 712,
-  "videos_scheduled": 113
+  "videos": 13610,
+  "videos_this_week": 710,
+  "videos_scheduled": 107
  },
  "channels": [
   {
@@ -406,7 +406,7 @@
    "subscribers": 11,
    "views": 3706,
    "videos": 38,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -501,9 +501,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 70,
    "views": 38664,
-   "videos": 75,
+   "videos": 76,
    "videos_this_week": 18,
-   "scheduled": 9,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -898,7 +898,7 @@
    "subscribers": 40,
    "views": 11121,
    "videos": 31,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1054,7 +1054,7 @@
    "subscribers": 99,
    "views": 60834,
    "videos": 67,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1233,9 +1233,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 8,
    "views": 4247,
-   "videos": 66,
-   "videos_this_week": 4,
-   "scheduled": 5,
+   "videos": 67,
+   "videos_this_week": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1269,9 +1269,9 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 10,
    "views": 3001,
-   "videos": 42,
-   "videos_this_week": 4,
-   "scheduled": 3,
+   "videos": 43,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1293,9 +1293,9 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 38,
    "views": 10556,
-   "videos": 65,
-   "videos_this_week": 7,
-   "scheduled": 9,
+   "videos": 66,
+   "videos_this_week": 8,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -1353,9 +1353,9 @@
    "url": "https://www.youtube.com/@MercyEndures",
    "subscribers": 5,
    "views": 2561,
-   "videos": 50,
-   "videos_this_week": 4,
-   "scheduled": 4,
+   "videos": 51,
+   "videos_this_week": 5,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1403,7 +1403,7 @@
    "views": 1843,
    "videos": 39,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1450,7 +1450,7 @@
    "subscribers": 11,
    "views": 4137,
    "videos": 51,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1822,7 +1822,7 @@
    "subscribers": 11,
    "views": 3975,
    "videos": 49,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 6,
    "ministers": ""
   },
@@ -1846,7 +1846,7 @@
    "subscribers": 9,
    "views": 2922,
    "videos": 58,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
