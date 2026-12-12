@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T15:06:29.319Z",
- "data_updated": "2026-12-12T15:06:29.188Z",
+ "generated": "2026-12-12T15:18:18.025Z",
+ "data_updated": "2026-12-12T15:18:17.896Z",
  "upload_log_updated": "2026-12-12 15:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13619,
-  "videos_this_week": 723,
-  "videos_scheduled": 130
+  "videos": 13622,
+  "videos_this_week": 720,
+  "videos_scheduled": 128
  },
  "channels": [
   {
@@ -705,9 +705,9 @@
    "url": "https://www.youtube.com/@TheHarvestField-o9l",
    "subscribers": 16,
    "views": 3723,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "subscribers": 6,
    "views": 3324,
    "videos": 30,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1629,7 +1629,7 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 8006,
-   "videos": 66,
+   "videos": 67,
    "videos_this_week": 9,
    "scheduled": 9,
    "ministers": ""
@@ -1653,9 +1653,9 @@
    "url": "https://www.youtube.com/@TheCovenantKeeper-g9v",
    "subscribers": 4,
    "views": 745,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2062,7 +2062,7 @@
    "subscribers": 12,
    "views": 2691,
    "videos": 24,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2590,7 +2590,7 @@
    "subscribers": 1,
    "views": 291,
    "videos": 6,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
