@@ -104,6 +104,11 @@ for (const line of catText.split('\n')) {
   if (t.startsWith('## ')) categories.push(t.slice(3).trim());
   else if (t && !t.startsWith('#') && categories.length) { categoryOf.set(norm(t), categories.at(-1)); spelled.set(norm(t), t); }
 }
+// channels from Grok's "Other languages" tab (import-log.py) go under "Other Languages"
+for (const name of (await readJson('./data/live/other-languages.json', null) || await readJson('./data/other-languages.json', []))) {
+  if (!categoryOf.has(norm(name))) { categoryOf.set(norm(name), 'Other Languages'); spelled.set(norm(name), name); }
+}
+if (categoryOf.size && [...categoryOf.values()].includes('Other Languages') && !categories.includes('Other Languages')) categories.push('Other Languages');
 const { order, videos, links, when, lineOf } = parseVideos(`${source}\n${grok}`);
 // The channel total: the live sheet's channel list when there is one, else the hand-kept line in videos.txt.
 const created = createdCount(grok) || Math.max(createdCount(source), order.length);

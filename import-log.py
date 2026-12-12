@@ -114,6 +114,24 @@ if "All channels" in wb.sheetnames:
         seen.setdefault(name, handle.group(1))
         channel_lines.append(f"{key}: https://www.youtube.com/{handle.group(1)}")
 
+# Channels in other languages, from Grok's "Other languages" tab (channel, language, channel link, ...):
+# they join the dashboard under "Other Languages" and count in every total.
+other_langs = []
+if "Other languages" in wb.sheetnames:
+    ws = wb["Other languages"]
+    head = [str(x or "").strip().lower() for x in next(ws.iter_rows(max_row=1, values_only=True))]
+    ci, li = col(head, "channel"), col(head, "link")
+    for r in ws.iter_rows(min_row=2, values_only=True):
+        if ci is None or li is None or not r[ci] or not r[li]:
+            continue
+        handle = re.search(r"youtube\.com/(@[\w.-]+|channel/[\w-]+)", str(r[li]))
+        name = str(r[ci]).strip()
+        if handle and name not in seen:
+            seen[name] = handle.group(1)
+            channel_lines.append(f"{name}: https://www.youtube.com/{handle.group(1)}")
+            other_langs.append(name)
+json.dump(other_langs, open(os.path.join(HERE, "data/other-languages.json"), "w"), indent=1, ensure_ascii=False)
+
 # Channels the user says are not on hold, whatever the log's "Held or blocked" tab still says.
 NOT_HELD = {"Many Are Called"}
 
