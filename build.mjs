@@ -27,7 +27,7 @@ const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (
 // Non-link lines are noise.
 export function parseVideos(text) {
   const ID = /(?:youtu\.be\/|shorts\/|[?&]v=)([\w-]{11})/g;
-  const CH = /youtube\.com\/(@[\w.-]+|channel\/UC[\w-]{22})/;
+  const CH = /youtube\.com\/(@[\p{L}\p{N}_.-]+|channel\/UC[\w-]{22})/u;
   const order = [], videos = new Map(), links = new Map(), when = new Map(), lineOf = new Map();
   for (const line of text.split('\n')) {
     const ids = [...line.matchAll(ID)].map(m => m[1]);
