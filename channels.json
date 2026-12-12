@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T10:58:55.561Z",
- "data_updated": "2026-12-12T10:58:55.417Z",
+ "generated": "2026-12-12T11:10:17.046Z",
+ "data_updated": "2026-12-12T11:10:16.918Z",
  "upload_log_updated": "2026-12-12 10:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 341,
   "subscribers": 544768,
   "views": 20881980,
-  "videos": 13568,
+  "videos": 13569,
   "videos_this_week": 720,
   "videos_scheduled": 117
  },
@@ -501,7 +501,7 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 70,
    "views": 38631,
-   "videos": 72,
+   "videos": 73,
    "videos_this_week": 16,
    "scheduled": 4,
    "ministers": ""
