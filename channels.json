@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T15:23:05.641Z",
- "data_updated": "2026-12-12T15:23:05.511Z",
+ "generated": "2026-12-12T15:49:06.162Z",
+ "data_updated": "2026-12-12T15:49:06.029Z",
  "upload_log_updated": "2026-12-12 15:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13622,
-  "videos_this_week": 719,
-  "videos_scheduled": 128
+  "videos": 13627,
+  "videos_this_week": 713,
+  "videos_scheduled": 123
  },
  "channels": [
   {
@@ -670,7 +670,7 @@
    "subscribers": 30,
    "views": 12675,
    "videos": 25,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -682,7 +682,7 @@
    "subscribers": 5,
    "views": 2929,
    "videos": 34,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -825,9 +825,9 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 8020,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1534,7 +1534,7 @@
    "subscribers": 4,
    "views": 2539,
    "videos": 26,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1582,7 +1582,7 @@
    "subscribers": 11,
    "views": 3214,
    "videos": 24,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1618,7 +1618,7 @@
    "subscribers": 12,
    "views": 3803,
    "videos": 32,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1714,7 +1714,7 @@
    "subscribers": 10,
    "views": 2036,
    "videos": 21,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1785,9 +1785,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 13,
    "views": 4683,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 5,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 42,
    "views": 8645,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 9,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1821,9 +1821,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 11,
    "views": 3975,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 7,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1845,9 +1845,9 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 9,
    "views": 2921,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
