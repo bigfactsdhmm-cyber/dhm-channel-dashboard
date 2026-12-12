@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T10:35:24.021Z",
- "data_updated": "2026-12-12T10:35:23.891Z",
- "upload_log_updated": "2026-12-12 10:19 Accra",
+ "generated": "2026-12-12T10:58:55.561Z",
+ "data_updated": "2026-12-12T10:58:55.417Z",
+ "upload_log_updated": "2026-12-12 10:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544768,
-  "views": 20881979,
-  "videos": 13564,
-  "videos_this_week": 716,
-  "videos_scheduled": 112
+  "views": 20881980,
+  "videos": 13568,
+  "videos_this_week": 720,
+  "videos_scheduled": 117
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 254,
-   "views": 2534,
+   "views": 2535,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 87,
    "views": 41829,
-   "videos": 59,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 60,
+   "videos_this_week": 11,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1233,9 +1233,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 8,
    "views": 4245,
-   "videos": 65,
-   "videos_this_week": 3,
-   "scheduled": 4,
+   "videos": 66,
+   "videos_this_week": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1293,9 +1293,9 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 38,
    "views": 10552,
-   "videos": 62,
-   "videos_this_week": 6,
-   "scheduled": 4,
+   "videos": 63,
+   "videos_this_week": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 10332,
-   "videos": 112,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 113,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": ""
   },
   {
