@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T13:20:11.086Z",
- "data_updated": "2026-12-12T13:20:10.922Z",
- "upload_log_updated": "2026-12-12 13:00 Accra",
+ "generated": "2026-12-12T13:35:29.595Z",
+ "data_updated": "2026-12-12T13:35:29.456Z",
+ "upload_log_updated": "2026-12-12 13:32 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13585,
-  "videos_this_week": 730,
-  "videos_scheduled": 135
+  "videos": 13591,
+  "videos_this_week": 729,
+  "videos_scheduled": 136
  },
  "channels": [
   {
@@ -345,9 +345,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 33,
    "views": 9281,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 9,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -634,7 +634,7 @@
    "subscribers": 71,
    "views": 26243,
    "videos": 40,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 3,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -981,7 +981,7 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 8,
    "views": 2569,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 9,
    "scheduled": 7,
    "ministers": ""
@@ -1017,9 +1017,9 @@
    "url": "https://www.youtube.com/@CrownedWithGlory-l1f",
    "subscribers": 22,
    "views": 7631,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1043,7 +1043,7 @@
    "views": 9972,
    "videos": 61,
    "videos_this_week": 12,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1294,7 +1294,7 @@
    "subscribers": 38,
    "views": 10554,
    "videos": 64,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 8,
    "ministers": ""
   },
@@ -1414,7 +1414,7 @@
    "subscribers": 14,
    "views": 6439,
    "videos": 54,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 3,
    "ministers": ""
   },
@@ -1498,7 +1498,7 @@
    "subscribers": 64,
    "views": 30536,
    "videos": 60,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1821,9 +1821,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 11,
    "views": 3975,
-   "videos": 47,
-   "videos_this_week": 6,
-   "scheduled": 5,
+   "videos": 49,
+   "videos_this_week": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -1929,9 +1929,9 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 9,
    "views": 4026,
-   "videos": 54,
-   "videos_this_week": 9,
-   "scheduled": 5,
+   "videos": 55,
+   "videos_this_week": 10,
+   "scheduled": 7,
    "ministers": ""
   },
   {
