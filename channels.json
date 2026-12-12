@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T09:06:03.865Z",
- "data_updated": "2026-12-12T09:06:03.694Z",
+ "generated": "2026-12-12T09:20:02.776Z",
+ "data_updated": "2026-12-12T09:20:02.648Z",
  "upload_log_updated": "2026-12-12 09:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544768,
   "views": 20881979,
-  "videos": 13556,
-  "videos_this_week": 711,
+  "videos": 13557,
+  "videos_this_week": 712,
   "videos_scheduled": 102
  },
  "channels": [
@@ -369,8 +369,8 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1130,
    "views": 7756,
-   "videos": 56,
-   "videos_this_week": 10,
+   "videos": 57,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
