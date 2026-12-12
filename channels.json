@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T14:41:24.439Z",
- "data_updated": "2026-12-12T14:41:24.286Z",
+ "generated": "2026-12-12T14:47:06.268Z",
+ "data_updated": "2026-12-12T14:47:06.135Z",
  "upload_log_updated": "2026-12-12 14:28 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544785,
-  "views": 20886537,
-  "videos": 13611,
+  "views": 20886532,
+  "videos": 13613,
   "videos_this_week": 724,
-  "videos_scheduled": 129
+  "videos_scheduled": 128
  },
  "channels": [
   {
@@ -164,7 +164,7 @@
    "name": "Dag Heward-Mills GTWC International Conferences",
    "url": "https://odysee.com/@GiveThyselfWhollyInternationalConferences",
    "subscribers": 34,
-   "views": 83,
+   "views": 78,
    "videos": 58,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1449,7 +1449,7 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4134,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -1485,7 +1485,7 @@
    "url": "https://www.youtube.com/@RockofAgesTV-l5s",
    "subscribers": 65,
    "views": 17846,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 2,
    "scheduled": 1,
    "ministers": ""
@@ -1511,7 +1511,7 @@
    "views": 4356,
    "videos": 57,
    "videos_this_week": 7,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
