@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T09:20:02.776Z",
- "data_updated": "2026-12-12T09:20:02.648Z",
+ "generated": "2026-12-12T09:25:12.327Z",
+ "data_updated": "2026-12-12T09:25:12.196Z",
  "upload_log_updated": "2026-12-12 09:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 341,
   "subscribers": 544768,
   "views": 20881979,
-  "videos": 13557,
-  "videos_this_week": 712,
+  "videos": 13558,
+  "videos_this_week": 713,
   "videos_scheduled": 102
  },
  "channels": [
@@ -1509,8 +1509,8 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 16,
    "views": 4351,
-   "videos": 54,
-   "videos_this_week": 5,
+   "videos": 55,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
