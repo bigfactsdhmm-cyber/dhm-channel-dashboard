@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T09:55:08.553Z",
- "data_updated": "2026-12-12T09:55:08.421Z",
- "upload_log_updated": "2026-12-12 09:34 Accra",
+ "generated": "2026-12-12T10:23:11.233Z",
+ "data_updated": "2026-12-12T10:23:11.098Z",
+ "upload_log_updated": "2026-12-12 10:19 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 360,
   "youtube_channels": 341,
   "subscribers": 544768,
   "views": 20881979,
-  "videos": 13561,
-  "videos_this_week": 715,
-  "videos_scheduled": 106
+  "videos": 13564,
+  "videos_this_week": 718,
+  "videos_scheduled": 112
  },
  "channels": [
   {
@@ -345,9 +345,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 33,
    "views": 9281,
-   "videos": 65,
-   "videos_this_week": 8,
-   "scheduled": 4,
+   "videos": 66,
+   "videos_this_week": 9,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -981,9 +981,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 8,
    "views": 2566,
-   "videos": 49,
-   "videos_this_week": 8,
-   "scheduled": 4,
+   "videos": 50,
+   "videos_this_week": 9,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1041,9 +1041,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 34,
    "views": 9972,
-   "videos": 60,
-   "videos_this_week": 12,
-   "scheduled": 4,
+   "videos": 61,
+   "videos_this_week": 13,
+   "scheduled": 6,
    "ministers": ""
   },
   {
