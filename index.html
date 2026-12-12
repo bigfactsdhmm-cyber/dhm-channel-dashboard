@@ -57,8 +57,10 @@
 
   .stats {
     display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap);
-    margin-top: clamp(22px, 2.6vw, 34px);
+    margin: clamp(22px, 2.6vw, 34px) auto 0; max-width: 1080px;
   }
+  /* the top boxes sit four to a row (4 + 3, centred), all the same width */
+  #stats .stat { flex: 0 1 calc(25% - var(--gap)); }
   .stat {
     display: flex; flex-direction: column; justify-content: center;
     min-width: clamp(150px, 15vw, 210px); padding: clamp(14px, 1.5vw, 20px) clamp(18px, 2vw, 28px);
@@ -157,6 +159,7 @@
   @media (max-width: 560px) {
     h1 { font-size: clamp(28px, 8.2vw, 38px); }
     .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    #stats .stat:first-child { grid-column: 1 / -1; }
     .stat { min-width: 0; padding: 13px 10px; border-radius: 15px; }
     .stat b { font-size: clamp(22px, 6.4vw, 30px); letter-spacing: -.02em; }
     .stat span { font-size: 11.5px; line-height: 1.25; }
@@ -251,18 +254,17 @@
   // which platforms the extra views / followers come from, e.g. "Rumble & BitChute"
   const altFrom = k => [...new Set((window.PLATFORMS || []).filter(p => p[k]).map(p => p.platform))].join(' & ');
   stats.innerHTML = [
-    [created, 'total channels', 'YouTube channels created'],
     // active = channels with at least one posted or scheduled video, over all channels
     [`${n(chs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} / ${n(created)}`, 'channels active',
       `${n(created - chs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} with no videos yet`],
-    [total('views') + altViews, 'total views', altViews ? `incl. ${n(altViews)} ${altFrom('views')} views` : ''],
     // Subscribers include the followers of the official channels on other platforms (Rumble; Odysee
     // does not publish follower counts).
     [total('subs') + altFollowers, 'total subscribers', altFollowers ? `incl. ${n(altFollowers)} ${altFrom('followers')} followers` : ''],
-    [total('videos') + chs.reduce((a, c) => a + scheduledCount(c), 0), 'total videos', 'live + scheduled'],
+    [total('views') + altViews, 'total views', altViews ? `incl. ${n(altViews)} ${altFrom('views')} views` : ''],
     [total('videos'), 'videos live', 'published on YouTube'],
-    [total('week') + (window.PLATFORMS || []).reduce((a, p) => a + (p.week || 0), 0), 'videos this week', 'last 7 days'],
+    [total('videos') + chs.reduce((a, c) => a + scheduledCount(c), 0), 'total videos', 'live + scheduled'],
     [chs.reduce((a, c) => a + scheduledCount(c), 0), 'videos scheduled', `on ${n(chs.filter(c => scheduledCount(c)).length)} channels`],
+    [total('week') + (window.PLATFORMS || []).reduce((a, p) => a + (p.week || 0), 0), 'videos this week', 'last 7 days'],
   ].map(([v, label, note]) =>
     `<div class="stat"><b>${typeof v === 'number' ? n(v) : v}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('');
   updated.textContent = [
