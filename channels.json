@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-12T14:32:22.264Z",
- "data_updated": "2026-12-12T14:32:22.129Z",
+ "generated": "2026-12-12T14:41:24.439Z",
+ "data_updated": "2026-12-12T14:41:24.286Z",
  "upload_log_updated": "2026-12-12 14:28 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 341,
   "subscribers": 544785,
   "views": 20886537,
-  "videos": 13610,
-  "videos_this_week": 727,
-  "videos_scheduled": 131
+  "videos": 13611,
+  "videos_this_week": 724,
+  "videos_scheduled": 129
  },
  "channels": [
   {
@@ -790,7 +790,7 @@
    "subscribers": 33,
    "views": 14814,
    "videos": 17,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -1042,7 +1042,7 @@
    "subscribers": 34,
    "views": 9972,
    "videos": 62,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 5,
    "ministers": ""
   },
@@ -1425,7 +1425,7 @@
    "url": "https://www.youtube.com/@PathwayofLight-o5k",
    "subscribers": 17,
    "views": 3884,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 2,
    "scheduled": 1,
    "ministers": ""
@@ -1451,7 +1451,7 @@
    "views": 4134,
    "videos": 51,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1487,7 +1487,7 @@
    "views": 17846,
    "videos": 60,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1978,7 +1978,7 @@
    "subscribers": 4,
    "views": 1126,
    "videos": 29,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
