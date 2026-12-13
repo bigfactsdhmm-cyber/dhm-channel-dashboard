@@ -289,7 +289,7 @@ for (let i = channels.length - 1; i >= 0; i--) {
   const who = officeOf.get(channels[i].name.trim().toLowerCase());
   if (who) officeChannels.unshift({ ...channels.splice(i, 1)[0], person: who });
 }
-const office = officeGroups.map(p => ({ name: p.name, channels: officeChannels.filter(c => c.person === p.name) })).filter(p => p.channels.length);
+let office = officeGroups.map(p => ({ name: p.name, channels: officeChannels.filter(c => c.person === p.name) })).filter(p => p.channels.length);
 
 // Categorised channels with no tile yet (kept for the build log; the page shows live channels only).
 const heldBy = new Map(Object.entries(held.channels).map(([n, why]) => [norm(n), why]));
@@ -348,6 +348,19 @@ for (const o of officialList) { const d = o.created || createdAt[o.id]; if (d) o
 const monConfirmed = (await readFile(new URL('./data/monetized-confirmed.txt', import.meta.url), 'utf8').catch(() => ''))
   .split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'))
   .map(name => channels.find(c => c.name.trim() === name)?.id || officialList.find(o => o.name.trim() === name)?.id).filter(Boolean);
+// Channels added from Friday 11 Dec 2026 that are not in Grok's sheet (put straight onto a copy of the
+// site by someone else) are not the user's: they go to the Office channels tab as "Unknown", off the
+// other tabs and Newest, but still counted in the totals at the top.
+{
+  const outside = new Set(notInGrok.filter(c => c.addedOn && c.addedOn >= '2026-12-11' && c.category !== 'Other Languages'));
+  if (outside.size) {
+    const moved = [];
+    for (let i = channels.length - 1; i >= 0; i--) if (outside.has(channels[i])) moved.unshift({ ...channels.splice(i, 1)[0], person: 'Unknown' });
+    const has = office.find(p => p.name === 'Unknown');
+    if (has) has.channels.push(...moved); else office.push({ name: 'Unknown', channels: moved });
+    console.error(`  > ${moved.length} channels not in Grok's sheet, added since 11 Dec -> Office channels (Unknown)`);
+  }
+}
 const monetized = { checked: monet.checked, ids: [...new Set([...Object.keys(monet.seen || {}), ...monConfirmed])] };
 // "Verified channels" tab: YouTube's tick (verified.py), the hand-kept phone-verified list, and the
 // channels whose uploads Grok's sheet records as blocked by YouTube's phone check.
