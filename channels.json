@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-13T17:02:57.697Z",
- "data_updated": "2026-12-13T17:02:57.522Z",
+ "generated": "2026-12-13T21:14:41.121Z",
+ "data_updated": "2026-12-13T21:14:40.946Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 599856,
-  "views": 23882874,
+  "views": 23882432,
   "videos": 16034,
-  "videos_this_week": 716,
-  "videos_scheduled": 68
+  "videos_this_week": 714,
+  "videos_scheduled": 56
  },
  "channels": [
   {
@@ -197,18 +197,6 @@
   {
    "section": "Alternative Platforms",
    "platform": "Rumble",
-   "name": "Dag Heward-Mills",
-   "url": "https://rumble.com/c/DagHewardMills",
-   "subscribers": 206,
-   "views": 64,
-   "videos": 1,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "Rumble",
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 621,
@@ -236,8 +224,68 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 255,
-   "views": 3344,
-   "videos": 125,
+   "views": 2901,
+   "videos": 96,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Qodesh",
+   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
+   "subscribers": 5,
+   "views": 5668,
+   "videos": 131,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
+   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
+   "subscribers": 5,
+   "views": 11581,
+   "videos": 142,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Leaders Services",
+   "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
+   "subscribers": 5,
+   "views": 243,
+   "videos": 10,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Unquenchable Fire Services",
+   "url": "https://www.bitchute.com/channel/kwaYujwB7XMk/",
+   "subscribers": 4,
+   "views": 431,
+   "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "Rumble",
+   "name": "Dag Heward-Mills",
+   "url": "https://rumble.com/c/DagHewardMills",
+   "subscribers": 206,
+   "views": 64,
+   "videos": 1,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -281,30 +329,6 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
-   "name": "Dag Heward-Mills Qodesh",
-   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
-   "subscribers": 5,
-   "views": 5667,
-   "videos": 131,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
-   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
-   "subscribers": 5,
-   "views": 11581,
-   "videos": 142,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
    "name": "Dag Heward-Mills Miracle Wave Conventions",
    "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
    "subscribers": 5,
@@ -322,30 +346,6 @@
    "subscribers": 5,
    "views": 187,
    "videos": 11,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Leaders Services",
-   "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
-   "subscribers": 5,
-   "views": 243,
-   "videos": 10,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Unquenchable Fire Services",
-   "url": "https://www.bitchute.com/channel/kwaYujwB7XMk/",
-   "subscribers": 4,
-   "views": 431,
-   "videos": 32,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -515,7 +515,7 @@
    "views": 39121,
    "videos": 76,
    "videos_this_week": 18,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1247,7 +1247,7 @@
    "views": 4258,
    "videos": 67,
    "videos_this_week": 5,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1283,7 +1283,7 @@
    "views": 4036,
    "videos": 43,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1307,7 +1307,7 @@
    "views": 10560,
    "videos": 66,
    "videos_this_week": 8,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1367,7 +1367,7 @@
    "views": 2565,
    "videos": 51,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1427,7 +1427,7 @@
    "views": 6455,
    "videos": 54,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1523,7 +1523,7 @@
    "views": 4395,
    "videos": 58,
    "videos_this_week": 7,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1571,7 +1571,7 @@
    "views": 5035,
    "videos": 56,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1643,7 +1643,7 @@
    "views": 8236,
    "videos": 67,
    "videos_this_week": 8,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1726,7 +1726,7 @@
    "subscribers": 10,
    "views": 2045,
    "videos": 21,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1799,7 +1799,7 @@
    "views": 5928,
    "videos": 59,
    "videos_this_week": 6,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1811,7 +1811,7 @@
    "views": 9108,
    "videos": 66,
    "videos_this_week": 6,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1943,7 +1943,7 @@
    "views": 4160,
    "videos": 57,
    "videos_this_week": 8,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2206,7 +2206,7 @@
    "subscribers": 11,
    "views": 935,
    "videos": 22,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
