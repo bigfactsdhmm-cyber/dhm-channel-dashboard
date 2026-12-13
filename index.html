@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14263f">
+<meta name="theme-color" content="#1c1a55">
 <title>Channels</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -30,16 +30,17 @@
     font: 400 16px/1.45 -apple-system, "SF Pro Text", var(--helvetica);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
-    background: #14263f;
+    background: #0e1230;
   }
   /* Background gradient and soft out-of-focus orbs, like the reference photo. Fixed layers of plain
      gradients (no blur filter, no background-attachment: fixed), so scrolling never repaints them. */
   body::before, body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; transform: translateZ(0); }
-  body::before { background: radial-gradient(120% 90% at 18% -10%, #4b7fb5 0%, #2a4f7c 38%, #14263f 78%); }
+  body::before { background: radial-gradient(130% 95% at 15% -12%, #3d4fb8 0%, #2b2f86 30%, #1c1a55 58%, #0e1230 85%); }
   body::after {
     background:
-      radial-gradient(closest-side at 82% 8%, rgba(125,178,230,.30), transparent) right -8vw top -14vw / 46vw 46vw no-repeat,
-      radial-gradient(closest-side at 18% 92%, rgba(58,104,160,.45), transparent) left -10vw bottom -14vw / 38vw 38vw no-repeat;
+      radial-gradient(closest-side, rgba(56,214,214,.30), transparent) right -10vw top -16vw / 52vw 52vw no-repeat,
+      radial-gradient(closest-side, rgba(168,92,240,.38), transparent) left -12vw bottom -16vw / 48vw 48vw no-repeat,
+      radial-gradient(closest-side, rgba(236,84,150,.16), transparent) right -14vw bottom 8vh / 40vw 40vw no-repeat;
   }
 
   header { position: relative; max-width: 1320px; margin: 0 auto clamp(30px, 4vw, 56px); text-align: center; }
@@ -197,7 +198,7 @@
     grid-column: 1 / -1; position: sticky; top: 0; z-index: 2;
     margin: 14px calc(-1 * var(--gap)) 0; padding: 12px var(--gap);
     font: 700 clamp(18px, 1.8vw, 24px)/1.2 var(--helvetica); letter-spacing: -.01em;
-    background: rgba(20,38,63,.95);
+    background: rgba(24,24,74,.95);
     border-bottom: 1px solid var(--edge);
   }
   .group:first-child { margin-top: 0; }
