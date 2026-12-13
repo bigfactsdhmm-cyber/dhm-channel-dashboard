@@ -143,7 +143,12 @@ office_out = []
 for acct in sorted(office):
     if not own or acct in own:
         continue
-    office_out.append({"name": people.get(acct) or f"Unknown {next(unknown)}", "channels": office[acct]})
+    office_out.append({"name": people.get(acct) or "Unknown", "channels": office[acct]})
+# several unnamed accounts: Unknown 1, Unknown 2, ...
+if sum(p["name"] == "Unknown" for p in office_out) > 1:
+    for p in office_out:
+        if p["name"] == "Unknown":
+            p["name"] = f"Unknown {next(unknown)}"
 json.dump(office_out, open(os.path.join(HERE, "data/office.json"), "w"), indent=1, ensure_ascii=False)
 
 # Channels in other languages, from Grok's "Other languages" tab (channel, language, channel link, ...):

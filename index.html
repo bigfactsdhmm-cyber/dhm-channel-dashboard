@@ -248,7 +248,10 @@
   // (an official channel that is also in the network list, like Loyalty, is counted as official).
   const off = window.OFFICIAL || [];
   const offNames = new Set(off.map(o => o.name.trim().toLowerCase()));
-  const counted = [...chs.filter(c => !offNames.has(c.name.trim().toLowerCase())), ...off];
+  // the Office channels (other people's, on their own tab) still count in every total
+  const officeChs = (window.OFFICE || []).flatMap(p => p.channels.filter(c => typeof c === 'object'));
+  const allChs = [...chs, ...officeChs];
+  const counted = [...allChs.filter(c => !offNames.has(c.name.trim().toLowerCase())), ...off];
   const total = k => counted.reduce((a, c) => a + (c[k] || 0), 0);
   const altFollowers = (window.PLATFORMS || []).reduce((a, p) => a + (p.followers || 0), 0);
   const altViews = (window.PLATFORMS || []).reduce((a, p) => a + (p.views || 0), 0);
@@ -256,15 +259,15 @@
   const altFrom = k => [...new Set((window.PLATFORMS || []).filter(p => p[k]).map(p => p.platform))].join(' & ');
   stats.innerHTML = [
     // active = channels with at least one posted or scheduled video, over all channels
-    [`${n(chs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} / ${n(created)}`, 'channels active',
-      `${n(created - chs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} with no videos yet`],
+    [`${n(allChs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} / ${n(created)}`, 'channels active',
+      `${n(created - allChs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} with no videos yet`],
     // Subscribers include the followers of the official channels on other platforms (Rumble; Odysee
     // does not publish follower counts).
     [total('subs') + altFollowers, 'total subscribers', altFollowers ? `incl. ${n(altFollowers)} ${altFrom('followers')} followers` : ''],
     [total('views') + altViews, 'total views', altViews ? `incl. ${n(altViews)} ${altFrom('views')} views` : ''],
     [total('videos'), 'videos live', 'published on YouTube'],
-    [total('videos') + chs.reduce((a, c) => a + scheduledCount(c), 0), 'total videos', 'live + scheduled'],
-    [chs.reduce((a, c) => a + scheduledCount(c), 0), 'videos scheduled', `on ${n(chs.filter(c => scheduledCount(c)).length)} channels`],
+    [total('videos') + allChs.reduce((a, c) => a + scheduledCount(c), 0), 'total videos', 'live + scheduled'],
+    [allChs.reduce((a, c) => a + scheduledCount(c), 0), 'videos scheduled', `on ${n(allChs.filter(c => scheduledCount(c)).length)} channels`],
     [total('week') + (window.PLATFORMS || []).reduce((a, p) => a + (p.week || 0), 0), 'videos this week', 'last 7 days'],
   ].map(([v, label, note]) =>
     `<div class="stat"><b>${typeof v === 'number' ? n(v) : v}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('');
@@ -521,7 +524,7 @@
       const all = people.flatMap(p => p.list);
       const sum = k => all.reduce((a, c) => a + (c[k] || 0), 0);
       return statRow([[people.length, 'people'], [all.length, 'channels'], [all.filter(c => c.videos > 0).length, 'with videos'], [sum('subs'), 'subscribers']])
-        + `<p class="lead">Channels added to Grok's sheet by other people. Each group is one Gmail account; until we know who it is, it is called Unknown 1, 2, 3… These channels are not counted anywhere else on the dashboard.</p>`
+        + `<p class="lead">Channels added to Grok's sheet by other people. Each group is one Gmail account; until we know who it is, it is called Unknown. They are kept off the other tabs, but their channels, videos, views and subscribers are included in the totals at the top.</p>`
         + people.map(p => `<h2 class="group part">${esc(p.name)}</h2>` + head('Channels', p.list.length) + p.list.map(tile).join('')).join('');
     },
   };

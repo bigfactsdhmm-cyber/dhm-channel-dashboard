@@ -308,7 +308,7 @@ const heldOnly = Object.entries(held.channels).filter(([n]) => !shown.has(n)).ma
 const grokKeys = new Set((grok.match(/youtube\.com\/(@[^\s/?]+|channel\/UC[\w-]{22})/g) || []).map(u => u.replace(/^youtube\.com\/(channel\/)?/, '').toLowerCase()));
 const keysOf = c => [c.id, (c.url.match(/@[^/?]+/) || [''])[0]].filter(Boolean).map(k => k.toLowerCase());
 const notInGrok = createdCount(grok) ? channels.filter(c => !keysOf(c).some(k => grokKeys.has(k))) : [];
-const createdTotal = Math.max(created - officeChannels.length + notInGrok.length, channels.length);
+const createdTotal = Math.max(created + notInGrok.length, channels.length);
 if (notInGrok.length) console.error(`  + ${notInGrok.length} channels not in Grok's list counted as created: ${notInGrok.map(c => c.name.trim()).join(', ')}`);
 // Most viewed videos, monetized channels and channel join dates (Most viewed videos / Monetization /
 // Newest channels tabs). data/live/ copies win, as above, for copies that keep their own data files.
