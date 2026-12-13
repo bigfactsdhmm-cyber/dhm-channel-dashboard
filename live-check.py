@@ -17,6 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "data/live-now.json")
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 now = datetime.now(timezone.utc)
+LIVE_OFFICIAL = {"UCPX9bmZp9xCtGrOq1X_ybOA"}  # Dag Heward-Mills Xtra
 
 
 def channels():
@@ -30,6 +31,9 @@ def channels():
         data = json.loads(m.group(1))
         items = [c for p in data for c in p.get("channels", [])] if key == "OFFICE" else data
         for c in items:
+            # of the official channels only Dag Heward-Mills Xtra is followed live (the user's choice)
+            if key == "OFFICIAL" and c.get("id") not in LIVE_OFFICIAL:
+                continue
             if isinstance(c, dict) and re.fullmatch(r"UC[\w-]{22}", c.get("id") or ""):
                 out.setdefault(c["id"], c["name"].strip())
     return out

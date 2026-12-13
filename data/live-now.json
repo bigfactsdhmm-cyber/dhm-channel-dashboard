@@ -1,15 +1,24 @@
 {
- "checked": "2026-12-13T09:08:26.106291+00:00",
- "count": 5,
+ "checked": "2026-12-13T09:26:03.942197+00:00",
+ "count": 8,
  "live": [
   {
-   "id": "UC8DKNfwM7rdx1ZxN7JkoZ8g",
-   "name": "Let It Flow",
-   "video": "JPAsLQBJlBU",
-   "title": "Prophetic Blessings Over Your Life | Bishop Dag Heward-Mills LIVE",
+   "id": "UCQ2o9jf_qLY7cGWN2edzAbg",
+   "name": "Dag Heward-Mills En Français",
+   "video": "SWQjgs-SA1Y",
+   "title": "Dimanche FLOW avec Dag Heward-Mills | 13 DÉCEMBRE 2026",
+   "viewers": 4,
+   "since": "2026-12-13T08:44:47+00:00",
+   "views": 11
+  },
+  {
+   "id": "UCzm8gUnon7rqPhwuXs0C7tg",
+   "name": "Dag Heward-Mills en Español",
+   "video": "Eqrf3pc2Fxs",
+   "title": "SERVICIO DOMINICAL CON DAG HEWARD-MILLS  | DOMINGO 13 DE DICIEMBRE DE 2026",
    "viewers": 2,
-   "since": "2026-12-12T23:46:27+00:00",
-   "views": 76
+   "since": "2026-12-13T08:44:47+00:00",
+   "views": 4
   },
   {
    "id": "UC14iQLfsHro95Hp5zBhpa9g",
@@ -18,7 +27,16 @@
    "title": "🔴 24/7 LIVE | Obtaining Glory Camp Meeting | Dag Heward-Mills | Mampong, Ghana 2026",
    "viewers": 1,
    "since": "2026-12-12T19:06:04+00:00",
-   "views": 109
+   "views": 116
+  },
+  {
+   "id": "UC8DKNfwM7rdx1ZxN7JkoZ8g",
+   "name": "Let It Flow",
+   "video": "JPAsLQBJlBU",
+   "title": "Prophetic Blessings Over Your Life | Bishop Dag Heward-Mills LIVE",
+   "viewers": 1,
+   "since": "2026-12-12T23:46:27+00:00",
+   "views": 91
   },
   {
    "id": "UC4kZIrxs5mEBIfSkdz3cUXg",
@@ -27,7 +45,7 @@
    "title": "NON-STOP  PROPHETIC PRAYER & DECLARATIONS 🔥 Receive It Now | Dag Heward-Mills",
    "viewers": 1,
    "since": "2026-12-13T06:56:58+00:00",
-   "views": 5
+   "views": 10
   },
   {
    "id": "UCD5aPN9phbY_RUk21Sk1dSA",
@@ -45,7 +63,16 @@
    "title": "🔴 LIVE | Receive the Blessing! Non-Stop Prophetic Blessings with Bishop Dag Heward-Mills",
    "viewers": 1,
    "since": "2026-12-13T06:36:43+00:00",
-   "views": 0
+   "views": 1
+  },
+  {
+   "id": "UC0xnZ38a1-Aw8MdJmFK8lXg",
+   "name": "Dag Heward-Mills Português",
+   "video": "jfOvp5A1mcE",
+   "title": "Culto de Domingo do FLOW Ao Vivo | Dag Heward-Mills | Domingo, 13 de Dezembro de 2026",
+   "viewers": 1,
+   "since": "2026-12-13T08:44:47+00:00",
+   "views": 3
   }
  ],
  "ended": []
