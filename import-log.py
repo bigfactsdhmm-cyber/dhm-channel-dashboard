@@ -131,15 +131,19 @@ if "All channels" in wb.sheetnames:
             continue
         office.setdefault(str(r[ai]).strip().lower(), []).append(str(r[ci]).strip())
 try:
-    people = {k.lower(): v for k, v in json.load(open(os.path.expanduser("~/1000-channels/office-people.json"))).items() if "@" in k}
+    cfg = json.load(open(os.path.expanduser("~/1000-channels/office-people.json")))
 except Exception:
-    people = {}
-unnamed = iter(range(1, 1000))
+    cfg = {}
+people = {k.lower(): v for k, v in cfg.items() if "@" in k and isinstance(v, str)}
+own = {a.lower() for a in cfg.get("_own", [])}
+# Only channels from accounts that are not the office's own: they leave the main dashboard (tiles,
+# Newest, totals) and appear only on the Office channels tab, one group per account.
+unknown = iter(range(1, 1000))
 office_out = []
 for acct in sorted(office):
-    label = people.get(acct) or f"Account {next(unnamed)}"
-    office_out.append({"name": label, "channels": office[acct]})
-office_out.sort(key=lambda p: (p["name"].startswith("Account "), -len(p["channels"]), p["name"]))
+    if not own or acct in own:
+        continue
+    office_out.append({"name": people.get(acct) or f"Unknown {next(unknown)}", "channels": office[acct]})
 json.dump(office_out, open(os.path.join(HERE, "data/office.json"), "w"), indent=1, ensure_ascii=False)
 
 # Channels in other languages, from Grok's "Other languages" tab (channel, language, channel link, ...):

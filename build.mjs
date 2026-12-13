@@ -279,6 +279,18 @@ const channels = names.flatMap((name, i) => {
   }];
 });
 
+// Office channels: other people's channels (data/office.json from import-log.py) are taken off the
+// main dashboard (tiles, Newest, totals) and shown only on the Office channels tab, grouped by person.
+const officeGroups = (await readJson('./data/live/office.json', null) || await readJson('./data/office.json', []))
+  .filter(p => p && p.name && !/@/.test(p.name));
+const officeOf = new Map(officeGroups.flatMap(p => p.channels.map(x => [x.trim().toLowerCase(), p.name])));
+const officeChannels = [];
+for (let i = channels.length - 1; i >= 0; i--) {
+  const who = officeOf.get(channels[i].name.trim().toLowerCase());
+  if (who) officeChannels.unshift({ ...channels.splice(i, 1)[0], person: who });
+}
+const office = officeGroups.map(p => ({ name: p.name, channels: officeChannels.filter(c => c.person === p.name) })).filter(p => p.channels.length);
+
 // Categorised channels with no tile yet (kept for the build log; the page shows live channels only).
 const heldBy = new Map(Object.entries(held.channels).map(([n, why]) => [norm(n), why]));
 const inLog = new Set(order.map(norm));
@@ -296,7 +308,7 @@ const heldOnly = Object.entries(held.channels).filter(([n]) => !shown.has(n)).ma
 const grokKeys = new Set((grok.match(/youtube\.com\/(@[^\s/?]+|channel\/UC[\w-]{22})/g) || []).map(u => u.replace(/^youtube\.com\/(channel\/)?/, '').toLowerCase()));
 const keysOf = c => [c.id, (c.url.match(/@[^/?]+/) || [''])[0]].filter(Boolean).map(k => k.toLowerCase());
 const notInGrok = createdCount(grok) ? channels.filter(c => !keysOf(c).some(k => grokKeys.has(k))) : [];
-const createdTotal = Math.max(created + notInGrok.length, channels.length);
+const createdTotal = Math.max(created - officeChannels.length + notInGrok.length, channels.length);
 if (notInGrok.length) console.error(`  + ${notInGrok.length} channels not in Grok's list counted as created: ${notInGrok.map(c => c.name.trim()).join(', ')}`);
 // Most viewed videos, monetized channels and channel join dates (Most viewed videos / Monetization /
 // Newest channels tabs). data/live/ copies win, as above, for copies that keep their own data files.
@@ -336,9 +348,6 @@ for (const o of officialList) { const d = o.created || createdAt[o.id]; if (d) o
 const monConfirmed = (await readFile(new URL('./data/monetized-confirmed.txt', import.meta.url), 'utf8').catch(() => ''))
   .split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'))
   .map(name => channels.find(c => c.name.trim() === name)?.id || officialList.find(o => o.name.trim() === name)?.id).filter(Boolean);
-// Office channels tab: person -> channels (import-log.py; names only, no Gmail addresses)
-const office = (await readJson('./data/live/office.json', null) || await readJson('./data/office.json', []))
-  .filter(p => p && p.name && !/@/.test(p.name));
 const monetized = { checked: monet.checked, ids: [...new Set([...Object.keys(monet.seen || {}), ...monConfirmed])] };
 // "Verified channels" tab: YouTube's tick (verified.py), the hand-kept phone-verified list, and the
 // channels whose uploads Grok's sheet records as blocked by YouTube's phone check.
