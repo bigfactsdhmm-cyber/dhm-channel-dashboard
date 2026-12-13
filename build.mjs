@@ -240,10 +240,13 @@ const names = order.filter(name => {
   return false;
 });
 
+// channels Grok's sheet marks Skipped or "Channel removed" (import-log.py) are neither shown nor counted
+const notCounted = new Set((await readJson('./data/live/not-counted.json', null) || await readJson('./data/not-counted.json', [])));
 const channels = names.flatMap((name, i) => {
   const hit = cache.channels[name];
   if (!hit) { console.error(`  ! unresolved: ${name}`); return []; }
   if (hidden(hit)) { console.error(`  - hidden: ${name}`); return []; }
+  if (notCounted.has(name.trim()) || notCounted.has((hit.title || "").trim())) { console.error(`  - skipped or removed in Grok's sheet: ${name}`); return []; }
   const c = stats.get(hit.id);
   const api = apiStats[hit.id];
   const t = c?.snippet.thumbnails;
@@ -333,6 +336,9 @@ for (const o of officialList) { const d = o.created || createdAt[o.id]; if (d) o
 const monConfirmed = (await readFile(new URL('./data/monetized-confirmed.txt', import.meta.url), 'utf8').catch(() => ''))
   .split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'))
   .map(name => channels.find(c => c.name.trim() === name)?.id || officialList.find(o => o.name.trim() === name)?.id).filter(Boolean);
+// Office channels tab: person -> channels (import-log.py; names only, no Gmail addresses)
+const office = (await readJson('./data/live/office.json', null) || await readJson('./data/office.json', []))
+  .filter(p => p && p.name && !/@/.test(p.name));
 const monetized = { checked: monet.checked, ids: [...new Set([...Object.keys(monet.seen || {}), ...monConfirmed])] };
 // "Verified channels" tab: YouTube's tick (verified.py), the hand-kept phone-verified list, and the
 // channels whose uploads Grok's sheet records as blocked by YouTube's phone check.
@@ -351,7 +357,7 @@ const verified = {
   phoneCheck: Object.entries(held.channels).filter(([, why]) => why['phone check']).map(([name]) => name.trim()),
 };
 await writeFile(new URL('./channels.js', import.meta.url),
-  `window.CREATED = ${createdTotal};\nwindow.PLATFORMS = ${JSON.stringify(platformList)};\nwindow.OFFICIAL = ${JSON.stringify(officialList)};\nwindow.PENDING = [];\nwindow.VERIFIED = ${JSON.stringify(verified)};\nwindow.TOPVIDEOS = ${JSON.stringify(topVideos)};\nwindow.MONETIZED = ${JSON.stringify(monetized)};\nwindow.CATEGORIES = ${JSON.stringify(categories)};\nwindow.HELD = ${JSON.stringify(heldOnly)};\nwindow.UPDATED = ${JSON.stringify(new Date().toISOString())};\nwindow.LOG_UPDATED = ${JSON.stringify(held.updated || '')};\nwindow.CHANNELS = ${JSON.stringify(channels, null, 1)};\n`);
+  `window.CREATED = ${createdTotal};\nwindow.PLATFORMS = ${JSON.stringify(platformList)};\nwindow.OFFICIAL = ${JSON.stringify(officialList)};\nwindow.PENDING = [];\nwindow.VERIFIED = ${JSON.stringify(verified)};\nwindow.TOPVIDEOS = ${JSON.stringify(topVideos)};\nwindow.MONETIZED = ${JSON.stringify(monetized)};\nwindow.OFFICE = ${JSON.stringify(office)};\nwindow.CATEGORIES = ${JSON.stringify(categories)};\nwindow.HELD = ${JSON.stringify(heldOnly)};\nwindow.UPDATED = ${JSON.stringify(new Date().toISOString())};\nwindow.LOG_UPDATED = ${JSON.stringify(held.updated || '')};\nwindow.CHANNELS = ${JSON.stringify(channels, null, 1)};\n`);
 const waiting = new Set([...order, ...Object.keys(held.channels)].map(norm));
 const unfiled = [...categoryOf.keys()].filter(k => !channels.some(c => norm(c.name) === k) && !waiting.has(k));
 if (unfiled.length) console.error(`  ! categories.txt names not on the page: ${unfiled.join(', ')}`);

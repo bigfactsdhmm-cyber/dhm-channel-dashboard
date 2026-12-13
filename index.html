@@ -224,6 +224,7 @@
       <button data-view="Monetization" aria-pressed="false">Monetization</button>
       <button data-view="Verified channels" aria-pressed="false">Verified channels</button>
       <button data-view="Newest channels" aria-pressed="false">Newest channels</button>
+      <button data-view="Office channels" aria-pressed="false">Office channels</button>
     </div>
   </div>
   <div class="controls views" id="views" role="group" aria-label="Category" hidden></div>
@@ -290,7 +291,7 @@
   const tabFromHash = () => {
     const h = decodeURIComponent(location.hash.slice(1));
     if (!h) return null;
-    const all = ['official', 'all', 'Alternative Platforms', 'Fan channels', 'Verified channels', 'Most subscribers', 'Most viewed videos', 'Monetization', 'Newest channels', ...(window.CATEGORIES || [])];
+    const all = ['official', 'all', 'Alternative Platforms', 'Fan channels', 'Verified channels', 'Most subscribers', 'Most viewed videos', 'Monetization', 'Newest channels', 'Office channels', ...(window.CATEGORIES || [])];
     return all.find(v => slug(v) === h) || null;
   };
   if (!TV && tabFromHash()) view = tabFromHash();
@@ -441,7 +442,7 @@
       + head('YouTube grey tick', ticks.length, 'the badge next to the channel name') + ticks.map(tile).join('');
   };
   // Rankings tabs: Most subscribers, Most viewed videos, Monetization, Newest channels.
-  const TOPSUBS = 'Most subscribers', TOPVID = 'Most viewed videos', MONET = 'Monetization', NEW = 'Newest channels';
+  const TOPSUBS = 'Most subscribers', TOPVID = 'Most viewed videos', MONET = 'Monetization', NEW = 'Newest channels', OFFICE = 'Office channels';
   const everyone = () => {
     const offNames = new Set((window.OFFICIAL || []).map(o => o.name.trim().toLowerCase()));
     return [...(window.OFFICIAL || []).map(o => ({ ...o, official: true })),
@@ -508,6 +509,15 @@
       const list = everyone().filter(when).sort((a, b) => when(b).localeCompare(when(a)) || a.name.localeCompare(b.name)).slice(0, 50)
         .map(c => ({ ...c, note: c.addedOn ? `Added ${day(c.addedOn)}` : `Joined YouTube ${day(c.created)}`, noteClass: c.addedOn ? 'ok' : '' }));
       return head('Newest channels · latest 50', list.length, 'by the date added to the dashboard, or joined YouTube') + list.map(tile).join('');
+    },
+    [OFFICE]: tile => {
+      // Each person's name, then the channels they manage (Grok's sheet, "Account" column).
+      const byName = new Map(everyone().map(c => [c.name.trim().toLowerCase(), c]));
+      const people = (window.OFFICE || []).map(p => ({ ...p, list: p.channels.map(x => byName.get(x.trim().toLowerCase())).filter(Boolean)
+        .sort((a, b) => b.subs - a.subs) })).filter(p => p.list.length);
+      const total = people.reduce((a, p) => a + p.list.length, 0);
+      return statRow([[people.length, 'people'], [total, 'office channels']])
+        + people.map(p => `<h2 class="group part">${esc(p.name)}</h2>` + head('Channels managed', p.list.length) + p.list.map(tile).join('')).join('');
     },
   };
   const render = () => {

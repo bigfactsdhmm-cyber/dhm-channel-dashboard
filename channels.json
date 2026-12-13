@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-13T04:08:12.964Z",
- "data_updated": "2026-12-13T04:08:12.826Z",
+ "generated": "2026-12-13T05:47:34.530Z",
+ "data_updated": "2026-12-13T05:47:34.396Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 363,
-  "youtube_channels": 344,
-  "subscribers": 597001,
-  "views": 23765082,
-  "videos": 15984,
-  "videos_this_week": 720,
+  "channels": 361,
+  "youtube_channels": 342,
+  "subscribers": 596992,
+  "views": 23763806,
+  "videos": 15950,
+  "videos_this_week": 719,
   "videos_scheduled": 96
  },
  "channels": [
@@ -2187,18 +2187,6 @@
    "ministers": ""
   },
   {
-   "section": "FLOW Prayer Meeting channels",
-   "platform": "YouTube",
-   "name": "Fire on the Altar",
-   "url": "https://www.youtube.com/@FireontheAltar-j1m",
-   "subscribers": 6,
-   "views": 1231,
-   "videos": 11,
-   "videos_this_week": 1,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
    "section": "Fan channels",
    "platform": "YouTube",
    "name": "Charis TV",
@@ -2374,18 +2362,6 @@
    "subscribers": 0,
    "views": 78,
    "videos": 10,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Christian Gist channels",
-   "platform": "YouTube",
-   "name": "Global Pulse 24",
-   "url": "https://www.youtube.com/@GlobalPulse24-r4d",
-   "subscribers": 3,
-   "views": 45,
-   "videos": 23,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""

@@ -93,7 +93,7 @@ for ws, head in upload_sheets(wb):
 
 # Every channel, from the "All channels" tab (account, channel, channel link, …, status): a channel
 # link puts it on the dashboard even before its first upload.
-seen, channel_lines, phone_status = {}, [], {}
+seen, channel_lines, phone_status, not_counted = {}, [], {}, []
 if "All channels" in wb.sheetnames:
     ws = wb["All channels"]
     head = [str(x or "").strip().lower() for x in next(ws.iter_rows(max_row=1, values_only=True))]
@@ -104,7 +104,9 @@ if "All channels" in wb.sheetnames:
         name, link = r[ci], r[li]
         if vi is not None and name and vi < len(r) and r[vi]:
             phone_status[str(name).strip()] = str(r[vi]).strip()
-        if not name or not link or name in EXCLUDE or (si is not None and r[si] == "Skipped"):
+        if name and si is not None and r[si] in ("Skipped", "Channel removed"):
+            not_counted.append(str(name).strip())  # Grok skipped it, or YouTube removed it: not shown, not counted
+        if not name or not link or name in EXCLUDE or (si is not None and r[si] in ("Skipped", "Channel removed")):
             continue
         handle = re.search(r"youtube\.com/(@[\w.-]+|channel/[\w-]+)", str(link))
         if not handle:
@@ -113,6 +115,32 @@ if "All channels" in wb.sheetnames:
         key = name if name not in seen or seen[name] == handle.group(1) else f"{name} [{handle.group(1)}]"
         seen.setdefault(name, handle.group(1))
         channel_lines.append(f"{key}: https://www.youtube.com/{handle.group(1)}")
+
+# Office channels tab: who manages which channels, from the "Account" column of "All channels".
+# Gmail addresses never reach the website: ~/1000-channels/office-people.json (private, not on GitHub)
+# turns each account into the person's name; an account without a name shows as "Account N".
+office = {}
+if "All channels" in wb.sheetnames:
+    ws = wb["All channels"]
+    head = [str(x or "").strip().lower() for x in next(ws.iter_rows(max_row=1, values_only=True))]
+    ai, ci, si = col(head, "account"), col(head, "channel"), col(head, "status")
+    for r in ws.iter_rows(min_row=2, values_only=True):
+        if ai is None or ci is None or len(r) <= max(ai, ci) or not r[ai] or not r[ci]:
+            continue
+        if si is not None and si < len(r) and r[si] in ("Skipped", "Channel removed"):
+            continue
+        office.setdefault(str(r[ai]).strip().lower(), []).append(str(r[ci]).strip())
+try:
+    people = {k.lower(): v for k, v in json.load(open(os.path.expanduser("~/1000-channels/office-people.json"))).items() if "@" in k}
+except Exception:
+    people = {}
+unnamed = iter(range(1, 1000))
+office_out = []
+for acct in sorted(office):
+    label = people.get(acct) or f"Account {next(unnamed)}"
+    office_out.append({"name": label, "channels": office[acct]})
+office_out.sort(key=lambda p: (p["name"].startswith("Account "), -len(p["channels"]), p["name"]))
+json.dump(office_out, open(os.path.join(HERE, "data/office.json"), "w"), indent=1, ensure_ascii=False)
 
 # Channels in other languages, from Grok's "Other languages" tab (channel, language, channel link, ...):
 # they join the dashboard under "Other Languages" and count in every total.
@@ -130,6 +158,7 @@ if "Other languages" in wb.sheetnames:
             seen[name] = handle.group(1)
             channel_lines.append(f"{name}: https://www.youtube.com/{handle.group(1)}")
             other_langs.append(name)
+json.dump(not_counted, open(os.path.join(HERE, "data/not-counted.json"), "w"), indent=1, ensure_ascii=False)
 json.dump(other_langs, open(os.path.join(HERE, "data/other-languages.json"), "w"), indent=1, ensure_ascii=False)
 
 # Channels the user says are not on hold, whatever the log's "Held or blocked" tab still says.
