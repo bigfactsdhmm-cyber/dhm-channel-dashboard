@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-13T16:02:17.086Z",
- "data_updated": "2026-12-13T16:02:16.943Z",
+ "generated": "2026-12-13T16:34:09.849Z",
+ "data_updated": "2026-12-13T16:34:09.652Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 599846,
   "views": 23879820,
-  "videos": 16050,
-  "videos_this_week": 715,
-  "videos_scheduled": 71
+  "videos": 16051,
+  "videos_this_week": 714,
+  "videos_scheduled": 70
  },
  "channels": [
   {
@@ -694,7 +694,7 @@
    "subscribers": 4,
    "views": 2936,
    "videos": 34,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -993,9 +993,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 9,
    "views": 2749,
-   "videos": 54,
-   "videos_this_week": 10,
-   "scheduled": 7,
+   "videos": 55,
+   "videos_this_week": 11,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "subscribers": 34,
    "views": 9990,
    "videos": 63,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 3,
    "ministers": ""
   },
