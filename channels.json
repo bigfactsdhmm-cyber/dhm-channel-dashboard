@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-13T10:12:10.321Z",
- "data_updated": "2026-12-13T10:11:57.664Z",
+ "generated": "2026-12-13T10:17:44.953Z",
+ "data_updated": "2026-12-13T10:17:44.766Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 599845,
-  "views": 23876487,
-  "videos": 16023,
+  "views": 23876488,
+  "videos": 16024,
   "videos_this_week": 726,
   "videos_scheduled": 92
  },
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 254,
-   "views": 2537,
+   "views": 2538,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -645,8 +645,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 72,
    "views": 27566,
-   "videos": 40,
-   "videos_this_week": 9,
+   "videos": 41,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -1018,7 +1018,7 @@
    "subscribers": 19,
    "views": 5995,
    "videos": 49,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
