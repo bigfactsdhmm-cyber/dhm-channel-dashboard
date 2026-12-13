@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-13T14:30:32.415Z",
- "data_updated": "2026-12-13T14:30:32.222Z",
+ "generated": "2026-12-13T15:00:07.144Z",
+ "data_updated": "2026-12-13T15:00:06.963Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 599846,
   "views": 23879198,
-  "videos": 16038,
-  "videos_this_week": 718,
-  "videos_scheduled": 81
+  "videos": 16042,
+  "videos_this_week": 716,
+  "videos_scheduled": 77
  },
  "channels": [
   {
@@ -742,7 +742,7 @@
    "subscribers": 1140,
    "views": 6803,
    "videos": 46,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1126,7 +1126,7 @@
    "subscribers": 90,
    "views": 42997,
    "videos": 61,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1365,9 +1365,9 @@
    "url": "https://www.youtube.com/@MercyEndures",
    "subscribers": 5,
    "views": 2565,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 5,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1413,9 +1413,9 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 1845,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1425,9 +1425,9 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6451,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1569,9 +1569,9 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 11,
    "views": 5034,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
