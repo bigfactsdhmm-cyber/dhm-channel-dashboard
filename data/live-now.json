@@ -1,24 +1,33 @@
 {
- "checked": "2026-12-13T09:26:03.942197+00:00",
- "count": 8,
+ "checked": "2026-12-13T09:36:37.597386+00:00",
+ "count": 9,
  "live": [
-  {
-   "id": "UCQ2o9jf_qLY7cGWN2edzAbg",
-   "name": "Dag Heward-Mills En Français",
-   "video": "SWQjgs-SA1Y",
-   "title": "Dimanche FLOW avec Dag Heward-Mills | 13 DÉCEMBRE 2026",
-   "viewers": 4,
-   "since": "2026-12-13T08:44:47+00:00",
-   "views": 11
-  },
   {
    "id": "UCzm8gUnon7rqPhwuXs0C7tg",
    "name": "Dag Heward-Mills en Español",
    "video": "Eqrf3pc2Fxs",
    "title": "SERVICIO DOMINICAL CON DAG HEWARD-MILLS  | DOMINGO 13 DE DICIEMBRE DE 2026",
-   "viewers": 2,
+   "viewers": 5,
    "since": "2026-12-13T08:44:47+00:00",
-   "views": 4
+   "views": 8
+  },
+  {
+   "id": "UCQ2o9jf_qLY7cGWN2edzAbg",
+   "name": "Dag Heward-Mills En Français",
+   "video": "SWQjgs-SA1Y",
+   "title": "Dimanche FLOW avec Dag Heward-Mills | 13 DÉCEMBRE 2026",
+   "viewers": 3,
+   "since": "2026-12-13T08:44:47+00:00",
+   "views": 11
+  },
+  {
+   "id": "UCPX9bmZp9xCtGrOq1X_ybOA",
+   "name": "Dag Heward-Mills Xtra",
+   "video": "iLkyRz3oMSg",
+   "title": "🔴 24/7 LIVE | Non-Stop Prophetic Declarations & Powerful Prayers | Bishop Dag Heward-Mills",
+   "viewers": 1,
+   "since": "2026-12-13T09:17:29+00:00",
+   "views": 2
   },
   {
    "id": "UC14iQLfsHro95Hp5zBhpa9g",
@@ -72,7 +81,7 @@
    "title": "Culto de Domingo do FLOW Ao Vivo | Dag Heward-Mills | Domingo, 13 de Dezembro de 2026",
    "viewers": 1,
    "since": "2026-12-13T08:44:47+00:00",
-   "views": 3
+   "views": 5
   }
  ],
  "ended": []
