@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-13T07:27:20.200Z",
- "data_updated": "2026-12-13T07:27:20.066Z",
+ "generated": "2026-12-13T07:31:11.029Z",
+ "data_updated": "2026-12-13T07:31:10.887Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 361,
   "youtube_channels": 342,
   "subscribers": 596992,
-  "views": 23763807,
-  "videos": 15952,
-  "videos_this_week": 718,
+  "views": 23763808,
+  "videos": 15953,
+  "videos_this_week": 717,
   "videos_scheduled": 95
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5665,
+   "views": 5666,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 44415,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -4318,7 +4318,7 @@
    "subscribers": 40600,
    "views": 2341051,
    "videos": 1326,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },

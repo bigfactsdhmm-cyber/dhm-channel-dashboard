@@ -179,6 +179,15 @@
 
   /* Category chips, and section headings that stay pinned while you scroll their section. */
   .views { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px; }
+  /* Channels live now: far right of the category row, red, with a pulsing dot while anything is live */
+  .views .livebtn { margin-left: auto; background: #b3122e; color: #fff; border-color: rgba(255,255,255,.35); font-weight: 600; }
+  .views .livebtn[aria-pressed="true"] { background: #e0193c; }
+  .livebtn .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #fff; margin-right: 7px; vertical-align: 1px; }
+  .livebtn.on .dot { animation: livepulse 1.4s ease-in-out infinite; }
+  @keyframes livepulse { 50% { opacity: .25; } }
+  .tile.vid .live-tag { display: inline-block; background: #e0193c; color: #fff; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-right: 6px; }
+  .tile.vid.off { opacity: .7; }
+  @media (max-width: 560px) { .views .livebtn { margin-left: 0; order: -1; } }
   .views[hidden] { display: none; }
   .group {
     grid-column: 1 / -1; position: sticky; top: 0; z-index: 2;
@@ -294,7 +303,7 @@
   const tabFromHash = () => {
     const h = decodeURIComponent(location.hash.slice(1));
     if (!h) return null;
-    const all = ['official', 'all', 'Alternative Platforms', 'Fan channels', 'Verified channels', 'Most subscribers', 'Most viewed videos', 'Monetization', 'Newest channels', 'Office channels', ...(window.CATEGORIES || [])];
+    const all = ['official', 'all', 'Alternative Platforms', 'Fan channels', 'Verified channels', 'Most subscribers', 'Most viewed videos', 'Monetization', 'Newest channels', 'Office channels', 'Channels live now', ...(window.CATEGORIES || [])];
     return all.find(v => slug(v) === h) || null;
   };
   if (!TV && tabFromHash()) view = tabFromHash();
@@ -445,7 +454,7 @@
       + head('YouTube grey tick', ticks.length, 'the badge next to the channel name') + ticks.map(tile).join('');
   };
   // Rankings tabs: Most subscribers, Most viewed videos, Monetization, Newest channels.
-  const TOPSUBS = 'Most subscribers', TOPVID = 'Most viewed videos', MONET = 'Monetization', NEW = 'Newest channels', OFFICE = 'Office channels';
+  const TOPSUBS = 'Most subscribers', TOPVID = 'Most viewed videos', MONET = 'Monetization', NEW = 'Newest channels', OFFICE = 'Office channels', LIVE = 'Channels live now';
   const everyone = () => {
     const offNames = new Set((window.OFFICIAL || []).map(o => o.name.trim().toLowerCase()));
     return [...(window.OFFICIAL || []).map(o => ({ ...o, official: true })),
@@ -512,6 +521,24 @@
       const list = everyone().filter(when).sort((a, b) => when(b).localeCompare(when(a)) || a.name.localeCompare(b.name)).slice(0, 50)
         .map(c => ({ ...c, note: c.addedOn ? `Added ${day(c.addedOn)}` : `Joined YouTube ${day(c.created)}`, noteClass: c.addedOn ? 'ok' : '' }));
       return head('Newest channels · latest 50', list.length, 'by the date added to the dashboard, or joined YouTube') + list.map(tile).join('');
+    },
+    [LIVE]: () => {
+      // data/live-now.json, refreshed every few minutes by live-check.py on the office Mac and read
+      // straight from GitHub (below), so it is newer than the rest of the page.
+      const L = window.LIVENOW;
+      if (!L) return `<p class="lead">Checking which channels are live…</p>`;
+      const ago = t => { const m = Math.round((Date.now() - new Date(t)) / 60e3); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min`; };
+      const at = t => new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      const vt = (x, off) => `<a class="tile vid${off ? ' off' : ''}" href="https://www.youtube.com/watch?v=${esc(x.video)}" target="_blank" rel="noopener">
+        <img src="https://i.ytimg.com/vi/${esc(x.video)}/mqdefault${off ? '' : '_live'}.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <div><div class="name">${off ? '' : '<span class="live-tag">LIVE</span>'}${esc(x.title)}</div>
+        <div class="subs">${esc(x.name)}</div>
+        <div class="meta">${off ? `Went off at ${at(x.ended)} · was live from ${at(x.since)}` : `${x.viewers != null ? `${plural(x.viewers, 'viewer')} · ` : ''}live for ${ago(x.since)}`}</div></div></a>`;
+      const ended = L.ended || [];
+      return statRow([[L.count, 'channels live now', `checked ${at(L.checked)}`], [ended.length, 'went off', 'last 24 hours']])
+        + `<p class="lead">Every channel is checked every few minutes. Tap a stream to watch it on YouTube.</p>`
+        + head('Live now', L.live.length) + L.live.map(x => vt(x)).join('')
+        + (ended.length ? head('Went off', ended.length, 'last 24 hours', 'stream') + ended.map(x => vt(x, true)).join('') : '');
     },
     [OFFICE]: tile => {
       // Channels added by other people (not the office's own Gmail accounts), one group per person.
@@ -621,8 +648,10 @@
     const cats = window.CATEGORIES || [];
     if (!['all', 'grouped', 'official', ALT, OTHER, ...Object.keys(SPECIAL), ...cats].includes(view)) view = 'official';
     views.hidden = !cats.length;
+    const lv = (window.LIVENOW || {}).count;
     views.innerHTML = [['official', 'Official YouTube Channels'], [ALT, ALT], [OTHER, OTHER], ...cats.map(c => [c, c]), ['all', 'All channels']]
-      .map(([v, label]) => `<button data-view="${v}" aria-pressed="${v === view}">${label}</button>`).join('');
+      .map(([v, label]) => `<button data-view="${v}" aria-pressed="${v === view}">${label}</button>`).join('')
+      + `<button class="livebtn${lv ? ' on' : ''}" data-view="${LIVE}" aria-pressed="${view === LIVE}"><span class="dot"></span>Channels live now${lv == null ? '' : ` · ${n(lv)}`}</button>`;
     document.querySelectorAll('#ranks button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === view));
   };
   views.onclick = e => {
@@ -636,6 +665,19 @@
   render();
   loadOfficial();
   setInterval(loadOfficial, 15 * 60e3);
+
+  // Channels live now: live-check.py on the office Mac pushes live.json to the "live-status" branch
+  // every few minutes; GitHub serves it to any page. The button count and the tab follow it.
+  const LIVE_URL = 'https://raw.githubusercontent.com/bigfactsdhmm-cyber/dhm-channel-dashboard/live-status/live.json';
+  const loadLiveNow = () => fetch(`${LIVE_URL}?t=${Math.floor(Date.now() / 60e3)}`, { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : null).then(d => {
+      if (!d || !Array.isArray(d.live)) return;
+      const changed = JSON.stringify(d) !== JSON.stringify(window.LIVENOW);
+      window.LIVENOW = d;
+      if (changed) { drawViews(); if (view === LIVE) render(); }
+    }).catch(() => {});
+  loadLiveNow();
+  setInterval(loadLiveNow, 60e3);
 
   // Live numbers from /api/stats (a Netlify function; YouTube API + Rumble, cached 5 min). Patches
   // subscribers / views / videos on every tile and in the totals. Without it (opened from disk, or
