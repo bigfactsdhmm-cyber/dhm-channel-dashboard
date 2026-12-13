@@ -523,6 +523,7 @@
         .filter(Boolean).sort((a, b) => (b.subs || 0) - (a.subs || 0) || a.name.localeCompare(b.name)) })).filter(p => p.list.length);
       const all = people.flatMap(p => p.list);
       const sum = k => all.reduce((a, c) => a + (c[k] || 0), 0);
+      if (!people.length) return `<p class="lead">No office channels yet. Each person's channels will appear here once they have their own tab in Grok's sheet.</p>`;
       return statRow([[people.length, 'people'], [all.length, 'channels'], [all.filter(c => c.videos > 0).length, 'with videos'], [sum('subs'), 'subscribers']])
         + `<p class="lead">Channels added to Grok's sheet by other people. Each group is one Gmail account; until we know who it is, it is called Unknown. They are kept off the other tabs, but their channels, videos, views and subscribers are included in the totals at the top.</p>`
         + people.map(p => `<h2 class="group part">${esc(p.name)}</h2>` + head('Channels', p.list.length) + p.list.map(tile).join('')).join('');

@@ -135,13 +135,13 @@ try:
 except Exception:
     cfg = {}
 people = {k.lower(): v for k, v in cfg.items() if "@" in k and isinstance(v, str)}
-own = {a.lower() for a in cfg.get("_own", [])}
+office_accts = {a.lower() for a in cfg.get("_office", [])}
 # Only channels from accounts that are not the office's own: they leave the main dashboard (tiles,
 # Newest, totals) and appear only on the Office channels tab, one group per account.
 unknown = iter(range(1, 1000))
 office_out = []
 for acct in sorted(office):
-    if not own or acct in own:
+    if acct not in office_accts:
         continue
     office_out.append({"name": people.get(acct) or "Unknown", "channels": office[acct]})
 # several unnamed accounts: Unknown 1, Unknown 2, ...
