@@ -109,6 +109,42 @@ for cid, name in chans.items():
     elif old:
         ended.insert(0, {**old, "ended": now.isoformat()})
         notify(f"{name} went OFF (live since {datetime.fromisoformat(old['since']).astimezone():%H:%M})")
+# Total views of each live stream (everyone who has opened it, not just those watching now) and the
+# real start time, from the YouTube API (videos.list: 1 quota unit per 50 streams). Skipped quietly
+# when the API is unavailable (quota used up, no token).
+def api_details(ids):
+    import warnings
+    warnings.filterwarnings("ignore")
+    from google.oauth2.credentials import Credentials
+    from google.auth.transport.requests import Request
+    from googleapiclient.discovery import build
+    creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token.json"))
+    if not creds.valid:
+        creds.refresh(Request())
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    out = {}
+    for i in range(0, len(ids), 50):
+        for v in yt.videos().list(part="statistics,liveStreamingDetails", id=",".join(ids[i:i + 50])).execute().get("items", []):
+            d = v.get("liveStreamingDetails", {})
+            out[v["id"]] = {"views": int(v.get("statistics", {}).get("viewCount", 0) or 0),
+                            "viewers": int(d["concurrentViewers"]) if d.get("concurrentViewers") else None,
+                            "start": d.get("actualStartTime")}
+    return out
+
+
+try:
+    det = api_details([x["video"] for x in live]) if live else {}
+except Exception as e:
+    det = {}
+    print(f"  (stream totals not read: {str(e)[:80]})")
+for x in live:
+    d = det.get(x["video"])
+    if d:
+        x["views"] = d["views"]
+        if d["viewers"] is not None:
+            x["viewers"] = d["viewers"]
+        if d["start"]:
+            x["since"] = datetime.fromisoformat(d["start"].replace("Z", "+00:00")).isoformat()
 live.sort(key=lambda x: -(x.get("viewers") or 0))
 json.dump({"checked": now.isoformat(), "count": len(live), "live": live, "ended": ended[:40]},
           open(OUT, "w"), indent=1, ensure_ascii=False)
