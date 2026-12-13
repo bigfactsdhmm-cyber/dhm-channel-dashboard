@@ -34,6 +34,9 @@ def channels():
             # of the official channels only Dag Heward-Mills Xtra is followed live (the user's choice)
             if key == "OFFICIAL" and c.get("id") not in LIVE_OFFICIAL:
                 continue
+            # the Other Languages channels are not followed live either (the user's choice)
+            if isinstance(c, dict) and c.get("category") == "Other Languages":
+                continue
             if isinstance(c, dict) and re.fullmatch(r"UC[\w-]{22}", c.get("id") or ""):
                 out.setdefault(c["id"], c["name"].strip())
     return out
