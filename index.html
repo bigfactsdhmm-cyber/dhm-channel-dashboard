@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1c1a55">
+<meta name="theme-color" content="#0d1230">
 <title>Channels</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -30,17 +30,28 @@
     font: 400 16px/1.45 -apple-system, "SF Pro Text", var(--helvetica);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
-    background: #0e1230;
+    background: #0a0c1f;
   }
   /* Background gradient and soft out-of-focus orbs, like the reference photo. Fixed layers of plain
      gradients (no blur filter, no background-attachment: fixed), so scrolling never repaints them. */
   body::before, body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; transform: translateZ(0); }
-  body::before { background: radial-gradient(130% 95% at 15% -12%, #3d4fb8 0%, #2b2f86 30%, #1c1a55 58%, #0e1230 85%); }
+  /* Modern mesh gradient: dark base with large soft colour blobs (blue, violet, cyan, pink). */
+  body::before {
+    background:
+      radial-gradient(60% 55% at 12% 8%, rgba(59,91,255,.55), transparent 70%),
+      radial-gradient(50% 50% at 88% 12%, rgba(6,182,212,.38), transparent 70%),
+      radial-gradient(55% 60% at 78% 88%, rgba(124,58,237,.50), transparent 70%),
+      radial-gradient(45% 45% at 8% 92%, rgba(236,72,153,.28), transparent 70%),
+      radial-gradient(40% 35% at 50% 50%, rgba(37,99,235,.16), transparent 70%),
+      linear-gradient(160deg, #0d1230 0%, #0a0c1f 55%, #120b2a 100%);
+  }
+  /* Faint dot grid + fine film grain on top, fading out towards the bottom. */
   body::after {
     background:
-      radial-gradient(closest-side, rgba(56,214,214,.30), transparent) right -10vw top -16vw / 52vw 52vw no-repeat,
-      radial-gradient(closest-side, rgba(168,92,240,.38), transparent) left -12vw bottom -16vw / 48vw 48vw no-repeat,
-      radial-gradient(closest-side, rgba(236,84,150,.16), transparent) right -14vw bottom 8vh / 40vw 40vw no-repeat;
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+      radial-gradient(rgba(255,255,255,.10) 1px, transparent 1.4px) 0 0 / 26px 26px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,.55) 60%, rgba(0,0,0,.25) 100%);
+            mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,.55) 60%, rgba(0,0,0,.25) 100%);
   }
 
   header { position: relative; max-width: 1320px; margin: 0 auto clamp(30px, 4vw, 56px); text-align: center; }
@@ -198,7 +209,7 @@
     grid-column: 1 / -1; position: sticky; top: 0; z-index: 2;
     margin: 14px calc(-1 * var(--gap)) 0; padding: 12px var(--gap);
     font: 700 clamp(18px, 1.8vw, 24px)/1.2 var(--helvetica); letter-spacing: -.01em;
-    background: rgba(24,24,74,.95);
+    background: rgba(14,16,42,.95);
     border-bottom: 1px solid var(--edge);
   }
   .group:first-child { margin-top: 0; }
