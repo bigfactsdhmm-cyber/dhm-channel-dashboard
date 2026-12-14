@@ -8,8 +8,8 @@ window.MONETIZED = {"checked":"2026-12-14T08:59:59.318401+00:00","ids":["UCmpJUH
 window.OFFICE = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-14T19:56:28.289Z";
-window.LOG_UPDATED = "2026-12-14 19:32 Accra";
+window.UPDATED = "2026-12-14T20:11:23.103Z";
+window.LOG_UPDATED = "2026-12-14 20:07 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -1533,7 +1533,7 @@ window.CHANNELS = [
   "videos": 19,
   "views": 2118,
   "subs": 11,
-  "week": 3,
+  "week": 2,
   "added": 45,
   "scheduled": [
    "29 Sep 17:20",
@@ -2445,7 +2445,7 @@ window.CHANNELS = [
   "videos": 23,
   "views": 2539,
   "subs": 8,
-  "week": 6,
+  "week": 5,
   "added": 71,
   "scheduled": [
    "29 Sep 17:55, Short 29 Sep 12:55",
@@ -4124,6 +4124,7 @@ window.CHANNELS = [
    "4 Dec 18:10, Short 4 Dec 21:10",
    "5 Dec 15:50, Short 5 Dec 18:50",
    "11 Dec 14:35, Short 11 Dec 17:35",
+   "15 Dec 16:55, Short 15 Dec 19:55",
    "Short 19 Oct 15:04",
    "Short 14 Oct 12:05",
    "Short 13 Oct 12:05",
@@ -4180,10 +4181,10 @@ window.CHANNELS = [
   "name": "The Prayer Corner",
   "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
   "icon": "https://yt3.googleusercontent.com/Po0bVN1KMdcHUrut_1YrikTqdCJUjqfH4AihAmMkqAxRA8B8Za5ZcJH8kJL-st4YH4sG3elvfg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 30,
+  "videos": 31,
   "views": 23827,
   "subs": 94,
-  "week": 2,
+  "week": 3,
   "added": 118,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -4200,6 +4201,7 @@ window.CHANNELS = [
    "4 Dec 18:15, Short 4 Dec 21:15",
    "5 Dec 15:55, Short 5 Dec 18:55",
    "11 Dec 14:40, Short 11 Dec 17:40",
+   "15 Dec 17:05, Short 15 Dec 20:05",
    "Short 19 Oct 13:08",
    "Short 14 Oct 12:50",
    "Short 11 Oct 12:50",

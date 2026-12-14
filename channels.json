@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T19:56:28.418Z",
- "data_updated": "2026-12-14T19:56:28.289Z",
- "upload_log_updated": "2026-12-14 19:32 Accra",
+ "generated": "2026-12-14T20:11:23.242Z",
+ "data_updated": "2026-12-14T20:11:23.103Z",
+ "upload_log_updated": "2026-12-14 20:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600029,
   "views": 23750078,
-  "videos": 16148,
-  "videos_this_week": 728,
-  "videos_scheduled": 58
+  "videos": 16149,
+  "videos_this_week": 727,
+  "videos_scheduled": 62
  },
  "channels": [
   {
@@ -898,7 +898,7 @@
    "subscribers": 11,
    "views": 2118,
    "videos": 19,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1210,7 +1210,7 @@
    "subscribers": 8,
    "views": 2539,
    "videos": 23,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1751,7 +1751,7 @@
    "views": 2729,
    "videos": 30,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 94,
    "views": 23827,
-   "videos": 30,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 31,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
