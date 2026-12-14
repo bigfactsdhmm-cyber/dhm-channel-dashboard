@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T15:13:29.308Z",
- "data_updated": "2026-12-14T15:13:29.168Z",
+ "generated": "2026-12-14T15:44:15.890Z",
+ "data_updated": "2026-12-14T15:44:15.740Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600016,
   "views": 23739587,
-  "videos": 16103,
+  "videos": 16106,
   "videos_this_week": 704,
-  "videos_scheduled": 45
+  "videos_scheduled": 42
  },
  "channels": [
   {
@@ -1641,9 +1641,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 8442,
-   "videos": 68,
+   "videos": 69,
    "videos_this_week": 9,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 18,
    "views": 6832,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1809,9 +1809,9 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 42,
    "views": 9444,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
