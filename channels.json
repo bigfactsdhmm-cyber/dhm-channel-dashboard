@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T19:18:50.805Z",
- "data_updated": "2026-12-14T19:18:50.664Z",
- "upload_log_updated": "2026-12-14 17:42 Accra",
+ "generated": "2026-12-14T19:35:59.432Z",
+ "data_updated": "2026-12-14T19:35:59.299Z",
+ "upload_log_updated": "2026-12-14 19:32 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600029,
-  "views": 23750076,
-  "videos": 16146,
-  "videos_this_week": 727,
-  "videos_scheduled": 38
+  "views": 23750077,
+  "videos": 16147,
+  "videos_this_week": 728,
+  "videos_scheduled": 58
  },
  "channels": [
   {
@@ -164,7 +164,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1965,
+   "views": 1966,
    "videos": 199,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -623,7 +623,7 @@
    "views": 1860,
    "videos": 24,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -683,7 +683,7 @@
    "views": 12749,
    "videos": 26,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -815,7 +815,7 @@
    "views": 3243,
    "videos": 30,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1139,7 +1139,7 @@
    "views": 2622,
    "videos": 24,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1319,7 +1319,7 @@
    "views": 4936,
    "videos": 43,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1331,7 +1331,7 @@
    "views": 3579,
    "videos": 31,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1547,7 +1547,7 @@
    "views": 2551,
    "videos": 27,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1631,7 +1631,7 @@
    "views": 4024,
    "videos": 33,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2050,
-   "videos": 21,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 22,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 2709,
    "videos": 25,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
