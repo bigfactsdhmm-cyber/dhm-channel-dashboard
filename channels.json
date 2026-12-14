@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T09:34:34.982Z",
- "data_updated": "2026-12-14T09:34:34.795Z",
+ "generated": "2026-12-14T09:58:39.444Z",
+ "data_updated": "2026-12-14T09:58:39.288Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600004,
   "views": 23735312,
-  "videos": 16082,
-  "videos_this_week": 705,
+  "videos": 16083,
+  "videos_this_week": 707,
   "videos_scheduled": 55
  },
  "channels": [
@@ -58,7 +58,7 @@
    "subscribers": 27200,
    "views": 1770408,
    "videos": 1776,
-   "videos_this_week": 13,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -549,8 +549,8 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 316,
    "views": 73061,
-   "videos": 31,
-   "videos_this_week": 1,
+   "videos": 32,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
