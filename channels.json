@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T22:58:07.444Z",
- "data_updated": "2026-12-14T22:58:07.298Z",
+ "generated": "2026-12-14T23:30:26.128Z",
+ "data_updated": "2026-12-14T23:30:25.988Z",
  "upload_log_updated": "2026-12-14 20:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600150,
   "views": 23756391,
-  "videos": 16152,
-  "videos_this_week": 725,
+  "videos": 16156,
+  "videos_this_week": 726,
   "videos_scheduled": 62
  },
  "channels": [
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 133944,
-   "videos": 106,
+   "videos": 107,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
@@ -1209,8 +1209,8 @@
    "url": "https://www.youtube.com/@GraceWaveTV-u5j",
    "subscribers": 8,
    "views": 2541,
-   "videos": 23,
-   "videos_this_week": 4,
+   "videos": 24,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 82765,
-   "videos": 277,
+   "videos": 278,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
@@ -2097,7 +2097,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 15125,
-   "videos": 171,
+   "videos": 172,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
