@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T21:36:58.456Z",
- "data_updated": "2026-12-14T21:36:58.314Z",
+ "generated": "2026-12-14T22:26:05.425Z",
+ "data_updated": "2026-12-14T22:26:05.286Z",
  "upload_log_updated": "2026-12-14 20:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600150,
-  "views": 23756388,
-  "videos": 16149,
-  "videos_this_week": 722,
+  "views": 23756389,
+  "videos": 16150,
+  "videos_this_week": 723,
   "videos_scheduled": 62
  },
  "channels": [
@@ -164,7 +164,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1969,
+   "views": 1970,
    "videos": 199,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 28,
    "views": 7876,
-   "videos": 22,
-   "videos_this_week": 0,
+   "videos": 23,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
