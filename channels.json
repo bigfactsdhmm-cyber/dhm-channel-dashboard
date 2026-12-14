@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T23:30:26.128Z",
- "data_updated": "2026-12-14T23:30:25.988Z",
- "upload_log_updated": "2026-12-14 20:07 Accra",
+ "generated": "2026-12-14T23:45:44.015Z",
+ "data_updated": "2026-12-14T23:45:43.866Z",
+ "upload_log_updated": "2026-12-14 23:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600150,
   "views": 23756391,
-  "videos": 16156,
-  "videos_this_week": 726,
-  "videos_scheduled": 62
+  "videos": 16158,
+  "videos_this_week": 727,
+  "videos_scheduled": 82
  },
  "channels": [
   {
@@ -371,7 +371,7 @@
    "views": 437,
    "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -431,7 +431,7 @@
    "views": 1404,
    "videos": 25,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -443,7 +443,7 @@
    "views": 7876,
    "videos": 23,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -455,7 +455,7 @@
    "views": 133944,
    "videos": 107,
    "videos_this_week": 16,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 4712,
-   "videos": 65,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 66,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1211,7 +1211,7 @@
    "views": 2541,
    "videos": 24,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 82765,
    "videos": 278,
    "videos_this_week": 16,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2099,7 +2099,7 @@
    "views": 15125,
    "videos": 172,
    "videos_this_week": 16,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2230,
    "views": 34173,
-   "videos": 117,
+   "videos": 118,
    "videos_this_week": 17,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2207,7 +2207,7 @@
    "views": 939,
    "videos": 23,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
