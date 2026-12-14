@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T14:41:18.836Z",
- "data_updated": "2026-12-14T14:41:18.693Z",
+ "generated": "2026-12-14T15:13:29.308Z",
+ "data_updated": "2026-12-14T15:13:29.168Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600016,
   "views": 23739587,
-  "videos": 16096,
+  "videos": 16103,
   "videos_this_week": 704,
-  "videos_scheduled": 50
+  "videos_scheduled": 45
  },
  "channels": [
   {
@@ -513,9 +513,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 39396,
-   "videos": 77,
+   "videos": 78,
    "videos_this_week": 16,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 9211,
-   "videos": 96,
+   "videos": 97,
    "videos_this_week": 26,
    "scheduled": 2,
    "ministers": ""
@@ -1245,9 +1245,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 8,
    "views": 4266,
-   "videos": 68,
+   "videos": 69,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 38,
    "views": 10572,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 9,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1365,9 +1365,9 @@
    "url": "https://www.youtube.com/@MercyEndures",
    "subscribers": 5,
    "views": 2577,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 6,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1521,9 +1521,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 16,
    "views": 4827,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -3285,7 +3285,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 45393,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 22,
    "scheduled": 0,
    "ministers": ""
