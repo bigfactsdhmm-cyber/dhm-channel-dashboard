@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T18:09:11.293Z",
- "data_updated": "2026-12-14T18:09:11.158Z",
+ "generated": "2026-12-14T18:18:36.375Z",
+ "data_updated": "2026-12-14T18:18:36.246Z",
  "upload_log_updated": "2026-12-14 17:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600029,
   "views": 23750075,
-  "videos": 16115,
-  "videos_this_week": 711,
-  "videos_scheduled": 43
+  "videos": 16117,
+  "videos_this_week": 713,
+  "videos_scheduled": 41
  },
  "channels": [
   {
@@ -1317,8 +1317,8 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 14,
    "views": 4936,
-   "videos": 42,
-   "videos_this_week": 5,
+   "videos": 43,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1523,7 +1523,7 @@
    "views": 4833,
    "videos": 59,
    "videos_this_week": 8,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1641,9 +1641,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 8441,
-   "videos": 68,
-   "videos_this_week": 8,
-   "scheduled": 5,
+   "videos": 69,
+   "videos_this_week": 9,
+   "scheduled": 4,
    "ministers": ""
   },
   {
