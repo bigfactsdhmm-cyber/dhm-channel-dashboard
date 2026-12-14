@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T07:28:56.908Z",
- "data_updated": "2026-12-14T07:28:56.738Z",
+ "generated": "2026-12-14T09:02:19.455Z",
+ "data_updated": "2026-12-14T09:02:19.294Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 599856,
-  "views": 23882883,
-  "videos": 16071,
-  "videos_this_week": 706,
+  "views": 23882885,
+  "videos": 16072,
+  "videos_this_week": 705,
   "videos_scheduled": 55
  },
  "channels": [
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2538,
+   "views": 2540,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -694,7 +694,7 @@
    "subscribers": 4,
    "views": 2936,
    "videos": 34,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2181,7 +2181,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 23308,
-   "videos": 183,
+   "videos": 184,
    "videos_this_week": 20,
    "scheduled": 1,
    "ministers": ""
