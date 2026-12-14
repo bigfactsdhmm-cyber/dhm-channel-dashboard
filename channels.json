@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-14T14:09:30.491Z",
- "data_updated": "2026-12-14T14:09:30.346Z",
+ "generated": "2026-12-14T14:41:18.836Z",
+ "data_updated": "2026-12-14T14:41:18.693Z",
  "upload_log_updated": "2026-12-12 23:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600016,
   "views": 23739587,
-  "videos": 16092,
-  "videos_this_week": 705,
-  "videos_scheduled": 54
+  "videos": 16096,
+  "videos_this_week": 704,
+  "videos_scheduled": 50
  },
  "channels": [
   {
@@ -357,9 +357,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 33,
    "views": 9892,
-   "videos": 69,
+   "videos": 70,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -993,9 +993,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 9,
    "views": 2993,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 9,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 35,
    "views": 10015,
-   "videos": 63,
+   "videos": 64,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1066,7 +1066,7 @@
    "subscribers": 100,
    "views": 61233,
    "videos": 67,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1125,9 +1125,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 93,
    "views": 43966,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
