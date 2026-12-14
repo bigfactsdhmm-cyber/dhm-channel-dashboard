@@ -1,13 +1,13 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-14T13:34:14.752Z   Numbers refreshed: 2026-12-14T13:34:14.553Z   Upload log: 2026-12-12 23:55 Accra
+Generated: 2026-12-14T13:39:33.975Z   Numbers refreshed: 2026-12-14T13:39:33.819Z   Upload log: 2026-12-12 23:55 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 600,016
   Views: 23,739,587
   Videos on YouTube: 16,085
-  Videos posted in the last 7 days: 701
+  Videos posted in the last 7 days: 700
   Videos scheduled (go-live time still ahead): 54
 
 SECTIONS
@@ -19,7 +19,7 @@ SECTIONS
   Camps channels: 40 channels, 35 subscribers, 8,885 views, 22 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 574 views, 0 videos this week
   Christian Gist channels: 11 channels, 49 subscribers, 38,373 views, 0 videos this week
-  People channels: 14 channels, 19 subscribers, 14,147 views, 5 videos this week
+  People channels: 14 channels, 19 subscribers, 14,147 views, 4 videos this week
   Other Languages: 3 channels, 52,180 subscribers, 2,841,541 views, 15 videos this week
 
 TOP 10 BY SUBSCRIBERS
