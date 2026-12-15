@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T04:20:13.408Z",
- "data_updated": "2026-12-15T04:20:13.262Z",
+ "generated": "2026-12-15T04:49:57.340Z",
+ "data_updated": "2026-12-15T04:49:57.206Z",
  "upload_log_updated": "2026-12-15 03:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600032,
   "views": 23761643,
-  "videos": 16182,
-  "videos_this_week": 756,
+  "videos": 16184,
+  "videos_this_week": 758,
   "videos_scheduled": 121
  },
  "channels": [
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1572,
-   "videos": 36,
-   "videos_this_week": 2,
+   "videos": 37,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1977,8 +1977,8 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 0,
    "views": 629,
-   "videos": 12,
-   "videos_this_week": 0,
+   "videos": 13,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
