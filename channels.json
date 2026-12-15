@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T19:26:51.732Z",
- "data_updated": "2026-12-15T19:26:51.572Z",
+ "generated": "2026-12-15T19:56:52.634Z",
+ "data_updated": "2026-12-15T19:56:52.477Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600202,
   "views": 23785225,
-  "videos": 16279,
-  "videos_this_week": 757,
-  "videos_scheduled": 79
+  "videos": 16284,
+  "videos_this_week": 760,
+  "videos_scheduled": 74
  },
  "channels": [
   {
@@ -621,9 +621,9 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 5,
    "views": 1862,
-   "videos": 24,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 32,
    "views": 12768,
-   "videos": 26,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -730,7 +730,7 @@
    "subscribers": 17,
    "views": 3323,
    "videos": 21,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -1545,9 +1545,9 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 4,
    "views": 2554,
-   "videos": 28,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 29,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2054,
-   "videos": 22,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 23,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1751,7 +1751,7 @@
    "views": 2738,
    "videos": 30,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1906,7 +1906,7 @@
    "subscribers": 9,
    "views": 1853,
    "videos": 20,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
@@ -2073,8 +2073,8 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2712,
-   "videos": 25,
-   "videos_this_week": 5,
+   "videos": 26,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
