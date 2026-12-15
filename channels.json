@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T02:13:28.922Z",
- "data_updated": "2026-12-15T02:13:28.771Z",
+ "generated": "2026-12-15T02:43:23.064Z",
+ "data_updated": "2026-12-15T02:43:22.924Z",
  "upload_log_updated": "2026-12-15 00:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600032,
   "views": 23761643,
-  "videos": 16171,
-  "videos_this_week": 745,
+  "videos": 16174,
+  "videos_this_week": 748,
   "videos_scheduled": 90
  },
  "channels": [
@@ -1461,8 +1461,8 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4147,
-   "videos": 51,
-   "videos_this_week": 3,
+   "videos": 52,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1533,8 +1533,8 @@
    "url": "https://www.youtube.com/@SaltandLightTV-e8t",
    "subscribers": 9,
    "views": 1070,
-   "videos": 34,
-   "videos_this_week": 1,
+   "videos": 35,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1605,8 +1605,8 @@
    "url": "https://www.youtube.com/@SwordoftheSpirit-d5g",
    "subscribers": 4,
    "views": 1080,
-   "videos": 25,
-   "videos_this_week": 0,
+   "videos": 26,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
