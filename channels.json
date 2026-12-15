@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T00:05:46.149Z",
- "data_updated": "2026-12-15T00:05:46.011Z",
+ "generated": "2026-12-15T00:31:30.351Z",
+ "data_updated": "2026-12-15T00:31:30.207Z",
  "upload_log_updated": "2026-12-14 23:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600150,
   "views": 23756391,
-  "videos": 16158,
-  "videos_this_week": 727,
+  "videos": 16163,
+  "videos_this_week": 729,
   "videos_scheduled": 82
  },
  "channels": [
@@ -381,8 +381,8 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1140,
    "views": 12841,
-   "videos": 65,
-   "videos_this_week": 14,
+   "videos": 66,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 2984,
-   "videos": 17,
-   "videos_this_week": 2,
+   "videos": 18,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2025,7 +2025,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 11244,
-   "videos": 120,
+   "videos": 121,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 14900,
-   "videos": 179,
+   "videos": 180,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -2181,7 +2181,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 24083,
-   "videos": 185,
+   "videos": 186,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
