@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T02:43:23.064Z",
- "data_updated": "2026-12-15T02:43:22.924Z",
- "upload_log_updated": "2026-12-15 00:37 Accra",
+ "generated": "2026-12-15T03:12:00.800Z",
+ "data_updated": "2026-12-15T03:12:00.659Z",
+ "upload_log_updated": "2026-12-15 03:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600032,
   "views": 23761643,
-  "videos": 16174,
-  "videos_this_week": 748,
-  "videos_scheduled": 90
+  "videos": 16178,
+  "videos_this_week": 752,
+  "videos_scheduled": 121
  },
  "channels": [
   {
@@ -719,7 +719,7 @@
    "views": 3870,
    "videos": 35,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 62662,
    "videos": 38,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -959,7 +959,7 @@
    "views": 3783,
    "videos": 38,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3242,
-   "videos": 25,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 26,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1007,7 +1007,7 @@
    "views": 1256,
    "videos": 21,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1031,7 +1031,7 @@
    "views": 7744,
    "videos": 58,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1161,9 +1161,9 @@
    "url": "https://www.youtube.com/@FruitoftheSpiritTV-s1y",
    "subscribers": 17,
    "views": 5852,
-   "videos": 36,
-   "videos_this_week": 0,
-   "scheduled": 0,
+   "videos": 37,
+   "videos_this_week": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1379,7 +1379,7 @@
    "views": 61160,
    "videos": 34,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1463,7 +1463,7 @@
    "views": 4147,
    "videos": 52,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1499,7 +1499,7 @@
    "views": 18157,
    "videos": 62,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1535,7 +1535,7 @@
    "views": 1070,
    "videos": 35,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1607,7 +1607,7 @@
    "views": 1080,
    "videos": 26,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1653,9 +1653,9 @@
    "url": "https://www.youtube.com/@TheBurningBush-k9w",
    "subscribers": 6,
    "views": 3603,
-   "videos": 36,
-   "videos_this_week": 0,
-   "scheduled": 0,
+   "videos": 37,
+   "videos_this_week": 1,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1679,7 +1679,7 @@
    "views": 5949,
    "videos": 46,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1701,9 +1701,9 @@
    "url": "https://www.youtube.com/@TheGreatCommission-n2s",
    "subscribers": 18,
    "views": 5455,
-   "videos": 36,
-   "videos_this_week": 0,
-   "scheduled": 0,
+   "videos": 37,
+   "videos_this_week": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1859,7 +1859,7 @@
    "views": 3216,
    "videos": 60,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
