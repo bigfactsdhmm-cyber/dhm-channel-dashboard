@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T13:44:00.817Z",
- "data_updated": "2026-12-15T13:44:00.624Z",
+ "generated": "2026-12-15T14:05:57.324Z",
+ "data_updated": "2026-12-15T14:05:57.175Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600162,
   "views": 23775375,
-  "videos": 16237,
-  "videos_this_week": 776,
-  "videos_scheduled": 106
+  "videos": 16248,
+  "videos_this_week": 774,
+  "videos_scheduled": 103
  },
  "channels": [
   {
@@ -370,7 +370,7 @@
    "subscribers": 1,
    "views": 437,
    "videos": 22,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1140,
    "views": 13536,
-   "videos": 69,
+   "videos": 70,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -405,7 +405,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 13289,
-   "videos": 74,
+   "videos": 75,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -513,9 +513,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 39765,
-   "videos": 78,
+   "videos": 79,
    "videos_this_week": 16,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -598,7 +598,7 @@
    "subscribers": 2,
    "views": 1715,
    "videos": 20,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -633,7 +633,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1500,
    "views": 53499,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -741,8 +741,8 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1140,
    "views": 6870,
-   "videos": 51,
-   "videos_this_week": 10,
+   "videos": 52,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 5,
    "views": 2335,
    "videos": 23,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1521,9 +1521,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 17,
    "views": 5186,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1641,9 +1641,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 8564,
-   "videos": 69,
+   "videos": 70,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2025,7 +2025,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 11327,
-   "videos": 123,
+   "videos": 124,
    "videos_this_week": 17,
    "scheduled": 0,
    "ministers": ""
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 15142,
-   "videos": 183,
+   "videos": 184,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -2181,7 +2181,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 24281,
-   "videos": 188,
+   "videos": 189,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -2998,7 +2998,7 @@
    "subscribers": 1,
    "views": 67,
    "videos": 5,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3309,8 +3309,8 @@
    "url": "https://www.youtube.com/@daghewardmillsleadership",
    "subscribers": 1120,
    "views": 5359,
-   "videos": 55,
-   "videos_this_week": 2,
+   "videos": 56,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
