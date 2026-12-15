@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T03:22:40.369Z",
- "data_updated": "2026-12-15T03:22:40.239Z",
+ "generated": "2026-12-15T04:20:13.408Z",
+ "data_updated": "2026-12-15T04:20:13.262Z",
  "upload_log_updated": "2026-12-15 03:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600032,
   "views": 23761643,
-  "videos": 16178,
-  "videos_this_week": 752,
+  "videos": 16182,
+  "videos_this_week": 756,
   "videos_scheduled": 121
  },
  "channels": [
@@ -861,8 +861,8 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 4,
    "views": 823,
-   "videos": 17,
-   "videos_this_week": 3,
+   "videos": 18,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -873,8 +873,8 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 97,
    "views": 23791,
-   "videos": 23,
-   "videos_this_week": 2,
+   "videos": 24,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 41,
    "views": 11450,
-   "videos": 31,
-   "videos_this_week": 3,
+   "videos": 32,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 3141,
-   "videos": 26,
-   "videos_this_week": 5,
+   "videos": 27,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
