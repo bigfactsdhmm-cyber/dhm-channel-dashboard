@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T08:30:51.524Z",
- "data_updated": "2026-12-15T08:30:51.359Z",
+ "generated": "2026-12-15T09:00:54.230Z",
+ "data_updated": "2026-12-15T09:00:54.068Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600157,
-  "views": 23765670,
-  "videos": 16210,
-  "videos_this_week": 767,
-  "videos_scheduled": 140
+  "views": 23765673,
+  "videos": 16215,
+  "videos_this_week": 765,
+  "videos_scheduled": 134
  },
  "channels": [
   {
@@ -212,7 +212,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 621,
-   "views": 48006,
+   "views": 48007,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2540,
+   "views": 2542,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -563,7 +563,7 @@
    "views": 9327,
    "videos": 99,
    "videos_this_week": 26,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 4,
    "views": 2941,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3246,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 4712,
-   "videos": 66,
+   "videos": 67,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1593,9 +1593,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 12,
    "views": 3304,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 7,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 12,
    "views": 4024,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -4330,7 +4330,7 @@
    "subscribers": 40600,
    "views": 2342047,
    "videos": 1329,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4342,7 +4342,7 @@
    "subscribers": 4990,
    "views": 167897,
    "videos": 503,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
