@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T15:45:08.558Z",
- "data_updated": "2026-12-15T15:45:08.382Z",
+ "generated": "2026-12-15T16:22:03.383Z",
+ "data_updated": "2026-12-15T16:22:03.154Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600162,
   "views": 23775376,
-  "videos": 16253,
-  "videos_this_week": 749,
-  "videos_scheduled": 101
+  "videos": 16257,
+  "videos_this_week": 745,
+  "videos_scheduled": 98
  },
  "channels": [
   {
@@ -57,7 +57,7 @@
    "url": "https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w",
    "subscribers": 27300,
    "views": 1779495,
-   "videos": 1780,
+   "videos": 1781,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -466,7 +466,7 @@
    "subscribers": 13,
    "views": 6791,
    "videos": 34,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -514,7 +514,7 @@
    "subscribers": 71,
    "views": 39765,
    "videos": 79,
-   "videos_this_week": 16,
+   "videos_this_week": 14,
    "scheduled": 3,
    "ministers": ""
   },
@@ -694,7 +694,7 @@
    "subscribers": 4,
    "views": 2941,
    "videos": 37,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1137,9 +1137,9 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 6,
    "views": 2622,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1317,9 +1317,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 15,
    "views": 4998,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1329,9 +1329,9 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 6,
    "views": 3588,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
