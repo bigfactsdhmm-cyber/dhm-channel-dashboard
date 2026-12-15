@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T11:34:30.678Z",
- "data_updated": "2026-12-15T11:34:30.473Z",
+ "generated": "2026-12-15T12:04:47.869Z",
+ "data_updated": "2026-12-15T12:04:47.273Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600162,
   "views": 23775375,
-  "videos": 16227,
-  "videos_this_week": 778,
-  "videos_scheduled": 118
+  "videos": 16230,
+  "videos_this_week": 783,
+  "videos_scheduled": 113
  },
  "channels": [
   {
@@ -57,7 +57,7 @@
    "url": "https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w",
    "subscribers": 27300,
    "views": 1779495,
-   "videos": 1782,
+   "videos": 1780,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 4,
    "views": 2941,
-   "videos": 36,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 37,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3246,
-   "videos": 30,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 31,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 4712,
-   "videos": 66,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 67,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1593,9 +1593,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 12,
    "views": 3304,
-   "videos": 26,
-   "videos_this_week": 7,
-   "scheduled": 3,
+   "videos": 27,
+   "videos_this_week": 8,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 12,
    "views": 4025,
-   "videos": 33,
-   "videos_this_week": 6,
-   "scheduled": 1,
+   "videos": 34,
+   "videos_this_week": 7,
+   "scheduled": 0,
    "ministers": ""
   },
   {
