@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T09:43:32.514Z",
- "data_updated": "2026-12-15T09:43:32.360Z",
+ "generated": "2026-12-15T10:03:21.956Z",
+ "data_updated": "2026-12-15T10:03:21.810Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600162,
-  "views": 23775374,
-  "videos": 16209,
+  "views": 23775375,
+  "videos": 16210,
   "videos_this_week": 769,
-  "videos_scheduled": 132
+  "videos_scheduled": 131
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2542,
+   "views": 2543,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2025,9 +2025,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 11327,
-   "videos": 122,
+   "videos": 123,
    "videos_this_week": 17,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
