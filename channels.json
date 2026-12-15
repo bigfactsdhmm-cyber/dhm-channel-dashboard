@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T10:33:28.176Z",
- "data_updated": "2026-12-15T10:33:28.023Z",
+ "generated": "2026-12-15T11:03:58.272Z",
+ "data_updated": "2026-12-15T11:03:58.134Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600162,
   "views": 23775375,
-  "videos": 16211,
-  "videos_this_week": 769,
-  "videos_scheduled": 129
+  "videos": 16218,
+  "videos_this_week": 775,
+  "videos_scheduled": 123
  },
  "channels": [
   {
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
    "subscribers": 1,
    "views": 437,
-   "videos": 21,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 22,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -429,9 +429,9 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 2,
    "views": 1405,
-   "videos": 25,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 26,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -441,9 +441,9 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 27,
    "views": 7880,
-   "videos": 23,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 24,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -453,9 +453,9 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 134238,
-   "videos": 107,
+   "videos": 108,
    "videos_this_week": 17,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -921,9 +921,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 3141,
-   "videos": 27,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 28,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2001,9 +2001,9 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 3487,
-   "videos": 25,
-   "videos_this_week": 3,
-   "scheduled": 3,
+   "videos": 26,
+   "videos_this_week": 4,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2205,8 +2205,8 @@
    "url": "https://www.youtube.com/@CharisTV_",
    "subscribers": 11,
    "views": 940,
-   "videos": 23,
-   "videos_this_week": 1,
+   "videos": 24,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
