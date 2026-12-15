@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T04:49:57.340Z",
- "data_updated": "2026-12-15T04:49:57.206Z",
+ "generated": "2026-12-15T05:22:10.883Z",
+ "data_updated": "2026-12-15T05:22:10.743Z",
  "upload_log_updated": "2026-12-15 03:07 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600032,
   "views": 23761643,
-  "videos": 16184,
-  "videos_this_week": 758,
+  "videos": 16189,
+  "videos_this_week": 763,
   "videos_scheduled": 121
  },
  "channels": [
@@ -465,8 +465,8 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 13,
    "views": 6790,
-   "videos": 33,
-   "videos_this_week": 4,
+   "videos": 34,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 4,
    "views": 2941,
-   "videos": 35,
-   "videos_this_week": 5,
+   "videos": 36,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1788,
-   "videos": 23,
-   "videos_this_week": 2,
+   "videos": 24,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -789,8 +789,8 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 33,
    "views": 2647,
-   "videos": 23,
-   "videos_this_week": 2,
+   "videos": 24,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1593,8 +1593,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 12,
    "views": 3303,
-   "videos": 25,
-   "videos_this_week": 6,
+   "videos": 26,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
