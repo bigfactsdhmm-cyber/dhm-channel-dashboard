@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-15T22:00:12.748Z",
- "data_updated": "2026-12-15T22:00:12.572Z",
+ "generated": "2026-12-15T22:30:50.050Z",
+ "data_updated": "2026-12-15T22:30:49.848Z",
  "upload_log_updated": "2026-12-15 05:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600211,
   "views": 23804685,
-  "videos": 16287,
-  "videos_this_week": 767,
+  "videos": 16288,
+  "videos_this_week": 768,
   "videos_scheduled": 73
  },
  "channels": [
@@ -598,7 +598,7 @@
    "subscribers": 2,
    "views": 1715,
    "videos": 20,
-   "videos_this_week": 2,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -4341,7 +4341,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 167990,
-   "videos": 503,
+   "videos": 504,
    "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
