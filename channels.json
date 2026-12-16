@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T12:58:24.291Z",
- "data_updated": "2026-12-16T12:58:24.137Z",
+ "generated": "2026-12-16T13:17:35.992Z",
+ "data_updated": "2026-12-16T13:17:35.845Z",
  "upload_log_updated": "2026-12-16 12:53 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23823936,
-  "videos": 16435,
-  "videos_this_week": 874,
-  "videos_scheduled": 211
+  "videos": 16440,
+  "videos_this_week": 873,
+  "videos_scheduled": 208
  },
  "channels": [
   {
@@ -419,7 +419,7 @@
    "views": 3743,
    "videos": 40,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -489,9 +489,9 @@
    "url": "https://www.youtube.com/@ImpactWorld-o1f",
    "subscribers": 85,
    "views": 29573,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -514,7 +514,7 @@
    "subscribers": 71,
    "views": 39918,
    "videos": 79,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 9796,
-   "videos": 103,
+   "videos": 104,
    "videos_this_week": 26,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -598,7 +598,7 @@
    "subscribers": 2,
    "views": 1715,
    "videos": 22,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -789,8 +789,8 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 33,
    "views": 2660,
-   "videos": 26,
-   "videos_this_week": 2,
+   "videos": 27,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -861,8 +861,8 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 4,
    "views": 828,
-   "videos": 19,
-   "videos_this_week": 4,
+   "videos": 20,
+   "videos_this_week": 5,
    "scheduled": 3,
    "ministers": ""
   },
@@ -898,7 +898,7 @@
    "subscribers": 11,
    "views": 2264,
    "videos": 20,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 1,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1005,8 +1005,8 @@
    "url": "https://www.youtube.com/@ChosenGeneration-w2x",
    "subscribers": 9,
    "views": 1260,
-   "videos": 22,
-   "videos_this_week": 1,
+   "videos": 23,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1366,7 +1366,7 @@
    "subscribers": 5,
    "views": 2578,
    "videos": 52,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
