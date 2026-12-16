@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T13:17:35.992Z",
- "data_updated": "2026-12-16T13:17:35.845Z",
+ "generated": "2026-12-16T13:25:13.845Z",
+ "data_updated": "2026-12-16T13:25:13.718Z",
  "upload_log_updated": "2026-12-16 12:53 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600246,
-  "views": 23823936,
-  "videos": 16440,
-  "videos_this_week": 873,
-  "videos_scheduled": 208
+  "views": 23823937,
+  "videos": 16441,
+  "videos_this_week": 872,
+  "videos_scheduled": 206
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5678,
+   "views": 5679,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -418,7 +418,7 @@
    "subscribers": 11,
    "views": 3743,
    "videos": 40,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -995,7 +995,7 @@
    "views": 3266,
    "videos": 58,
    "videos_this_week": 11,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1677,9 +1677,9 @@
    "url": "https://www.youtube.com/@TheFaithWalk-p5z",
    "subscribers": 31,
    "views": 5954,
-   "videos": 47,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 48,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1954,7 +1954,7 @@
    "subscribers": 4,
    "views": 1887,
    "videos": 18,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
