@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T20:09:44.270Z",
- "data_updated": "2026-12-16T20:09:43.904Z",
+ "generated": "2026-12-16T20:15:24.203Z",
+ "data_updated": "2026-12-16T20:15:23.615Z",
  "upload_log_updated": "2026-12-16 20:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600262,
-  "views": 23841404,
+  "views": 23841405,
   "videos": 16513,
   "videos_this_week": 909,
-  "videos_scheduled": 187
+  "videos_scheduled": 185
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5680,
+   "views": 5681,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -899,7 +899,7 @@
    "views": 2284,
    "videos": 20,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1163,7 +1163,7 @@
    "views": 5856,
    "videos": 37,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
