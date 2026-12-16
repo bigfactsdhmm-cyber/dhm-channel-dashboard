@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T14:03:28.691Z",
- "data_updated": "2026-12-16T14:03:28.548Z",
+ "generated": "2026-12-16T14:28:08.572Z",
+ "data_updated": "2026-12-16T14:28:08.446Z",
  "upload_log_updated": "2026-12-16 12:53 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23829308,
-  "videos": 16427,
-  "videos_this_week": 870,
-  "videos_scheduled": 201
+  "videos": 16440,
+  "videos_this_week": 873,
+  "videos_scheduled": 197
  },
  "channels": [
   {
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1140,
    "views": 15323,
-   "videos": 73,
+   "videos": 74,
    "videos_this_week": 19,
    "scheduled": 4,
    "ministers": ""
@@ -405,7 +405,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 13418,
-   "videos": 77,
+   "videos": 78,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
@@ -465,9 +465,9 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 13,
    "views": 6808,
-   "videos": 34,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 35,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -633,7 +633,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1500,
    "views": 53877,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -705,9 +705,9 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 30,
    "views": 7527,
-   "videos": 34,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 35,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -741,8 +741,8 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1150,
    "views": 7762,
-   "videos": 54,
-   "videos_this_week": 13,
+   "videos": 55,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 4807,
-   "videos": 70,
-   "videos_this_week": 7,
+   "videos": 71,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1414,7 +1414,7 @@
    "subscribers": 8,
    "views": 1866,
    "videos": 40,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1522,7 +1522,7 @@
    "subscribers": 17,
    "views": 5498,
    "videos": 63,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1941,9 +1941,9 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 10,
    "views": 4926,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 11,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2025,7 +2025,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 11618,
-   "videos": 127,
+   "videos": 128,
    "videos_this_week": 20,
    "scheduled": 3,
    "ministers": ""
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 16538,
-   "videos": 187,
+   "videos": 188,
    "videos_this_week": 25,
    "scheduled": 4,
    "ministers": ""
@@ -2181,9 +2181,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 24624,
-   "videos": 193,
+   "videos": 194,
    "videos_this_week": 24,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -3297,7 +3297,7 @@
    "url": "https://www.youtube.com/@DagChurchGrowthChannel",
    "subscribers": 1360,
    "views": 19897,
-   "videos": 62,
+   "videos": 63,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
@@ -3309,8 +3309,8 @@
    "url": "https://www.youtube.com/@daghewardmillsleadership",
    "subscribers": 1120,
    "views": 5560,
-   "videos": 58,
-   "videos_this_week": 5,
+   "videos": 59,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
