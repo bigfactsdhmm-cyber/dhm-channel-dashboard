@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T20:20:58.253Z",
- "data_updated": "2026-12-16T20:20:57.971Z",
+ "generated": "2026-12-16T21:10:26.444Z",
+ "data_updated": "2026-12-16T21:10:26.298Z",
  "upload_log_updated": "2026-12-16 20:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600262,
   "views": 23841405,
-  "videos": 16515,
-  "videos_this_week": 910,
-  "videos_scheduled": 185
+  "videos": 16517,
+  "videos_this_week": 912,
+  "videos_scheduled": 183
  },
  "channels": [
   {
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3243,
-   "videos": 27,
-   "videos_this_week": 4,
-   "scheduled": 3,
+   "videos": 28,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1593,9 +1593,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 12,
    "views": 3456,
-   "videos": 28,
-   "videos_this_week": 7,
-   "scheduled": 3,
+   "videos": 29,
+   "videos_this_week": 8,
+   "scheduled": 2,
    "ministers": ""
   },
   {
