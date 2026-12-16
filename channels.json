@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T06:03:41.504Z",
- "data_updated": "2026-12-16T06:03:41.339Z",
+ "generated": "2026-12-16T06:25:27.585Z",
+ "data_updated": "2026-12-16T06:25:27.439Z",
  "upload_log_updated": "2026-12-16 05:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600222,
-  "views": 23820185,
-  "videos": 16335,
+  "views": 23820186,
+  "videos": 16338,
   "videos_this_week": 814,
-  "videos_scheduled": 167
+  "videos_scheduled": 166
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5677,
+   "views": 5678,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1140,
    "views": 14659,
-   "videos": 71,
+   "videos": 72,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 9796,
-   "videos": 101,
+   "videos": 102,
    "videos_this_week": 27,
    "scheduled": 2,
    "ministers": ""
@@ -1859,7 +1859,7 @@
    "views": 3222,
    "videos": 60,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 16214,
-   "videos": 185,
+   "videos": 186,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
