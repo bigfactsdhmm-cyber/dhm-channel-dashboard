@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T09:58:50.937Z",
- "data_updated": "2026-12-16T09:58:50.763Z",
+ "generated": "2026-12-16T10:06:33.321Z",
+ "data_updated": "2026-12-16T10:06:33.150Z",
  "upload_log_updated": "2026-12-16 09:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,8 +10,8 @@
   "subscribers": 600246,
   "views": 23823935,
   "videos": 16396,
-  "videos_this_week": 849,
-  "videos_scheduled": 205
+  "videos_this_week": 848,
+  "videos_scheduled": 204
  },
  "channels": [
   {
@@ -118,7 +118,7 @@
    "subscribers": 2850,
    "views": 109025,
    "videos": 61,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -959,7 +959,7 @@
    "views": 3789,
    "videos": 41,
    "videos_this_week": 7,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
