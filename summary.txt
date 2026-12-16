@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-16T13:25:13.845Z   Numbers refreshed: 2026-12-16T13:25:13.718Z   Upload log: 2026-12-16 12:53 Accra
+Generated: 2026-12-16T14:03:28.691Z   Numbers refreshed: 2026-12-16T14:03:28.548Z   Upload log: 2026-12-16 12:53 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 600,246
-  Views: 23,823,937
-  Videos on YouTube: 16,441
-  Videos posted in the last 7 days: 872
-  Videos scheduled (go-live time still ahead): 206
+  Views: 23,829,308
+  Videos on YouTube: 16,427
+  Videos posted in the last 7 days: 870
+  Videos scheduled (go-live time still ahead): 201
 
 SECTIONS
-  Official YouTube channels: 9 channels, 492,930 subscribers, 18,882,521 views, 47 videos this week
-  Alternative Platforms: 19 channels, 2,315 subscribers, 88,912 views, 0 videos this week
-  Fan channels: 226 channels, 49,365 subscribers, 1,779,278 views, 702 videos this week
-  Men of God channels: 12 channels, 306 subscribers, 103,704 views, 30 videos this week
-  FLOW Prayer Meeting channels: 25 channels, 3,039 subscribers, 63,794 views, 64 videos this week
-  Camps channels: 40 channels, 35 subscribers, 8,926 views, 12 videos this week
+  Official YouTube channels: 9 channels, 492,930 subscribers, 18,884,914 views, 49 videos this week
+  Alternative Platforms: 19 channels, 2,315 subscribers, 88,913 views, 0 videos this week
+  Fan channels: 226 channels, 49,365 subscribers, 1,781,959 views, 702 videos this week
+  Men of God channels: 12 channels, 306 subscribers, 103,961 views, 26 videos this week
+  FLOW Prayer Meeting channels: 25 channels, 3,039 subscribers, 63,810 views, 64 videos this week
+  Camps channels: 40 channels, 35 subscribers, 8,928 views, 12 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 587 views, 0 videos this week
-  Christian Gist channels: 11 channels, 49 subscribers, 38,439 views, 0 videos this week
-  People channels: 14 channels, 22 subscribers, 14,436 views, 2 videos this week
+  Christian Gist channels: 11 channels, 49 subscribers, 38,450 views, 0 videos this week
+  People channels: 14 channels, 22 subscribers, 14,446 views, 2 videos this week
   Other Languages: 3 channels, 52,180 subscribers, 2,843,340 views, 15 videos this week
 
 TOP 10 BY SUBSCRIBERS
@@ -37,24 +37,24 @@ TOP 10 BY SUBSCRIBERS
 TOP 10 BY VIEWS
   1. Dag Heward-Mills (Official YouTube channels): 16,028,946
   2. Dag Heward-Mills En Français (Other Languages): 2,343,319
-  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,789,975
-  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 550,507
+  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,792,092
+  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 550,594
   5. Dag Heward-Mills Português (Other Languages): 332,005
-  6. Dag Heward-Mills Church Channel (Fan channels): 239,361
+  6. Dag Heward-Mills Church Channel (Fan channels): 239,415
   7. Dag Heward-Mills en Español (Other Languages): 168,016
-  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 157,514
-  9. Quiet Fire (Fan channels): 137,049
-  10. Glorious Impartation (Fan channels): 134,858
+  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 157,576
+  9. Quiet Fire (Fan channels): 137,069
+  10. Glorious Impartation (Fan channels): 134,959
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Let It Flow (FLOW Prayer Meeting channels): 26
   2. The Art Of Ministry (Fan channels): 25
   3. Stir It Up Official (Fan channels): 24
-  4. Psalm 23 (Fan channels): 22
-  5. Called2Ministry (Fan channels): 22
-  6. Many Are Called (Fan channels): 20
-  7. Revival Watch TV (Fan channels): 20
-  8. Dag Heward-Mills Camps Channel (Official YouTube channels): 19
+  4. Called2Ministry (Fan channels): 22
+  5. Dag Heward-Mills Camps Channel (Official YouTube channels): 21
+  6. Psalm 23 (Fan channels): 21
+  7. Many Are Called (Fan channels): 20
+  8. Revival Watch TV (Fan channels): 20
   9. Evangelism By Fire (Fan channels): 19
   10. Glorious Impartation (Fan channels): 19
 
