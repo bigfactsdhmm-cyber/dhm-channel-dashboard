@@ -1,26 +1,26 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-16T12:21:14.746Z   Numbers refreshed: 2026-12-16T12:21:14.561Z   Upload log: 2026-12-16 12:12 Accra
+Generated: 2026-12-16T12:29:19.601Z   Numbers refreshed: 2026-12-16T12:29:19.427Z   Upload log: 2026-12-16 12:12 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 600,246
   Views: 23,823,935
-  Videos on YouTube: 16,424
-  Videos posted in the last 7 days: 865
-  Videos scheduled (go-live time still ahead): 210
+  Videos on YouTube: 16,428
+  Videos posted in the last 7 days: 869
+  Videos scheduled (go-live time still ahead): 211
 
 SECTIONS
   Official YouTube channels: 9 channels, 492,930 subscribers, 18,882,521 views, 47 videos this week
   Alternative Platforms: 19 channels, 2,315 subscribers, 88,910 views, 0 videos this week
-  Fan channels: 226 channels, 49,365 subscribers, 1,779,278 views, 694 videos this week
-  Men of God channels: 12 channels, 306 subscribers, 103,704 views, 32 videos this week
+  Fan channels: 226 channels, 49,365 subscribers, 1,779,278 views, 696 videos this week
+  Men of God channels: 12 channels, 306 subscribers, 103,704 views, 33 videos this week
   FLOW Prayer Meeting channels: 25 channels, 3,039 subscribers, 63,794 views, 65 videos this week
   Camps channels: 40 channels, 35 subscribers, 8,926 views, 11 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 587 views, 0 videos this week
   Christian Gist channels: 11 channels, 49 subscribers, 38,439 views, 0 videos this week
   People channels: 14 channels, 22 subscribers, 14,436 views, 2 videos this week
-  Other Languages: 3 channels, 52,180 subscribers, 2,843,340 views, 14 videos this week
+  Other Languages: 3 channels, 52,180 subscribers, 2,843,340 views, 15 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000

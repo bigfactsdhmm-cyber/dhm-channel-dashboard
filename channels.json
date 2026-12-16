@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T12:21:14.746Z",
- "data_updated": "2026-12-16T12:21:14.561Z",
+ "generated": "2026-12-16T12:29:19.601Z",
+ "data_updated": "2026-12-16T12:29:19.427Z",
  "upload_log_updated": "2026-12-16 12:12 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23823935,
-  "videos": 16424,
-  "videos_this_week": 865,
-  "videos_scheduled": 210
+  "videos": 16428,
+  "videos_this_week": 869,
+  "videos_scheduled": 211
  },
  "channels": [
   {
@@ -575,7 +575,7 @@
    "views": 40941,
    "videos": 33,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -597,8 +597,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1715,
-   "videos": 21,
-   "videos_this_week": 3,
+   "videos": 22,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -717,8 +717,8 @@
    "url": "https://www.youtube.com/@TheHarvestField-o9l",
    "subscribers": 16,
    "views": 3873,
-   "videos": 35,
-   "videos_this_week": 3,
+   "videos": 36,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1977,8 +1977,8 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 0,
    "views": 635,
-   "videos": 13,
-   "videos_this_week": 1,
+   "videos": 14,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4353,8 +4353,8 @@
    "url": "https://www.youtube.com/@dagheward-millsportugues",
    "subscribers": 6590,
    "views": 332005,
-   "videos": 521,
-   "videos_this_week": 4,
+   "videos": 522,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   }
