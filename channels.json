@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T10:44:32.590Z",
- "data_updated": "2026-12-16T10:44:32.410Z",
+ "generated": "2026-12-16T10:56:14.939Z",
+ "data_updated": "2026-12-16T10:56:14.772Z",
  "upload_log_updated": "2026-12-16 09:46 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23823935,
-  "videos": 16410,
+  "videos": 16411,
   "videos_this_week": 856,
-  "videos_scheduled": 199
+  "videos_scheduled": 198
  },
  "channels": [
   {
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 97,
    "views": 23810,
-   "videos": 24,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1546,7 +1546,7 @@
    "subscribers": 4,
    "views": 2573,
    "videos": 30,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 3,
    "ministers": ""
   },

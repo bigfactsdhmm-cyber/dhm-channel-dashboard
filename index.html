@@ -571,15 +571,20 @@
       const L = window.LIVENOW;
       if (!L) return `<p class="lead">Checking which channels are live…</p>`;
       const ago = t => { const m = Math.round((Date.now() - new Date(t)) / 60e3); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min`; };
+      // all-time views of a channel, from the dashboard data (official, network and office channels)
+      const byId = {}; [...(window.OFFICIAL || []), ...(window.CHANNELS || []), ...(window.OFFICE || []).flatMap(p => p.channels)]
+        .forEach(c => { if (c && c.id) byId[c.id] = c; });
+      const chv = id => byId[id]?.views || 0;
       const at = t => new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
       const vt = (x, off) => `<a class="tile vid${off ? ' off' : ''}" href="https://www.youtube.com/watch?v=${esc(x.video)}" target="_blank" rel="noopener">
         <img src="https://i.ytimg.com/vi/${esc(x.video)}/mqdefault${off ? '' : '_live'}.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
         <div><div class="name">${off ? '' : '<span class="live-tag">LIVE</span>'}${esc(x.title)}</div>
-        <div class="subs">${esc(x.name)}</div>
-        <div class="meta">${x.views != null ? `${plural(x.views, 'view')} in total · ` : ''}${off ? `went off at ${at(x.ended)} · was live from ${at(x.since)}` : `${x.viewers != null ? `${n(x.viewers)} watching now · ` : ''}live for ${ago(x.since)}`}</div></div></a>`;
+        <div class="subs">${esc(x.name)}${chv(x.id) ? ` · ${n(chv(x.id))} channel views` : ''}</div>
+        <div class="meta">${x.views != null ? `${plural(x.views, 'view')} on this stream · ` : ''}${off ? `went off at ${at(x.ended)} · was live from ${at(x.since)}` : `${x.viewers != null ? `${n(x.viewers)} watching now · ` : ''}live for ${ago(x.since)}`}</div></div></a>`;
       const ended = L.ended || [];
+      const chViews = L.live.reduce((a, x) => a + (chv(x.id) || 0), 0);
       const views = L.live.reduce((a, x) => a + (x.views || 0), 0), watching = L.live.reduce((a, x) => a + (x.viewers || 0), 0);
-      return statRow([[L.count, 'channels live now', `checked ${at(L.checked)}`], [views, 'total views', 'of the live streams, since each started'],
+      return statRow([[L.count, 'channels live now', `checked ${at(L.checked)}`], [chViews, 'channel views', 'all-time views of the channels now live'], [views, 'stream views', 'of the live streams, since each started'],
         [watching, 'watching now'], [ended.length, 'went off', 'last 24 hours']])
         + `<p class="lead">Every channel is checked every few minutes. Tap a stream to watch it on YouTube.</p>`
         + head('Live now', L.live.length) + L.live.map(x => vt(x)).join('')

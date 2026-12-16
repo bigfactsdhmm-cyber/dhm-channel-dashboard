@@ -100,10 +100,37 @@ if refused:
     sys.exit(0)
 
 live, ended = [], [e for e in prev.get("ended", []) if now - datetime.fromisoformat(e["ended"]) < timedelta(hours=24)]
+
+
+def still_live(videos):
+    """Video ids YouTube's API still reports as broadcasting. The /live page sometimes comes back without
+    the live markers for one check (Xtra flickered off on 2026-12-16), so a stream only counts as off
+    once the API agrees. If the API can't be asked, nothing is confirmed off this round."""
+    if not videos:
+        return set()
+    try:
+        import warnings
+        warnings.filterwarnings("ignore")
+        from google.oauth2.credentials import Credentials
+        from google.auth.transport.requests import Request
+        from googleapiclient.discovery import build
+        creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token.json"))
+        if not creds.valid:
+            creds.refresh(Request())
+        yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+        items = yt.videos().list(part="snippet,liveStreamingDetails", id=",".join(videos[:50])).execute().get("items", [])
+        return {v["id"] for v in items if v["snippet"].get("liveBroadcastContent") == "live"
+                and not v.get("liveStreamingDetails", {}).get("actualEndTime")}
+    except Exception as e:
+        print(f"  (could not confirm streams going off: {str(e)[:80]})")
+        return set(videos)
+
+
+holding = still_live([was[c]["video"] for c in chans if was.get(c) and got.get(c) is False])
 for cid, name in chans.items():
     r = got.get(cid)
     old = was.get(cid)
-    if r is None and old:  # not read: keep the last answer
+    if old and (r is None or (r is False and old["video"] in holding)):  # not read / still live per API: keep it
         live.append(old)
         continue
     if r:
@@ -153,6 +180,9 @@ for x in live:
         if d["start"]:
             x["since"] = datetime.fromisoformat(d["start"].replace("Z", "+00:00")).isoformat()
 live.sort(key=lambda x: -(x.get("viewers") or 0))
+# a stream that is live again is not "went off"
+on_air = {x["video"] for x in live}
+ended = [e for e in ended if e.get("video") not in on_air]
 json.dump({"checked": now.isoformat(), "count": len(live), "live": live, "ended": ended[:40]},
           open(OUT, "w"), indent=1, ensure_ascii=False)
 unread = sum(v is None for v in got.values())
