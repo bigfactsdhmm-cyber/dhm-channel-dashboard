@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T16:00:38.980Z",
- "data_updated": "2026-12-16T16:00:38.845Z",
+ "generated": "2026-12-16T16:31:35.913Z",
+ "data_updated": "2026-12-16T16:31:35.785Z",
  "upload_log_updated": "2026-12-16 14:25 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23829310,
-  "videos": 16455,
-  "videos_this_week": 874,
-  "videos_scheduled": 187
+  "videos": 16460,
+  "videos_this_week": 872,
+  "videos_scheduled": 182
  },
  "channels": [
   {
@@ -418,7 +418,7 @@
    "subscribers": 11,
    "views": 3747,
    "videos": 40,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -489,9 +489,9 @@
    "url": "https://www.youtube.com/@ImpactWorld-o1f",
    "subscribers": 85,
    "views": 29752,
-   "videos": 27,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 28,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -514,7 +514,7 @@
    "subscribers": 71,
    "views": 39937,
    "videos": 79,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 1,
    "ministers": ""
   },
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 9796,
-   "videos": 104,
+   "videos": 105,
    "videos_this_week": 26,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -585,9 +585,9 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 155,
-   "videos": 11,
+   "videos": 12,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -598,7 +598,7 @@
    "subscribers": 2,
    "views": 1715,
    "videos": 22,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -826,7 +826,7 @@
    "subscribers": 15,
    "views": 4646,
    "videos": 36,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -873,8 +873,8 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 97,
    "views": 23852,
-   "videos": 25,
-   "videos_this_week": 4,
+   "videos": 26,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -993,9 +993,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 10,
    "views": 3275,
-   "videos": 58,
-   "videos_this_week": 11,
-   "scheduled": 5,
+   "videos": 59,
+   "videos_this_week": 12,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1703,7 +1703,7 @@
    "views": 5460,
    "videos": 37,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1954,7 +1954,7 @@
    "subscribers": 4,
    "views": 1887,
    "videos": 18,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
