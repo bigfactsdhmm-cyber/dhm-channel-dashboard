@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T16:31:35.913Z",
- "data_updated": "2026-12-16T16:31:35.785Z",
+ "generated": "2026-12-16T17:01:27.514Z",
+ "data_updated": "2026-12-16T17:01:27.359Z",
  "upload_log_updated": "2026-12-16 14:25 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600246,
-  "views": 23829310,
-  "videos": 16460,
+  "views": 23829312,
+  "videos": 16466,
   "videos_this_week": 872,
-  "videos_scheduled": 182
+  "videos_scheduled": 177
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 70,
-   "views": 1215,
+   "views": 1217,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -490,7 +490,7 @@
    "subscribers": 85,
    "views": 29752,
    "videos": 28,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -513,9 +513,9 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 39937,
-   "videos": 79,
-   "videos_this_week": 13,
-   "scheduled": 1,
+   "videos": 80,
+   "videos_this_week": 14,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -730,7 +730,7 @@
    "subscribers": 17,
    "views": 3331,
    "videos": 21,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -777,9 +777,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1795,
-   "videos": 25,
-   "videos_this_week": 4,
-   "scheduled": 3,
+   "videos": 26,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1198,7 +1198,7 @@
    "subscribers": 20,
    "views": 5999,
    "videos": 48,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 39,
    "views": 10804,
-   "videos": 71,
-   "videos_this_week": 13,
-   "scheduled": 5,
+   "videos": 72,
+   "videos_this_week": 14,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1641,9 +1641,9 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 8944,
-   "videos": 72,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 73,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1701,7 +1701,7 @@
    "url": "https://www.youtube.com/@TheGreatCommission-n2s",
    "subscribers": 18,
    "views": 5460,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
@@ -1906,7 +1906,7 @@
    "subscribers": 9,
    "views": 1854,
    "videos": 22,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
@@ -2121,9 +2121,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 16538,
-   "videos": 188,
+   "videos": 189,
    "videos_this_week": 25,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
