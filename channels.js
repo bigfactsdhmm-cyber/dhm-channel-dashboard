@@ -8,8 +8,8 @@ window.MONETIZED = {"checked":"2026-12-16T01:37:32.743843+00:00","ids":["UCmpJUH
 window.OFFICE = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-16T17:01:27.359Z";
-window.LOG_UPDATED = "2026-12-16 14:25 Accra";
+window.UPDATED = "2026-12-16T17:09:26.873Z";
+window.LOG_UPDATED = "2026-12-16 17:05 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -3111,7 +3111,7 @@ window.CHANNELS = [
   "videos": 40,
   "views": 1866,
   "subs": 8,
-  "week": 4,
+  "week": 3,
   "added": 88,
   "scheduled": [
    "29 Sep 18:35, Short 29 Sep 12:35",
@@ -3466,7 +3466,7 @@ window.CHANNELS = [
   "videos": 63,
   "views": 5498,
   "subs": 17,
-  "week": 11,
+  "week": 10,
   "added": 97,
   "scheduled": [
    "30 Oct 04:16",
@@ -4837,10 +4837,10 @@ window.CHANNELS = [
   "name": "Wise Master Builder",
   "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
   "icon": "https://yt3.googleusercontent.com/32NkOG672ktMxNMkyM1lest9Ry_dtsW7WB8l8Vx50UJz-ETBwVbjYUT_PcsmGnQZRSKvvU5k=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 61,
+  "videos": 62,
   "views": 4926,
   "subs": 10,
-  "week": 11,
+  "week": 12,
   "added": 132,
   "scheduled": [
    "26 Oct 18:20, Short 26 Oct 12:20",
@@ -5024,6 +5024,7 @@ window.CHANNELS = [
    "15 Dec 07:45, Short 15 Dec 10:45",
    "16 Dec 06:45, Short 16 Dec 09:45",
    "17 Dec 15:10, Short 17 Dec 18:10",
+   "18 Dec 18:05, Short 18 Dec 21:05",
    "Short 15 Oct 12:40",
    "Short 14 Oct 12:40",
    "Short 22 Oct 12:40"
