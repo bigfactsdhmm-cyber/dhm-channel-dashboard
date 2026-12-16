@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T08:30:40.070Z",
- "data_updated": "2026-12-16T08:30:39.902Z",
+ "generated": "2026-12-16T09:00:39.664Z",
+ "data_updated": "2026-12-16T09:00:39.489Z",
  "upload_log_updated": "2026-12-16 06:54 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600222,
-  "views": 23820188,
-  "videos": 16374,
-  "videos_this_week": 828,
-  "videos_scheduled": 182
+  "views": 23820189,
+  "videos": 16379,
+  "videos_this_week": 831,
+  "videos_scheduled": 181
  },
  "channels": [
   {
@@ -33,8 +33,8 @@
    "url": "https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ",
    "subscribers": 8880,
    "views": 77014,
-   "videos": 838,
-   "videos_this_week": 12,
+   "videos": 839,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -57,7 +57,7 @@
    "url": "https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w",
    "subscribers": 27300,
    "views": 1788395,
-   "videos": 1784,
+   "videos": 1785,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2545,
+   "views": 2546,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -909,9 +909,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 42,
    "views": 11531,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3243,
-   "videos": 26,
-   "videos_this_week": 3,
+   "videos": 27,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1521,8 +1521,8 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 17,
    "views": 5484,
-   "videos": 62,
-   "videos_this_week": 11,
+   "videos": 63,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
