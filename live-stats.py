@@ -6,7 +6,7 @@ YouTube API channels.list, 50 channels per call: ~8 quota units per run, ~2,300 
 Writes data/live-stats.json: {"at": ISO, "channels": {id: {"subs", "views", "videos"}}}
 ("subs" is left out when the channel hides its subscriber count). The page reads it from the
 live-status branch every minute and patches the tiles and totals.
-Note: YouTube itself only updates channel view counts every so often, so the totals move in steps.
+Views = YouTube channel total + views the last 14 days of videos gained since that total was taken.
 """
 import json, os, re, sys, warnings
 from datetime import datetime, timezone
@@ -47,6 +47,46 @@ try:
             if not s.get("hiddenSubscriberCount"):
                 row["subs"] = int(s.get("subscriberCount", 0) or 0)
             got[c["id"]] = row
+    # YouTube refreshes a channel's total views only every few hours, but each video's views within
+    # minutes. So the views of the channel's recent videos (last 14 days, from feed-videos.json) are
+    # read too, and what they gained since YouTube last refreshed the channel total is added on top.
+    # Per-channel base in data/live-stats-base.json: {"ch": channel total, "at": ISO, "v": {video: views}}.
+    from datetime import date, timedelta
+    feed = json.load(open(os.path.join(HERE, "data/feed-videos.json")))
+    cut = (date.today() - timedelta(days=14)).isoformat()
+    BASE = os.path.join(HERE, "data/live-stats-base.json")
+    try:
+        base = json.load(open(BASE))
+    except Exception:
+        base = {}
+    track = {}  # video -> channel
+    for cid in got:
+        for v in feed.get(cid, []):
+            if v.get("at", "") >= cut:
+                track[v["id"]] = cid
+        for vid in base.get(cid, {}).get("v", {}):
+            track.setdefault(vid, cid)  # keep the base videos until the next reset
+    vv, vids = {}, list(track)
+    for i in range(0, len(vids), 50):
+        for v in yt.videos().list(part="statistics,snippet", id=",".join(vids[i:i + 50])).execute().get("items", []):
+            vv[v["id"]] = (int(v.get("statistics", {}).get("viewCount", 0) or 0), v["snippet"].get("publishedAt", ""))
+    now_iso = datetime.now(timezone.utc).isoformat()
+    for cid, row in got.items():
+        b = base.get(cid)
+        mine = {vid: vv[vid][0] for vid, c in track.items() if c == cid and vid in vv}
+        if not b or b["ch"] != row["views"]:  # first run, or YouTube refreshed the channel total
+            base[cid] = b = {"ch": row["views"], "at": now_iso, "v": mine}
+        gained = 0
+        for vid, views in mine.items():
+            if vid in b["v"]:
+                gained += max(0, views - b["v"][vid])
+            elif vv[vid][1] > b["at"]:  # published after the channel total was taken: all its views are new
+                gained += views
+            else:
+                b["v"][vid] = views  # first seen: start counting from now
+        row["views"] += gained
+        row["gained"] = gained
+    json.dump(base, open(BASE, "w"), separators=(",", ":"))
 except Exception as e:
     print(f"live stats: not read ({str(e)[:100]}) - kept the last numbers")
     sys.exit(0)
@@ -56,4 +96,4 @@ if not got:
     sys.exit(0)
 json.dump({"at": datetime.now(timezone.utc).isoformat(), "channels": got}, open(OUT, "w"), separators=(",", ":"))
 print(f"live stats: {len(got)} of {len(all_ids)} channels, "
-      f"{sum(r['views'] for r in got.values()):,} views, {sum(r.get('subs', 0) for r in got.values()):,} subscribers")
+      f"{sum(r['views'] for r in got.values()):,} views (+{sum(r['gained'] for r in got.values()):,} from {len(vv)} recent videos), {sum(r.get('subs', 0) for r in got.values()):,} subscribers")

@@ -180,9 +180,8 @@ for x in live:
         if d["start"]:
             x["since"] = datetime.fromisoformat(d["start"].replace("Z", "+00:00")).isoformat()
 live.sort(key=lambda x: -(x.get("viewers") or 0))
-# a stream that is live again is not "went off"
-on_air = {x["video"] for x in live}
-ended = [e for e in ended if e.get("video") not in on_air]
+# "Went off" keeps every stream that really ended in the last 24 h, even if the channel is live again
+# (the user wants that history). False "off" readings no longer get in: the API must confirm the end.
 json.dump({"checked": now.isoformat(), "count": len(live), "live": live, "ended": ended[:40]},
           open(OUT, "w"), indent=1, ensure_ascii=False)
 unread = sum(v is None for v in got.values())
