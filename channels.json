@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T12:37:18.953Z",
- "data_updated": "2026-12-16T12:37:18.795Z",
- "upload_log_updated": "2026-12-16 12:12 Accra",
+ "generated": "2026-12-16T12:44:11.443Z",
+ "data_updated": "2026-12-16T12:44:11.306Z",
+ "upload_log_updated": "2026-12-16 12:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23823935,
-  "videos": 16431,
-  "videos_this_week": 871,
-  "videos_scheduled": 209
+  "videos": 16432,
+  "videos_this_week": 872,
+  "videos_scheduled": 210
  },
  "channels": [
   {
@@ -1377,8 +1377,8 @@
    "url": "https://www.youtube.com/@MightyWarriorsTV",
    "subscribers": 187,
    "views": 61362,
-   "videos": 34,
-   "videos_this_week": 1,
+   "videos": 35,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1547,7 +1547,7 @@
    "views": 2573,
    "videos": 30,
    "videos_this_week": 7,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1823,7 +1823,7 @@
    "views": 1576,
    "videos": 37,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
