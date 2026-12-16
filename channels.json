@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T15:29:32.566Z",
- "data_updated": "2026-12-16T15:29:32.439Z",
+ "generated": "2026-12-16T16:00:38.980Z",
+ "data_updated": "2026-12-16T16:00:38.845Z",
  "upload_log_updated": "2026-12-16 14:25 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600246,
-  "views": 23829309,
-  "videos": 16449,
-  "videos_this_week": 875,
-  "videos_scheduled": 192
+  "views": 23829310,
+  "videos": 16455,
+  "videos_this_week": 874,
+  "videos_scheduled": 187
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2546,
+   "views": 2547,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 319,
    "views": 73212,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
@@ -645,9 +645,9 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 76,
    "views": 30780,
-   "videos": 42,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 43,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -670,7 +670,7 @@
    "subscribers": 607,
    "views": 137069,
    "videos": 22,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1089,9 +1089,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1565,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1461,9 +1461,9 @@
    "url": "https://www.youtube.com/@PillarsofFaith-d1k",
    "subscribers": 11,
    "views": 4156,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1714,7 +1714,7 @@
    "subscribers": 55,
    "views": 19331,
    "videos": 40,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1821,9 +1821,9 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1576,
-   "videos": 38,
+   "videos": 39,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2025,9 +2025,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 11618,
-   "videos": 128,
+   "videos": 129,
    "videos_this_week": 20,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
