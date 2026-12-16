@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T18:09:14.901Z",
- "data_updated": "2026-12-16T18:09:14.742Z",
+ "generated": "2026-12-16T18:40:28.467Z",
+ "data_updated": "2026-12-16T18:40:28.215Z",
  "upload_log_updated": "2026-12-16 17:05 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600262,
   "views": 23841403,
-  "videos": 16465,
-  "videos_this_week": 884,
-  "videos_scheduled": 172
+  "videos": 16471,
+  "videos_this_week": 889,
+  "videos_scheduled": 168
  },
  "channels": [
   {
@@ -93,8 +93,8 @@
    "url": "https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ",
    "subscribers": 14400,
    "views": 112814,
-   "videos": 484,
-   "videos_this_week": 0,
+   "videos": 485,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 320,
    "views": 73212,
-   "videos": 32,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 33,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -825,9 +825,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 15,
    "views": 4650,
-   "videos": 35,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 36,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -1089,9 +1089,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1565,
-   "videos": 18,
-   "videos_this_week": 4,
-   "scheduled": 3,
+   "videos": 19,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1533,9 +1533,9 @@
    "url": "https://www.youtube.com/@SaltandLightTV-e8t",
    "subscribers": 9,
    "views": 1071,
-   "videos": 36,
-   "videos_this_week": 3,
-   "scheduled": 3,
+   "videos": 37,
+   "videos_this_week": 4,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2097,7 +2097,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16212,
-   "videos": 176,
+   "videos": 177,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
