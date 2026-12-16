@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T20:04:58.850Z",
- "data_updated": "2026-12-16T20:04:58.712Z",
- "upload_log_updated": "2026-12-16 19:58 Accra",
+ "generated": "2026-12-16T20:09:44.270Z",
+ "data_updated": "2026-12-16T20:09:43.904Z",
+ "upload_log_updated": "2026-12-16 20:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600262,
   "views": 23841404,
-  "videos": 16492,
-  "videos_this_week": 892,
-  "videos_scheduled": 183
+  "videos": 16513,
+  "videos_this_week": 909,
+  "videos_scheduled": 187
  },
  "channels": [
   {
@@ -357,8 +357,8 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 34,
    "views": 10092,
-   "videos": 72,
-   "videos_this_week": 9,
+   "videos": 73,
+   "videos_this_week": 10,
    "scheduled": 4,
    "ministers": ""
   },
@@ -513,8 +513,8 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 39988,
-   "videos": 80,
-   "videos_this_week": 14,
+   "videos": 81,
+   "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
   },
@@ -585,8 +585,8 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 155,
-   "videos": 11,
-   "videos_this_week": 1,
+   "videos": 12,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 4819,
-   "videos": 72,
-   "videos_this_week": 9,
+   "videos": 73,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -933,8 +933,8 @@
    "url": "https://www.youtube.com/@AmbassadorsforChrist-e8v",
    "subscribers": 135,
    "views": 62699,
-   "videos": 39,
-   "videos_this_week": 6,
+   "videos": 40,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1065,8 +1065,8 @@
    "url": "https://www.youtube.com/@EaglesRising-c6g",
    "subscribers": 101,
    "views": 61773,
-   "videos": 67,
-   "videos_this_week": 4,
+   "videos": 68,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1245,8 +1245,8 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 9,
    "views": 4288,
-   "videos": 70,
-   "videos_this_week": 8,
+   "videos": 71,
+   "videos_this_week": 9,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1281,8 +1281,8 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 10,
    "views": 4112,
-   "videos": 44,
-   "videos_this_week": 6,
+   "videos": 45,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1341,8 +1341,8 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 9,
    "views": 1982,
-   "videos": 25,
-   "videos_this_week": 0,
+   "videos": 26,
+   "videos_this_week": 1,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1377,8 +1377,8 @@
    "url": "https://www.youtube.com/@MightyWarriorsTV",
    "subscribers": 187,
    "views": 61424,
-   "videos": 35,
-   "videos_this_week": 2,
+   "videos": 36,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1425,8 +1425,8 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6509,
-   "videos": 56,
-   "videos_this_week": 6,
+   "videos": 57,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1485,8 +1485,8 @@
    "url": "https://www.youtube.com/@RefinersFire-t1j",
    "subscribers": 3,
    "views": 2421,
-   "videos": 49,
-   "videos_this_week": 2,
+   "videos": 50,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1557,8 +1557,8 @@
    "url": "https://www.youtube.com/@ShoutofVictory",
    "subscribers": 11,
    "views": 2239,
-   "videos": 42,
-   "videos_this_week": 0,
+   "videos": 43,
+   "videos_this_week": 1,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1569,9 +1569,9 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 11,
    "views": 5062,
-   "videos": 57,
-   "videos_this_week": 5,
-   "scheduled": 0,
+   "videos": 58,
+   "videos_this_week": 6,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1677,9 +1677,9 @@
    "url": "https://www.youtube.com/@TheFaithWalk-p5z",
    "subscribers": 31,
    "views": 6383,
-   "videos": 47,
-   "videos_this_week": 3,
-   "scheduled": 0,
+   "videos": 48,
+   "videos_this_week": 4,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1701,8 +1701,8 @@
    "url": "https://www.youtube.com/@TheGreatCommission-n2s",
    "subscribers": 18,
    "views": 5460,
-   "videos": 37,
-   "videos_this_week": 1,
+   "videos": 38,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 2993,
-   "videos": 18,
-   "videos_this_week": 1,
+   "videos": 19,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 83081,
-   "videos": 284,
+   "videos": 285,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -2097,7 +2097,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16212,
-   "videos": 178,
+   "videos": 179,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1280,
    "views": 16650,
-   "videos": 189,
+   "videos": 190,
    "videos_this_week": 26,
    "scheduled": 2,
    "ministers": ""
@@ -2133,7 +2133,7 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 34823,
-   "videos": 124,
+   "videos": 125,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
