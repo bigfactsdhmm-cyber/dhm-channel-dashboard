@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T06:25:27.585Z",
- "data_updated": "2026-12-16T06:25:27.439Z",
- "upload_log_updated": "2026-12-16 05:42 Accra",
+ "generated": "2026-12-16T06:57:18.855Z",
+ "data_updated": "2026-12-16T06:57:18.714Z",
+ "upload_log_updated": "2026-12-16 06:54 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600222,
-  "views": 23820186,
-  "videos": 16338,
-  "videos_this_week": 814,
-  "videos_scheduled": 166
+  "views": 23820187,
+  "videos": 16339,
+  "videos_this_week": 811,
+  "videos_scheduled": 188
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2543,
+   "views": 2544,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -383,7 +383,7 @@
    "views": 14659,
    "videos": 72,
    "videos_this_week": 19,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -455,7 +455,7 @@
    "views": 134800,
    "videos": 110,
    "videos_this_week": 18,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -527,7 +527,7 @@
    "views": 1794,
    "videos": 31,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -563,7 +563,7 @@
    "views": 9796,
    "videos": 102,
    "videos_this_week": 27,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -887,7 +887,7 @@
    "views": 4768,
    "videos": 68,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -994,7 +994,7 @@
    "subscribers": 10,
    "views": 3263,
    "videos": 57,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1103,7 +1103,7 @@
    "views": 601,
    "videos": 17,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1738,7 +1738,7 @@
    "subscribers": 52,
    "views": 8197,
    "videos": 55,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1857,8 +1857,8 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 10,
    "views": 3222,
-   "videos": 60,
-   "videos_this_week": 5,
+   "videos": 61,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2003,7 +2003,7 @@
    "views": 4138,
    "videos": 27,
    "videos_this_week": 5,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2027,7 +2027,7 @@
    "views": 11524,
    "videos": 125,
    "videos_this_week": 20,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 82960,
    "videos": 281,
    "videos_this_week": 18,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2099,7 +2099,7 @@
    "views": 16171,
    "videos": 175,
    "videos_this_week": 18,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 16214,
    "videos": 186,
    "videos_this_week": 25,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 34339,
    "videos": 121,
    "videos_this_week": 19,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2183,7 +2183,7 @@
    "views": 24568,
    "videos": 191,
    "videos_this_week": 24,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
