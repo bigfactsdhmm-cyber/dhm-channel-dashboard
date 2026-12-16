@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T11:20:41.541Z",
- "data_updated": "2026-12-16T11:20:41.354Z",
- "upload_log_updated": "2026-12-16 09:46 Accra",
+ "generated": "2026-12-16T11:39:40.388Z",
+ "data_updated": "2026-12-16T11:39:40.212Z",
+ "upload_log_updated": "2026-12-16 11:35 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23823935,
-  "videos": 16415,
-  "videos_this_week": 859,
-  "videos_scheduled": 194
+  "videos": 16419,
+  "videos_this_week": 861,
+  "videos_scheduled": 213
  },
  "channels": [
   {
@@ -623,7 +623,7 @@
    "views": 1870,
    "videos": 27,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -683,7 +683,7 @@
    "views": 13226,
    "videos": 29,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -705,7 +705,7 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 30,
    "views": 7520,
-   "videos": 34,
+   "videos": 35,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
@@ -815,7 +815,7 @@
    "views": 3281,
    "videos": 32,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -861,9 +861,9 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 4,
    "views": 828,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -911,7 +911,7 @@
    "views": 11544,
    "videos": 33,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -921,9 +921,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 2,
    "views": 3315,
-   "videos": 28,
-   "videos_this_week": 3,
-   "scheduled": 0,
+   "videos": 30,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1319,7 +1319,7 @@
    "views": 5087,
    "videos": 46,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1727,7 +1727,7 @@
    "views": 2168,
    "videos": 25,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1751,7 +1751,7 @@
    "views": 2817,
    "videos": 33,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1775,7 +1775,7 @@
    "views": 23906,
    "videos": 34,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 2874,
    "videos": 28,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
