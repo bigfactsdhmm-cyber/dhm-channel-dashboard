@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T12:09:32.565Z",
- "data_updated": "2026-12-16T12:09:32.401Z",
- "upload_log_updated": "2026-12-16 12:01 Accra",
+ "generated": "2026-12-16T12:21:14.746Z",
+ "data_updated": "2026-12-16T12:21:14.561Z",
+ "upload_log_updated": "2026-12-16 12:12 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23823935,
-  "videos": 16422,
-  "videos_this_week": 863,
-  "videos_scheduled": 212
+  "videos": 16424,
+  "videos_this_week": 865,
+  "videos_scheduled": 210
  },
  "channels": [
   {
@@ -575,7 +575,7 @@
    "views": 40941,
    "videos": 33,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -599,7 +599,7 @@
    "views": 1715,
    "videos": 21,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -719,7 +719,7 @@
    "views": 3873,
    "videos": 35,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 62695,
    "videos": 38,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -4329,8 +4329,8 @@
    "url": "https://www.youtube.com/@DagHewardMillsFrançais",
    "subscribers": 40600,
    "views": 2343319,
-   "videos": 1329,
-   "videos_this_week": 4,
+   "videos": 1330,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4341,8 +4341,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 168016,
-   "videos": 504,
-   "videos_this_week": 4,
+   "videos": 505,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
