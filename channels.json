@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-16T14:47:19.828Z",
- "data_updated": "2026-12-16T14:47:19.701Z",
+ "generated": "2026-12-16T14:58:43.530Z",
+ "data_updated": "2026-12-16T14:58:43.402Z",
  "upload_log_updated": "2026-12-16 14:25 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600246,
   "views": 23829309,
-  "videos": 16442,
+  "videos": 16443,
   "videos_this_week": 874,
-  "videos_scheduled": 197
+  "videos_scheduled": 195
  },
  "channels": [
   {
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1140,
    "views": 15323,
-   "videos": 74,
+   "videos": 75,
    "videos_this_week": 19,
    "scheduled": 3,
    "ministers": ""
@@ -1607,7 +1607,7 @@
    "views": 1081,
    "videos": 25,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1907,7 +1907,7 @@
    "views": 1854,
    "videos": 21,
    "videos_this_week": 2,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
