@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T17:22:02.218Z",
- "data_updated": "2026-12-17T17:22:02.088Z",
+ "generated": "2026-12-17T17:52:46.186Z",
+ "data_updated": "2026-12-17T17:52:46.046Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600318,
-  "views": 23876816,
-  "videos": 16625,
-  "videos_this_week": 916,
-  "videos_scheduled": 172
+  "views": 23876899,
+  "videos": 16636,
+  "videos_this_week": 917,
+  "videos_scheduled": 169
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16039042,
-   "videos": 2193,
+   "videos": 2194,
    "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
@@ -33,8 +33,8 @@
    "url": "https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ",
    "subscribers": 8900,
    "views": 77293,
-   "videos": 848,
-   "videos_this_week": 14,
+   "videos": 854,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -212,7 +212,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 621,
-   "views": 48014,
+   "views": 48081,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 70,
-   "views": 1218,
+   "views": 1234,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -837,9 +837,9 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 8125,
-   "videos": 63,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 64,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -957,7 +957,7 @@
    "url": "https://www.youtube.com/@AriseandShine-p2r",
    "subscribers": 6,
    "views": 4387,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 8,
    "scheduled": 3,
    "ministers": ""
@@ -1113,9 +1113,9 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2349,
-   "videos": 25,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 26,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "subscribers": 18,
    "views": 5230,
    "videos": 47,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1330,7 +1330,7 @@
    "subscribers": 7,
    "views": 3669,
    "videos": 32,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 14,
    "views": 4380,
-   "videos": 37,
-   "videos_this_week": 5,
-   "scheduled": 3,
+   "videos": 38,
+   "videos_this_week": 6,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 12,
    "views": 2893,
    "videos": 29,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
