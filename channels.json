@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T18:23:07.092Z",
- "data_updated": "2026-12-17T18:23:06.926Z",
+ "generated": "2026-12-17T18:53:32.398Z",
+ "data_updated": "2026-12-17T18:53:32.262Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600333,
   "views": 23887184,
-  "videos": 16646,
-  "videos_this_week": 915,
-  "videos_scheduled": 165
+  "videos": 16650,
+  "videos_this_week": 917,
+  "videos_scheduled": 161
  },
  "channels": [
   {
@@ -34,7 +34,7 @@
    "subscribers": 8910,
    "views": 77304,
    "videos": 871,
-   "videos_this_week": 14,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -381,9 +381,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1150,
    "views": 17106,
-   "videos": 79,
+   "videos": 80,
    "videos_this_week": 25,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -789,9 +789,9 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 35,
    "views": 4277,
-   "videos": 26,
-   "videos_this_week": 3,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -886,7 +886,7 @@
    "subscribers": 1070,
    "views": 5671,
    "videos": 76,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1245,9 +1245,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 9,
    "views": 4295,
-   "videos": 71,
-   "videos_this_week": 8,
-   "scheduled": 3,
+   "videos": 72,
+   "videos_this_week": 9,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1545,9 +1545,9 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 6,
    "views": 2750,
-   "videos": 31,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 32,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2146,7 +2146,7 @@
    "subscribers": 14400,
    "views": 240208,
    "videos": 371,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
