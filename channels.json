@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T09:19:24.224Z",
- "data_updated": "2026-12-17T09:19:24.074Z",
+ "generated": "2026-12-17T09:49:59.127Z",
+ "data_updated": "2026-12-17T09:49:58.951Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600292,
-  "views": 23870475,
-  "videos": 16560,
-  "videos_this_week": 932,
-  "videos_scheduled": 233
+  "views": 23870477,
+  "videos": 16561,
+  "videos_this_week": 928,
+  "videos_scheduled": 232
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2549,
+   "views": 2551,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -430,7 +430,7 @@
    "subscribers": 2,
    "views": 1476,
    "videos": 26,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -502,7 +502,7 @@
    "subscribers": 10,
    "views": 3130,
    "videos": 26,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3284,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 5,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1114,7 +1114,7 @@
    "subscribers": 5,
    "views": 2346,
    "videos": 24,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1210,7 +1210,7 @@
    "subscribers": 8,
    "views": 2693,
    "videos": 25,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
