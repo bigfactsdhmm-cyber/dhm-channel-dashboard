@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T14:26:38.633Z",
- "data_updated": "2026-12-17T14:26:38.500Z",
+ "generated": "2026-12-17T14:56:57.855Z",
+ "data_updated": "2026-12-17T14:56:57.718Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600318,
-  "views": 23876814,
-  "videos": 16585,
-  "videos_this_week": 925,
-  "videos_scheduled": 198
+  "views": 23876815,
+  "videos": 16590,
+  "videos_this_week": 923,
+  "videos_scheduled": 193
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 240,
-   "views": 4243,
+   "views": 4244,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -621,9 +621,9 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 5,
    "views": 2094,
-   "videos": 28,
-   "videos_this_week": 7,
-   "scheduled": 5,
+   "videos": 29,
+   "videos_this_week": 8,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -837,9 +837,9 @@
    "url": "https://www.youtube.com/@VoiceoftheCross-q2j",
    "subscribers": 24,
    "views": 8125,
-   "videos": 62,
+   "videos": 63,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1102,7 +1102,7 @@
    "subscribers": 2,
    "views": 603,
    "videos": 18,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1113,7 +1113,7 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2349,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
@@ -1318,7 +1318,7 @@
    "subscribers": 18,
    "views": 5230,
    "videos": 47,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1330,7 +1330,7 @@
    "subscribers": 7,
    "views": 3669,
    "videos": 32,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 14,
    "views": 4380,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 5,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1833,9 +1833,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 12,
    "views": 5289,
-   "videos": 54,
-   "videos_this_week": 11,
-   "scheduled": 3,
+   "videos": 55,
+   "videos_this_week": 12,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 12,
    "views": 2893,
    "videos": 29,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 4,
    "ministers": ""
   },
@@ -2183,7 +2183,7 @@
    "views": 24869,
    "videos": 200,
    "videos_this_week": 28,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
