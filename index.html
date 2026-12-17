@@ -294,7 +294,9 @@
 
   const summarize = () => {
   chs = window.CHANNELS || [];
-  const created = window.CREATED || chs.length;
+  // office people's channels with no link yet (names on their tab) count as channels with no videos
+  const noLink = (window.OFFICE || []).reduce((a, p) => a + p.channels.filter(c => typeof c !== 'object').length, 0);
+  const created = (window.CREATED || chs.length) + noLink;
   // The live and created counts are in the first stat box; the headline is just the title.
   // Totals cover the network channels and the official channels, each channel counted once
   // (an official channel that is also in the network list, like Loyalty, is counted as official).
