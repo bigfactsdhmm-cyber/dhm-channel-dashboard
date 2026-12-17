@@ -8,8 +8,8 @@ window.MONETIZED = {"checked":"2026-12-16T21:41:53.899472+00:00","ids":["UCmpJUH
 window.OFFICE = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-17T04:31:25.796Z";
-window.LOG_UPDATED = "2026-12-17 04:21 Accra";
+window.UPDATED = "2026-12-17T04:38:09.019Z";
+window.LOG_UPDATED = "2026-12-17 04:34 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -876,6 +876,7 @@ window.CHANNELS = [
    "12 Dec 13:00, Short 12 Dec 16:00",
    "13 Dec 06:30, Short 13 Dec 09:30",
    "16 Dec 12:30, Short 16 Dec 15:30",
+   "19 Dec 07:05",
    "Short 14 Oct 12:30",
    "Short 8 Oct 12:00"
   ],
@@ -5546,7 +5547,7 @@ window.CHANNELS = [
   "name": "Stir It Up Official",
   "url": "https://www.youtube.com/@StirItUp123",
   "icon": "https://yt3.googleusercontent.com/jcS4Dpl7LxBj3zDAMai5sxiuwd_Pg-Q2E-calYz5xiW2yr322kfqJ_QsFCR1kYVA_6YSpD7WeA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 197,
+  "videos": 198,
   "views": 24705,
   "subs": 1410,
   "week": 28,
@@ -5572,6 +5573,7 @@ window.CHANNELS = [
    "15 Dec 09:25, Short 15 Dec 12:25",
    "16 Dec 14:25, Short 16 Dec 17:25",
    "17 Dec 14:55, Short 17 Dec 17:55",
+   "19 Dec 14:55, Short 19 Dec 17:55",
    "Short 13 Oct 12:20",
    "Short 10 Oct 12:20",
    "Short 9 Oct 12:20"
