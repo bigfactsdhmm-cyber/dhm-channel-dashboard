@@ -8,7 +8,7 @@ window.MONETIZED = {"checked":"2026-12-16T21:41:53.899472+00:00","ids":["UCmpJUH
 window.OFFICE = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-17T03:08:46.148Z";
+window.UPDATED = "2026-12-17T03:13:25.001Z";
 window.LOG_UPDATED = "2026-12-17 03:06 Accra";
 window.CHANNELS = [
  {
@@ -1049,10 +1049,10 @@ window.CHANNELS = [
   "name": "The Harvest Field",
   "url": "https://www.youtube.com/@TheHarvestField-o9l",
   "icon": "https://yt3.googleusercontent.com/MYWR6WFWeJl9Zr-OdhVvYpaJRHhei_g6GMM-JZuN7q1da_a8pT68pXTccClYPOw_SklrMutAdH0=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 36,
+  "videos": 37,
   "views": 4022,
   "subs": 16,
-  "week": 4,
+  "week": 5,
   "added": 30,
   "scheduled": [
    "28 Sep 18:25",
@@ -4476,10 +4476,10 @@ window.CHANNELS = [
   "name": "The Third Pew",
   "url": "https://www.youtube.com/@The3rdpew3",
   "icon": "https://yt3.googleusercontent.com/50B_TH2_2WNK2RCFoUbREw1t_70OxqR1yOaueh7EM45odk1g6dWiWHULJo1kztMq1KGI7x-fIw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 39,
+  "videos": 40,
   "views": 1578,
   "subs": 4,
-  "week": 5,
+  "week": 6,
   "added": 122,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",

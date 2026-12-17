@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T03:08:46.280Z",
- "data_updated": "2026-12-17T03:08:46.148Z",
+ "generated": "2026-12-17T03:13:25.130Z",
+ "data_updated": "2026-12-17T03:13:25.001Z",
  "upload_log_updated": "2026-12-17 03:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850294,
-  "videos": 16527,
-  "videos_this_week": 935,
+  "videos": 16529,
+  "videos_this_week": 937,
   "videos_scheduled": 206
  },
  "channels": [
@@ -717,8 +717,8 @@
    "url": "https://www.youtube.com/@TheHarvestField-o9l",
    "subscribers": 16,
    "views": 4022,
-   "videos": 36,
-   "videos_this_week": 4,
+   "videos": 37,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1578,
-   "videos": 39,
-   "videos_this_week": 5,
+   "videos": 40,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
