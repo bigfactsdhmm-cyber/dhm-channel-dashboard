@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T15:27:29.602Z",
- "data_updated": "2026-12-17T15:27:29.438Z",
- "upload_log_updated": "2026-12-17 06:21 Accra",
+ "generated": "2026-12-17T15:47:14.172Z",
+ "data_updated": "2026-12-17T15:47:14.011Z",
+ "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600318,
-  "views": 23876815,
-  "videos": 16596,
+  "views": 23876816,
+  "videos": 16600,
   "videos_this_week": 922,
-  "videos_scheduled": 190
+  "videos_scheduled": 188
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 70,
-   "views": 1217,
+   "views": 1218,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -383,7 +383,7 @@
    "views": 16771,
    "videos": 79,
    "videos_this_week": 25,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 32,
    "views": 13344,
-   "videos": 30,
-   "videos_this_week": 7,
-   "scheduled": 5,
+   "videos": 31,
+   "videos_this_week": 8,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -789,9 +789,9 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 35,
    "views": 4123,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -886,7 +886,7 @@
    "subscribers": 1070,
    "views": 5529,
    "videos": 76,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1245,9 +1245,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 9,
    "views": 4294,
-   "videos": 71,
+   "videos": 72,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2025,9 +2025,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 12129,
-   "videos": 133,
+   "videos": 134,
    "videos_this_week": 26,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
