@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T15:47:14.172Z",
- "data_updated": "2026-12-17T15:47:14.011Z",
+ "generated": "2026-12-17T15:59:08.450Z",
+ "data_updated": "2026-12-17T15:59:08.278Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600318,
   "views": 23876816,
-  "videos": 16600,
+  "videos": 16603,
   "videos_this_week": 922,
-  "videos_scheduled": 188
+  "videos_scheduled": 186
  },
  "channels": [
   {
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1150,
    "views": 16771,
-   "videos": 79,
+   "videos": 80,
    "videos_this_week": 25,
    "scheduled": 1,
    "ministers": ""
@@ -1486,7 +1486,7 @@
    "subscribers": 3,
    "views": 2422,
    "videos": 50,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1521,9 +1521,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 17,
    "views": 5522,
-   "videos": 63,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 64,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1545,9 +1545,9 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 6,
    "views": 2744,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
