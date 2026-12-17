@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T02:10:42.218Z",
- "data_updated": "2026-12-17T02:10:42.083Z",
- "upload_log_updated": "2026-12-17 02:07 Accra",
+ "generated": "2026-12-17T02:23:52.363Z",
+ "data_updated": "2026-12-17T02:23:52.229Z",
+ "upload_log_updated": "2026-12-17 02:19 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850294,
-  "videos": 16523,
-  "videos_this_week": 931,
-  "videos_scheduled": 198
+  "videos": 16525,
+  "videos_this_week": 933,
+  "videos_scheduled": 200
  },
  "channels": [
   {
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1796,
-   "videos": 26,
-   "videos_this_week": 5,
+   "videos": 27,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
@@ -923,7 +923,7 @@
    "views": 3470,
    "videos": 30,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1629,8 +1629,8 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 14,
    "views": 4323,
-   "videos": 35,
-   "videos_this_week": 6,
+   "videos": 36,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
