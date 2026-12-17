@@ -1,14 +1,14 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T22:05:09.341Z",
- "data_updated": "2026-12-17T22:05:09.189Z",
+ "generated": "2026-12-17T22:29:41.841Z",
+ "data_updated": "2026-12-17T22:29:41.701Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600333,
-  "views": 23887186,
+  "views": 23887187,
   "videos": 16676,
   "videos_this_week": 923,
   "videos_scheduled": 154
@@ -128,7 +128,7 @@
    "name": "Pastors Conferences - Dag Heward-Mills",
    "url": "https://odysee.com/@daghewardmillspastorsconferences",
    "subscribers": 89,
-   "views": 1298,
+   "views": 1299,
    "videos": 332,
    "videos_this_week": 0,
    "scheduled": 0,

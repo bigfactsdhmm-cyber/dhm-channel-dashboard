@@ -507,7 +507,7 @@
   };
   const head = (t, k, note, word = 'channel') => `<h2 class="group">${t}<small>${plural(k, word)}${note ? ` · ${note}` : ''}</small></h2>`;
   const statRow = rows => `<div class="stats ver">${rows.map(([x, label, note]) =>
-    `<div class="stat"><b>${n(x)}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('')}</div>`;
+    `<div class="stat"><b>${typeof x === 'number' ? n(x) : x}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('')}</div>`;
   const day = d => d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
   const ranked = list => list.map((c, i) => ({ ...c, rank: i + 1 }));
   const SPECIAL = {
@@ -581,7 +581,7 @@
         <div class="meta">${x.views != null ? `${plural(x.views, 'view')} on this stream · ` : ''}${off ? `went off at ${at(x.ended)} · was live from ${at(x.since)}` : `${x.viewers != null ? `${n(x.viewers)} watching now · ` : ''}live for ${ago(x.since)}`}</div></div></a>`;
       const ended = L.ended || [];
       const views = L.live.reduce((a, x) => a + (x.views || 0), 0), watching = L.live.reduce((a, x) => a + (x.viewers || 0), 0);
-      return statRow([[L.count, 'channels live now', `checked ${at(L.checked)}`], [views, 'total views', 'of the live streams, since each started'],
+      return statRow([[L.count, 'channels live now', `checked ${at(L.checked)}`], [L.live.some(x => x.views != null) ? views : '–', 'total views', L.live.some(x => x.views != null) ? 'of the live streams, since each started' : 'not available right now (YouTube daily limit)'],
         [watching, 'watching now'], [ended.length, 'went off', 'last 24 hours']])
         + `<p class="lead">Every channel is checked every few minutes. Tap a stream to watch it on YouTube.</p>`
         + head('Live now', L.live.length) + L.live.map(x => vt(x)).join('')

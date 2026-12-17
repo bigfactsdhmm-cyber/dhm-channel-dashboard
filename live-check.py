@@ -173,6 +173,13 @@ except Exception as e:
     print(f"  (stream totals not read: {str(e)[:80]})")
 for x in live:
     d = det.get(x["video"])
+    if not d and was.get(x["id"], {}).get("video") == x["video"]:
+        # API not available (daily quota used up): keep the last numbers instead of showing nothing
+        for k in ("views", "viewers"):
+            if was[x["id"]].get(k) is not None and x.get(k) is None:
+                x[k] = was[x["id"]][k]
+        if was[x["id"]].get("views") is not None:
+            x["views"] = was[x["id"]]["views"]
     if d:
         x["views"] = d["views"]
         if d["viewers"] is not None:

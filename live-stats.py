@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fresh subscriber / view / video counts for every channel on the dashboard, for the live-updating
-numbers at the top of the page. Runs with live-check.py every 3 min (live-now.sh).
+numbers at the top of the page. Runs with live-check.py (live-now.sh), at most every 30 min.
 
-YouTube API channels.list, 50 channels per call: ~8 quota units per run, ~2,300 a day.
+YouTube API channels.list + videos.list (recent videos): ~35 quota units per run.
 Writes data/live-stats.json: {"at": ISO, "channels": {id: {"subs", "views", "videos"}}}
 ("subs" is left out when the channel hides its subscriber count). The page reads it from the
 live-status branch every minute and patches the tiles and totals.
@@ -31,6 +31,12 @@ def ids():
     return out
 
 
+# Quota: every tool shares one Google project's 10,000 units a day; every 10 min (~5,000/day) used it
+# up on 2026-12-17. So the numbers are refreshed every 30 min (~1,700/day).
+STAMP = os.path.join(HERE, "data/.live-stats-at")
+if os.path.exists(STAMP) and datetime.now().timestamp() - os.path.getmtime(STAMP) < 29 * 60 and "--now" not in sys.argv:
+    sys.exit(0)
+open(STAMP, "w").close()
 try:
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
