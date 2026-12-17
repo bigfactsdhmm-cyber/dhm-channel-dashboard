@@ -8,8 +8,8 @@ window.MONETIZED = {"checked":"2026-12-16T21:41:53.899472+00:00","ids":["UCmpJUH
 window.OFFICE = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-17T02:05:56.318Z";
-window.LOG_UPDATED = "2026-12-17 02:02 Accra";
+window.UPDATED = "2026-12-17T02:10:42.083Z";
+window.LOG_UPDATED = "2026-12-17 02:07 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -1253,6 +1253,7 @@ window.CHANNELS = [
    "11 Dec 14:50, Short 11 Dec 17:50",
    "16 Dec 13:50, Short 16 Dec 16:50",
    "17 Dec 18:05, Short 17 Dec 21:05",
+   "19 Dec 10:35, Short 19 Dec 10:35",
    "Short 14 Oct 12:05",
    "Short 13 Oct 12:05"
   ],
@@ -3723,10 +3724,10 @@ window.CHANNELS = [
   "name": "Sunday Wasn't Enough",
   "url": "https://www.youtube.com/@SundayWasntEnough",
   "icon": "https://yt3.googleusercontent.com/vPEYyiSjyFbVk37prU3N0xrhSXqT1g0xqc-gUlmfIH-b8s6fJ8jjKplPXPayfgrR5bcTnnxlAvg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 29,
+  "videos": 30,
   "views": 3459,
   "subs": 12,
-  "week": 8,
+  "week": 9,
   "added": 103,
   "scheduled": [
    "29 Sep 17:45, Short 29 Sep 12:45",
@@ -3817,10 +3818,10 @@ window.CHANNELS = [
   "name": "The Believer's Desk",
   "url": "https://www.youtube.com/@TheBelieversDesk",
   "icon": "https://yt3.googleusercontent.com/i6B8qoWPGMAhYM49ykm7IBLiETkwjwI3SDcV1C06VRegkTK3rxU1S9mDqjINaKHU4YROff9l=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 36,
+  "videos": 35,
   "views": 4323,
   "subs": 14,
-  "week": 7,
+  "week": 6,
   "added": 106,
   "scheduled": [
    "29 Sep 17:40, Short 29 Sep 12:40",
