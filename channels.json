@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T05:41:01.784Z",
- "data_updated": "2026-12-17T05:41:01.626Z",
- "upload_log_updated": "2026-12-17 05:37 Accra",
+ "generated": "2026-12-17T05:49:53.904Z",
+ "data_updated": "2026-12-17T05:49:53.775Z",
+ "upload_log_updated": "2026-12-17 05:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600277,
-  "views": 23850296,
-  "videos": 16542,
-  "videos_this_week": 948,
-  "videos_scheduled": 240
+  "views": 23850297,
+  "videos": 16543,
+  "videos_this_week": 949,
+  "videos_scheduled": 241
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 240,
-   "views": 4242,
+   "views": 4243,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -899,7 +899,7 @@
    "views": 2294,
    "videos": 20,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1953,8 +1953,8 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 4,
    "views": 1888,
-   "videos": 18,
-   "videos_this_week": 0,
+   "videos": 19,
+   "videos_this_week": 1,
    "scheduled": 1,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
