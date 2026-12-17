@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T13:24:28.236Z",
- "data_updated": "2026-12-17T13:24:28.099Z",
+ "generated": "2026-12-17T13:54:41.045Z",
+ "data_updated": "2026-12-17T13:54:40.911Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600302,
-  "views": 23871751,
-  "videos": 16581,
-  "videos_this_week": 925,
-  "videos_scheduled": 209
+  "views": 23871752,
+  "videos": 16587,
+  "videos_this_week": 921,
+  "videos_scheduled": 203
  },
  "channels": [
   {
@@ -164,7 +164,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1980,
+   "views": 1981,
    "videos": 200,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -862,7 +862,7 @@
    "subscribers": 4,
    "views": 1143,
    "videos": 20,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 4,
    "ministers": ""
   },
@@ -993,9 +993,9 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 10,
    "views": 3323,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 12,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1090,7 +1090,7 @@
    "subscribers": 6,
    "views": 1566,
    "videos": 20,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1101,9 +1101,9 @@
    "url": "https://www.youtube.com/@FaithImpactTV-o3i",
    "subscribers": 2,
    "views": 603,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 2,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1138,7 +1138,7 @@
    "subscribers": 7,
    "views": 3666,
    "videos": 27,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 39,
    "views": 10846,
-   "videos": 72,
+   "videos": 73,
    "videos_this_week": 13,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1426,7 +1426,7 @@
    "subscribers": 14,
    "views": 6513,
    "videos": 57,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1498,7 +1498,7 @@
    "subscribers": 65,
    "views": 18707,
    "videos": 63,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1665,9 +1665,9 @@
    "url": "https://www.youtube.com/@TheCovenantKeeper-g9v",
    "subscribers": 4,
    "views": 746,
-   "videos": 32,
-   "videos_this_week": 4,
-   "scheduled": 3,
+   "videos": 33,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1785,9 +1785,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 7,
    "views": 1380,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2073,9 +2073,9 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2871,
-   "videos": 29,
-   "videos_this_week": 8,
-   "scheduled": 5,
+   "videos": 30,
+   "videos_this_week": 9,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2194,7 +2194,7 @@
    "subscribers": 3,
    "views": 174,
    "videos": 9,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
