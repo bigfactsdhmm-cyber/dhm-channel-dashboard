@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T16:04:12.641Z",
- "data_updated": "2026-12-17T16:04:12.489Z",
+ "generated": "2026-12-17T16:42:55.602Z",
+ "data_updated": "2026-12-17T16:42:55.471Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600318,
   "views": 23876816,
-  "videos": 16603,
-  "videos_this_week": 919,
-  "videos_scheduled": 185
+  "videos": 16607,
+  "videos_this_week": 915,
+  "videos_scheduled": 179
  },
  "channels": [
   {
@@ -359,7 +359,7 @@
    "views": 10131,
    "videos": 73,
    "videos_this_week": 10,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -418,7 +418,7 @@
    "subscribers": 11,
    "views": 3784,
    "videos": 40,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -514,7 +514,7 @@
    "subscribers": 71,
    "views": 40389,
    "videos": 81,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 10108,
-   "videos": 110,
+   "videos": 111,
    "videos_this_week": 27,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -646,7 +646,7 @@
    "subscribers": 76,
    "views": 31061,
    "videos": 44,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 1,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 4,
    "views": 2987,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 7,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1282,7 +1282,7 @@
    "subscribers": 10,
    "views": 4116,
    "videos": 45,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1306,8 +1306,8 @@
    "subscribers": 39,
    "views": 10861,
    "videos": 72,
-   "videos_this_week": 13,
-   "scheduled": 3,
+   "videos_this_week": 12,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1521,8 +1521,8 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 17,
    "views": 5522,
-   "videos": 63,
-   "videos_this_week": 10,
+   "videos": 64,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 3,
    "views": 2819,
-   "videos": 34,
-   "videos_this_week": 7,
-   "scheduled": 5,
+   "videos": 35,
+   "videos_this_week": 8,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1787,7 +1787,7 @@
    "views": 1380,
    "videos": 22,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1798,7 +1798,7 @@
    "subscribers": 19,
    "views": 7674,
    "videos": 64,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 3,
    "ministers": ""
   },
