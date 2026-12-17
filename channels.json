@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T06:40:27.932Z",
- "data_updated": "2026-12-17T06:40:27.800Z",
+ "generated": "2026-12-17T07:17:14.281Z",
+ "data_updated": "2026-12-17T07:17:14.152Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850299,
-  "videos": 16543,
-  "videos_this_week": 949,
-  "videos_scheduled": 242
+  "videos": 16545,
+  "videos_this_week": 946,
+  "videos_scheduled": 240
  },
  "channels": [
   {
@@ -370,7 +370,7 @@
    "subscribers": 1,
    "views": 470,
    "videos": 22,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -430,7 +430,7 @@
    "subscribers": 2,
    "views": 1474,
    "videos": 26,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -455,7 +455,7 @@
    "views": 135076,
    "videos": 114,
    "videos_this_week": 20,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1113,7 +1113,7 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2345,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
@@ -1270,7 +1270,7 @@
    "subscribers": 4,
    "views": 3443,
    "videos": 35,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 52,
    "views": 8235,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
