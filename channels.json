@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T20:24:44.682Z",
- "data_updated": "2026-12-17T20:24:44.546Z",
+ "generated": "2026-12-17T21:26:34.276Z",
+ "data_updated": "2026-12-17T21:26:34.137Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600333,
-  "views": 23887185,
-  "videos": 16675,
-  "videos_this_week": 922,
-  "videos_scheduled": 155
+  "views": 23887186,
+  "videos": 16676,
+  "videos_this_week": 923,
+  "videos_scheduled": 154
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5686,
+   "views": 5687,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -777,9 +777,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1796,
-   "videos": 28,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 29,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
