@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T10:52:31.618Z",
- "data_updated": "2026-12-17T10:52:31.483Z",
+ "generated": "2026-12-17T11:23:12.813Z",
+ "data_updated": "2026-12-17T11:23:12.667Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600302,
   "views": 23871749,
-  "videos": 16563,
-  "videos_this_week": 931,
-  "videos_scheduled": 225
+  "videos": 16568,
+  "videos_this_week": 932,
+  "videos_scheduled": 222
  },
  "channels": [
   {
@@ -117,8 +117,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsXtra",
    "subscribers": 2850,
    "views": 109488,
-   "videos": 62,
-   "videos_this_week": 3,
+   "videos": 63,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -814,7 +814,7 @@
    "subscribers": 11,
    "views": 3284,
    "videos": 33,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 5,
    "ministers": ""
   },
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 35,
    "views": 10053,
-   "videos": 66,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 67,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1665,7 +1665,7 @@
    "url": "https://www.youtube.com/@TheCovenantKeeper-g9v",
    "subscribers": 4,
    "views": 746,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 4,
    "scheduled": 3,
    "ministers": ""
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 83227,
-   "videos": 285,
+   "videos": 286,
    "videos_this_week": 20,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2097,9 +2097,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16270,
-   "videos": 179,
+   "videos": 180,
    "videos_this_week": 20,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
