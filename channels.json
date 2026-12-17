@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T14:10:46.090Z",
- "data_updated": "2026-12-17T14:10:45.952Z",
+ "generated": "2026-12-17T14:26:38.633Z",
+ "data_updated": "2026-12-17T14:26:38.500Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600318,
   "views": 23876814,
-  "videos": 16583,
-  "videos_this_week": 927,
-  "videos_scheduled": 200
+  "videos": 16585,
+  "videos_this_week": 925,
+  "videos_scheduled": 198
  },
  "channels": [
   {
@@ -910,7 +910,7 @@
    "subscribers": 42,
    "views": 11679,
    "videos": 34,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -946,7 +946,7 @@
    "subscribers": 5,
    "views": 2334,
    "videos": 21,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1115,7 +1115,7 @@
    "views": 2349,
    "videos": 24,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1509,9 +1509,9 @@
    "url": "https://www.youtube.com/@RootedinChrist-i8x",
    "subscribers": 64,
    "views": 30722,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1990,7 +1990,7 @@
    "subscribers": 4,
    "views": 1129,
    "videos": 29,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 83256,
-   "videos": 285,
+   "videos": 286,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -3310,7 +3310,7 @@
    "subscribers": 1120,
    "views": 5711,
    "videos": 62,
-   "videos_this_week": 8,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
