@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T05:01:02.521Z",
- "data_updated": "2026-12-17T05:01:02.379Z",
+ "generated": "2026-12-17T05:06:31.131Z",
+ "data_updated": "2026-12-17T05:06:30.994Z",
  "upload_log_updated": "2026-12-17 04:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850296,
-  "videos": 16537,
-  "videos_this_week": 944,
+  "videos": 16540,
+  "videos_this_week": 946,
   "videos_scheduled": 229
  },
  "channels": [
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 9978,
-   "videos": 107,
+   "videos": 108,
    "videos_this_week": 28,
    "scheduled": 3,
    "ministers": ""
@@ -825,8 +825,8 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 15,
    "views": 4653,
-   "videos": 36,
-   "videos_this_week": 2,
+   "videos": 37,
+   "videos_this_week": 3,
    "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -1905,8 +1905,8 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 10,
    "views": 2322,
-   "videos": 22,
-   "videos_this_week": 2,
+   "videos": 23,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
