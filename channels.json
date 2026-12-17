@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T04:51:11.026Z",
- "data_updated": "2026-12-17T04:51:10.883Z",
- "upload_log_updated": "2026-12-17 04:47 Accra",
+ "generated": "2026-12-17T04:56:16.887Z",
+ "data_updated": "2026-12-17T04:56:16.712Z",
+ "upload_log_updated": "2026-12-17 04:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 23850295,
   "videos": 16535,
   "videos_this_week": 942,
-  "videos_scheduled": 228
+  "videos_scheduled": 229
  },
  "channels": [
   {
@@ -827,7 +827,7 @@
    "views": 4653,
    "videos": 36,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
