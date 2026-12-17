@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T05:06:31.131Z",
- "data_updated": "2026-12-17T05:06:30.994Z",
- "upload_log_updated": "2026-12-17 04:51 Accra",
+ "generated": "2026-12-17T05:11:30.940Z",
+ "data_updated": "2026-12-17T05:11:30.800Z",
+ "upload_log_updated": "2026-12-17 05:04 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 23850296,
   "videos": 16540,
   "videos_this_week": 946,
-  "videos_scheduled": 229
+  "videos_scheduled": 231
  },
  "channels": [
   {
@@ -1907,7 +1907,7 @@
    "views": 2322,
    "videos": 23,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
