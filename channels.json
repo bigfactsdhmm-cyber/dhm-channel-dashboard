@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T05:30:56.290Z",
- "data_updated": "2026-12-17T05:30:56.144Z",
- "upload_log_updated": "2026-12-17 05:22 Accra",
+ "generated": "2026-12-17T05:35:49.205Z",
+ "data_updated": "2026-12-17T05:35:49.076Z",
+ "upload_log_updated": "2026-12-17 05:32 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850296,
-  "videos": 16540,
-  "videos_this_week": 946,
-  "videos_scheduled": 236
+  "videos": 16542,
+  "videos_this_week": 948,
+  "videos_scheduled": 239
  },
  "channels": [
   {
@@ -1293,9 +1293,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1274,
-   "videos": 19,
-   "videos_this_week": 1,
-   "scheduled": 0,
+   "videos": 20,
+   "videos_this_week": 2,
+   "scheduled": 2,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1473,9 +1473,9 @@
    "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
    "subscribers": 17,
    "views": 4047,
-   "videos": 22,
-   "videos_this_week": 0,
-   "scheduled": 0,
+   "videos": 23,
+   "videos_this_week": 1,
+   "scheduled": 1,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
