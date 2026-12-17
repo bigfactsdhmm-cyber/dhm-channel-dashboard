@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T11:53:24.670Z",
- "data_updated": "2026-12-17T11:53:24.540Z",
+ "generated": "2026-12-17T12:23:49.306Z",
+ "data_updated": "2026-12-17T12:23:49.172Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600302,
-  "views": 23871749,
-  "videos": 16571,
-  "videos_this_week": 930,
-  "videos_scheduled": 219
+  "views": 23871750,
+  "videos": 16574,
+  "videos_this_week": 931,
+  "videos_scheduled": 216
  },
  "channels": [
   {
@@ -164,7 +164,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1978,
+   "views": 1979,
    "videos": 200,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -525,9 +525,9 @@
    "url": "https://www.youtube.com/@KingdomPulse-j3w",
    "subscribers": 2,
    "views": 1794,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1125,9 +1125,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 102,
    "views": 46744,
-   "videos": 64,
-   "videos_this_week": 9,
-   "scheduled": 3,
+   "videos": 65,
+   "videos_this_week": 10,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 35035,
-   "videos": 125,
+   "videos": 126,
    "videos_this_week": 21,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
