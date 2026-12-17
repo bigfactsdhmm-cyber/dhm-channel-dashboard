@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T04:56:16.887Z",
- "data_updated": "2026-12-17T04:56:16.712Z",
+ "generated": "2026-12-17T05:01:02.521Z",
+ "data_updated": "2026-12-17T05:01:02.379Z",
  "upload_log_updated": "2026-12-17 04:51 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600277,
-  "views": 23850295,
-  "videos": 16535,
-  "videos_this_week": 942,
+  "views": 23850296,
+  "videos": 16537,
+  "videos_this_week": 944,
   "videos_scheduled": 229
  },
  "channels": [
@@ -164,7 +164,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 1975,
+   "views": 1976,
    "videos": 200,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -645,8 +645,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 76,
    "views": 30889,
-   "videos": 43,
-   "videos_this_week": 10,
+   "videos": 44,
+   "videos_this_week": 11,
    "scheduled": 1,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -705,8 +705,8 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 30,
    "views": 7554,
-   "videos": 35,
-   "videos_this_week": 4,
+   "videos": 36,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
