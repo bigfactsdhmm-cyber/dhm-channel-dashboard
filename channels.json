@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T07:17:14.281Z",
- "data_updated": "2026-12-17T07:17:14.152Z",
+ "generated": "2026-12-17T08:18:47.886Z",
+ "data_updated": "2026-12-17T08:18:47.725Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600277,
-  "views": 23850299,
-  "videos": 16545,
-  "videos_this_week": 946,
-  "videos_scheduled": 240
+  "views": 23850300,
+  "videos": 16550,
+  "videos_this_week": 939,
+  "videos_scheduled": 237
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2547,
+   "views": 2548,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 135076,
-   "videos": 114,
+   "videos": 115,
    "videos_this_week": 20,
    "scheduled": 1,
    "ministers": ""
@@ -502,7 +502,7 @@
    "subscribers": 10,
    "views": 3130,
    "videos": 26,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -694,7 +694,7 @@
    "subscribers": 4,
    "views": 2984,
    "videos": 40,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 35,
    "views": 10051,
-   "videos": 66,
+   "videos": 67,
    "videos_this_week": 10,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1210,7 +1210,7 @@
    "subscribers": 8,
    "views": 2687,
    "videos": 25,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1317,7 +1317,7 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5110,
-   "videos": 46,
+   "videos": 47,
    "videos_this_week": 9,
    "scheduled": 3,
    "ministers": ""
@@ -1546,7 +1546,7 @@
    "subscribers": 6,
    "views": 2739,
    "videos": 31,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1594,7 +1594,7 @@
    "subscribers": 12,
    "views": 3459,
    "videos": 30,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 14,
    "views": 4323,
    "videos": 36,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2174,
-   "videos": 25,
+   "videos": 26,
    "videos_this_week": 6,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2097,9 +2097,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16230,
-   "videos": 179,
+   "videos": 180,
    "videos_this_week": 20,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2998,7 +2998,7 @@
    "subscribers": 1,
    "views": 67,
    "videos": 5,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
