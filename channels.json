@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T10:09:13.096Z",
- "data_updated": "2026-12-17T10:09:12.957Z",
+ "generated": "2026-12-17T10:52:31.618Z",
+ "data_updated": "2026-12-17T10:52:31.483Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600302,
-  "views": 23871745,
-  "videos": 16560,
-  "videos_this_week": 932,
-  "videos_scheduled": 229
+  "views": 23871749,
+  "videos": 16563,
+  "videos_this_week": 931,
+  "videos_scheduled": 225
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5682,
+   "views": 5686,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 5492,
-   "videos": 74,
+   "videos": 75,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1594,7 +1594,7 @@
    "subscribers": 13,
    "views": 3510,
    "videos": 30,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 14,
    "views": 4358,
    "videos": 36,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1667,7 +1667,7 @@
    "views": 746,
    "videos": 31,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1725,9 +1725,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2181,
-   "videos": 25,
-   "videos_this_week": 6,
-   "scheduled": 3,
+   "videos": 26,
+   "videos_this_week": 7,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2073,9 +2073,9 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 12,
    "views": 2871,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 8,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
