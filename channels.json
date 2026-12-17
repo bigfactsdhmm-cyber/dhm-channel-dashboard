@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T02:01:10.660Z",
- "data_updated": "2026-12-17T02:01:10.529Z",
- "upload_log_updated": "2026-12-17 01:54 Accra",
+ "generated": "2026-12-17T02:05:56.457Z",
+ "data_updated": "2026-12-17T02:05:56.318Z",
+ "upload_log_updated": "2026-12-17 02:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850294,
-  "videos": 16522,
-  "videos_this_week": 930,
-  "videos_scheduled": 194
+  "videos": 16523,
+  "videos_this_week": 931,
+  "videos_scheduled": 196
  },
  "channels": [
   {
@@ -1629,9 +1629,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 14,
    "views": 4323,
-   "videos": 35,
-   "videos_this_week": 6,
-   "scheduled": 2,
+   "videos": 36,
+   "videos_this_week": 7,
+   "scheduled": 4,
    "ministers": ""
   },
   {

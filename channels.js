@@ -8,8 +8,8 @@ window.MONETIZED = {"checked":"2026-12-16T21:41:53.899472+00:00","ids":["UCmpJUH
 window.OFFICE = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-17T02:01:10.529Z";
-window.LOG_UPDATED = "2026-12-17 01:54 Accra";
+window.UPDATED = "2026-12-17T02:05:56.318Z";
+window.LOG_UPDATED = "2026-12-17 02:02 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -3817,10 +3817,10 @@ window.CHANNELS = [
   "name": "The Believer's Desk",
   "url": "https://www.youtube.com/@TheBelieversDesk",
   "icon": "https://yt3.googleusercontent.com/i6B8qoWPGMAhYM49ykm7IBLiETkwjwI3SDcV1C06VRegkTK3rxU1S9mDqjINaKHU4YROff9l=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 35,
+  "videos": 36,
   "views": 4323,
   "subs": 14,
-  "week": 6,
+  "week": 7,
   "added": 106,
   "scheduled": [
    "29 Sep 17:40, Short 29 Sep 12:40",
@@ -3839,6 +3839,7 @@ window.CHANNELS = [
    "10 Dec 07:45, Short 10 Dec 10:45",
    "15 Dec 08:45, Short 15 Dec 11:45",
    "17 Dec 14:40, Short 17 Dec 17:40",
+   "19 Dec 09:30, Short 19 Dec 09:30",
    "Short 19 Oct 14:56",
    "Short 14 Oct 12:40"
   ],
