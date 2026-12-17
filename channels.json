@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T18:09:25.466Z",
- "data_updated": "2026-12-17T18:09:25.300Z",
+ "generated": "2026-12-17T18:23:07.092Z",
+ "data_updated": "2026-12-17T18:23:06.926Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600333,
   "views": 23887184,
-  "videos": 16634,
-  "videos_this_week": 931,
-  "videos_scheduled": 167
+  "videos": 16646,
+  "videos_this_week": 915,
+  "videos_scheduled": 165
  },
  "channels": [
   {
@@ -33,8 +33,8 @@
    "url": "https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ",
    "subscribers": 8910,
    "views": 77304,
-   "videos": 861,
-   "videos_this_week": 31,
+   "videos": 871,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1425,9 +1425,9 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6515,
-   "videos": 57,
-   "videos_this_week": 5,
-   "scheduled": 3,
+   "videos": 58,
+   "videos_this_week": 6,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2001,9 +2001,9 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 4530,
-   "videos": 29,
-   "videos_this_week": 6,
-   "scheduled": 5,
+   "videos": 30,
+   "videos_this_week": 7,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2170,7 +2170,7 @@
    "subscribers": 17,
    "views": 1039,
    "videos": 22,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
