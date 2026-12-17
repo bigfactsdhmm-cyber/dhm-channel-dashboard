@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T03:43:43.802Z",
- "data_updated": "2026-12-17T03:43:43.668Z",
+ "generated": "2026-12-17T04:01:21.444Z",
+ "data_updated": "2026-12-17T04:01:21.276Z",
  "upload_log_updated": "2026-12-17 03:30 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850295,
-  "videos": 16530,
-  "videos_this_week": 938,
+  "videos": 16531,
+  "videos_this_week": 939,
   "videos_scheduled": 216
  },
  "channels": [
@@ -681,8 +681,8 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 32,
    "views": 13300,
-   "videos": 29,
-   "videos_this_week": 6,
+   "videos": 30,
+   "videos_this_week": 7,
    "scheduled": 6,
    "ministers": ""
   },
