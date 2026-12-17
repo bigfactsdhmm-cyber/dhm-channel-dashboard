@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "name": "Lincoln",
+  "channels": [
+   "FLOW Moments",
+   "FLOW Room",
+   "FLOW Awake",
+   "FLOW Supernatural"
+  ]
+ },
+ {
+  "name": "Natalie",
+  "channels": [
+   "Kingdom Dispatch",
+   "Selah Radio",
+   "Parchment House",
+   "The Poimano Collection",
+   "Pages in Motion",
+   "Audiobooks – Prayer",
+   "Audiobooks – Finances",
+   "Audiobooks – The Secrets",
+   "Audiobooks – Strong Christian",
+   "Audiobooks – Leadership",
+   "Audiobooks – The Call of God",
+   "Ecclesia Today",
+   "Global Faith Report",
+   "Gospel Beat News",
+   "Little Followers",
+   "Virtuous in Ministry",
+   "Be Still Moments",
+   "Generals of the Gospel",
+   "Faith Milestones",
+   "Nations & Faith",
+   "Faithful Pens"
+  ]
+ }
+]

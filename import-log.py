@@ -149,6 +149,29 @@ if sum(p["name"] == "Unknown" for p in office_out) > 1:
     for p in office_out:
         if p["name"] == "Unknown":
             p["name"] = f"Unknown {next(unknown)}"
+# Office people's own tabs in Grok's sheet ("Lincoln", "Natalie", ...): row 1 "Date of update", row 2 the
+# header (Channel, Channel link, ...). The tab name is the person; their channels go to the Office
+# channels tab only, and still count in every total. Channels without a link yet are listed by name.
+for ws in wb:
+    first = next(ws.iter_rows(max_row=1, values_only=True), ())
+    if not first or str(first[0] or "").strip().lower() != "date of update":
+        continue
+    head = [str(x or "").strip().lower() for x in next(ws.iter_rows(min_row=2, max_row=2, values_only=True), ())]
+    ci, li = col(head, "channel"), col(head, "link")
+    if ci is None or li is None:
+        continue
+    names = []
+    for r in ws.iter_rows(min_row=3, values_only=True):
+        if len(r) <= ci or not r[ci]:
+            continue
+        name = str(r[ci]).strip()
+        names.append(name)
+        handle = re.search(r"youtube\.com/(@[\w.-]+|channel/[\w-]+)", str(r[li] or "") if li < len(r) else "")
+        if handle and name not in seen:
+            seen[name] = handle.group(1)
+            channel_lines.append(f"{name}: https://www.youtube.com/{handle.group(1)}")
+    if names:
+        office_out.append({"name": ws.title.strip(), "channels": names})
 json.dump(office_out, open(os.path.join(HERE, "data/office.json"), "w"), indent=1, ensure_ascii=False)
 
 # Channels in other languages, from Grok's "Other languages" tab (channel, language, channel link, ...):

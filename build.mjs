@@ -253,6 +253,9 @@ const channels = names.flatMap((name, i) => {
   return [{
     id: hit.id,  // YouTube channel id: the page's live numbers are matched to tiles by it
     name: c?.snippet.title || hit.title || name,
+    // the name in Grok's sheet when YouTube's differs ("Audiobooks – Prayer" vs "Audiobooks: Prayer"),
+    // so the Office channels tab can match a person's tab to the channel
+    ...((c?.snippet.title || hit.title || name).trim() !== name.trim() && { sheet: name.trim() }),
     ...(ministerOf.get(norm2(c?.snippet.title || hit.title || name)) || {}),
     ...((cat => cat && { category: cat })(categoryOf.get(norm(c?.snippet.title || hit.title || name)) || categoryOf.get(norm(name)))),
     url: c ? `https://www.youtube.com/channel/${hit.id}` : hit.url,
@@ -286,10 +289,15 @@ const officeGroups = (await readJson('./data/live/office.json', null) || await r
 const officeOf = new Map(officeGroups.flatMap(p => p.channels.map(x => [x.trim().toLowerCase(), p.name])));
 const officeChannels = [];
 for (let i = channels.length - 1; i >= 0; i--) {
-  const who = officeOf.get(channels[i].name.trim().toLowerCase());
+  const who = officeOf.get(channels[i].name.trim().toLowerCase()) || (channels[i].sheet && officeOf.get(channels[i].sheet.toLowerCase()));
   if (who) officeChannels.unshift({ ...channels.splice(i, 1)[0], person: who });
 }
-let office = officeGroups.map(p => ({ name: p.name, channels: officeChannels.filter(c => c.person === p.name) })).filter(p => p.channels.length);
+// a person's channels with no link yet (or not found on YouTube) are listed by name
+let office = officeGroups.map(p => {
+  const got = officeChannels.filter(c => c.person === p.name);
+  const have = new Set(got.flatMap(c => [c.name.trim().toLowerCase(), (c.sheet || '').toLowerCase()]));
+  return { name: p.name, channels: [...got, ...p.channels.filter(n => !have.has(n.trim().toLowerCase()))] };
+}).filter(p => p.channels.length);
 
 // Categorised channels with no tile yet (kept for the build log; the page shows live channels only).
 const heldBy = new Map(Object.entries(held.channels).map(([n, why]) => [norm(n), why]));
@@ -356,8 +364,15 @@ const monConfirmed = (await readFile(new URL('./data/monetized-confirmed.txt', i
   if (outside.size) {
     const moved = [];
     for (let i = channels.length - 1; i >= 0; i--) if (outside.has(channels[i])) moved.unshift({ ...channels.splice(i, 1)[0], person: 'Unknown' });
+    // a channel a person lists on their own tab (by name, no link yet) goes to that person, not Unknown
+    for (const c of [...moved]) {
+      const p = office.find(p => p.name !== 'Unknown' && p.channels.some(x => typeof x === 'string' && x.trim().toLowerCase() === c.name.trim().toLowerCase()));
+      if (!p) continue;
+      p.channels = p.channels.map(x => typeof x === 'string' && x.trim().toLowerCase() === c.name.trim().toLowerCase() ? { ...c, person: p.name } : x);
+      moved.splice(moved.indexOf(c), 1);
+    }
     const has = office.find(p => p.name === 'Unknown');
-    if (has) has.channels.push(...moved); else office.push({ name: 'Unknown', channels: moved });
+    if (moved.length) { if (has) has.channels.push(...moved); else office.push({ name: 'Unknown', channels: moved }); }
     console.error(`  > ${moved.length} channels not in Grok's sheet, added since 11 Dec -> Office channels (Unknown)`);
   }
 }

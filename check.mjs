@@ -46,7 +46,7 @@ const src = await readFile(new URL('./channels.js', import.meta.url), 'utf8');
 const chs = new Function('window', `${src}; return window.CHANNELS;`)({});
 assert.ok(chs.length > 100, 'channels present');
 for (const c of chs) {
-  assert.ok(c.name && !/[(:]|^Short\b/.test(c.name), `clean name: ${c.name}`);
+  assert.ok(c.name && !/\(|:\s*https?|^Short\b/.test(c.name), `clean name: ${c.name}`);
   assert.ok(!/@DagHeward-Mills1999$/i.test(c.url), `hidden channel on the page: ${c.name}`);
   assert.match(c.url, /^https:\/\/www\.youtube\.com\/(@|channel\/)/, `channel url, not a video url: ${c.url}`);
   assert.ok(c.icon.startsWith('https://'), `icon: ${c.name}`);
