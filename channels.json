@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T15:59:08.450Z",
- "data_updated": "2026-12-17T15:59:08.278Z",
+ "generated": "2026-12-17T16:04:12.641Z",
+ "data_updated": "2026-12-17T16:04:12.489Z",
  "upload_log_updated": "2026-12-17 15:42 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,8 +10,8 @@
   "subscribers": 600318,
   "views": 23876816,
   "videos": 16603,
-  "videos_this_week": 922,
-  "videos_scheduled": 186
+  "videos_this_week": 919,
+  "videos_scheduled": 185
  },
  "channels": [
   {
@@ -1234,7 +1234,7 @@
    "subscribers": 3,
    "views": 1360,
    "videos": 37,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1521,8 +1521,8 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 17,
    "views": 5522,
-   "videos": 64,
-   "videos_this_week": 11,
+   "videos": 63,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 19,
    "views": 7674,
-   "videos": 63,
+   "videos": 64,
    "videos_this_week": 9,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2914,7 +2914,7 @@
    "subscribers": 0,
    "views": 468,
    "videos": 8,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
