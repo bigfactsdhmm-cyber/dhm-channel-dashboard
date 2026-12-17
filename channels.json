@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T05:11:30.940Z",
- "data_updated": "2026-12-17T05:11:30.800Z",
- "upload_log_updated": "2026-12-17 05:04 Accra",
+ "generated": "2026-12-17T05:16:23.315Z",
+ "data_updated": "2026-12-17T05:16:23.181Z",
+ "upload_log_updated": "2026-12-17 05:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 23850296,
   "videos": 16540,
   "videos_this_week": 946,
-  "videos_scheduled": 231
+  "videos_scheduled": 232
  },
  "channels": [
   {
@@ -731,7 +731,7 @@
    "views": 3334,
    "videos": 21,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
