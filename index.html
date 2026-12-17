@@ -586,19 +586,27 @@
         + (ended.length ? head('Went off', ended.length, 'last 24 hours', 'stream') + ended.map(x => vt(x, true)).join('') : '');
     },
     [OFFICE]: tile => {
-      // Channels added by other people (not the office's own Gmail accounts), one group per person.
-      // They are not on the rest of the dashboard and not in its totals.
-      // a group may list channel names (older data) or full channels: look names up on the page
+      // One group per office person, from their own tab in Grok's sheet (tab name = person). Their
+      // channels are kept off the other tabs but count in the totals at the top. Channels on their tab
+      // with no YouTube link yet are listed by name under the tiles.
       const byName = new Map([...everyone(), ...(window.OFFICE || []).flatMap(p => p.channels.filter(c => typeof c === 'object'))]
         .map(c => [c.name.trim().toLowerCase(), c]));
-      const people = (window.OFFICE || []).map(p => ({ ...p, list: p.channels.map(c => typeof c === 'object' ? c : byName.get(String(c).trim().toLowerCase()))
-        .filter(Boolean).sort((a, b) => (b.subs || 0) - (a.subs || 0) || a.name.localeCompare(b.name)) })).filter(p => p.list.length);
+      const people = (window.OFFICE || []).map(p => {
+        const found = p.channels.map(c => typeof c === 'object' ? c : byName.get(String(c).trim().toLowerCase()));
+        return { ...p,
+          list: found.filter(Boolean).sort((a, b) => (b.subs || 0) - (a.subs || 0) || a.name.localeCompare(b.name)),
+          nolink: p.channels.filter((c, i) => !found[i]).map(String) };
+      }).filter(p => p.list.length || p.nolink.length);
       const all = people.flatMap(p => p.list);
       const sum = k => all.reduce((a, c) => a + (c[k] || 0), 0);
       if (!people.length) return `<p class="lead">No office channels yet. Each person's channels will appear here once they have their own tab in Grok's sheet.</p>`;
-      return statRow([[people.length, 'people'], [all.length, 'channels'], [all.filter(c => c.videos > 0).length, 'with videos'], [sum('subs'), 'subscribers']])
-        + `<p class="lead">Channels added to Grok's sheet by other people. Each group is one Gmail account; until we know who it is, it is called Unknown. They are kept off the other tabs, but their channels, videos, views and subscribers are included in the totals at the top.</p>`
-        + people.map(p => `<h2 class="group part">${esc(p.name)}</h2>` + head('Channels', p.list.length) + p.list.map(tile).join('')).join('');
+      const waiting = people.reduce((a, p) => a + p.nolink.length, 0);
+      return statRow([[people.length, 'people'], [all.length + waiting, 'channels', waiting ? `${n(waiting)} without a link yet` : ''],
+          [all.filter(c => c.videos > 0).length, 'with videos'], [sum('subs'), 'subscribers']])
+        + `<p class="lead">Each person's channels, from their own tab in Grok's sheet. They are kept off the other tabs, but their channels, videos, views and subscribers are included in the totals at the top.</p>`
+        + people.map(p => `<h2 class="group part">${esc(p.name)}</h2>`
+          + (p.list.length ? head('Channels', p.list.length) + p.list.map(tile).join('') : '')
+          + (p.nolink.length ? head('No link yet', p.nolink.length) + `<p class="lead" style="grid-column:1/-1">${p.nolink.map(esc).join(' · ')}</p>` : '')).join('');
     },
   };
   const render = () => {

@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T08:55:49.761Z",
- "data_updated": "2026-12-17T08:55:49.619Z",
+ "generated": "2026-12-17T08:59:03.807Z",
+ "data_updated": "2026-12-17T08:59:03.657Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 600292,
   "views": 23870475,
-  "videos": 16545,
+  "videos": 16546,
   "videos_this_week": 931,
   "videos_scheduled": 235
  },
@@ -1125,7 +1125,7 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 102,
    "views": 46744,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 9,
    "scheduled": 3,
    "ministers": ""
