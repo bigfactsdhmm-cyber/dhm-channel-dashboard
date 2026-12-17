@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T03:39:13.435Z",
- "data_updated": "2026-12-17T03:39:13.307Z",
+ "generated": "2026-12-17T03:43:43.802Z",
+ "data_updated": "2026-12-17T03:43:43.668Z",
  "upload_log_updated": "2026-12-17 03:30 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600277,
   "views": 23850295,
-  "videos": 16529,
-  "videos_this_week": 937,
+  "videos": 16530,
+  "videos_this_week": 938,
   "videos_scheduled": 216
  },
  "channels": [
@@ -621,8 +621,8 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 5,
    "views": 2047,
-   "videos": 27,
-   "videos_this_week": 6,
+   "videos": 28,
+   "videos_this_week": 7,
    "scheduled": 6,
    "ministers": ""
   },
