@@ -8,8 +8,8 @@ window.MONETIZED = {"checked":"2026-12-16T21:41:53.899472+00:00","ids":["UCmpJUH
 window.OFFICE = [];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-17T04:21:50.877Z";
-window.LOG_UPDATED = "2026-12-17 04:12 Accra";
+window.UPDATED = "2026-12-17T04:26:33.165Z";
+window.LOG_UPDATED = "2026-12-17 04:21 Accra";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -675,6 +675,7 @@ window.CHANNELS = [
    "10 Dec 06:30, Short 10 Dec 09:30",
    "16 Dec 13:05, Short 16 Dec 16:05",
    "17 Dec 13:05, Short 17 Dec 16:05",
+   "19 Dec 13:30",
    "Short 14 Oct 12:30",
    "Short 13 Oct 12:30",
    "Short 6 Oct 12:30"
