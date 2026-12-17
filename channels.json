@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-17T11:23:12.813Z",
- "data_updated": "2026-12-17T11:23:12.667Z",
+ "generated": "2026-12-17T11:53:24.670Z",
+ "data_updated": "2026-12-17T11:53:24.540Z",
  "upload_log_updated": "2026-12-17 06:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600302,
   "views": 23871749,
-  "videos": 16568,
-  "videos_this_week": 932,
-  "videos_scheduled": 222
+  "videos": 16571,
+  "videos_this_week": 930,
+  "videos_scheduled": 219
  },
  "channels": [
   {
@@ -621,9 +621,9 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 5,
    "views": 2094,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 7,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1030,7 +1030,7 @@
    "subscribers": 23,
    "views": 7797,
    "videos": 60,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 94,
    "views": 23962,
-   "videos": 35,
-   "videos_this_week": 7,
-   "scheduled": 5,
+   "videos": 36,
+   "videos_this_week": 8,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1833,9 +1833,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 12,
    "views": 5284,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 11,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2578,7 +2578,7 @@
    "subscribers": 1,
    "views": 296,
    "videos": 6,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2806,7 +2806,7 @@
    "subscribers": 1,
    "views": 1505,
    "videos": 6,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
