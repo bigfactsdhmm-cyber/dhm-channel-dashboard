@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T16:50:41.945Z",
- "data_updated": "2026-12-18T16:50:41.790Z",
- "upload_log_updated": "2026-12-18 16:47 Accra",
+ "generated": "2026-12-18T16:56:07.687Z",
+ "data_updated": "2026-12-18T16:56:07.512Z",
+ "upload_log_updated": "2026-12-18 16:52 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16775,
-  "videos_this_week": 974,
-  "videos_scheduled": 177
+  "videos": 16778,
+  "videos_this_week": 977,
+  "videos_scheduled": 178
  },
  "channels": [
   {
@@ -825,8 +825,8 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 16,
    "views": 4774,
-   "videos": 37,
-   "videos_this_week": 3,
+   "videos": 38,
+   "videos_this_week": 4,
    "scheduled": 3,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 11,
    "views": 2438,
-   "videos": 20,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 21,
+   "videos_this_week": 2,
+   "scheduled": 3,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1029,8 +1029,8 @@
    "url": "https://www.youtube.com/@CrownedWithGlory-l1f",
    "subscribers": 23,
    "views": 7865,
-   "videos": 60,
-   "videos_this_week": 5,
+   "videos": 61,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2027,7 +2027,7 @@
    "views": 12605,
    "videos": 138,
    "videos_this_week": 27,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
