@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T17:14:36.493Z",
- "data_updated": "2026-12-18T17:14:36.344Z",
+ "generated": "2026-12-18T17:21:44.912Z",
+ "data_updated": "2026-12-18T17:21:44.780Z",
  "upload_log_updated": "2026-12-18 17:09 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,8 +10,8 @@
   "subscribers": 600343,
   "views": 23915478,
   "videos": 16782,
-  "videos_this_week": 976,
-  "videos_scheduled": 178
+  "videos_this_week": 975,
+  "videos_scheduled": 176
  },
  "channels": [
   {
@@ -729,8 +729,8 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 17,
    "views": 3358,
-   "videos": 21,
-   "videos_this_week": 0,
+   "videos": 22,
+   "videos_this_week": 1,
    "scheduled": 1,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 3580,
-   "videos": 33,
-   "videos_this_week": 8,
+   "videos": 32,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1307,7 +1307,7 @@
    "views": 11232,
    "videos": 73,
    "videos_this_week": 13,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1859,7 +1859,7 @@
    "views": 3435,
    "videos": 62,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 12,
    "views": 2996,
    "videos": 30,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
