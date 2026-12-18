@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T16:29:18.991Z",
- "data_updated": "2026-12-18T16:29:18.858Z",
- "upload_log_updated": "2026-12-18 16:25 Accra",
+ "generated": "2026-12-18T16:36:12.878Z",
+ "data_updated": "2026-12-18T16:36:12.743Z",
+ "upload_log_updated": "2026-12-18 16:32 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -10,8 +10,8 @@
   "subscribers": 600343,
   "views": 23915478,
   "videos": 16770,
-  "videos_this_week": 972,
-  "videos_scheduled": 176
+  "videos_this_week": 970,
+  "videos_scheduled": 177
  },
  "channels": [
   {
@@ -707,7 +707,7 @@
    "views": 7596,
    "videos": 36,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 4,
    "views": 1208,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 4,
    "scheduled": 5,
    "ministers": ""
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3527,
-   "videos": 29,
-   "videos_this_week": 6,
+   "videos": 28,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -995,7 +995,7 @@
    "views": 3471,
    "videos": 60,
    "videos_this_week": 13,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1138,7 +1138,7 @@
    "subscribers": 7,
    "views": 3865,
    "videos": 29,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
