@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T08:55:31.223Z",
- "data_updated": "2026-12-18T08:55:31.089Z",
+ "generated": "2026-12-18T09:26:20.583Z",
+ "data_updated": "2026-12-18T09:26:20.444Z",
  "upload_log_updated": "2026-12-18 00:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600333,
   "views": 23887208,
-  "videos": 16687,
-  "videos_this_week": 920,
-  "videos_scheduled": 166
+  "videos": 16702,
+  "videos_this_week": 921,
+  "videos_scheduled": 164
  },
  "channels": [
   {
@@ -58,7 +58,7 @@
    "subscribers": 27300,
    "views": 1803131,
    "videos": 1787,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1150,
    "views": 17106,
-   "videos": 81,
+   "videos": 82,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
@@ -405,7 +405,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 13586,
-   "videos": 82,
+   "videos": 83,
    "videos_this_week": 22,
    "scheduled": 0,
    "ministers": ""
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 10176,
-   "videos": 112,
+   "videos": 113,
    "videos_this_week": 28,
    "scheduled": 3,
    "ministers": ""
@@ -633,7 +633,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1500,
    "views": 54450,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -741,7 +741,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1150,
    "views": 9036,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 17,
    "scheduled": 0,
    "ministers": ""
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 5671,
-   "videos": 77,
-   "videos_this_week": 12,
+   "videos": 78,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1054,7 +1054,7 @@
    "subscribers": 35,
    "views": 10054,
    "videos": 68,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1125,7 +1125,7 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 103,
    "views": 47040,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 10,
    "scheduled": 1,
    "ministers": ""
@@ -1317,9 +1317,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5266,
-   "videos": 48,
-   "videos_this_week": 8,
-   "scheduled": 1,
+   "videos": 49,
+   "videos_this_week": 9,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2025,7 +2025,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 12208,
-   "videos": 136,
+   "videos": 137,
    "videos_this_week": 26,
    "scheduled": 4,
    "ministers": ""
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1290,
    "views": 18746,
-   "videos": 195,
+   "videos": 196,
    "videos_this_week": 29,
    "scheduled": 2,
    "ministers": ""
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 35204,
-   "videos": 128,
+   "videos": 129,
    "videos_this_week": 21,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2181,7 +2181,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 24895,
-   "videos": 202,
+   "videos": 203,
    "videos_this_week": 29,
    "scheduled": 4,
    "ministers": ""
@@ -3285,7 +3285,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 46586,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 22,
    "scheduled": 0,
    "ministers": ""
@@ -3297,7 +3297,7 @@
    "url": "https://www.youtube.com/@DagChurchGrowthChannel",
    "subscribers": 1360,
    "views": 20276,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -3309,8 +3309,8 @@
    "url": "https://www.youtube.com/@daghewardmillsleadership",
    "subscribers": 1120,
    "views": 5760,
-   "videos": 63,
-   "videos_this_week": 10,
+   "videos": 64,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
