@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T11:31:57.428Z",
- "data_updated": "2026-12-18T11:31:57.278Z",
+ "generated": "2026-12-18T11:39:15.069Z",
+ "data_updated": "2026-12-18T11:39:14.911Z",
  "upload_log_updated": "2026-12-18 11:25 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23922109,
-  "videos": 16716,
-  "videos_this_week": 968,
-  "videos_scheduled": 165
+  "videos": 16717,
+  "videos_this_week": 969,
+  "videos_scheduled": 164
  },
  "channels": [
   {
@@ -623,7 +623,7 @@
    "views": 2130,
    "videos": 29,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1773,8 +1773,8 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 94,
    "views": 24021,
-   "videos": 36,
-   "videos_this_week": 8,
+   "videos": 37,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
