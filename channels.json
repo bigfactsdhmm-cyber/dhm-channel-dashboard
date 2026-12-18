@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T10:31:58.546Z",
- "data_updated": "2026-12-18T10:31:58.418Z",
+ "generated": "2026-12-18T10:37:06.460Z",
+ "data_updated": "2026-12-18T10:37:06.333Z",
  "upload_log_updated": "2026-12-18 10:19 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
-  "views": 23922108,
-  "videos": 16710,
-  "videos_this_week": 966,
-  "videos_scheduled": 164
+  "views": 23922109,
+  "videos": 16711,
+  "videos_this_week": 967,
+  "videos_scheduled": 163
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5687,
+   "views": 5688,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1725,8 +1725,8 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2330,
-   "videos": 26,
-   "videos_this_week": 7,
+   "videos": 27,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2075,7 +2075,7 @@
    "views": 2992,
    "videos": 29,
    "videos_this_week": 7,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
