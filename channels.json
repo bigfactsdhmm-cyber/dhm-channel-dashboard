@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T15:51:48.769Z",
- "data_updated": "2026-12-18T15:51:48.627Z",
- "upload_log_updated": "2026-12-18 15:42 Accra",
+ "generated": "2026-12-18T16:00:50.585Z",
+ "data_updated": "2026-12-18T16:00:50.049Z",
+ "upload_log_updated": "2026-12-18 15:57 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
-  "views": 23915477,
-  "videos": 16761,
+  "views": 23915478,
+  "videos": 16763,
   "videos_this_week": 972,
   "videos_scheduled": 174
  },
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 240,
-   "views": 4246,
+   "views": 4247,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -622,7 +622,7 @@
    "subscribers": 5,
    "views": 2130,
    "videos": 30,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 4,
    "ministers": ""
   },
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 5867,
-   "videos": 80,
+   "videos": 81,
    "videos_this_week": 15,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1521,9 +1521,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 17,
    "views": 5550,
-   "videos": 64,
-   "videos_this_week": 11,
-   "scheduled": 1,
+   "videos": 65,
+   "videos_this_week": 12,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1535,7 +1535,7 @@
    "views": 1072,
    "videos": 37,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
