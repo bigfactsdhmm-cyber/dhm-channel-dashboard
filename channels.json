@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T12:10:28.819Z",
- "data_updated": "2026-12-18T12:10:28.355Z",
- "upload_log_updated": "2026-12-18 11:25 Accra",
+ "generated": "2026-12-18T12:40:34.307Z",
+ "data_updated": "2026-12-18T12:40:34.156Z",
+ "upload_log_updated": "2026-12-18 12:35 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23922110,
-  "videos": 16723,
-  "videos_this_week": 970,
-  "videos_scheduled": 161
+  "videos": 16728,
+  "videos_this_week": 971,
+  "videos_scheduled": 167
  },
  "channels": [
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 32,
    "views": 13498,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3493,
-   "videos": 34,
-   "videos_this_week": 5,
-   "scheduled": 3,
+   "videos": 35,
+   "videos_this_week": 6,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -923,7 +923,7 @@
    "views": 3580,
    "videos": 31,
    "videos_this_week": 7,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1823,7 +1823,7 @@
    "views": 1578,
    "videos": 41,
    "videos_this_week": 7,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2121,9 +2121,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1290,
    "views": 20017,
-   "videos": 196,
+   "videos": 197,
    "videos_this_week": 29,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2133,7 +2133,7 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 35430,
-   "videos": 128,
+   "videos": 129,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -2181,9 +2181,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 25317,
-   "videos": 203,
+   "videos": 204,
    "videos_this_week": 29,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
