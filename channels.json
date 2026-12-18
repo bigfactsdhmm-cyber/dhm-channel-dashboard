@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T17:48:37.051Z",
- "data_updated": "2026-12-18T17:48:36.918Z",
- "upload_log_updated": "2026-12-18 17:44 Accra",
+ "generated": "2026-12-18T17:53:25.910Z",
+ "data_updated": "2026-12-18T17:53:25.775Z",
+ "upload_log_updated": "2026-12-18 17:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
-  "views": 23915478,
-  "videos": 16789,
+  "views": 23915479,
+  "videos": 16790,
   "videos_this_week": 974,
-  "videos_scheduled": 179
+  "videos_scheduled": 182
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 240,
-   "views": 4247,
+   "views": 4248,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -443,7 +443,7 @@
    "views": 8218,
    "videos": 25,
    "videos_this_week": 3,
-   "scheduled": 3,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -778,7 +778,7 @@
    "subscribers": 7,
    "views": 1855,
    "videos": 29,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 3,
    "ministers": ""
   },
@@ -1473,9 +1473,9 @@
    "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
    "subscribers": 17,
    "views": 4141,
-   "videos": 23,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 24,
+   "videos_this_week": 2,
+   "scheduled": 3,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
