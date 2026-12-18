@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T17:01:01.186Z",
- "data_updated": "2026-12-18T17:01:01.047Z",
- "upload_log_updated": "2026-12-18 16:52 Accra",
+ "generated": "2026-12-18T17:14:36.493Z",
+ "data_updated": "2026-12-18T17:14:36.344Z",
+ "upload_log_updated": "2026-12-18 17:09 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16779,
-  "videos_this_week": 977,
+  "videos": 16782,
+  "videos_this_week": 976,
   "videos_scheduled": 178
  },
  "channels": [
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 97,
    "views": 23951,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 3,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -910,7 +910,7 @@
    "subscribers": 42,
    "views": 11764,
    "videos": 35,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -921,9 +921,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 3580,
-   "videos": 32,
-   "videos_this_week": 7,
-   "scheduled": 5,
+   "videos": 33,
+   "videos_this_week": 8,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "subscribers": 18,
    "views": 5349,
    "videos": 48,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1330,7 +1330,7 @@
    "subscribers": 7,
    "views": 3681,
    "videos": 32,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1905,9 +1905,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 11,
    "views": 2746,
-   "videos": 23,
-   "videos_this_week": 3,
-   "scheduled": 2,
+   "videos": 24,
+   "videos_this_week": 4,
+   "scheduled": 4,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
