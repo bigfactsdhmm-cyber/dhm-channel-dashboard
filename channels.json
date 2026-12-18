@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T17:27:15.653Z",
- "data_updated": "2026-12-18T17:27:15.510Z",
+ "generated": "2026-12-18T17:32:17.333Z",
+ "data_updated": "2026-12-18T17:32:17.196Z",
  "upload_log_updated": "2026-12-18 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16784,
-  "videos_this_week": 975,
+  "videos": 16786,
+  "videos_this_week": 976,
   "videos_scheduled": 179
  },
  "channels": [
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 28,
    "views": 8218,
-   "videos": 24,
-   "videos_this_week": 2,
+   "videos": 25,
+   "videos_this_week": 3,
    "scheduled": 3,
    "ministers": ""
   },
@@ -729,8 +729,8 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 17,
    "views": 3358,
-   "videos": 21,
-   "videos_this_week": 0,
+   "videos": 22,
+   "videos_this_week": 1,
    "scheduled": 3,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -1510,7 +1510,7 @@
    "subscribers": 64,
    "views": 30927,
    "videos": 62,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
