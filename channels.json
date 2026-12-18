@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T20:37:19.975Z",
- "data_updated": "2026-12-18T20:37:19.828Z",
+ "generated": "2026-12-18T20:42:02.451Z",
+ "data_updated": "2026-12-18T20:42:02.313Z",
  "upload_log_updated": "2026-12-18 20:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600459,
   "views": 23930562,
-  "videos": 16830,
-  "videos_this_week": 992,
+  "videos": 16831,
+  "videos_this_week": 991,
   "videos_scheduled": 184
  },
  "channels": [
@@ -4342,7 +4342,7 @@
    "subscribers": 4990,
    "views": 168173,
    "videos": 505,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4353,7 +4353,7 @@
    "url": "https://www.youtube.com/@dagheward-millsportugues",
    "subscribers": 6590,
    "views": 332267,
-   "videos": 522,
+   "videos": 523,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""

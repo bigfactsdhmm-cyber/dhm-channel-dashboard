@@ -1,13 +1,13 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-18T20:37:19.975Z   Numbers refreshed: 2026-12-18T20:37:19.828Z   Upload log: 2026-12-18 20:24 Accra
+Generated: 2026-12-18T20:42:02.451Z   Numbers refreshed: 2026-12-18T20:42:02.313Z   Upload log: 2026-12-18 20:24 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 600,459
   Views: 23,930,562
-  Videos on YouTube: 16,830
-  Videos posted in the last 7 days: 992
+  Videos on YouTube: 16,831
+  Videos posted in the last 7 days: 991
   Videos scheduled (go-live time still ahead): 184
 
 SECTIONS
@@ -20,7 +20,7 @@ SECTIONS
   Lovely Diamond channels: 3 channels, 5 subscribers, 596 views, 0 videos this week
   Christian Gist channels: 11 channels, 49 subscribers, 38,554 views, 0 videos this week
   People channels: 14 channels, 22 subscribers, 14,554 views, 0 videos this week
-  Other Languages: 3 channels, 52,180 subscribers, 2,845,423 views, 17 videos this week
+  Other Languages: 3 channels, 52,180 subscribers, 2,845,423 views, 16 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
