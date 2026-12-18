@@ -101,6 +101,17 @@ except Exception as e:
 if not got:
     print("live stats: no channels returned - kept the last numbers")
     sys.exit(0)
-json.dump({"at": datetime.now(timezone.utc).isoformat(), "channels": got}, open(OUT, "w"), separators=(",", ":"))
+# What the whole network gained since the previous reading: the page counts the totals up smoothly
+# from the previous reading to this one over the time between them, so the numbers keep moving
+# (about one reading behind, but every number shown is a real one).
+try:
+    old = json.load(open(OUT))
+    gain = {k: sum(max(0, r.get(k, 0) - old["channels"][c].get(k, 0)) for c, r in got.items() if c in old["channels"])
+            for k in ("views", "subs")}
+    prev_at = old["at"]
+except Exception:
+    gain, prev_at = {"views": 0, "subs": 0}, None
+json.dump({"at": datetime.now(timezone.utc).isoformat(), "prevAt": prev_at, "gain": gain, "channels": got},
+          open(OUT, "w"), separators=(",", ":"))
 print(f"live stats: {len(got)} of {len(all_ids)} channels, "
       f"{sum(r['views'] for r in got.values()):,} views (+{sum(r['gained'] for r in got.values()):,} from {len(vv)} recent videos), {sum(r.get('subs', 0) for r in got.values()):,} subscribers")
