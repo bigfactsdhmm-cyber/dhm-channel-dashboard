@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T07:11:35.790Z",
- "data_updated": "2026-12-18T07:11:35.660Z",
+ "generated": "2026-12-18T07:23:29.356Z",
+ "data_updated": "2026-12-18T07:23:29.222Z",
  "upload_log_updated": "2026-12-18 00:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600333,
   "views": 23887207,
-  "videos": 16680,
-  "videos_this_week": 927,
+  "videos": 16683,
+  "videos_this_week": 922,
   "videos_scheduled": 171
  },
  "channels": [
@@ -58,7 +58,7 @@
    "subscribers": 27300,
    "views": 1803131,
    "videos": 1787,
-   "videos_this_week": 17,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 135599,
-   "videos": 117,
+   "videos": 118,
    "videos_this_week": 20,
    "scheduled": 1,
    "ministers": ""
@@ -1054,7 +1054,7 @@
    "subscribers": 35,
    "views": 10054,
    "videos": 67,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1317,7 +1317,7 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5266,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 8,
    "scheduled": 1,
    "ministers": ""
@@ -1546,7 +1546,7 @@
    "subscribers": 6,
    "views": 2750,
    "videos": 32,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 52,
    "views": 8794,
-   "videos": 57,
+   "videos": 58,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
