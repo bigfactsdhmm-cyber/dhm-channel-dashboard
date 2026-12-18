@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T18:45:50.660Z",
- "data_updated": "2026-12-18T18:45:50.529Z",
+ "generated": "2026-12-18T19:01:27.978Z",
+ "data_updated": "2026-12-18T19:01:27.843Z",
  "upload_log_updated": "2026-12-18 18:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600459,
   "views": 23930562,
-  "videos": 16793,
+  "videos": 16797,
   "videos_this_week": 980,
-  "videos_scheduled": 179
+  "videos_scheduled": 177
  },
  "channels": [
   {
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1150,
    "views": 18495,
-   "videos": 83,
+   "videos": 84,
    "videos_this_week": 28,
    "scheduled": 0,
    "ministers": ""
@@ -622,7 +622,7 @@
    "subscribers": 7,
    "views": 2946,
    "videos": 30,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1126,7 +1126,7 @@
    "subscribers": 105,
    "views": 47696,
    "videos": 66,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1535,7 +1535,7 @@
    "views": 1072,
    "videos": 37,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1641,8 +1641,8 @@
    "url": "https://www.youtube.com/@TheBelieversWalk",
    "subscribers": 16,
    "views": 9174,
-   "videos": 72,
-   "videos_this_week": 11,
+   "videos": 73,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1977,9 +1977,9 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 0,
    "views": 706,
-   "videos": 14,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 15,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -4341,7 +4341,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 168173,
-   "videos": 504,
+   "videos": 505,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
