@@ -770,7 +770,7 @@
   const loadStats = () => fetch(`${STATS_URL}?t=${Math.floor(Date.now() / 60e3)}`, { cache: 'no-store' })
     .then(r => r.ok ? r.json() : null).then(d => {
       if (!d?.channels || d.at === statsAt) return;
-      statsAt = d.at; lastStats = d;
+      statsAt = d.at; lastStats = { ...d, seen: Date.now() };
       const official = new Set((window.OFFICIAL || []).map(c => c.id));
       let changed = false;
       const patch = c => {
@@ -789,12 +789,13 @@
   setInterval(loadStats, 60e3);
 
   // Moving numbers: the totals count up second by second from the previous reading to the latest one,
-  // spread over the time between the two readings (~15 min). So they run one reading behind, but
+  // spread over the time between the two readings (~15 min), starting when the page receives it. So they run one reading behind, but
   // every number shown is real. lastStats is set by loadStats.
   const tick = () => {
     const d = lastStats; if (!d?.gain || !d.prevAt) return;
     const span = Date.parse(d.at) - Date.parse(d.prevAt); if (!(span > 0)) return;
-    const left = 1 - Math.min(1, Math.max(0, (Date.now() - Date.parse(d.at)) / span));
+    // spread from when this page got the reading, so the count keeps moving until the next one arrives
+    const left = 1 - Math.min(1, Math.max(0, (Date.now() - d.seen) / Math.max(span, 10 * 60e3)));
     for (const [id, k] of [['tv', 'views'], ['ts', 'subs']]) {
       const el = document.getElementById(id); if (!el) continue;
       if (el.dataset.full == null || el.dataset.at !== d.at) { el.dataset.full = String(+el.textContent.replace(/,/g, '') || 0); el.dataset.at = d.at; }
