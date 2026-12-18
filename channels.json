@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T16:00:50.585Z",
- "data_updated": "2026-12-18T16:00:50.049Z",
- "upload_log_updated": "2026-12-18 15:57 Accra",
+ "generated": "2026-12-18T16:07:39.411Z",
+ "data_updated": "2026-12-18T16:07:39.271Z",
+ "upload_log_updated": "2026-12-18 16:04 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16763,
+  "videos": 16766,
   "videos_this_week": 972,
-  "videos_scheduled": 174
+  "videos_scheduled": 175
  },
  "channels": [
   {
@@ -117,7 +117,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsXtra",
    "subscribers": 2850,
    "views": 110292,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
@@ -525,9 +525,9 @@
    "url": "https://www.youtube.com/@KingdomPulse-j3w",
    "subscribers": 2,
    "views": 1797,
-   "videos": 33,
-   "videos_this_week": 2,
-   "scheduled": 0,
+   "videos": 34,
+   "videos_this_week": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -563,7 +563,7 @@
    "views": 10502,
    "videos": 114,
    "videos_this_week": 28,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -646,7 +646,7 @@
    "subscribers": 76,
    "views": 31275,
    "videos": 44,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -1533,7 +1533,7 @@
    "url": "https://www.youtube.com/@SaltandLightTV-e8t",
    "subscribers": 9,
    "views": 1072,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 3,
    "scheduled": 1,
    "ministers": ""
