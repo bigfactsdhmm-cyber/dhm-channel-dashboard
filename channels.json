@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T12:51:21.387Z",
- "data_updated": "2026-12-18T12:51:21.227Z",
- "upload_log_updated": "2026-12-18 12:35 Accra",
+ "generated": "2026-12-18T14:12:47.562Z",
+ "data_updated": "2026-12-18T14:12:47.248Z",
+ "upload_log_updated": "2026-12-18 13:18 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23922110,
-  "videos": 16728,
-  "videos_this_week": 971,
-  "videos_scheduled": 166
+  "videos": 16740,
+  "videos_this_week": 959,
+  "videos_scheduled": 164
  },
  "channels": [
   {
@@ -21,8 +21,8 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16048214,
-   "videos": 2196,
-   "videos_this_week": 14,
+   "videos": 2197,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2870,
    "views": 10502,
-   "videos": 113,
+   "videos": 114,
    "videos_this_week": 28,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -623,7 +623,7 @@
    "views": 2130,
    "videos": 30,
    "videos_this_week": 8,
-   "scheduled": 3,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -646,7 +646,7 @@
    "subscribers": 76,
    "views": 31241,
    "videos": 44,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 1,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -683,7 +683,7 @@
    "views": 13498,
    "videos": 32,
    "videos_this_week": 8,
-   "scheduled": 3,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -861,9 +861,9 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 4,
    "views": 1208,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 5,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -885,9 +885,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 5781,
-   "videos": 79,
-   "videos_this_week": 13,
-   "scheduled": 1,
+   "videos": 80,
+   "videos_this_week": 14,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -911,7 +911,7 @@
    "views": 11754,
    "videos": 34,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -923,7 +923,7 @@
    "views": 3580,
    "videos": 31,
    "videos_this_week": 7,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -934,7 +934,7 @@
    "subscribers": 135,
    "views": 62757,
    "videos": 40,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -958,7 +958,7 @@
    "subscribers": 6,
    "views": 4810,
    "videos": 43,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3525,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1031,7 +1031,7 @@
    "views": 7860,
    "videos": 60,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1521,9 +1521,9 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 17,
    "views": 5544,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1534,7 +1534,7 @@
    "subscribers": 9,
    "views": 1072,
    "videos": 37,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1667,7 +1667,7 @@
    "views": 749,
    "videos": 33,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 3,
    "views": 2989,
-   "videos": 35,
-   "videos_this_week": 8,
-   "scheduled": 4,
+   "videos": 37,
+   "videos_this_week": 9,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1809,8 +1809,8 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 43,
    "views": 10248,
-   "videos": 71,
-   "videos_this_week": 11,
+   "videos": 72,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2001,9 +2001,9 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 4827,
-   "videos": 30,
-   "videos_this_week": 7,
-   "scheduled": 4,
+   "videos": 31,
+   "videos_this_week": 8,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2025,9 +2025,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 12547,
-   "videos": 137,
-   "videos_this_week": 26,
-   "scheduled": 4,
+   "videos": 139,
+   "videos_this_week": 13,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 2992,
    "videos": 30,
    "videos_this_week": 7,
-   "scheduled": 3,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 83653,
    "videos": 289,
    "videos_this_week": 19,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
