@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T10:54:26.058Z",
- "data_updated": "2026-12-18T10:54:25.920Z",
- "upload_log_updated": "2026-12-18 10:35 Accra",
+ "generated": "2026-12-18T10:59:55.116Z",
+ "data_updated": "2026-12-18T10:59:54.979Z",
+ "upload_log_updated": "2026-12-18 10:48 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23922109,
-  "videos": 16712,
-  "videos_this_week": 967,
-  "videos_scheduled": 164
+  "videos": 16715,
+  "videos_this_week": 969,
+  "videos_scheduled": 165
  },
  "channels": [
   {
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 35,
    "views": 10071,
-   "videos": 67,
-   "videos_this_week": 9,
-   "scheduled": 1,
+   "videos": 68,
+   "videos_this_week": 10,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1595,7 +1595,7 @@
    "views": 3924,
    "videos": 31,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1665,7 +1665,7 @@
    "url": "https://www.youtube.com/@TheCovenantKeeper-g9v",
    "subscribers": 4,
    "views": 749,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 5,
    "scheduled": 1,
    "ministers": ""
@@ -1725,8 +1725,8 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2330,
-   "videos": 26,
-   "videos_this_week": 7,
+   "videos": 27,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
