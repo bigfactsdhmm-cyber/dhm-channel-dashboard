@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T16:36:12.878Z",
- "data_updated": "2026-12-18T16:36:12.743Z",
+ "generated": "2026-12-18T16:40:59.963Z",
+ "data_updated": "2026-12-18T16:40:59.823Z",
  "upload_log_updated": "2026-12-18 16:32 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16770,
-  "videos_this_week": 970,
-  "videos_scheduled": 177
+  "videos": 16774,
+  "videos_this_week": 973,
+  "videos_scheduled": 176
  },
  "channels": [
   {
@@ -645,8 +645,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 76,
    "views": 31275,
-   "videos": 44,
-   "videos_this_week": 7,
+   "videos": 45,
+   "videos_this_week": 8,
    "scheduled": 3,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -705,8 +705,8 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 31,
    "views": 7596,
-   "videos": 36,
-   "videos_this_week": 5,
+   "videos": 37,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -911,7 +911,7 @@
    "views": 11764,
    "videos": 34,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3527,
-   "videos": 28,
-   "videos_this_week": 5,
+   "videos": 29,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -993,7 +993,7 @@
    "url": "https://www.youtube.com/@CalledandChosen-i2j",
    "subscribers": 11,
    "views": 3471,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 13,
    "scheduled": 1,
    "ministers": ""
