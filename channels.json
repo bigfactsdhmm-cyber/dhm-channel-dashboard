@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T09:26:20.583Z",
- "data_updated": "2026-12-18T09:26:20.444Z",
+ "generated": "2026-12-18T09:58:04.937Z",
+ "data_updated": "2026-12-18T09:58:04.804Z",
  "upload_log_updated": "2026-12-18 00:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600333,
   "views": 23887208,
-  "videos": 16702,
-  "videos_this_week": 921,
-  "videos_scheduled": 164
+  "videos": 16704,
+  "videos_this_week": 917,
+  "videos_scheduled": 161
  },
  "channels": [
   {
@@ -694,7 +694,7 @@
    "subscribers": 4,
    "views": 2988,
    "videos": 41,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -815,7 +815,7 @@
    "views": 3457,
    "videos": 34,
    "videos_this_week": 5,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1546,7 +1546,7 @@
    "subscribers": 6,
    "views": 2750,
    "videos": 32,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1594,7 +1594,7 @@
    "subscribers": 13,
    "views": 3524,
    "videos": 31,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 14,
    "views": 4382,
    "videos": 37,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@TheNarrowWay-j1w",
    "subscribers": 52,
    "views": 8794,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1809,9 +1809,9 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 43,
    "views": 10176,
-   "videos": 71,
+   "videos": 72,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
