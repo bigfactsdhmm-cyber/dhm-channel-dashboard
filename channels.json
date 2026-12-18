@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T19:30:22.732Z",
- "data_updated": "2026-12-18T19:30:22.601Z",
- "upload_log_updated": "2026-12-18 19:21 Accra",
+ "generated": "2026-12-18T19:37:42.543Z",
+ "data_updated": "2026-12-18T19:37:42.412Z",
+ "upload_log_updated": "2026-12-18 19:28 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600459,
   "views": 23930562,
-  "videos": 16821,
+  "videos": 16822,
   "videos_this_week": 985,
-  "videos_scheduled": 179
+  "videos_scheduled": 180
  },
  "channels": [
   {
@@ -477,7 +477,7 @@
    "url": "https://www.youtube.com/@GraceUnfolding-y5x",
    "subscribers": 23,
    "views": 5529,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 1,
    "scheduled": 1,
    "ministers": ""
@@ -695,7 +695,7 @@
    "views": 2997,
    "videos": 42,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -995,7 +995,7 @@
    "views": 3475,
    "videos": 60,
    "videos_this_week": 13,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
