@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T07:54:07.790Z",
- "data_updated": "2026-12-18T07:54:07.631Z",
+ "generated": "2026-12-18T08:26:45.566Z",
+ "data_updated": "2026-12-18T08:26:45.400Z",
  "upload_log_updated": "2026-12-18 00:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600333,
   "views": 23887208,
-  "videos": 16684,
+  "videos": 16686,
   "videos_this_week": 922,
-  "videos_scheduled": 170
+  "videos_scheduled": 168
  },
  "channels": [
   {
@@ -1053,9 +1053,9 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 35,
    "views": 10054,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 10,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2097,9 +2097,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16405,
-   "videos": 182,
+   "videos": 183,
    "videos_this_week": 20,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
