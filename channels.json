@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T16:56:07.687Z",
- "data_updated": "2026-12-18T16:56:07.512Z",
+ "generated": "2026-12-18T17:01:01.186Z",
+ "data_updated": "2026-12-18T17:01:01.047Z",
  "upload_log_updated": "2026-12-18 16:52 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16778,
+  "videos": 16779,
   "videos_this_week": 977,
   "videos_scheduled": 178
  },
@@ -2025,7 +2025,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1140,
    "views": 12605,
-   "videos": 138,
+   "videos": 139,
    "videos_this_week": 27,
    "scheduled": 2,
    "ministers": ""
