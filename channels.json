@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T20:42:02.451Z",
- "data_updated": "2026-12-18T20:42:02.313Z",
- "upload_log_updated": "2026-12-18 20:24 Accra",
+ "generated": "2026-12-18T20:48:53.803Z",
+ "data_updated": "2026-12-18T20:48:53.665Z",
+ "upload_log_updated": "2026-12-18 20:45 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600459,
   "views": 23930562,
-  "videos": 16831,
-  "videos_this_week": 991,
-  "videos_scheduled": 184
+  "videos": 16832,
+  "videos_this_week": 992,
+  "videos_scheduled": 186
  },
  "channels": [
   {
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 3,
    "views": 3287,
-   "videos": 37,
-   "videos_this_week": 8,
-   "scheduled": 4,
+   "videos": 38,
+   "videos_this_week": 9,
+   "scheduled": 6,
    "ministers": ""
   },
   {
