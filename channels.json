@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T17:58:39.772Z",
- "data_updated": "2026-12-18T17:58:39.638Z",
+ "generated": "2026-12-18T18:03:25.058Z",
+ "data_updated": "2026-12-18T18:03:24.922Z",
  "upload_log_updated": "2026-12-18 17:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915479,
-  "videos": 16791,
-  "videos_this_week": 974,
+  "videos": 16793,
+  "videos_this_week": 973,
   "videos_scheduled": 181
  },
  "channels": [
@@ -117,7 +117,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsXtra",
    "subscribers": 2850,
    "views": 110292,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@LeadershipInternational",
    "subscribers": 1230,
    "views": 5231,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
@@ -2146,7 +2146,7 @@
    "subscribers": 14400,
    "views": 240750,
    "videos": 372,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
