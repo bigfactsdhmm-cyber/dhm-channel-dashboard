@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T04:14:57.218Z",
- "data_updated": "2026-12-18T04:14:57.085Z",
+ "generated": "2026-12-18T05:49:43.831Z",
+ "data_updated": "2026-12-18T05:49:43.689Z",
  "upload_log_updated": "2026-12-18 00:02 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600333,
   "views": 23887206,
-  "videos": 16677,
-  "videos_this_week": 924,
+  "videos": 16680,
+  "videos_this_week": 927,
   "videos_scheduled": 174
  },
  "channels": [
@@ -4329,8 +4329,8 @@
    "url": "https://www.youtube.com/@DagHewardMillsFrançais",
    "subscribers": 40600,
    "views": 2344024,
-   "videos": 1329,
-   "videos_this_week": 5,
+   "videos": 1330,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4341,8 +4341,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 168069,
-   "videos": 504,
-   "videos_this_week": 5,
+   "videos": 505,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4353,8 +4353,8 @@
    "url": "https://www.youtube.com/@dagheward-millsportugues",
    "subscribers": 6590,
    "views": 332134,
-   "videos": 521,
-   "videos_this_week": 5,
+   "videos": 522,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   }
