@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T17:43:47.779Z",
- "data_updated": "2026-12-18T17:43:47.635Z",
- "upload_log_updated": "2026-12-18 17:24 Accra",
+ "generated": "2026-12-18T17:48:37.051Z",
+ "data_updated": "2026-12-18T17:48:36.918Z",
+ "upload_log_updated": "2026-12-18 17:44 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16787,
-  "videos_this_week": 973,
-  "videos_scheduled": 178
+  "videos": 16789,
+  "videos_this_week": 974,
+  "videos_scheduled": 179
  },
  "channels": [
   {
@@ -21,8 +21,8 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16048214,
-   "videos": 2197,
-   "videos_this_week": 14,
+   "videos": 2198,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1293,9 +1293,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1330,
-   "videos": 20,
-   "videos_this_week": 1,
-   "scheduled": 2,
+   "videos": 21,
+   "videos_this_week": 2,
+   "scheduled": 4,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1786,7 +1786,7 @@
    "subscribers": 8,
    "views": 1484,
    "videos": 23,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1943,7 +1943,7 @@
    "views": 6090,
    "videos": 62,
    "videos_this_week": 11,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
