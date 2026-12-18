@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T11:06:00.657Z",
- "data_updated": "2026-12-18T11:06:00.519Z",
- "upload_log_updated": "2026-12-18 10:48 Accra",
+ "generated": "2026-12-18T11:16:28.497Z",
+ "data_updated": "2026-12-18T11:16:28.368Z",
+ "upload_log_updated": "2026-12-18 11:10 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23922109,
-  "videos": 16715,
+  "videos": 16716,
   "videos_this_week": 968,
-  "videos_scheduled": 164
+  "videos_scheduled": 165
  },
  "channels": [
   {
@@ -1631,7 +1631,7 @@
    "views": 4416,
    "videos": 37,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 83653,
-   "videos": 288,
+   "videos": 289,
    "videos_this_week": 19,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
