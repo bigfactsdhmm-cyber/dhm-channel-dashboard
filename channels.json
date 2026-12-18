@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T11:43:49.560Z",
- "data_updated": "2026-12-18T11:43:49.395Z",
+ "generated": "2026-12-18T12:10:28.819Z",
+ "data_updated": "2026-12-18T12:10:28.355Z",
  "upload_log_updated": "2026-12-18 11:25 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600343,
-  "views": 23922109,
-  "videos": 16718,
+  "views": 23922110,
+  "videos": 16723,
   "videos_this_week": 970,
-  "videos_scheduled": 164
+  "videos_scheduled": 161
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5688,
+   "views": 5689,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -514,7 +514,7 @@
    "subscribers": 71,
    "views": 40542,
    "videos": 81,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 5,
    "views": 2130,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 8,
    "scheduled": 3,
    "ministers": ""
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 1,
    "views": 3580,
-   "videos": 30,
-   "videos_this_week": 6,
+   "videos": 31,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1125,9 +1125,9 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 104,
    "views": 47553,
-   "videos": 65,
-   "videos_this_week": 10,
-   "scheduled": 1,
+   "videos": 66,
+   "videos_this_week": 11,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1578,
-   "videos": 40,
-   "videos_this_week": 6,
+   "videos": 41,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1833,9 +1833,9 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 12,
    "views": 5375,
-   "videos": 55,
+   "videos": 56,
    "videos_this_week": 12,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 35430,
    "videos": 128,
    "videos_this_week": 20,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2626,7 +2626,7 @@
    "subscribers": 0,
    "views": 149,
    "videos": 6,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2758,7 +2758,7 @@
    "subscribers": 0,
    "views": 323,
    "videos": 4,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
