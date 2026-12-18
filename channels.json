@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T21:09:26.802Z",
- "data_updated": "2026-12-18T21:09:26.653Z",
- "upload_log_updated": "2026-12-18 20:45 Accra",
+ "generated": "2026-12-18T21:22:59.515Z",
+ "data_updated": "2026-12-18T21:22:59.242Z",
+ "upload_log_updated": "2026-12-18 21:18 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600459,
   "views": 23930562,
-  "videos": 16832,
-  "videos_this_week": 991,
-  "videos_scheduled": 185
+  "videos": 16836,
+  "videos_this_week": 977,
+  "videos_scheduled": 186
  },
  "channels": [
   {
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 94,
    "views": 24035,
-   "videos": 37,
-   "videos_this_week": 7,
-   "scheduled": 4,
+   "videos": 38,
+   "videos_this_week": 8,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2001,8 +2001,8 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 12,
    "views": 4833,
-   "videos": 31,
-   "videos_this_week": 8,
+   "videos": 32,
+   "videos_this_week": 9,
    "scheduled": 4,
    "ministers": ""
   },
@@ -2121,9 +2121,9 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1290,
    "views": 20382,
-   "videos": 200,
-   "videos_this_week": 30,
-   "scheduled": 3,
+   "videos": 201,
+   "videos_this_week": 14,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -4341,7 +4341,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 168173,
-   "videos": 505,
+   "videos": 506,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""

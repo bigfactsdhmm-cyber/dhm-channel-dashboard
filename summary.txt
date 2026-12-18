@@ -1,19 +1,19 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-18T21:09:26.802Z   Numbers refreshed: 2026-12-18T21:09:26.653Z   Upload log: 2026-12-18 20:45 Accra
+Generated: 2026-12-18T21:22:59.515Z   Numbers refreshed: 2026-12-18T21:22:59.242Z   Upload log: 2026-12-18 21:18 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 600,459
   Views: 23,930,562
-  Videos on YouTube: 16,832
-  Videos posted in the last 7 days: 991
-  Videos scheduled (go-live time still ahead): 185
+  Videos on YouTube: 16,836
+  Videos posted in the last 7 days: 977
+  Videos scheduled (go-live time still ahead): 186
 
 SECTIONS
   Official YouTube channels: 9 channels, 493,070 subscribers, 18,934,580 views, 99 videos this week
   Alternative Platforms: 19 channels, 2,315 subscribers, 89,056 views, 0 videos this week
-  Fan channels: 226 channels, 49,428 subscribers, 1,825,791 views, 778 videos this week
+  Fan channels: 226 channels, 49,428 subscribers, 1,825,791 views, 764 videos this week
   Men of God channels: 12 channels, 315 subscribers, 107,876 views, 35 videos this week
   FLOW Prayer Meeting channels: 25 channels, 3,040 subscribers, 64,791 views, 59 videos this week
   Camps channels: 40 channels, 35 subscribers, 9,341 views, 5 videos this week
@@ -48,15 +48,15 @@ TOP 10 BY VIEWS
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Dag Heward-Mills Books Channel (Official YouTube channels): 62
-  2. The Art Of Ministry (Fan channels): 30
-  3. Stir It Up Official (Fan channels): 30
-  4. Let It Flow (FLOW Prayer Meeting channels): 29
-  5. Evangelism By Fire (Fan channels): 28
-  6. Many Are Called (Fan channels): 28
-  7. Revival Watch TV (Fan channels): 22
-  8. Called2Ministry (Fan channels): 22
-  9. Fire Power Network (Fan channels): 21
-  10. Glorious Impartation (Fan channels): 21
+  2. Stir It Up Official (Fan channels): 30
+  3. Let It Flow (FLOW Prayer Meeting channels): 29
+  4. Evangelism By Fire (Fan channels): 28
+  5. Many Are Called (Fan channels): 28
+  6. Revival Watch TV (Fan channels): 22
+  7. Called2Ministry (Fan channels): 22
+  8. Fire Power Network (Fan channels): 21
+  9. Glorious Impartation (Fan channels): 21
+  10. Psalm 23 (Fan channels): 21
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
