@@ -114,7 +114,7 @@ def still_live(videos):
         from google.oauth2.credentials import Credentials
         from google.auth.transport.requests import Request
         from googleapiclient.discovery import build
-        creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token.json"))
+        creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token_faithflix.json"))  # own Google project/quota (Faith Flix), not the shared one
         if not creds.valid:
             creds.refresh(Request())
         yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
@@ -152,7 +152,7 @@ def api_details(ids):
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
     from googleapiclient.discovery import build
-    creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token.json"))
+    creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token_faithflix.json"))  # own Google project/quota (Faith Flix), not the shared one
     if not creds.valid:
         creds.refresh(Request())
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)

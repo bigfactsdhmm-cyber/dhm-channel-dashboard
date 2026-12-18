@@ -32,16 +32,17 @@ def ids():
 
 
 # Quota: every tool shares one Google project's 10,000 units a day; every 10 min (~5,000/day) used it
-# up on 2026-12-17. So the numbers are refreshed every 30 min (~1,700/day).
+# up on 2026-12-17. Since then it uses the Faith Flix project's own quota, every 15 min (~3,400/day),
+# leaving room there for movie uploads (~1,600 units each).
 STAMP = os.path.join(HERE, "data/.live-stats-at")
-if os.path.exists(STAMP) and datetime.now().timestamp() - os.path.getmtime(STAMP) < 29 * 60 and "--now" not in sys.argv:
+if os.path.exists(STAMP) and datetime.now().timestamp() - os.path.getmtime(STAMP) < 14 * 60 and "--now" not in sys.argv:
     sys.exit(0)
 open(STAMP, "w").close()
 try:
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
     from googleapiclient.discovery import build
-    creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token.json"))
+    creds = Credentials.from_authorized_user_file(os.path.expanduser("~/youtube-cleanup/token_faithflix.json"))  # own Google project/quota (Faith Flix), not the shared one
     if not creds.valid:
         creds.refresh(Request())
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
