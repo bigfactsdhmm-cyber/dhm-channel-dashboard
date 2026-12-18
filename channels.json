@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T18:40:57.776Z",
- "data_updated": "2026-12-18T18:40:57.633Z",
+ "generated": "2026-12-18T18:45:50.660Z",
+ "data_updated": "2026-12-18T18:45:50.529Z",
  "upload_log_updated": "2026-12-18 18:37 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600459,
   "views": 23930562,
-  "videos": 16792,
+  "videos": 16793,
   "videos_this_week": 980,
-  "videos_scheduled": 180
+  "videos_scheduled": 179
  },
  "channels": [
   {
@@ -383,7 +383,7 @@
    "views": 18495,
    "videos": 83,
    "videos_this_week": 28,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1066,7 +1066,7 @@
    "subscribers": 101,
    "views": 61924,
    "videos": 68,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1137,8 +1137,8 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 7,
    "views": 3868,
-   "videos": 29,
-   "videos_this_week": 6,
+   "videos": 30,
+   "videos_this_week": 7,
    "scheduled": 5,
    "ministers": ""
   },
