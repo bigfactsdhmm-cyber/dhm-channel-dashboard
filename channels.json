@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-18T17:39:06.148Z",
- "data_updated": "2026-12-18T17:39:06.019Z",
+ "generated": "2026-12-18T17:43:47.779Z",
+ "data_updated": "2026-12-18T17:43:47.635Z",
  "upload_log_updated": "2026-12-18 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600343,
   "views": 23915478,
-  "videos": 16786,
+  "videos": 16787,
   "videos_this_week": 973,
-  "videos_scheduled": 179
+  "videos_scheduled": 178
  },
  "channels": [
   {
@@ -1089,9 +1089,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1572,
-   "videos": 20,
-   "videos_this_week": 4,
-   "scheduled": 3,
+   "videos": 21,
+   "videos_this_week": 5,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1774,7 +1774,7 @@
    "subscribers": 94,
    "views": 24022,
    "videos": 37,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 4,
    "ministers": ""
   },
