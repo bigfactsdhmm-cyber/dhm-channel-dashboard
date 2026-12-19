@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T15:16:57.698Z",
- "data_updated": "2026-12-19T15:16:57.550Z",
- "upload_log_updated": "2026-12-19 14:54 Accra",
+ "generated": "2026-12-19T15:21:43.947Z",
+ "data_updated": "2026-12-19T15:21:43.765Z",
+ "upload_log_updated": "2026-12-19 15:17 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16933,
-  "videos_this_week": 1046,
+  "videos": 16936,
+  "videos_this_week": 1045,
   "videos_scheduled": 229
  },
  "channels": [
@@ -718,7 +718,7 @@
    "subscribers": 16,
    "views": 4063,
    "videos": 37,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1569,7 +1569,7 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 12,
    "views": 5119,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 84169,
-   "videos": 293,
+   "videos": 294,
    "videos_this_week": 23,
    "scheduled": 7,
    "ministers": ""
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 241038,
-   "videos": 376,
+   "videos": 377,
    "videos_this_week": 15,
    "scheduled": 8,
    "ministers": ""
