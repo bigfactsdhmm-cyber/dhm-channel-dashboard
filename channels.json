@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:40:45.951Z",
- "data_updated": "2026-12-19T16:40:45.806Z",
- "upload_log_updated": "2026-12-19 16:27 Accra",
+ "generated": "2026-12-19T16:45:35.392Z",
+ "data_updated": "2026-12-19T16:45:35.247Z",
+ "upload_log_updated": "2026-12-19 16:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600623,
-  "views": 23966219,
-  "videos": 16964,
-  "videos_this_week": 1048,
-  "videos_scheduled": 216
+  "views": 23966220,
+  "videos": 16967,
+  "videos_this_week": 1049,
+  "videos_scheduled": 215
  },
  "channels": [
   {
@@ -296,7 +296,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11593,
+   "views": 11594,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 11034,
-   "videos": 119,
+   "videos": 120,
    "videos_this_week": 30,
    "scheduled": 2,
    "ministers": ""
@@ -657,8 +657,8 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 3,
    "views": 1414,
-   "videos": 16,
-   "videos_this_week": 2,
+   "videos": 17,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -897,8 +897,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 11,
    "views": 2499,
-   "videos": 23,
-   "videos_this_week": 4,
+   "videos": 22,
+   "videos_this_week": 3,
    "scheduled": 3,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1377,8 +1377,8 @@
    "url": "https://www.youtube.com/@MightyWarriorsTV",
    "subscribers": 187,
    "views": 61689,
-   "videos": 36,
-   "videos_this_week": 3,
+   "videos": 37,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1427,7 +1427,7 @@
    "views": 6523,
    "videos": 58,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1797,7 +1797,7 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 20,
    "views": 7963,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 8,
    "scheduled": 1,
    "ministers": ""
