@@ -1,62 +1,62 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-19T13:23:01.177Z   Numbers refreshed: 2026-12-19T13:23:01.037Z   Upload log: 2026-12-19 12:44 Accra
+Generated: 2026-12-19T15:16:57.698Z   Numbers refreshed: 2026-12-19T15:16:57.550Z   Upload log: 2026-12-19 14:54 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
-  Subscribers/followers: 600,511
-  Views: 23,961,177
-  Videos on YouTube: 16,909
-  Videos posted in the last 7 days: 1,043
-  Videos scheduled (go-live time still ahead): 246
+  Subscribers/followers: 600,623
+  Views: 23,966,219
+  Videos on YouTube: 16,933
+  Videos posted in the last 7 days: 1,046
+  Videos scheduled (go-live time still ahead): 229
 
 SECTIONS
-  Official YouTube channels: 9 channels, 493,070 subscribers, 18,944,742 views, 99 videos this week
-  Alternative Platforms: 19 channels, 2,315 subscribers, 89,070 views, 0 videos this week
-  Fan channels: 226 channels, 49,467 subscribers, 1,844,603 views, 827 videos this week
-  Men of God channels: 12 channels, 316 subscribers, 108,417 views, 34 videos this week
-  FLOW Prayer Meeting channels: 25 channels, 3,052 subscribers, 65,028 views, 61 videos this week
-  Camps channels: 40 channels, 35 subscribers, 9,638 views, 7 videos this week
-  Lovely Diamond channels: 3 channels, 5 subscribers, 598 views, 0 videos this week
-  Christian Gist channels: 11 channels, 49 subscribers, 38,580 views, 0 videos this week
-  People channels: 14 channels, 22 subscribers, 14,632 views, 0 videos this week
+  Official YouTube channels: 9 channels, 493,180 subscribers, 18,945,793 views, 100 videos this week
+  Alternative Platforms: 19 channels, 2,315 subscribers, 89,071 views, 0 videos this week
+  Fan channels: 226 channels, 49,469 subscribers, 1,848,168 views, 831 videos this week
+  Men of God channels: 12 channels, 316 subscribers, 108,593 views, 37 videos this week
+  FLOW Prayer Meeting channels: 25 channels, 3,052 subscribers, 65,232 views, 56 videos this week
+  Camps channels: 40 channels, 35 subscribers, 9,652 views, 7 videos this week
+  Lovely Diamond channels: 3 channels, 5 subscribers, 599 views, 0 videos this week
+  Christian Gist channels: 11 channels, 49 subscribers, 38,587 views, 0 videos this week
+  People channels: 14 channels, 22 subscribers, 14,655 views, 0 videos this week
   Other Languages: 3 channels, 52,180 subscribers, 2,845,869 views, 15 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
   2. Dag Heward-Mills En Français (Other Languages): 40,600
-  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 27,300
+  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 27,400
   4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 16,000
   5. Dag Heward-Mills Crusades (Official YouTube channels): 14,400
   6. Dag Heward-Mills Church Channel (Fan channels): 14,400
   7. Dag Heward-Mills Nations Channel (Official YouTube channels): 13,600
   8. Dag Heward-Mills Docufilms Channel (Official YouTube channels): 11,200
-  9. Dag Heward-Mills Loyalty Channel (Official YouTube channels): 9,800
+  9. Dag Heward-Mills Loyalty Channel (Official YouTube channels): 9,810
   10. Dag Heward-Mills Books Channel (Official YouTube channels): 8,920
 
 TOP 10 BY VIEWS
   1. Dag Heward-Mills (Official YouTube channels): 16,061,343
   2. Dag Heward-Mills En Français (Other Languages): 2,345,355
-  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,813,561
-  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 552,250
+  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,814,510
+  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 552,329
   5. Dag Heward-Mills Português (Other Languages): 332,307
-  6. Dag Heward-Mills Church Channel (Fan channels): 241,229
+  6. Dag Heward-Mills Church Channel (Fan channels): 241,038
   7. Dag Heward-Mills en Español (Other Languages): 168,207
-  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 158,371
-  9. Quiet Fire (Fan channels): 137,314
-  10. Glorious Impartation (Fan channels): 136,437
+  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 158,406
+  9. Quiet Fire (Fan channels): 137,320
+  10. Glorious Impartation (Fan channels): 136,539
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Dag Heward-Mills Books Channel (Official YouTube channels): 62
-  2. Let It Flow (FLOW Prayer Meeting channels): 30
-  3. The Art Of Ministry (Fan channels): 30
-  4. Stir It Up Official (Fan channels): 30
+  2. Stir It Up Official (Fan channels): 31
+  3. Let It Flow (FLOW Prayer Meeting channels): 30
+  4. The Art Of Ministry (Fan channels): 30
   5. Evangelism By Fire (Fan channels): 29
   6. Many Are Called (Fan channels): 29
-  7. Revival Watch TV (Fan channels): 24
-  8. Pastors and Leaders Channel (Fan channels): 23
-  9. Glorious Impartation (Fan channels): 22
-  10. Called2Ministry (Fan channels): 22
+  7. Revival Watch TV (Fan channels): 25
+  8. Glorious Impartation (Fan channels): 23
+  9. Pastors and Leaders Channel (Fan channels): 23
+  10. Psalm 23 (Fan channels): 22
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
