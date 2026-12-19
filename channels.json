@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T11:57:25.611Z",
- "data_updated": "2026-12-19T11:57:25.477Z",
- "upload_log_updated": "2026-12-19 11:39 Accra",
+ "generated": "2026-12-19T12:06:30.993Z",
+ "data_updated": "2026-12-19T12:06:30.859Z",
+ "upload_log_updated": "2026-12-19 12:01 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600511,
   "views": 23961176,
-  "videos": 16898,
+  "videos": 16897,
   "videos_this_week": 1042,
-  "videos_scheduled": 252
+  "videos_scheduled": 251
  },
  "channels": [
   {
@@ -513,7 +513,7 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 40742,
-   "videos": 82,
+   "videos": 81,
    "videos_this_week": 11,
    "scheduled": 1,
    "ministers": ""
@@ -731,7 +731,7 @@
    "views": 3364,
    "videos": 22,
    "videos_this_week": 1,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
