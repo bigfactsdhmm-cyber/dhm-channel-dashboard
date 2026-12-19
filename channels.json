@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T19:12:44.828Z",
- "data_updated": "2026-12-19T19:12:44.665Z",
+ "generated": "2026-12-19T19:50:51.943Z",
+ "data_updated": "2026-12-19T19:50:51.776Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600628,
   "views": 23976784,
-  "videos": 17025,
-  "videos_this_week": 1083,
-  "videos_scheduled": 196
+  "videos": 17029,
+  "videos_this_week": 1085,
+  "videos_scheduled": 193
  },
  "channels": [
   {
@@ -717,9 +717,9 @@
    "url": "https://www.youtube.com/@TheHarvestField-o9l",
    "subscribers": 16,
    "views": 4063,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1293,8 +1293,8 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1354,
-   "videos": 22,
-   "videos_this_week": 3,
+   "videos": 23,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
@@ -1749,9 +1749,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 3894,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 15,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -1797,9 +1797,9 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 20,
    "views": 7966,
-   "videos": 64,
-   "videos_this_week": 7,
-   "scheduled": 1,
+   "videos": 65,
+   "videos_this_week": 8,
+   "scheduled": 0,
    "ministers": ""
   },
   {
