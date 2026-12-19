@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T04:10:22.244Z",
- "data_updated": "2026-12-19T04:10:22.059Z",
- "upload_log_updated": "2026-12-19 04:07 Accra",
+ "generated": "2026-12-19T04:15:08.747Z",
+ "data_updated": "2026-12-19T04:15:08.615Z",
+ "upload_log_updated": "2026-12-19 04:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600494,
   "views": 23947832,
-  "videos": 16851,
-  "videos_this_week": 1014,
-  "videos_scheduled": 235
+  "videos": 16852,
+  "videos_this_week": 1015,
+  "videos_scheduled": 237
  },
  "channels": [
   {
@@ -813,8 +813,8 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3590,
-   "videos": 35,
-   "videos_this_week": 6,
+   "videos": 36,
+   "videos_this_week": 7,
    "scheduled": 7,
    "ministers": ""
   },
@@ -2171,7 +2171,7 @@
    "views": 1039,
    "videos": 22,
    "videos_this_week": 0,
-   "scheduled": 3,
+   "scheduled": 5,
    "ministers": ""
   },
   {
