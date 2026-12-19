@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T17:31:03.473Z",
- "data_updated": "2026-12-19T17:31:03.320Z",
+ "generated": "2026-12-19T17:42:21.383Z",
+ "data_updated": "2026-12-19T17:42:21.229Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966220,
-  "videos": 16985,
-  "videos_this_week": 1056,
-  "videos_scheduled": 209
+  "videos": 16990,
+  "videos_this_week": 1058,
+  "videos_scheduled": 208
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16061343,
-   "videos": 2199,
+   "videos": 2200,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
@@ -621,8 +621,8 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 7,
    "views": 3840,
-   "videos": 37,
-   "videos_this_week": 13,
+   "videos": 38,
+   "videos_this_week": 14,
    "scheduled": 9,
    "ministers": ""
   },
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 42,
    "views": 11854,
-   "videos": 35,
-   "videos_this_week": 4,
+   "videos": 36,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 4,
    "views": 6972,
-   "videos": 38,
-   "videos_this_week": 13,
+   "videos": 39,
+   "videos_this_week": 14,
    "scheduled": 7,
    "ministers": ""
   },
@@ -1438,7 +1438,7 @@
    "subscribers": 17,
    "views": 3954,
    "videos": 46,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1953,7 +1953,7 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 4,
    "views": 1890,
-   "videos": 20,
+   "videos": 21,
    "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
@@ -2003,7 +2003,7 @@
    "views": 5039,
    "videos": 33,
    "videos_this_week": 10,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
