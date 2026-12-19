@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:09:32.072Z",
- "data_updated": "2026-12-19T16:09:31.927Z",
- "upload_log_updated": "2026-12-19 15:49 Accra",
+ "generated": "2026-12-19T16:20:35.496Z",
+ "data_updated": "2026-12-19T16:20:35.351Z",
+ "upload_log_updated": "2026-12-19 16:16 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16953,
-  "videos_this_week": 1050,
-  "videos_scheduled": 222
+  "videos": 16955,
+  "videos_this_week": 1048,
+  "videos_scheduled": 219
  },
  "channels": [
   {
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 136539,
-   "videos": 123,
+   "videos": 124,
    "videos_this_week": 23,
    "scheduled": 8,
    "ministers": ""
@@ -958,7 +958,7 @@
    "subscribers": 6,
    "views": 4868,
    "videos": 44,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -970,7 +970,7 @@
    "subscribers": 7,
    "views": 3546,
    "videos": 29,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1293,9 +1293,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1352,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 2,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1751,7 +1751,7 @@
    "views": 3885,
    "videos": 43,
    "videos_this_week": 14,
-   "scheduled": 9,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -1823,7 +1823,7 @@
    "views": 1687,
    "videos": 47,
    "videos_this_week": 11,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2097,7 +2097,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16649,
-   "videos": 186,
+   "videos": 187,
    "videos_this_week": 21,
    "scheduled": 7,
    "ministers": ""
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 241038,
-   "videos": 378,
+   "videos": 377,
    "videos_this_week": 15,
    "scheduled": 8,
    "ministers": ""
