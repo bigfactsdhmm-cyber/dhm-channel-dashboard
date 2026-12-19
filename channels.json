@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T07:28:54.141Z",
- "data_updated": "2026-12-19T07:28:53.994Z",
- "upload_log_updated": "2026-12-19 07:17 Accra",
+ "generated": "2026-12-19T07:35:43.892Z",
+ "data_updated": "2026-12-19T07:35:43.742Z",
+ "upload_log_updated": "2026-12-19 07:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600496,
   "views": 23956826,
-  "videos": 16864,
-  "videos_this_week": 1026,
-  "videos_scheduled": 260
+  "videos": 16866,
+  "videos_this_week": 1027,
+  "videos_scheduled": 259
  },
  "channels": [
   {
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 4,
    "views": 2998,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 10,
-   "scheduled": 8,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 17,
    "views": 1039,
-   "videos": 22,
-   "videos_this_week": 0,
-   "scheduled": 5,
+   "videos": 23,
+   "videos_this_week": 1,
+   "scheduled": 6,
    "ministers": ""
   },
   {
