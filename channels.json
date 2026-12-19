@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T15:53:10.316Z",
- "data_updated": "2026-12-19T15:53:10.172Z",
+ "generated": "2026-12-19T16:00:05.351Z",
+ "data_updated": "2026-12-19T16:00:05.209Z",
  "upload_log_updated": "2026-12-19 15:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16946,
-  "videos_this_week": 1046,
-  "videos_scheduled": 224
+  "videos": 16949,
+  "videos_this_week": 1049,
+  "videos_scheduled": 222
  },
  "channels": [
   {
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1857,
-   "videos": 34,
-   "videos_this_week": 11,
+   "videos": 35,
+   "videos_this_week": 12,
    "scheduled": 6,
    "ministers": ""
   },
@@ -1341,9 +1341,9 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 9,
    "views": 1985,
-   "videos": 26,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1703,7 +1703,7 @@
    "views": 6244,
    "videos": 38,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1687,
-   "videos": 46,
-   "videos_this_week": 10,
+   "videos": 47,
+   "videos_this_week": 11,
    "scheduled": 8,
    "ministers": ""
   },
