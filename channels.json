@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:30:26.897Z",
- "data_updated": "2026-12-19T16:30:26.753Z",
+ "generated": "2026-12-19T16:35:22.355Z",
+ "data_updated": "2026-12-19T16:35:22.213Z",
  "upload_log_updated": "2026-12-19 16:27 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16960,
-  "videos_this_week": 1048,
-  "videos_scheduled": 218
+  "videos": 16961,
+  "videos_this_week": 1046,
+  "videos_scheduled": 217
  },
  "channels": [
   {
@@ -358,7 +358,7 @@
    "subscribers": 34,
    "views": 10628,
    "videos": 75,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 11034,
-   "videos": 119,
+   "videos": 120,
    "videos_this_week": 30,
    "scheduled": 2,
    "ministers": ""
@@ -885,7 +885,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 6133,
-   "videos": 85,
+   "videos": 86,
    "videos_this_week": 20,
    "scheduled": 4,
    "ministers": ""
@@ -1377,8 +1377,8 @@
    "url": "https://www.youtube.com/@MightyWarriorsTV",
    "subscribers": 187,
    "views": 61689,
-   "videos": 37,
-   "videos_this_week": 4,
+   "videos": 36,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1799,7 +1799,7 @@
    "views": 7963,
    "videos": 64,
    "videos_this_week": 8,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
