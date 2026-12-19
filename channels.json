@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T15:26:31.200Z",
- "data_updated": "2026-12-19T15:26:30.669Z",
+ "generated": "2026-12-19T15:38:01.032Z",
+ "data_updated": "2026-12-19T15:38:00.883Z",
  "upload_log_updated": "2026-12-19 15:17 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16936,
-  "videos_this_week": 1046,
-  "videos_scheduled": 228
+  "videos": 16938,
+  "videos_this_week": 1043,
+  "videos_scheduled": 227
  },
  "channels": [
   {
@@ -621,9 +621,9 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 7,
    "views": 3840,
-   "videos": 35,
+   "videos": 36,
    "videos_this_week": 12,
-   "scheduled": 10,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -1569,7 +1569,7 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 12,
    "views": 5119,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
@@ -1798,7 +1798,7 @@
    "subscribers": 20,
    "views": 7963,
    "videos": 64,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1810,7 +1810,7 @@
    "subscribers": 44,
    "views": 10626,
    "videos": 72,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1834,7 +1834,7 @@
    "subscribers": 12,
    "views": 5747,
    "videos": 56,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
