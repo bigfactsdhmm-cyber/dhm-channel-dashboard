@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T12:36:11.732Z",
- "data_updated": "2026-12-19T12:36:11.596Z",
- "upload_log_updated": "2026-12-19 12:32 Accra",
+ "generated": "2026-12-19T12:47:13.120Z",
+ "data_updated": "2026-12-19T12:47:12.984Z",
+ "upload_log_updated": "2026-12-19 12:44 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600511,
-  "views": 23961176,
-  "videos": 16902,
-  "videos_this_week": 1045,
+  "views": 23961177,
+  "videos": 16904,
+  "videos_this_week": 1046,
   "videos_scheduled": 249
  },
  "channels": [
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2553,
+   "views": 2554,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 3,
    "views": 6417,
-   "videos": 36,
-   "videos_this_week": 10,
+   "videos": 37,
+   "videos_this_week": 11,
    "scheduled": 7,
    "ministers": ""
   },
@@ -1089,7 +1089,7 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1572,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
