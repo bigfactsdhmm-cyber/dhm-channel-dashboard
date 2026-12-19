@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:00:05.351Z",
- "data_updated": "2026-12-19T16:00:05.209Z",
+ "generated": "2026-12-19T16:09:32.072Z",
+ "data_updated": "2026-12-19T16:09:31.927Z",
  "upload_log_updated": "2026-12-19 15:49 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16949,
-  "videos_this_week": 1049,
+  "videos": 16953,
+  "videos_this_week": 1050,
   "videos_scheduled": 222
  },
  "channels": [
@@ -646,7 +646,7 @@
    "subscribers": 77,
    "views": 31467,
    "videos": 46,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -813,8 +813,8 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3595,
-   "videos": 37,
-   "videos_this_week": 8,
+   "videos": 38,
+   "videos_this_week": 9,
    "scheduled": 8,
    "ministers": ""
   },
@@ -934,7 +934,7 @@
    "subscribers": 135,
    "views": 62810,
    "videos": 41,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1749,8 +1749,8 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 3885,
-   "videos": 42,
-   "videos_this_week": 13,
+   "videos": 43,
+   "videos_this_week": 14,
    "scheduled": 9,
    "ministers": ""
   },
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 241038,
-   "videos": 377,
+   "videos": 378,
    "videos_this_week": 15,
    "scheduled": 8,
    "ministers": ""
@@ -2169,8 +2169,8 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 17,
    "views": 1039,
-   "videos": 25,
-   "videos_this_week": 2,
+   "videos": 26,
+   "videos_this_week": 3,
    "scheduled": 6,
    "ministers": ""
   },
