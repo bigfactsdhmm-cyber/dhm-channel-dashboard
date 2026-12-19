@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:55:38.110Z",
- "data_updated": "2026-12-19T16:55:37.963Z",
- "upload_log_updated": "2026-12-19 16:48 Accra",
+ "generated": "2026-12-19T17:00:33.115Z",
+ "data_updated": "2026-12-19T17:00:32.973Z",
+ "upload_log_updated": "2026-12-19 16:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966220,
-  "videos": 16971,
-  "videos_this_week": 1051,
+  "videos": 16975,
+  "videos_this_week": 1053,
   "videos_scheduled": 213
  },
  "channels": [
@@ -597,8 +597,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1722,
-   "videos": 22,
-   "videos_this_week": 2,
+   "videos": 24,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -801,8 +801,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15022,
-   "videos": 18,
-   "videos_this_week": 1,
+   "videos": 19,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -1246,7 +1246,7 @@
    "subscribers": 10,
    "views": 4318,
    "videos": 73,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2025,7 +2025,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 13055,
-   "videos": 142,
+   "videos": 143,
    "videos_this_week": 29,
    "scheduled": 0,
    "ministers": ""
