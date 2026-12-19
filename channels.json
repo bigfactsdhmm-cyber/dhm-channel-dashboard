@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:35:22.355Z",
- "data_updated": "2026-12-19T16:35:22.213Z",
+ "generated": "2026-12-19T16:40:45.951Z",
+ "data_updated": "2026-12-19T16:40:45.806Z",
  "upload_log_updated": "2026-12-19 16:27 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16961,
-  "videos_this_week": 1046,
-  "videos_scheduled": 217
+  "videos": 16964,
+  "videos_this_week": 1048,
+  "videos_scheduled": 216
  },
  "channels": [
   {
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 11034,
-   "videos": 120,
+   "videos": 119,
    "videos_this_week": 30,
    "scheduled": 2,
    "ministers": ""
@@ -801,8 +801,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15022,
-   "videos": 17,
-   "videos_this_week": 0,
+   "videos": 18,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -863,7 +863,7 @@
    "views": 1502,
    "videos": 24,
    "videos_this_week": 7,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -897,8 +897,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 11,
    "views": 2499,
-   "videos": 22,
-   "videos_this_week": 3,
+   "videos": 23,
+   "videos_this_week": 4,
    "scheduled": 3,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1054,7 +1054,7 @@
    "subscribers": 35,
    "views": 10090,
    "videos": 68,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 3429,
-   "videos": 19,
-   "videos_this_week": 2,
+   "videos": 20,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,7 +2133,7 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 35950,
-   "videos": 135,
+   "videos": 136,
    "videos_this_week": 25,
    "scheduled": 7,
    "ministers": ""
