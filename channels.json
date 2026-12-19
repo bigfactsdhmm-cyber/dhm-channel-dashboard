@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T20:25:04.043Z",
- "data_updated": "2026-12-19T20:25:03.886Z",
+ "generated": "2026-12-19T20:53:13.335Z",
+ "data_updated": "2026-12-19T20:53:13.165Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600628,
-  "views": 23976784,
-  "videos": 17030,
-  "videos_this_week": 1086,
+  "views": 23976785,
+  "videos": 17034,
+  "videos_this_week": 1089,
   "videos_scheduled": 192
  },
  "channels": [
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5692,
+   "views": 5693,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -597,8 +597,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1723,
-   "videos": 25,
-   "videos_this_week": 5,
+   "videos": 26,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -813,8 +813,8 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3596,
-   "videos": 39,
-   "videos_this_week": 10,
+   "videos": 40,
+   "videos_this_week": 11,
    "scheduled": 6,
    "ministers": ""
   },
@@ -1953,8 +1953,8 @@
    "url": "https://www.youtube.com/@WorldPulseTV-y9s",
    "subscribers": 4,
    "views": 1891,
-   "videos": 20,
-   "videos_this_week": 2,
+   "videos": 21,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 84217,
-   "videos": 297,
+   "videos": 298,
    "videos_this_week": 25,
    "scheduled": 7,
    "ministers": ""
