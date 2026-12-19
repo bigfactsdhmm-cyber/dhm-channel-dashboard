@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T04:57:13.387Z",
- "data_updated": "2026-12-19T04:57:13.257Z",
- "upload_log_updated": "2026-12-19 04:46 Accra",
+ "generated": "2026-12-19T05:02:21.799Z",
+ "data_updated": "2026-12-19T05:02:21.668Z",
+ "upload_log_updated": "2026-12-19 04:56 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 23947832,
   "videos": 16852,
   "videos_this_week": 1015,
-  "videos_scheduled": 246
+  "videos_scheduled": 249
  },
  "channels": [
   {
@@ -887,7 +887,7 @@
    "views": 6020,
    "videos": 82,
    "videos_this_week": 17,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -899,7 +899,7 @@
    "views": 2471,
    "videos": 21,
    "videos_this_week": 2,
-   "scheduled": 3,
+   "scheduled": 4,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
