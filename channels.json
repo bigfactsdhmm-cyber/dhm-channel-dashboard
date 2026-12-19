@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T03:21:01.390Z",
- "data_updated": "2026-12-19T03:21:01.254Z",
- "upload_log_updated": "2026-12-19 03:16 Accra",
+ "generated": "2026-12-19T03:26:10.443Z",
+ "data_updated": "2026-12-19T03:26:10.272Z",
+ "upload_log_updated": "2026-12-19 03:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600494,
   "views": 23947832,
-  "videos": 16842,
-  "videos_this_week": 1005,
-  "videos_scheduled": 217
+  "videos": 16845,
+  "videos_this_week": 1008,
+  "videos_scheduled": 219
  },
  "channels": [
   {
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 4,
    "views": 2998,
-   "videos": 43,
-   "videos_this_week": 9,
+   "videos": 44,
+   "videos_this_week": 10,
    "scheduled": 8,
    "ministers": ""
   },
@@ -1593,9 +1593,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 13,
    "views": 3966,
-   "videos": 32,
-   "videos_this_week": 8,
-   "scheduled": 6,
+   "videos": 33,
+   "videos_this_week": 9,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -1629,8 +1629,8 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 14,
    "views": 4434,
-   "videos": 38,
-   "videos_this_week": 6,
+   "videos": 39,
+   "videos_this_week": 7,
    "scheduled": 6,
    "ministers": ""
   },
