@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T09:47:06.241Z",
- "data_updated": "2026-12-19T09:47:06.097Z",
+ "generated": "2026-12-19T10:19:53.249Z",
+ "data_updated": "2026-12-19T10:19:53.114Z",
  "upload_log_updated": "2026-12-19 07:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600496,
   "views": 23956828,
-  "videos": 16891,
-  "videos_this_week": 1026,
-  "videos_scheduled": 251
+  "videos": 16895,
+  "videos_this_week": 1028,
+  "videos_scheduled": 248
  },
  "channels": [
   {
@@ -645,8 +645,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 77,
    "views": 31387,
-   "videos": 46,
-   "videos_this_week": 8,
+   "videos": 47,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -899,7 +899,7 @@
    "views": 2476,
    "videos": 21,
    "videos_this_week": 2,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -933,9 +933,9 @@
    "url": "https://www.youtube.com/@AmbassadorsforChrist-e8v",
    "subscribers": 135,
    "views": 62794,
-   "videos": 41,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 42,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1245,9 +1245,9 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 10,
    "views": 4317,
-   "videos": 72,
+   "videos": 73,
    "videos_this_week": 9,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2133,7 +2133,7 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 35530,
-   "videos": 133,
+   "videos": 134,
    "videos_this_week": 22,
    "scheduled": 5,
    "ministers": ""
