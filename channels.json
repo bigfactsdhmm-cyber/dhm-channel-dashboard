@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T12:20:06.767Z",
- "data_updated": "2026-12-19T12:20:06.626Z",
+ "generated": "2026-12-19T12:25:01.737Z",
+ "data_updated": "2026-12-19T12:25:01.603Z",
  "upload_log_updated": "2026-12-19 12:01 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 600511,
   "views": 23961176,
-  "videos": 16900,
+  "videos": 16901,
   "videos_this_week": 1044,
   "videos_scheduled": 251
  },
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 136437,
-   "videos": 122,
+   "videos": 123,
    "videos_this_week": 22,
    "scheduled": 8,
    "ministers": ""
