@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T11:52:38.976Z",
- "data_updated": "2026-12-19T11:52:38.837Z",
+ "generated": "2026-12-19T11:57:25.611Z",
+ "data_updated": "2026-12-19T11:57:25.477Z",
  "upload_log_updated": "2026-12-19 11:39 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600511,
   "views": 23961176,
-  "videos": 16896,
-  "videos_this_week": 1041,
-  "videos_scheduled": 253
+  "videos": 16898,
+  "videos_this_week": 1042,
+  "videos_scheduled": 252
  },
  "channels": [
   {
@@ -513,7 +513,7 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 40742,
-   "videos": 81,
+   "videos": 82,
    "videos_this_week": 11,
    "scheduled": 1,
    "ministers": ""
@@ -1067,7 +1067,7 @@
    "views": 61946,
    "videos": 68,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1749,8 +1749,8 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 3877,
-   "videos": 40,
-   "videos_this_week": 11,
+   "videos": 41,
+   "videos_this_week": 12,
    "scheduled": 9,
    "ministers": ""
   },
