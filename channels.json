@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T11:18:22.865Z",
- "data_updated": "2026-12-19T11:18:22.732Z",
- "upload_log_updated": "2026-12-19 07:31 Accra",
+ "generated": "2026-12-19T11:33:30.751Z",
+ "data_updated": "2026-12-19T11:33:30.616Z",
+ "upload_log_updated": "2026-12-19 11:29 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600511,
-  "views": 23961175,
-  "videos": 16894,
-  "videos_this_week": 1042,
-  "videos_scheduled": 242
+  "views": 23961176,
+  "videos": 16895,
+  "videos_this_week": 1041,
+  "videos_scheduled": 256
  },
  "channels": [
   {
@@ -296,7 +296,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11592,
+   "views": 11593,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -455,7 +455,7 @@
    "views": 136437,
    "videos": 122,
    "videos_this_week": 22,
-   "scheduled": 6,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -538,7 +538,7 @@
    "subscribers": 4,
    "views": 2779,
    "videos": 30,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -623,7 +623,7 @@
    "views": 3814,
    "videos": 34,
    "videos_this_week": 11,
-   "scheduled": 9,
+   "scheduled": 10,
    "ministers": ""
   },
   {
@@ -683,7 +683,7 @@
    "views": 15822,
    "videos": 35,
    "videos_this_week": 10,
-   "scheduled": 9,
+   "scheduled": 10,
    "ministers": ""
   },
   {
@@ -706,7 +706,7 @@
    "subscribers": 31,
    "views": 7604,
    "videos": 38,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -923,7 +923,7 @@
    "views": 6417,
    "videos": 35,
    "videos_this_week": 10,
-   "scheduled": 8,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -1593,8 +1593,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 13,
    "views": 3972,
-   "videos": 33,
-   "videos_this_week": 9,
+   "videos": 34,
+   "videos_this_week": 10,
    "scheduled": 7,
    "ministers": ""
   },
@@ -2003,7 +2003,7 @@
    "views": 5037,
    "videos": 33,
    "videos_this_week": 10,
-   "scheduled": 5,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 84107,
    "videos": 293,
    "videos_this_week": 23,
-   "scheduled": 6,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2099,7 +2099,7 @@
    "views": 16641,
    "videos": 185,
    "videos_this_week": 20,
-   "scheduled": 6,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 21025,
    "videos": 201,
    "videos_this_week": 30,
-   "scheduled": 2,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 35950,
    "videos": 134,
    "videos_this_week": 24,
-   "scheduled": 5,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2147,7 +2147,7 @@
    "views": 241229,
    "videos": 376,
    "videos_this_week": 17,
-   "scheduled": 6,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -2183,7 +2183,7 @@
    "views": 26440,
    "videos": 208,
    "videos_this_week": 30,
-   "scheduled": 4,
+   "scheduled": 5,
    "ministers": ""
   },
   {
