@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T06:55:28.137Z",
- "data_updated": "2026-12-19T06:55:27.967Z",
- "upload_log_updated": "2026-12-19 06:51 Accra",
+ "generated": "2026-12-19T07:00:13.268Z",
+ "data_updated": "2026-12-19T07:00:13.101Z",
+ "upload_log_updated": "2026-12-19 06:56 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600496,
   "views": 23956826,
-  "videos": 16856,
-  "videos_this_week": 1020,
-  "videos_scheduled": 257
+  "videos": 16857,
+  "videos_this_week": 1021,
+  "videos_scheduled": 258
  },
  "channels": [
   {
@@ -1823,7 +1823,7 @@
    "views": 1687,
    "videos": 44,
    "videos_this_week": 8,
-   "scheduled": 8,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -2145,8 +2145,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 241133,
-   "videos": 374,
-   "videos_this_week": 14,
+   "videos": 375,
+   "videos_this_week": 15,
    "scheduled": 6,
    "ministers": ""
   },
