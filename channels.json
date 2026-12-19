@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T22:23:59.819Z",
- "data_updated": "2026-12-19T22:23:59.655Z",
+ "generated": "2026-12-19T22:54:10.926Z",
+ "data_updated": "2026-12-19T22:54:10.786Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600628,
-  "views": 23976787,
-  "videos": 17037,
+  "views": 23976788,
+  "videos": 17038,
   "videos_this_week": 1092,
   "videos_scheduled": 191
  },
@@ -140,7 +140,7 @@
    "name": "Dag Heward-Mills - Revival at 7 ",
    "url": "https://odysee.com/@daghewardmillsrevivalat7",
    "subscribers": 38,
-   "views": 201,
+   "views": 202,
    "videos": 65,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -381,7 +381,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1150,
    "views": 19630,
-   "videos": 88,
+   "videos": 89,
    "videos_this_week": 29,
    "scheduled": 0,
    "ministers": ""
