@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T05:11:20.154Z",
- "data_updated": "2026-12-19T05:11:20.017Z",
- "upload_log_updated": "2026-12-19 04:56 Accra",
+ "generated": "2026-12-19T05:52:21.595Z",
+ "data_updated": "2026-12-19T05:52:21.453Z",
+ "upload_log_updated": "2026-12-19 05:47 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600494,
-  "views": 23947832,
+  "views": 23947833,
   "videos": 16852,
   "videos_this_week": 1015,
-  "videos_scheduled": 249
+  "videos_scheduled": 252
  },
  "channels": [
   {
@@ -128,7 +128,7 @@
    "name": "Pastors Conferences - Dag Heward-Mills",
    "url": "https://odysee.com/@daghewardmillspastorsconferences",
    "subscribers": 89,
-   "views": 1299,
+   "views": 1300,
    "videos": 332,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1139,7 +1139,7 @@
    "views": 3866,
    "videos": 30,
    "videos_this_week": 7,
-   "scheduled": 5,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1319,7 +1319,7 @@
    "views": 5367,
    "videos": 48,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2003,7 +2003,7 @@
    "views": 4994,
    "videos": 32,
    "videos_this_week": 9,
-   "scheduled": 4,
+   "scheduled": 5,
    "ministers": ""
   },
   {
