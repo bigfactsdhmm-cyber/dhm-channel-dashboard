@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T19:50:51.943Z",
- "data_updated": "2026-12-19T19:50:51.776Z",
+ "generated": "2026-12-19T20:25:04.043Z",
+ "data_updated": "2026-12-19T20:25:03.886Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600628,
   "views": 23976784,
-  "videos": 17029,
-  "videos_this_week": 1085,
-  "videos_scheduled": 193
+  "videos": 17030,
+  "videos_this_week": 1086,
+  "videos_scheduled": 192
  },
  "channels": [
   {
@@ -815,7 +815,7 @@
    "views": 3596,
    "videos": 39,
    "videos_this_week": 10,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1473,8 +1473,8 @@
    "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
    "subscribers": 17,
    "views": 4176,
-   "videos": 24,
-   "videos_this_week": 2,
+   "videos": 25,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
