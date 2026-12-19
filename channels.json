@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:50:35.625Z",
- "data_updated": "2026-12-19T16:50:35.478Z",
- "upload_log_updated": "2026-12-19 16:41 Accra",
+ "generated": "2026-12-19T16:55:38.110Z",
+ "data_updated": "2026-12-19T16:55:37.963Z",
+ "upload_log_updated": "2026-12-19 16:48 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -10,8 +10,8 @@
   "subscribers": 600623,
   "views": 23966220,
   "videos": 16971,
-  "videos_this_week": 1052,
-  "videos_scheduled": 214
+  "videos_this_week": 1051,
+  "videos_scheduled": 213
  },
  "channels": [
   {
@@ -597,8 +597,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1722,
-   "videos": 24,
-   "videos_this_week": 4,
+   "videos": 22,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -657,8 +657,8 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 3,
    "views": 1414,
-   "videos": 17,
-   "videos_this_week": 3,
+   "videos": 18,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -861,8 +861,8 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 4,
    "views": 1502,
-   "videos": 24,
-   "videos_this_week": 7,
+   "videos": 25,
+   "videos_this_week": 8,
    "scheduled": 7,
    "ministers": ""
   },
@@ -1425,8 +1425,8 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6523,
-   "videos": 59,
-   "videos_this_week": 6,
+   "videos": 58,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1473,7 +1473,7 @@
    "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
    "subscribers": 17,
    "views": 4169,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 2,
    "scheduled": 2,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
@@ -2027,7 +2027,7 @@
    "views": 13055,
    "videos": 142,
    "videos_this_week": 29,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
