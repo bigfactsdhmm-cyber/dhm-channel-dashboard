@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T10:48:20.715Z",
- "data_updated": "2026-12-19T10:48:20.576Z",
+ "generated": "2026-12-19T11:18:22.865Z",
+ "data_updated": "2026-12-19T11:18:22.732Z",
  "upload_log_updated": "2026-12-19 07:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600511,
   "views": 23961175,
-  "videos": 16887,
-  "videos_this_week": 1037,
-  "videos_scheduled": 246
+  "videos": 16894,
+  "videos_this_week": 1042,
+  "videos_scheduled": 242
  },
  "channels": [
   {
@@ -357,9 +357,9 @@
    "url": "https://www.youtube.com/@DailyBreadWord-c4s",
    "subscribers": 34,
    "views": 10456,
-   "videos": 74,
-   "videos_this_week": 11,
-   "scheduled": 1,
+   "videos": 75,
+   "videos_this_week": 12,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -621,8 +621,8 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 7,
    "views": 3814,
-   "videos": 33,
-   "videos_this_week": 10,
+   "videos": 34,
+   "videos_this_week": 11,
    "scheduled": 9,
    "ministers": ""
   },
@@ -681,8 +681,8 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 37,
    "views": 15822,
-   "videos": 34,
-   "videos_this_week": 9,
+   "videos": 35,
+   "videos_this_week": 10,
    "scheduled": 9,
    "ministers": ""
   },
@@ -705,9 +705,9 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 31,
    "views": 7604,
-   "videos": 37,
-   "videos_this_week": 5,
-   "scheduled": 3,
+   "videos": 38,
+   "videos_this_week": 6,
+   "scheduled": 2,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -1281,9 +1281,9 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 10,
    "views": 4121,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1905,9 +1905,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 12,
    "views": 2852,
-   "videos": 24,
+   "videos": 25,
    "videos_this_week": 4,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -2001,8 +2001,8 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 13,
    "views": 5037,
-   "videos": 32,
-   "videos_this_week": 9,
+   "videos": 33,
+   "videos_this_week": 10,
    "scheduled": 5,
    "ministers": ""
   },
