@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T07:12:16.814Z",
- "data_updated": "2026-12-19T07:12:16.665Z",
- "upload_log_updated": "2026-12-19 06:56 Accra",
+ "generated": "2026-12-19T07:17:11.418Z",
+ "data_updated": "2026-12-19T07:17:11.257Z",
+ "upload_log_updated": "2026-12-19 07:11 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600496,
   "views": 23956826,
-  "videos": 16861,
-  "videos_this_week": 1023,
-  "videos_scheduled": 257
+  "videos": 16863,
+  "videos_this_week": 1025,
+  "videos_scheduled": 259
  },
  "channels": [
   {
@@ -815,7 +815,7 @@
    "views": 3593,
    "videos": 36,
    "videos_this_week": 7,
-   "scheduled": 7,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -861,9 +861,9 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 4,
    "views": 1492,
-   "videos": 23,
-   "videos_this_week": 6,
-   "scheduled": 8,
+   "videos": 24,
+   "videos_this_week": 7,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1687,
-   "videos": 44,
-   "videos_this_week": 8,
+   "videos": 45,
+   "videos_this_week": 9,
    "scheduled": 9,
    "ministers": ""
   },
