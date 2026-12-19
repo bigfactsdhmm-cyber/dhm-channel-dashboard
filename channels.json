@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T12:59:11.654Z",
- "data_updated": "2026-12-19T12:59:11.517Z",
+ "generated": "2026-12-19T13:23:01.177Z",
+ "data_updated": "2026-12-19T13:23:01.037Z",
  "upload_log_updated": "2026-12-19 12:44 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600511,
   "views": 23961177,
-  "videos": 16906,
-  "videos_this_week": 1047,
-  "videos_scheduled": 247
+  "videos": 16909,
+  "videos_this_week": 1043,
+  "videos_scheduled": 246
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16061343,
-   "videos": 2198,
+   "videos": 2199,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -646,7 +646,7 @@
    "subscribers": 77,
    "views": 31417,
    "videos": 46,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -934,7 +934,7 @@
    "subscribers": 135,
    "views": 62804,
    "videos": 41,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -958,7 +958,7 @@
    "subscribers": 6,
    "views": 4868,
    "videos": 44,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -970,7 +970,7 @@
    "subscribers": 7,
    "views": 3546,
    "videos": 29,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -994,7 +994,7 @@
    "subscribers": 12,
    "views": 4453,
    "videos": 61,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1245,8 +1245,8 @@
    "url": "https://www.youtube.com/@HiddenManna-j4h",
    "subscribers": 10,
    "views": 4318,
-   "videos": 72,
-   "videos_this_week": 9,
+   "videos": 73,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1821,9 +1821,9 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1687,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 9,
-   "scheduled": 9,
+   "scheduled": 8,
    "ministers": ""
   },
   {
