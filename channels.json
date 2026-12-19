@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T21:23:42.191Z",
- "data_updated": "2026-12-19T21:23:42.020Z",
+ "generated": "2026-12-19T21:53:44.853Z",
+ "data_updated": "2026-12-19T21:53:44.684Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600628,
   "views": 23976785,
-  "videos": 17035,
-  "videos_this_week": 1090,
+  "videos": 17036,
+  "videos_this_week": 1091,
   "videos_scheduled": 191
  },
  "channels": [
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 3430,
-   "videos": 22,
-   "videos_this_week": 5,
+   "videos": 23,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
