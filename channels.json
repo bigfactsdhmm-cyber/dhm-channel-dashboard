@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T16:20:35.496Z",
- "data_updated": "2026-12-19T16:20:35.351Z",
- "upload_log_updated": "2026-12-19 16:16 Accra",
+ "generated": "2026-12-19T16:25:32.633Z",
+ "data_updated": "2026-12-19T16:25:32.479Z",
+ "upload_log_updated": "2026-12-19 16:20 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966219,
-  "videos": 16955,
+  "videos": 16958,
   "videos_this_week": 1048,
-  "videos_scheduled": 219
+  "videos_scheduled": 218
  },
  "channels": [
   {
@@ -994,7 +994,7 @@
    "subscribers": 12,
    "views": 4457,
    "videos": 61,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1379,7 +1379,7 @@
    "views": 61689,
    "videos": 36,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1749,7 +1749,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 3885,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 14,
    "scheduled": 8,
    "ministers": ""
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1687,
-   "videos": 47,
-   "videos_this_week": 11,
+   "videos": 48,
+   "videos_this_week": 12,
    "scheduled": 7,
    "ministers": ""
   },
@@ -2097,7 +2097,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16649,
-   "videos": 187,
+   "videos": 186,
    "videos_this_week": 21,
    "scheduled": 7,
    "ministers": ""
@@ -2133,7 +2133,7 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 35950,
-   "videos": 135,
+   "videos": 136,
    "videos_this_week": 25,
    "scheduled": 7,
    "ministers": ""
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 241038,
-   "videos": 377,
+   "videos": 378,
    "videos_this_week": 15,
    "scheduled": 8,
    "ministers": ""
