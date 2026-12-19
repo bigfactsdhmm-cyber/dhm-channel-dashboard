@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T23:12:53.144Z",
- "data_updated": "2026-12-19T23:12:53.008Z",
+ "generated": "2026-12-19T23:56:11.193Z",
+ "data_updated": "2026-12-19T23:56:11.047Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600642,
   "views": 23985040,
-  "videos": 17040,
-  "videos_this_week": 1098,
+  "videos": 17042,
+  "videos_this_week": 1099,
   "videos_scheduled": 191
  },
  "channels": [
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 3431,
-   "videos": 23,
-   "videos_this_week": 6,
+   "videos": 24,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2097,7 +2097,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 16778,
-   "videos": 190,
+   "videos": 191,
    "videos_this_week": 23,
    "scheduled": 7,
    "ministers": ""
