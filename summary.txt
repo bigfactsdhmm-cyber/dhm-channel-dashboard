@@ -1,6 +1,6 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-19T12:47:13.120Z   Numbers refreshed: 2026-12-19T12:47:12.984Z   Upload log: 2026-12-19 12:44 Accra
+Generated: 2026-12-19T12:52:26.119Z   Numbers refreshed: 2026-12-19T12:52:25.974Z   Upload log: 2026-12-19 12:44 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
@@ -8,7 +8,7 @@ TOTALS
   Views: 23,961,177
   Videos on YouTube: 16,904
   Videos posted in the last 7 days: 1,046
-  Videos scheduled (go-live time still ahead): 249
+  Videos scheduled (go-live time still ahead): 248
 
 SECTIONS
   Official YouTube channels: 9 channels, 493,070 subscribers, 18,944,742 views, 99 videos this week
