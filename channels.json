@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T10:32:35.675Z",
- "data_updated": "2026-12-19T10:32:35.527Z",
+ "generated": "2026-12-19T10:48:20.715Z",
+ "data_updated": "2026-12-19T10:48:20.576Z",
  "upload_log_updated": "2026-12-19 07:31 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600511,
   "views": 23961175,
-  "videos": 16884,
-  "videos_this_week": 1035,
-  "videos_scheduled": 248
+  "videos": 16887,
+  "videos_this_week": 1037,
+  "videos_scheduled": 246
  },
  "channels": [
   {
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 4,
    "views": 2998,
-   "videos": 44,
-   "videos_this_week": 10,
+   "videos": 45,
+   "videos_this_week": 11,
    "scheduled": 6,
    "ministers": ""
   },
@@ -777,9 +777,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1857,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 9,
-   "scheduled": 8,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 3,
    "views": 6417,
-   "videos": 34,
-   "videos_this_week": 9,
+   "videos": 35,
+   "videos_this_week": 10,
    "scheduled": 8,
    "ministers": ""
   },
