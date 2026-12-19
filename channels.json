@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T17:42:21.383Z",
- "data_updated": "2026-12-19T17:42:21.229Z",
+ "generated": "2026-12-19T17:47:04.801Z",
+ "data_updated": "2026-12-19T17:47:04.651Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966220,
-  "videos": 16990,
-  "videos_this_week": 1058,
-  "videos_scheduled": 208
+  "videos": 16993,
+  "videos_this_week": 1059,
+  "videos_scheduled": 207
  },
  "channels": [
   {
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7760,
    "views": 136539,
-   "videos": 124,
+   "videos": 125,
    "videos_this_week": 23,
    "scheduled": 8,
    "ministers": ""
@@ -681,8 +681,8 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 37,
    "views": 16344,
-   "videos": 38,
-   "videos_this_week": 12,
+   "videos": 39,
+   "videos_this_week": 13,
    "scheduled": 9,
    "ministers": ""
   },
@@ -1498,7 +1498,7 @@
    "subscribers": 66,
    "views": 18806,
    "videos": 63,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1559,7 +1559,7 @@
    "views": 2239,
    "videos": 43,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1593,8 +1593,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 13,
    "views": 3977,
-   "videos": 36,
-   "videos_this_week": 12,
+   "videos": 37,
+   "videos_this_week": 13,
    "scheduled": 7,
    "ministers": ""
   },
