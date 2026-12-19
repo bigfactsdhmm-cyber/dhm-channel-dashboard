@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T17:05:29.557Z",
- "data_updated": "2026-12-19T17:05:29.416Z",
+ "generated": "2026-12-19T17:10:57.715Z",
+ "data_updated": "2026-12-19T17:10:57.567Z",
  "upload_log_updated": "2026-12-19 16:55 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966220,
-  "videos": 16977,
-  "videos_this_week": 1054,
-  "videos_scheduled": 212
+  "videos": 16978,
+  "videos_this_week": 1053,
+  "videos_scheduled": 211
  },
  "channels": [
   {
@@ -815,7 +815,7 @@
    "views": 3595,
    "videos": 38,
    "videos_this_week": 9,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -1306,7 +1306,7 @@
    "subscribers": 41,
    "views": 12542,
    "videos": 74,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1300,
    "views": 21478,
-   "videos": 202,
+   "videos": 203,
    "videos_this_week": 30,
    "scheduled": 1,
    "ministers": ""
