@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T15:21:43.947Z",
- "data_updated": "2026-12-19T15:21:43.765Z",
+ "generated": "2026-12-19T15:26:31.200Z",
+ "data_updated": "2026-12-19T15:26:30.669Z",
  "upload_log_updated": "2026-12-19 15:17 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -10,8 +10,8 @@
   "subscribers": 600623,
   "views": 23966219,
   "videos": 16936,
-  "videos_this_week": 1045,
-  "videos_scheduled": 229
+  "videos_this_week": 1046,
+  "videos_scheduled": 228
  },
  "channels": [
   {
@@ -551,7 +551,7 @@
    "views": 73577,
    "videos": 33,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1569,7 +1569,7 @@
    "url": "https://www.youtube.com/@SpiritLedLiving-p5q",
    "subscribers": 12,
    "views": 5119,
-   "videos": 59,
+   "videos": 58,
    "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
@@ -2169,8 +2169,8 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 17,
    "views": 1039,
-   "videos": 24,
-   "videos_this_week": 1,
+   "videos": 25,
+   "videos_this_week": 2,
    "scheduled": 6,
    "ministers": ""
   },
