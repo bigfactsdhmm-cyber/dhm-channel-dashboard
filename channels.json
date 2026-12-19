@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T17:10:57.715Z",
- "data_updated": "2026-12-19T17:10:57.567Z",
- "upload_log_updated": "2026-12-19 16:55 Accra",
+ "generated": "2026-12-19T17:26:11.169Z",
+ "data_updated": "2026-12-19T17:26:11.022Z",
+ "upload_log_updated": "2026-12-19 17:21 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600623,
   "views": 23966220,
-  "videos": 16978,
-  "videos_this_week": 1053,
-  "videos_scheduled": 211
+  "videos": 16985,
+  "videos_this_week": 1056,
+  "videos_scheduled": 210
  },
  "channels": [
   {
@@ -514,7 +514,7 @@
    "subscribers": 71,
    "views": 40776,
    "videos": 82,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -597,8 +597,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1722,
-   "videos": 24,
-   "videos_this_week": 4,
+   "videos": 25,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -657,8 +657,8 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 3,
    "views": 1414,
-   "videos": 18,
-   "videos_this_week": 4,
+   "videos": 19,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -801,8 +801,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15022,
-   "videos": 19,
-   "videos_this_week": 2,
+   "videos": 20,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -813,7 +813,7 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 3595,
-   "videos": 38,
+   "videos": 39,
    "videos_this_week": 9,
    "scheduled": 7,
    "ministers": ""
@@ -873,8 +873,8 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 98,
    "views": 23989,
-   "videos": 28,
-   "videos_this_week": 5,
+   "videos": 29,
+   "videos_this_week": 6,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1366,7 +1366,7 @@
    "subscribers": 5,
    "views": 2584,
    "videos": 52,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1414,7 +1414,7 @@
    "subscribers": 8,
    "views": 1882,
    "videos": 40,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1485,9 +1485,9 @@
    "url": "https://www.youtube.com/@RefinersFire-t1j",
    "subscribers": 3,
    "views": 2422,
-   "videos": 50,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 51,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 3429,
-   "videos": 21,
-   "videos_this_week": 4,
+   "videos": 22,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
