@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T09:49:48.658Z",
- "data_updated": "2026-12-20T09:49:48.469Z",
+ "generated": "2026-12-20T10:22:30.681Z",
+ "data_updated": "2026-12-20T10:22:30.475Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600666,
   "views": 24002268,
-  "videos": 17076,
-  "videos_this_week": 1093,
-  "videos_scheduled": 178
+  "videos": 17082,
+  "videos_this_week": 1097,
+  "videos_scheduled": 176
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16070352,
-   "videos": 2200,
+   "videos": 2201,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
@@ -765,9 +765,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1861,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 14,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1713,8 +1713,8 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2697,
-   "videos": 29,
-   "videos_this_week": 8,
+   "videos": 30,
+   "videos_this_week": 9,
    "scheduled": 5,
    "ministers": ""
   },
@@ -2135,7 +2135,7 @@
    "views": 241711,
    "videos": 382,
    "videos_this_week": 21,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -4329,8 +4329,8 @@
    "url": "https://www.youtube.com/@DagHewardMillsFrançais",
    "subscribers": 40600,
    "views": 2345776,
-   "videos": 1332,
-   "videos_this_week": 5,
+   "videos": 1333,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4341,8 +4341,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 168235,
-   "videos": 507,
-   "videos_this_week": 5,
+   "videos": 508,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4353,8 +4353,8 @@
    "url": "https://www.youtube.com/@dagheward-millsportugues",
    "subscribers": 6590,
    "views": 332372,
-   "videos": 524,
-   "videos_this_week": 5,
+   "videos": 525,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   }
