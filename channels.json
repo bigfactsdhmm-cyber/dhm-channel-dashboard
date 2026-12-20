@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-19T23:56:11.193Z",
- "data_updated": "2026-12-19T23:56:11.047Z",
+ "generated": "2026-12-20T00:11:16.651Z",
+ "data_updated": "2026-12-20T00:11:16.518Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600642,
   "views": 23985040,
-  "videos": 17042,
-  "videos_this_week": 1099,
+  "videos": 17045,
+  "videos_this_week": 1102,
   "videos_scheduled": 191
  },
  "channels": [
@@ -681,8 +681,8 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 38,
    "views": 17308,
-   "videos": 39,
-   "videos_this_week": 14,
+   "videos": 40,
+   "videos_this_week": 15,
    "scheduled": 8,
    "ministers": ""
   },
@@ -897,8 +897,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 11,
    "views": 2521,
-   "videos": 24,
-   "videos_this_week": 5,
+   "videos": 25,
+   "videos_this_week": 6,
    "scheduled": 3,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 6,
    "views": 7689,
-   "videos": 39,
-   "videos_this_week": 14,
+   "videos": 40,
+   "videos_this_week": 15,
    "scheduled": 7,
    "ministers": ""
   },
