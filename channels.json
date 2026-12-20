@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T17:32:08.918Z",
- "data_updated": "2026-12-20T17:32:08.578Z",
- "upload_log_updated": "2026-12-19 17:24 Accra",
+ "generated": "2026-12-20T21:09:35.817Z",
+ "data_updated": "2026-12-20T21:09:34.748Z",
+ "upload_log_updated": "2026-12-20 19:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 24006871,
   "videos": 17074,
   "videos_this_week": 1115,
-  "videos_scheduled": 131
+  "videos_scheduled": 116
  },
  "channels": [
   {
@@ -431,7 +431,7 @@
    "views": 8480,
    "videos": 26,
    "videos_this_week": 4,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -491,7 +491,7 @@
    "views": 3136,
    "videos": 27,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -515,7 +515,7 @@
    "views": 1816,
    "videos": 34,
    "videos_this_week": 3,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 31645,
    "videos": 46,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -695,7 +695,7 @@
    "views": 7624,
    "videos": 38,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -719,7 +719,7 @@
    "views": 3372,
    "videos": 22,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -815,7 +815,7 @@
    "views": 4833,
    "videos": 39,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -875,7 +875,7 @@
    "views": 6255,
    "videos": 88,
    "videos_this_week": 23,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -887,7 +887,7 @@
    "views": 2554,
    "videos": 25,
    "videos_this_week": 6,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -1283,7 +1283,7 @@
    "views": 1378,
    "videos": 23,
    "videos_this_week": 4,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1463,7 +1463,7 @@
    "views": 5432,
    "videos": 25,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
@@ -1895,7 +1895,7 @@
    "views": 2858,
    "videos": 25,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 84437,
    "videos": 298,
    "videos_this_week": 26,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 36265,
    "videos": 138,
    "videos_this_week": 25,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
