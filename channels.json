@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T00:11:16.651Z",
- "data_updated": "2026-12-20T00:11:16.518Z",
+ "generated": "2026-12-20T00:27:17.196Z",
+ "data_updated": "2026-12-20T00:27:17.055Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600642,
   "views": 23985040,
-  "videos": 17045,
-  "videos_this_week": 1102,
+  "videos": 17046,
+  "videos_this_week": 1103,
   "videos_scheduled": 191
  },
  "channels": [
@@ -1593,8 +1593,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 13,
    "views": 3979,
-   "videos": 37,
-   "videos_this_week": 13,
+   "videos": 38,
+   "videos_this_week": 14,
    "scheduled": 7,
    "ministers": ""
   },
