@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T23:11:39.709Z",
- "data_updated": "2026-12-20T23:11:39.567Z",
+ "generated": "2026-12-20T23:42:43.967Z",
+ "data_updated": "2026-12-20T23:42:43.807Z",
  "upload_log_updated": "2026-12-20 19:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600677,
-  "views": 24006872,
-  "videos": 17229,
-  "videos_this_week": 1154,
+  "views": 24006873,
+  "videos": 17231,
+  "videos_this_week": 1152,
   "videos_scheduled": 115
  },
  "channels": [
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 240,
-   "views": 4250,
+   "views": 4251,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -262,18 +262,6 @@
    "subscribers": 70,
    "views": 1234,
    "videos": 20,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Qodesh",
-   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
-   "subscribers": 5,
-   "views": 5696,
-   "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -334,6 +322,18 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Qodesh",
+   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
+   "subscribers": 5,
+   "views": 5696,
+   "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -4341,8 +4341,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 168235,
-   "videos": 507,
-   "videos_this_week": 6,
+   "videos": 508,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4353,8 +4353,8 @@
    "url": "https://www.youtube.com/@dagheward-millsportugues",
    "subscribers": 6590,
    "views": 332372,
-   "videos": 524,
-   "videos_this_week": 6,
+   "videos": 525,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   }
