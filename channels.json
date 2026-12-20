@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T09:12:38.387Z",
- "data_updated": "2026-12-20T09:12:38.196Z",
+ "generated": "2026-12-20T09:18:32.479Z",
+ "data_updated": "2026-12-20T09:18:32.238Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600666,
   "views": 24002268,
-  "videos": 17075,
-  "videos_this_week": 1092,
+  "videos": 17076,
+  "videos_this_week": 1094,
   "videos_scheduled": 180
  },
  "channels": [
@@ -370,7 +370,7 @@
    "subscribers": 1150,
    "views": 20181,
    "videos": 90,
-   "videos_this_week": 14,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -561,8 +561,8 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 96,
    "views": 41327,
-   "videos": 35,
-   "videos_this_week": 4,
+   "videos": 36,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
