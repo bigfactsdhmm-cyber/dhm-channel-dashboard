@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T11:16:08.822Z",
- "data_updated": "2026-12-20T11:16:08.619Z",
+ "generated": "2026-12-20T16:12:38.795Z",
+ "data_updated": "2026-12-20T16:12:38.453Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 24006871,
   "videos": 17074,
   "videos_this_week": 1115,
-  "videos_scheduled": 169
+  "videos_scheduled": 139
  },
  "channels": [
   {
@@ -359,7 +359,7 @@
    "views": 494,
    "videos": 23,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -443,7 +443,7 @@
    "views": 137413,
    "videos": 126,
    "videos_this_week": 25,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -491,7 +491,7 @@
    "views": 3136,
    "videos": 27,
    "videos_this_week": 1,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -515,7 +515,7 @@
    "views": 1816,
    "videos": 34,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -611,7 +611,7 @@
    "views": 4573,
    "videos": 38,
    "videos_this_week": 15,
-   "scheduled": 8,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 31645,
    "videos": 46,
    "videos_this_week": 5,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -671,7 +671,7 @@
    "views": 18212,
    "videos": 40,
    "videos_this_week": 15,
-   "scheduled": 8,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -803,7 +803,7 @@
    "views": 3824,
    "videos": 40,
    "videos_this_week": 11,
-   "scheduled": 6,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -851,7 +851,7 @@
    "views": 2728,
    "videos": 26,
    "videos_this_week": 9,
-   "scheduled": 7,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -875,7 +875,7 @@
    "views": 6255,
    "videos": 88,
    "videos_this_week": 23,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1091,7 +1091,7 @@
    "views": 645,
    "videos": 19,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1739,7 +1739,7 @@
    "views": 5110,
    "videos": 45,
    "videos_this_week": 16,
-   "scheduled": 7,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1763,7 +1763,7 @@
    "views": 24129,
    "videos": 40,
    "videos_this_week": 10,
-   "scheduled": 6,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 5625,
    "videos": 34,
    "videos_this_week": 11,
-   "scheduled": 4,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 4563,
    "videos": 35,
    "videos_this_week": 11,
-   "scheduled": 7,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 84437,
    "videos": 298,
    "videos_this_week": 26,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 16847,
    "videos": 191,
    "videos_this_week": 24,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 36265,
    "videos": 138,
    "videos_this_week": 25,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 241841,
    "videos": 382,
    "videos_this_week": 21,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2171,7 +2171,7 @@
    "views": 27426,
    "videos": 212,
    "videos_this_week": 32,
-   "scheduled": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
