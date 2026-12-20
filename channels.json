@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T00:27:17.196Z",
- "data_updated": "2026-12-20T00:27:17.055Z",
+ "generated": "2026-12-20T00:57:49.236Z",
+ "data_updated": "2026-12-20T00:57:49.087Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600642,
   "views": 23985040,
-  "videos": 17046,
-  "videos_this_week": 1103,
+  "videos": 17048,
+  "videos_this_week": 1105,
   "videos_scheduled": 191
  },
  "channels": [
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 7,
    "views": 1859,
-   "videos": 36,
-   "videos_this_week": 13,
+   "videos": 37,
+   "videos_this_week": 14,
    "scheduled": 6,
    "ministers": ""
   },
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 4,
    "views": 1688,
-   "videos": 49,
-   "videos_this_week": 13,
+   "videos": 50,
+   "videos_this_week": 14,
    "scheduled": 7,
    "ministers": ""
   },
