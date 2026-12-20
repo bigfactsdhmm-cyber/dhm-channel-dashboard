@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T07:16:51.913Z",
- "data_updated": "2026-12-20T07:16:50.974Z",
+ "generated": "2026-12-20T07:56:03.512Z",
+ "data_updated": "2026-12-20T07:56:03.396Z",
  "upload_log_updated": "2026-12-19 17:24 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
-  "subscribers": 600666,
-  "views": 24002266,
-  "videos": 17052,
-  "videos_this_week": 1105,
-  "videos_scheduled": 188
+  "subscribers": 597816,
+  "views": 23894607,
+  "videos": 16985,
+  "videos_this_week": 1098,
+  "videos_scheduled": 187
  },
  "channels": [
   {
@@ -107,18 +107,6 @@
    "views": 23050,
    "videos": 49,
    "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Official YouTube channels",
-   "platform": "YouTube",
-   "name": "Dag Heward-Mills Xtra",
-   "url": "https://www.youtube.com/@DagHeward-MillsXtra",
-   "subscribers": 2850,
-   "views": 111193,
-   "videos": 67,
-   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2207,7 +2195,7 @@
    "views": 1149,
    "videos": 24,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -4317,6 +4305,18 @@
    "url": "https://www.youtube.com/@simplesparkstudioq15",
    "subscribers": 0,
    "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Dag Heward-Mills Xtra",
+   "url": "https://www.youtube.com/@DagHeward-MillsXtra",
+   "subscribers": 0,
+   "views": 3534,
    "videos": 0,
    "videos_this_week": 0,
    "scheduled": 0,

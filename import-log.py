@@ -116,6 +116,13 @@ if "All channels" in wb.sheetnames:
         seen.setdefault(name, handle.group(1))
         channel_lines.append(f"{key}: https://www.youtube.com/{handle.group(1)}")
 
+# Channels that are ours but not on Grok's sheet. Dag Heward-Mills Xtra is a network channel, not an
+# official one (the user, 2026-12-20).
+for name, url in [("Dag Heward-Mills Xtra", "https://www.youtube.com/@DagHeward-MillsXtra")]:
+    if name not in seen and not any(url.split("/")[-1].lower() in l.lower() for l in channel_lines):
+        seen[name] = url.split("/")[-1]
+        channel_lines.append(f"{name}: {url}")
+
 # Office channels tab: who manages which channels, from the "Account" column of "All channels".
 # Gmail addresses never reach the website: ~/1000-channels/office-people.json (private, not on GitHub)
 # turns each account into the person's name; an account without a name shows as "Account N".

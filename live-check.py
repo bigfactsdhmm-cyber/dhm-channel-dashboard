@@ -31,7 +31,7 @@ def channels():
         data = json.loads(m.group(1))
         items = [c for p in data for c in p.get("channels", [])] if key == "OFFICE" else data
         for c in items:
-            # of the official channels only Dag Heward-Mills Xtra is followed live (the user's choice)
+            # official channels are not followed live (Xtra was moved to the network channels on 2026-12-20)
             if key == "OFFICIAL" and c.get("id") not in LIVE_OFFICIAL:
                 continue
             # the Other Languages channels are not followed live either (the user's choice)
