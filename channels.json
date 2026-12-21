@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T17:41:57.040Z",
- "data_updated": "2026-12-21T17:41:56.887Z",
+ "generated": "2026-12-21T18:23:01.737Z",
+ "data_updated": "2026-12-21T18:23:01.592Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600861,
   "views": 24064867,
-  "videos": 17312,
+  "videos": 17316,
   "videos_this_week": 1208,
-  "videos_scheduled": 156
+  "videos_scheduled": 155
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16087064,
-   "videos": 2203,
+   "videos": 2204,
    "videos_this_week": 17,
    "scheduled": 0,
    "ministers": ""
@@ -93,8 +93,8 @@
    "url": "https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ",
    "subscribers": 14400,
    "views": 113811,
-   "videos": 489,
-   "videos_this_week": 5,
+   "videos": 490,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -502,7 +502,7 @@
    "subscribers": 71,
    "views": 41060,
    "videos": 82,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1234,7 +1234,7 @@
    "subscribers": 10,
    "views": 4353,
    "videos": 73,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 243612,
-   "videos": 383,
+   "videos": 384,
    "videos_this_week": 20,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2145,8 +2145,8 @@
    "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
    "subscribers": 0,
    "views": 50,
-   "videos": 10,
-   "videos_this_week": 2,
+   "videos": 11,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
