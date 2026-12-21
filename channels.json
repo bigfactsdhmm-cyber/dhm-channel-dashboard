@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T08:06:46.022Z",
- "data_updated": "2026-12-21T08:06:45.843Z",
+ "generated": "2026-12-21T08:37:18.640Z",
+ "data_updated": "2026-12-21T08:37:18.470Z",
  "upload_log_updated": "2026-12-20 19:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600830,
   "views": 24055586,
-  "videos": 17238,
+  "videos": 17239,
   "videos_this_week": 1199,
-  "videos_scheduled": 113
+  "videos_scheduled": 112
  },
  "channels": [
   {
@@ -2061,9 +2061,9 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 16,
    "views": 5254,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 13,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
