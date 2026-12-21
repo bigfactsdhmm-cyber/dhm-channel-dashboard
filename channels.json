@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T12:40:38.667Z",
- "data_updated": "2026-12-21T12:40:38.475Z",
- "upload_log_updated": "2026-12-20 19:06 Accra",
+ "generated": "2026-12-21T12:45:39.747Z",
+ "data_updated": "2026-12-21T12:45:39.612Z",
+ "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 24059065,
   "videos": 17273,
   "videos_this_week": 1216,
-  "videos_scheduled": 103
+  "videos_scheduled": 177
  },
  "channels": [
   {
@@ -359,7 +359,7 @@
    "views": 497,
    "videos": 25,
    "videos_this_week": 5,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -407,7 +407,7 @@
    "views": 3856,
    "videos": 43,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -431,7 +431,7 @@
    "views": 8482,
    "videos": 27,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -455,7 +455,7 @@
    "views": 7347,
    "videos": 37,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -515,7 +515,7 @@
    "views": 2076,
    "videos": 36,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -539,7 +539,7 @@
    "views": 73733,
    "videos": 35,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -563,7 +563,7 @@
    "views": 41345,
    "videos": 37,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -575,7 +575,7 @@
    "views": 184,
    "videos": 13,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -587,7 +587,7 @@
    "views": 1728,
    "videos": 27,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -647,7 +647,7 @@
    "views": 1419,
    "videos": 22,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -671,7 +671,7 @@
    "views": 19971,
    "videos": 42,
    "videos_this_week": 17,
-   "scheduled": 5,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -683,7 +683,7 @@
    "views": 3301,
    "videos": 48,
    "videos_this_week": 13,
-   "scheduled": 3,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -767,7 +767,7 @@
    "views": 2294,
    "videos": 39,
    "videos_this_week": 16,
-   "scheduled": 5,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -779,7 +779,7 @@
    "views": 5065,
    "videos": 28,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -791,7 +791,7 @@
    "views": 15046,
    "videos": 21,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -803,7 +803,7 @@
    "views": 4020,
    "videos": 42,
    "videos_this_week": 13,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -851,7 +851,7 @@
    "views": 2902,
    "videos": 28,
    "videos_this_week": 11,
-   "scheduled": 5,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -863,7 +863,7 @@
    "views": 24523,
    "videos": 30,
    "videos_this_week": 7,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -875,7 +875,7 @@
    "views": 6508,
    "videos": 95,
    "videos_this_week": 30,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -887,7 +887,7 @@
    "views": 2687,
    "videos": 29,
    "videos_this_week": 10,
-   "scheduled": 1,
+   "scheduled": 3,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -899,7 +899,7 @@
    "views": 12027,
    "videos": 37,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -911,7 +911,7 @@
    "views": 9191,
    "videos": 43,
    "videos_this_week": 18,
-   "scheduled": 3,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 2342,
    "videos": 22,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -971,7 +971,7 @@
    "views": 43930,
    "videos": 28,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1091,7 +1091,7 @@
    "views": 1813,
    "videos": 21,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1103,7 +1103,7 @@
    "views": 2386,
    "videos": 28,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1127,7 +1127,7 @@
    "views": 4152,
    "videos": 35,
    "videos_this_week": 12,
-   "scheduled": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1283,7 +1283,7 @@
    "views": 1418,
    "videos": 26,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1307,7 +1307,7 @@
    "views": 5386,
    "videos": 50,
    "videos_this_week": 8,
-   "scheduled": 1,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1463,7 +1463,7 @@
    "views": 5650,
    "videos": 27,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
@@ -1583,7 +1583,7 @@
    "views": 4231,
    "videos": 41,
    "videos_this_week": 16,
-   "scheduled": 4,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1619,7 +1619,7 @@
    "views": 4458,
    "videos": 44,
    "videos_this_week": 11,
-   "scheduled": 4,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1739,7 +1739,7 @@
    "views": 5650,
    "videos": 47,
    "videos_this_week": 18,
-   "scheduled": 5,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -1775,7 +1775,7 @@
    "views": 1495,
    "videos": 24,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1811,7 +1811,7 @@
    "views": 2796,
    "videos": 52,
    "videos_this_week": 16,
-   "scheduled": 5,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -1883,7 +1883,7 @@
    "views": 3450,
    "videos": 25,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 8121,
    "videos": 37,
    "videos_this_week": 14,
-   "scheduled": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2015,7 +2015,7 @@
    "views": 13798,
    "videos": 151,
    "videos_this_week": 33,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 5299,
    "videos": 38,
    "videos_this_week": 14,
-   "scheduled": 3,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 84569,
    "videos": 300,
    "videos_this_week": 26,
-   "scheduled": 5,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 17081,
    "videos": 193,
    "videos_this_week": 24,
-   "scheduled": 5,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2159,7 +2159,7 @@
    "views": 1042,
    "videos": 28,
    "videos_this_week": 6,
-   "scheduled": 5,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2195,7 +2195,7 @@
    "views": 2238,
    "videos": 26,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
