@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T11:40:03.719Z",
- "data_updated": "2026-12-21T11:40:03.538Z",
+ "generated": "2026-12-21T12:10:10.439Z",
+ "data_updated": "2026-12-21T12:10:10.275Z",
  "upload_log_updated": "2026-12-20 19:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600834,
   "views": 24059064,
-  "videos": 17260,
-  "videos_this_week": 1207,
-  "videos_scheduled": 106
+  "videos": 17271,
+  "videos_this_week": 1216,
+  "videos_scheduled": 104
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16087064,
-   "videos": 2203,
+   "videos": 2204,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
@@ -611,7 +611,7 @@
    "views": 5846,
    "videos": 39,
    "videos_this_week": 16,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 220,
    "views": 43930,
-   "videos": 24,
-   "videos_this_week": 1,
+   "videos": 28,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1077,8 +1077,8 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1575,
-   "videos": 22,
-   "videos_this_week": 6,
+   "videos": 27,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1617,9 +1617,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 14,
    "views": 4458,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 11,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
