@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T13:10:48.330Z",
- "data_updated": "2026-12-21T13:10:48.183Z",
+ "generated": "2026-12-21T13:41:01.433Z",
+ "data_updated": "2026-12-21T13:41:01.271Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600834,
-  "views": 24059065,
-  "videos": 17275,
-  "videos_this_week": 1217,
-  "videos_scheduled": 176
+  "views": 24059066,
+  "videos": 17280,
+  "videos_this_week": 1221,
+  "videos_scheduled": 173
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2556,
+   "views": 2557,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -573,8 +573,8 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 184,
-   "videos": 14,
-   "videos_this_week": 4,
+   "videos": 17,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 5,
    "views": 3301,
-   "videos": 48,
-   "videos_this_week": 13,
-   "scheduled": 5,
+   "videos": 49,
+   "videos_this_week": 14,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 5650,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 18,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1763,7 +1763,7 @@
    "views": 24683,
    "videos": 44,
    "videos_this_week": 14,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
