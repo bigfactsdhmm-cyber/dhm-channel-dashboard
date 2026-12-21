@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T14:41:12.629Z",
- "data_updated": "2026-12-21T14:41:12.481Z",
+ "generated": "2026-12-21T15:11:18.055Z",
+ "data_updated": "2026-12-21T15:11:17.911Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600861,
   "views": 24064864,
-  "videos": 17286,
-  "videos_this_week": 1209,
-  "videos_scheduled": 171
+  "videos": 17291,
+  "videos_this_week": 1206,
+  "videos_scheduled": 168
  },
  "channels": [
   {
@@ -502,7 +502,7 @@
    "subscribers": 71,
    "views": 41060,
    "videos": 82,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 11655,
-   "videos": 126,
+   "videos": 127,
    "videos_this_week": 31,
    "scheduled": 2,
    "ministers": ""
@@ -657,7 +657,7 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 608,
    "views": 137513,
-   "videos": 63,
+   "videos": 64,
    "videos_this_week": 41,
    "scheduled": 0,
    "ministers": ""
@@ -803,7 +803,7 @@
    "views": 4023,
    "videos": 42,
    "videos_this_week": 13,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1234,7 +1234,7 @@
    "subscribers": 10,
    "views": 4353,
    "videos": 73,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1294,7 +1294,7 @@
    "subscribers": 41,
    "views": 12614,
    "videos": 74,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1354,7 +1354,7 @@
    "subscribers": 6,
    "views": 2589,
    "videos": 52,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1617,9 +1617,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 14,
    "views": 4462,
-   "videos": 43,
-   "videos_this_week": 11,
-   "scheduled": 5,
+   "videos": 44,
+   "videos_this_week": 12,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 6,
    "views": 2796,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 16,
    "scheduled": 6,
    "ministers": ""
@@ -2135,7 +2135,7 @@
    "views": 243612,
    "videos": 383,
    "videos_this_week": 20,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 47318,
-   "videos": 68,
+   "videos": 69,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
