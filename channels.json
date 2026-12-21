@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T21:02:19.859Z",
- "data_updated": "2026-12-21T21:02:19.716Z",
+ "generated": "2026-12-21T21:32:46.119Z",
+ "data_updated": "2026-12-21T21:32:45.977Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600874,
   "views": 24076070,
-  "videos": 17351,
-  "videos_this_week": 1237,
+  "videos": 17355,
+  "videos_this_week": 1241,
   "videos_scheduled": 148
  },
  "channels": [
@@ -861,8 +861,8 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 98,
    "views": 24532,
-   "videos": 31,
-   "videos_this_week": 8,
+   "videos": 34,
+   "videos_this_week": 11,
    "scheduled": 3,
    "ministers": ""
   },
@@ -1101,8 +1101,8 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2387,
-   "videos": 28,
-   "videos_this_week": 5,
+   "videos": 29,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
