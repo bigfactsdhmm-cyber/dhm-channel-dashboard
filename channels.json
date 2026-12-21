@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T15:41:29.000Z",
- "data_updated": "2026-12-21T15:41:28.847Z",
+ "generated": "2026-12-21T16:11:33.621Z",
+ "data_updated": "2026-12-21T16:11:33.460Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600861,
-  "views": 24064865,
-  "videos": 17293,
-  "videos_this_week": 1203,
-  "videos_scheduled": 166
+  "views": 24064866,
+  "videos": 17294,
+  "videos_this_week": 1200,
+  "videos_scheduled": 163
  },
  "channels": [
   {
@@ -58,7 +58,7 @@
    "subscribers": 27400,
    "views": 1825986,
    "videos": 1790,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 2012,
+   "views": 2013,
    "videos": 200,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -443,7 +443,7 @@
    "views": 138760,
    "videos": 127,
    "videos_this_week": 24,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 184,
-   "videos": 17,
+   "videos": 18,
    "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
@@ -1822,7 +1822,7 @@
    "subscribers": 12,
    "views": 5778,
    "videos": 56,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1930,7 +1930,7 @@
    "subscribers": 12,
    "views": 6123,
    "videos": 62,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2075,7 +2075,7 @@
    "views": 84619,
    "videos": 300,
    "videos_this_week": 26,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 17091,
    "videos": 193,
    "videos_this_week": 24,
-   "scheduled": 7,
+   "scheduled": 6,
    "ministers": ""
   },
   {
