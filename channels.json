@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T20:00:12.030Z",
- "data_updated": "2026-12-21T20:00:11.891Z",
+ "generated": "2026-12-21T21:02:19.859Z",
+ "data_updated": "2026-12-21T21:02:19.716Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600874,
   "views": 24076070,
-  "videos": 17343,
-  "videos_this_week": 1229,
+  "videos": 17351,
+  "videos_this_week": 1237,
   "videos_scheduled": 148
  },
  "channels": [
@@ -417,8 +417,8 @@
    "url": "https://www.youtube.com/@GlobalBuzz-k3o",
    "subscribers": 3,
    "views": 1516,
-   "videos": 28,
-   "videos_this_week": 4,
+   "videos": 29,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -633,8 +633,8 @@
    "url": "https://www.youtube.com/@PulseNation-j9j",
    "subscribers": 78,
    "views": 31802,
-   "videos": 47,
-   "videos_this_week": 6,
+   "videos": 48,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -693,8 +693,8 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 31,
    "views": 7641,
-   "videos": 39,
-   "videos_this_week": 6,
+   "videos": 40,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -717,8 +717,8 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 17,
    "views": 3389,
-   "videos": 23,
-   "videos_this_week": 2,
+   "videos": 24,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 36,
    "views": 5067,
-   "videos": 32,
-   "videos_this_week": 9,
+   "videos": 33,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -813,8 +813,8 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 18,
    "views": 5360,
-   "videos": 40,
-   "videos_this_week": 6,
+   "videos": 41,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -861,8 +861,8 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 98,
    "views": 24532,
-   "videos": 30,
-   "videos_this_week": 7,
+   "videos": 31,
+   "videos_this_week": 8,
    "scheduled": 3,
    "ministers": ""
   },
@@ -1893,8 +1893,8 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 12,
    "views": 2886,
-   "videos": 26,
-   "videos_this_week": 6,
+   "videos": 27,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },

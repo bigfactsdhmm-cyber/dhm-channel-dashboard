@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-21T19:55:57.834205+00:00",
+ "checked": "2026-12-21T20:56:59.108153+00:00",
  "count": 8,
  "live": [
+  {
+   "id": "UCPX9bmZp9xCtGrOq1X_ybOA",
+   "name": "Dag Heward-Mills Xtra",
+   "video": "iLkyRz3oMSg",
+   "title": "🔴 24/7 LIVE | Non-Stop Prophetic Declarations & Powerful Prayers | Bishop Dag Heward-Mills",
+   "viewers": 4,
+   "since": "2026-12-13T09:17:29+00:00",
+   "views": 2356
+  },
+  {
+   "id": "UC9EMXFQuoOosiQdylFxG0Zw",
+   "name": "Dag Heward-Mills Church Channel",
+   "video": "ALthPMr-Qp8",
+   "title": "24 HOURS OF FIRE PRAYER 🔥 Dag Heward-Mills | Non-Stop Prophetic Prayers for Breakthrough | LIVE",
+   "viewers": 2,
+   "since": "2026-12-19T07:00:52+00:00",
+   "views": 20
+  },
   {
    "id": "UCvUCYkSiLBDvk6mN9T0jKBg",
    "name": "Glorious Impartation",
@@ -38,15 +56,6 @@
    "views": 39
   },
   {
-   "id": "UC9EMXFQuoOosiQdylFxG0Zw",
-   "name": "Dag Heward-Mills Church Channel",
-   "video": "ALthPMr-Qp8",
-   "title": "24 HOURS OF FIRE PRAYER 🔥 Dag Heward-Mills | Non-Stop Prophetic Prayers for Breakthrough | LIVE",
-   "viewers": 1,
-   "since": "2026-12-19T07:00:52+00:00",
-   "views": 20
-  },
-  {
    "id": "UCD5aPN9phbY_RUk21Sk1dSA",
    "name": "Called2Ministry",
    "video": "gHtthDWu6EI",
@@ -63,15 +72,6 @@
    "viewers": 1,
    "since": "2026-12-13T06:36:43+00:00",
    "views": 2
-  },
-  {
-   "id": "UCPX9bmZp9xCtGrOq1X_ybOA",
-   "name": "Dag Heward-Mills Xtra",
-   "video": "iLkyRz3oMSg",
-   "title": "🔴 24/7 LIVE | Non-Stop Prophetic Declarations & Powerful Prayers | Bishop Dag Heward-Mills",
-   "viewers": 1,
-   "since": "2026-12-13T09:17:29+00:00",
-   "views": 2356
   }
  ],
  "ended": []
