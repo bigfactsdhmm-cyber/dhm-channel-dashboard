@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T09:07:36.548Z",
- "data_updated": "2026-12-21T09:07:36.364Z",
+ "generated": "2026-12-21T09:38:02.201Z",
+ "data_updated": "2026-12-21T09:38:02.021Z",
  "upload_log_updated": "2026-12-20 19:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600830,
   "views": 24055586,
-  "videos": 17252,
-  "videos_this_week": 1199,
-  "videos_scheduled": 111
+  "videos": 17256,
+  "videos_this_week": 1198,
+  "videos_scheduled": 110
  },
  "channels": [
   {
@@ -58,7 +58,7 @@
    "subscribers": 27400,
    "views": 1824058,
    "videos": 1790,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -538,7 +538,7 @@
    "subscribers": 323,
    "views": 73733,
    "videos": 35,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -609,9 +609,9 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 10,
    "views": 5777,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 16,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 6499,
-   "videos": 94,
+   "videos": 95,
    "videos_this_week": 28,
    "scheduled": 2,
    "ministers": ""
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 12,
    "views": 2666,
-   "videos": 29,
-   "videos_this_week": 9,
+   "videos": 30,
+   "videos_this_week": 10,
    "scheduled": 1,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -909,7 +909,7 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 7,
    "views": 8881,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 17,
    "scheduled": 3,
    "ministers": ""
