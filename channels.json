@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T16:11:33.621Z",
- "data_updated": "2026-12-21T16:11:33.460Z",
+ "generated": "2026-12-21T16:41:34.627Z",
+ "data_updated": "2026-12-21T16:41:34.464Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600861,
-  "views": 24064866,
-  "videos": 17294,
+  "views": 24064867,
+  "videos": 17297,
   "videos_this_week": 1200,
-  "videos_scheduled": 163
+  "videos_scheduled": 161
  },
  "channels": [
   {
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11597,
+   "views": 11598,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1281,9 +1281,9 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1429,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 7,
-   "scheduled": 1,
+   "scheduled": 2,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 5654,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 18,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1763,7 +1763,7 @@
    "views": 24704,
    "videos": 44,
    "videos_this_week": 14,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2073,7 +2073,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 84619,
-   "videos": 300,
+   "videos": 301,
    "videos_this_week": 26,
    "scheduled": 6,
    "ministers": ""
@@ -2123,7 +2123,7 @@
    "views": 36491,
    "videos": 139,
    "videos_this_week": 24,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
