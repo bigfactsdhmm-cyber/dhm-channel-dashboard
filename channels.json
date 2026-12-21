@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T12:50:43.331Z",
- "data_updated": "2026-12-21T12:50:43.190Z",
+ "generated": "2026-12-21T13:10:48.330Z",
+ "data_updated": "2026-12-21T13:10:48.183Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600834,
   "views": 24059065,
-  "videos": 17273,
-  "videos_this_week": 1216,
+  "videos": 17275,
+  "videos_this_week": 1217,
   "videos_scheduled": 176
  },
  "channels": [
@@ -573,8 +573,8 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 184,
-   "videos": 13,
-   "videos_this_week": 3,
+   "videos": 14,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 42,
    "views": 19971,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 17,
    "scheduled": 6,
    "ministers": ""
