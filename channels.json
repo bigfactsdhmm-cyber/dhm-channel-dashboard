@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T22:35:06.167Z",
- "data_updated": "2026-12-21T22:35:06.019Z",
+ "generated": "2026-12-21T22:41:45.598Z",
+ "data_updated": "2026-12-21T22:41:45.462Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600879,
   "views": 24082864,
-  "videos": 17365,
-  "videos_this_week": 1254,
+  "videos": 17366,
+  "videos_this_week": 1255,
   "videos_scheduled": 148
  },
  "channels": [
@@ -837,8 +837,8 @@
    "url": "https://www.youtube.com/@WarfareKeys",
    "subscribers": 0,
    "views": 91,
-   "videos": 11,
-   "videos_this_week": 0,
+   "videos": 12,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
