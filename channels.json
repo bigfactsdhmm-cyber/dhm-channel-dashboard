@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T19:29:42.456Z",
- "data_updated": "2026-12-21T19:29:42.317Z",
+ "generated": "2026-12-21T20:00:12.030Z",
+ "data_updated": "2026-12-21T20:00:11.891Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600874,
   "views": 24076070,
-  "videos": 17340,
+  "videos": 17343,
   "videos_this_week": 1229,
-  "videos_scheduled": 149
+  "videos_scheduled": 148
  },
  "channels": [
   {
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 14,
    "views": 7349,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
@@ -2121,9 +2121,9 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 36510,
-   "videos": 139,
+   "videos": 140,
    "videos_this_week": 23,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
    "subscribers": 0,
    "views": 50,
-   "videos": 11,
+   "videos": 12,
    "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
