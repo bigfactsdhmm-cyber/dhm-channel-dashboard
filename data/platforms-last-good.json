@@ -19,7 +19,8 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC4kZIrxs5mEBIfSkdz3cUXg",
   "videos": 65,
   "followers": 38,
-  "latest": "2024-05-16"
+  "latest": "2024-05-16",
+  "stale": true
  },
  {
   "platform": "Odysee",
@@ -35,7 +36,7 @@
  {
   "platform": "Odysee",
   "week": 0,
-  "views": 2011,
+  "views": 2012,
   "name": "Dag Heward-Mills Flow Prayer Meetings",
   "url": "https://odysee.com/@FlowChurchServices",
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g",
