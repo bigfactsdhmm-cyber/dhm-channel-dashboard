@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-20T23:42:43.967Z",
- "data_updated": "2026-12-20T23:42:43.807Z",
+ "generated": "2026-12-21T00:13:10.065Z",
+ "data_updated": "2026-12-21T00:13:09.817Z",
  "upload_log_updated": "2026-12-20 19:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600677,
   "views": 24006873,
-  "videos": 17231,
-  "videos_this_week": 1152,
+  "videos": 17236,
+  "videos_this_week": 1155,
   "videos_scheduled": 115
  },
  "channels": [
@@ -269,6 +269,18 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
+   "name": "Dag Heward-Mills Qodesh",
+   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
+   "subscribers": 5,
+   "views": 5696,
+   "videos": 131,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
@@ -322,18 +334,6 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Qodesh",
-   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
-   "subscribers": 5,
-   "views": 5696,
-   "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 6255,
-   "videos": 93,
+   "videos": 94,
    "videos_this_week": 23,
    "scheduled": 2,
    "ministers": ""
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 11,
    "views": 2554,
-   "videos": 28,
-   "videos_this_week": 8,
+   "videos": 29,
+   "videos_this_week": 9,
    "scheduled": 1,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1137,8 +1137,8 @@
    "url": "https://www.youtube.com/@FrmtheBackRow-0",
    "subscribers": 1,
    "views": 1301,
-   "videos": 16,
-   "videos_this_week": 0,
+   "videos": 17,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1989,8 +1989,8 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 14,
    "views": 5625,
-   "videos": 37,
-   "videos_this_week": 13,
+   "videos": 38,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 13647,
-   "videos": 148,
+   "videos": 149,
    "videos_this_week": 30,
    "scheduled": 0,
    "ministers": ""

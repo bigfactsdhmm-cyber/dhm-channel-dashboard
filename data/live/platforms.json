@@ -137,6 +137,17 @@
  },
  {
   "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
+  "name": "Dag Heward-Mills Qodesh",
+  "icon": "https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg",
+  "followers": 5,
+  "videos": 131,
+  "views": 5696,
+  "week": 0,
+  "latest": "2025-11-12"
+ },
+ {
+  "platform": "BitChute",
   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
   "icon": "https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg",
@@ -189,17 +200,5 @@
   "views": 431,
   "week": 0,
   "latest": "2024-06-13"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
-  "name": "Dag Heward-Mills Qodesh",
-  "icon": "https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg",
-  "followers": 5,
-  "videos": 131,
-  "views": 5696,
-  "week": 0,
-  "latest": "2025-11-12",
-  "stale": true
  }
 ]
