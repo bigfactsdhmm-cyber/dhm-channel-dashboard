@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-21T00:13:10.065Z",
- "data_updated": "2026-12-21T00:13:09.817Z",
+ "generated": "2026-12-21T00:43:29.509Z",
+ "data_updated": "2026-12-21T00:43:29.373Z",
  "upload_log_updated": "2026-12-20 19:06 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600677,
   "views": 24006873,
-  "videos": 17236,
-  "videos_this_week": 1155,
+  "videos": 17238,
+  "videos_this_week": 1157,
   "videos_scheduled": 115
  },
  "channels": [
@@ -453,8 +453,8 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 14,
    "views": 7333,
-   "videos": 36,
-   "videos_this_week": 3,
+   "videos": 37,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1281,8 +1281,8 @@
    "url": "https://www.youtube.com/@ImpactZoneTV-n6w",
    "subscribers": 7,
    "views": 1378,
-   "videos": 26,
-   "videos_this_week": 6,
+   "videos": 27,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
