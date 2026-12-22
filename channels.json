@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T09:01:50.595Z",
- "data_updated": "2026-12-22T09:01:50.408Z",
+ "generated": "2026-12-22T09:32:13.819Z",
+ "data_updated": "2026-12-22T09:32:13.613Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600911,
-  "views": 24101872,
-  "videos": 17362,
+  "views": 24101873,
+  "videos": 17376,
   "videos_this_week": 1241,
-  "videos_scheduled": 147
+  "videos_scheduled": 146
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16099069,
-   "videos": 2200,
+   "videos": 2201,
    "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11600,
+   "views": 11601,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -369,7 +369,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1150,
    "views": 21404,
-   "videos": 96,
+   "videos": 97,
    "videos_this_week": 31,
    "scheduled": 0,
    "ministers": ""
@@ -393,7 +393,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 14519,
-   "videos": 94,
+   "videos": 95,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 11818,
-   "videos": 128,
+   "videos": 130,
    "videos_this_week": 30,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1500,
    "views": 56317,
-   "videos": 62,
+   "videos": 63,
    "videos_this_week": 23,
    "scheduled": 0,
    "ministers": ""
@@ -729,7 +729,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1160,
    "views": 14963,
-   "videos": 71,
+   "videos": 72,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 7149,
-   "videos": 97,
+   "videos": 98,
    "videos_this_week": 32,
    "scheduled": 4,
    "ministers": ""
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14052,
-   "videos": 154,
+   "videos": 155,
    "videos_this_week": 34,
    "scheduled": 2,
    "ministers": ""
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1300,
    "views": 23552,
-   "videos": 210,
+   "videos": 211,
    "videos_this_week": 31,
    "scheduled": 1,
    "ministers": ""
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 28244,
-   "videos": 219,
+   "videos": 220,
    "videos_this_week": 34,
    "scheduled": 1,
    "ministers": ""
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 47556,
-   "videos": 70,
+   "videos": 71,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -3285,7 +3285,7 @@
    "url": "https://www.youtube.com/@DagChurchGrowthChannel",
    "subscribers": 1360,
    "views": 22287,
-   "videos": 79,
+   "videos": 80,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -3297,7 +3297,7 @@
    "url": "https://www.youtube.com/@daghewardmillsleadership",
    "subscribers": 1120,
    "views": 5941,
-   "videos": 75,
+   "videos": 76,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
