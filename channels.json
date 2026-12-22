@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T14:36:30.089Z",
- "data_updated": "2026-12-22T14:36:29.909Z",
+ "generated": "2026-12-22T15:25:12.090Z",
+ "data_updated": "2026-12-22T15:25:11.887Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600916,
-  "views": 24103999,
-  "videos": 17430,
-  "videos_this_week": 1251,
-  "videos_scheduled": 140
+  "views": 24105420,
+  "videos": 17453,
+  "videos_this_week": 1249,
+  "videos_scheduled": 137
  },
  "channels": [
   {
@@ -200,32 +200,8 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 621,
-   "views": 46697,
-   "videos": 94,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Overcomers Services",
-   "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
-   "subscribers": 5,
-   "views": 187,
-   "videos": 11,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Leaders Services",
-   "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
-   "subscribers": 5,
-   "views": 243,
-   "videos": 10,
+   "views": 48118,
+   "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -329,6 +305,30 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
+   "name": "Dag Heward-Mills Overcomers Services",
+   "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
+   "subscribers": 5,
+   "views": 187,
+   "videos": 11,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Leaders Services",
+   "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
+   "subscribers": 5,
+   "views": 243,
+   "videos": 10,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
    "name": "Dag Heward-Mills Unquenchable Fire Services",
    "url": "https://www.bitchute.com/channel/kwaYujwB7XMk/",
    "subscribers": 4,
@@ -369,7 +369,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1150,
    "views": 21479,
-   "videos": 98,
+   "videos": 100,
    "videos_this_week": 31,
    "scheduled": 0,
    "ministers": ""
@@ -393,7 +393,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 14543,
-   "videos": 96,
+   "videos": 97,
    "videos_this_week": 22,
    "scheduled": 0,
    "ministers": ""
@@ -453,7 +453,7 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 14,
    "views": 7367,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 11818,
-   "videos": 131,
+   "videos": 132,
    "videos_this_week": 32,
    "scheduled": 0,
    "ministers": ""
@@ -573,8 +573,8 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 292,
-   "videos": 18,
-   "videos_this_week": 8,
+   "videos": 19,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1500,
    "views": 56381,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 24,
    "scheduled": 0,
    "ministers": ""
@@ -657,7 +657,7 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 610,
    "views": 137675,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 42,
    "scheduled": 0,
    "ministers": ""
@@ -669,9 +669,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 42,
    "views": 20519,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 18,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 5,
    "views": 3311,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 13,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 7206,
-   "videos": 100,
+   "videos": 101,
    "videos_this_week": 32,
    "scheduled": 4,
    "ministers": ""
@@ -1077,9 +1077,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1580,
-   "videos": 28,
+   "videos": 29,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1101,8 +1101,8 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2389,
-   "videos": 29,
-   "videos_this_week": 6,
+   "videos": 30,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1510,7 +1510,7 @@
    "subscribers": 18,
    "views": 7536,
    "videos": 65,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1533,8 +1533,8 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 6,
    "views": 2967,
-   "videos": 35,
-   "videos_this_week": 9,
+   "videos": 36,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 18,
    "views": 9235,
    "videos": 73,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1822,7 +1822,7 @@
    "subscribers": 13,
    "views": 5789,
    "videos": 56,
-   "videos_this_week": 7,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1930,7 +1930,7 @@
    "subscribers": 12,
    "views": 6125,
    "videos": 62,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1965,7 +1965,7 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 1,
    "views": 714,
-   "videos": 18,
+   "videos": 19,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14068,
-   "videos": 157,
+   "videos": 158,
    "videos_this_week": 34,
    "scheduled": 2,
    "ministers": ""
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 17,
    "views": 5864,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 15,
    "scheduled": 4,
    "ministers": ""
@@ -2075,7 +2075,7 @@
    "views": 84915,
    "videos": 302,
    "videos_this_week": 23,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 17264,
    "videos": 195,
    "videos_this_week": 21,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1300,
    "views": 23723,
-   "videos": 212,
+   "videos": 213,
    "videos_this_week": 31,
    "scheduled": 1,
    "ministers": ""
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 28266,
-   "videos": 221,
+   "videos": 223,
    "videos_this_week": 33,
    "scheduled": 1,
    "ministers": ""
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1700,
    "views": 47627,
-   "videos": 71,
+   "videos": 72,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -3285,7 +3285,7 @@
    "url": "https://www.youtube.com/@DagChurchGrowthChannel",
    "subscribers": 1360,
    "views": 22315,
-   "videos": 80,
+   "videos": 81,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -3297,7 +3297,7 @@
    "url": "https://www.youtube.com/@daghewardmillsleadership",
    "subscribers": 1120,
    "views": 5942,
-   "videos": 76,
+   "videos": 77,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
