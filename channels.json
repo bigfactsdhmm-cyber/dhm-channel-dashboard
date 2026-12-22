@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T12:45:33.480Z",
- "data_updated": "2026-12-22T12:45:33.312Z",
+ "generated": "2026-12-22T12:54:55.918Z",
+ "data_updated": "2026-12-22T12:54:55.744Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600916,
   "views": 24105420,
-  "videos": 17410,
-  "videos_this_week": 1244,
+  "videos": 17413,
+  "videos_this_week": 1246,
   "videos_scheduled": 146
  },
  "channels": [
@@ -849,8 +849,8 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 7,
    "views": 2932,
-   "videos": 28,
-   "videos_this_week": 11,
+   "videos": 29,
+   "videos_this_week": 12,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1533,8 +1533,8 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 6,
    "views": 2967,
-   "videos": 34,
-   "videos_this_week": 8,
+   "videos": 35,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 17264,
-   "videos": 194,
+   "videos": 195,
    "videos_this_week": 21,
    "scheduled": 5,
    "ministers": ""
