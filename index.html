@@ -630,6 +630,14 @@
           + (p.nolink.length ? head('No link yet', p.nolink.length) + `<p class="lead" style="grid-column:1/-1">${p.nolink.map(esc).join(' · ')}</p>` : '')).join('');
     },
   };
+  // Write the grid only when it really changed: rebuilding all ~370 tiles reloads their pictures and
+  // freezes scrolling for a moment (2026-12-22).
+  let gridHtml = null;
+  const setGrid = h => { if (h !== gridHtml) { gridHtml = h; grid.innerHTML = h; } };
+  // Background refreshes wait until the visitor has stopped scrolling, then draw when the browser is idle.
+  let lastScroll = 0; addEventListener('scroll', () => { lastScroll = Date.now(); }, { passive: true });
+  const later = f => { const go = () => Date.now() - lastScroll < 1500 ? setTimeout(go, 800)
+    : (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 3000 }) : setTimeout(f, 50)); go(); };
   const render = () => {
     const q = document.getElementById('q').value.trim().toLowerCase();
     const dir = mode === 'name' ? 1 : -1;
@@ -666,7 +674,7 @@
         ...chs.filter(c => !officialNames.has(c.name.trim().toLowerCase()) && c.name.toLowerCase().includes(q)),
       ].sort((a, b) => dir * cmp(key[mode](a), key[mode](b)));
       const alt = (window.PLATFORMS || []).filter(p => p.name.toLowerCase().includes(q));
-      grid.innerHTML = found.map(tile).join('') + alt.map(platformTile).join('');
+      setGrid(found.map(tile).join('') + alt.map(platformTile).join(''));
       empty.hidden = found.length + alt.length > 0;
       empty.textContent = `No channel matches “${document.getElementById('q').value.trim()}”.`;
       return;
@@ -687,13 +695,13 @@
       list.length + w.length ? list.map(tile).join('') + w.map(waitTile).join('') : '<p class="none">No channels in this category yet.</p>'}`;
     drawPlatforms();
     if (view === 'official' || view === ALT) {
-      grid.innerHTML = '';
+      setGrid('');
       empty.hidden = true;
       drawOfficial();
       return;
     }
     if (SPECIAL[view]) {
-      grid.innerHTML = SPECIAL[view](tile, l => l.sort((a, b) => dir * cmp(key[mode](a), key[mode](b))));
+      setGrid(SPECIAL[view](tile, l => l.sort((a, b) => dir * cmp(key[mode](a), key[mode](b)))));
       empty.hidden = true;
       drawOfficial();
       return;
@@ -702,9 +710,9 @@
       // Every category gets its heading and count, even before any channel is filed under it.
       const groups = [OTHER, ...cats].map(t => [t, shown.filter(c => (c.category || OTHER) === t), inCat(t)])
         .filter(([t, list, w]) => list.length || w.length || (cats.includes(t) && !q));
-      grid.innerHTML = groups.map(([t, list, w]) => groupHtml(t, list, w)).join('');
-    } else if (view === OTHER || cats.includes(view)) grid.innerHTML = groupHtml(view, shown, inCat(view));
-    else grid.innerHTML = shown.map(tile).join('');
+      setGrid(groups.map(([t, list, w]) => groupHtml(t, list, w)).join(''));
+    } else if (view === OTHER || cats.includes(view)) setGrid(groupHtml(view, shown, inCat(view)));
+    else setGrid(shown.map(tile).join(''));
     empty.hidden = shown.length > 0 || ((view === 'grouped' || view === 'all') && !q);
     drawOfficial();
     empty.textContent = `No channel matches “${q}”.`;
@@ -757,7 +765,7 @@
       if (!d || !Array.isArray(d.live)) return;
       const changed = JSON.stringify(d) !== JSON.stringify(window.LIVENOW);
       window.LIVENOW = d;
-      if (changed) { drawViews(); if (view === LIVE) render(); }
+      if (changed) later(() => { drawViews(); if (view === LIVE) render(); });
     }).catch(() => {});
   loadLiveNow();
   setInterval(loadLiveNow, 60e3);
@@ -783,7 +791,7 @@
       (window.CHANNELS || []).forEach(patch);
       (window.OFFICIAL || []).forEach(patch);
       (window.OFFICE || []).forEach(p => p.channels.forEach(patch));
-      summarize(); if (changed && view !== LIVE) render();  // summarize always: the ticker re-reads the full totals
+      later(() => { summarize(); if (changed && view !== LIVE) render(); });  // summarize always: the ticker re-reads the full totals
     }).catch(() => {});
   loadStats();
   setInterval(loadStats, 60e3);
@@ -817,7 +825,7 @@
     liveAt = Date.parse(d.at) || Date.now();
     summarize(); render();
   }).catch(() => {});
-  if (location.protocol.startsWith('http')) { loadLive(); setInterval(loadLive, 5 * 60e3); }
+  // (the old Netlify /api/stats loader is off: that address answers 503 since Netlify stopped)
   setInterval(drawOfficial, 60e3);  // keep the "x min ago" labels current
 
   // TV: scroll down slowly, rest at the bottom, start again from the top.
@@ -839,7 +847,7 @@
     const s = document.createElement('script');
     s.src = `channels.js?${Date.now()}`;
     const was = window.UPDATED;
-    s.onload = () => { s.remove(); if (window.UPDATED !== was) { summarize(); drawViews(); render(); statsAt = ''; loadStats(); } };
+    s.onload = () => { s.remove(); if (window.UPDATED !== was) later(() => { summarize(); drawViews(); render(); statsAt = ''; loadStats(); }); };
     s.onerror = () => s.remove();
     document.body.append(s);
   }, 5 * 60e3);
