@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T13:29:10.436Z",
- "data_updated": "2026-12-22T13:29:10.276Z",
+ "generated": "2026-12-22T13:41:58.265Z",
+ "data_updated": "2026-12-22T13:41:58.102Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600916,
   "views": 24105420,
-  "videos": 17424,
-  "videos_this_week": 1252,
-  "videos_scheduled": 145
+  "videos": 17425,
+  "videos_this_week": 1250,
+  "videos_scheduled": 143
  },
  "channels": [
   {
@@ -346,7 +346,7 @@
    "subscribers": 35,
    "views": 10738,
    "videos": 75,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1294,7 +1294,7 @@
    "subscribers": 41,
    "views": 12637,
    "videos": 74,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1305,7 +1305,7 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5393,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
@@ -2063,7 +2063,7 @@
    "views": 5864,
    "videos": 39,
    "videos_this_week": 15,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2159,7 +2159,7 @@
    "views": 1043,
    "videos": 30,
    "videos_this_week": 8,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
