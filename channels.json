@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T16:42:42.128Z",
- "data_updated": "2026-12-22T16:42:41.955Z",
+ "generated": "2026-12-22T16:51:04.267Z",
+ "data_updated": "2026-12-22T16:51:04.098Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600946,
   "views": 24101621,
-  "videos": 17445,
-  "videos_this_week": 1249,
-  "videos_scheduled": 129
+  "videos": 17446,
+  "videos_this_week": 1247,
+  "videos_scheduled": 128
  },
  "channels": [
   {
@@ -502,7 +502,7 @@
    "subscribers": 70,
    "views": 41195,
    "videos": 82,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -887,7 +887,7 @@
    "views": 2883,
    "videos": 29,
    "videos_this_week": 10,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 5,
    "views": 2344,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
@@ -1534,7 +1534,7 @@
    "subscribers": 6,
    "views": 2988,
    "videos": 36,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
