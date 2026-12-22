@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T04:23:35.151Z",
- "data_updated": "2026-12-22T04:23:34.972Z",
+ "generated": "2026-12-22T06:25:11.852Z",
+ "data_updated": "2026-12-22T06:25:11.638Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600897,
-  "views": 24097169,
-  "videos": 17366,
-  "videos_this_week": 1259,
-  "videos_scheduled": 148
+  "views": 24097170,
+  "videos": 17367,
+  "videos_this_week": 1255,
+  "videos_scheduled": 147
  },
  "channels": [
   {
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16099069,
    "videos": 2204,
-   "videos_this_week": 18,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -176,7 +176,7 @@
    "name": "Flow Church Services - Dag Heward-Mills",
    "url": "https://odysee.com/@daghewardmillsflowchurchservices",
    "subscribers": 49,
-   "views": 606,
+   "views": 607,
    "videos": 185,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 11729,
-   "videos": 128,
+   "videos": 129,
    "videos_this_week": 31,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
