@@ -8,7 +8,7 @@ window.MONETIZED = {"checked":"2026-12-22T03:34:12.692590+00:00","ids":["UCmpJUH
 window.OFFICE = [{"name":"Lincoln","channels":[{"id":"UCrbjaxAVgr7MDsS75KnDBfg","name":"FLOW Moments","url":"https://www.youtube.com/@flowhqmoments","icon":"https://yt3.googleusercontent.com/ytc/AIdro_nwfT50htsthWKbQG8XZyTVXCJKIY_cr3d_ec0f87HyoTEKTHQKJHAeBtG6dhmYybmTcg=s176-c-k-c0x00ffffff-no-rj","videos":3,"views":33,"subs":5,"week":0,"added":460,"person":"Lincoln"},{"id":"UCQR9kCSgxwXuTYuyYxYGdPQ","name":"FLOW Room","url":"https://www.youtube.com/@flowroomtv","icon":"https://yt3.googleusercontent.com/ytc/AIdro_lglEVmFFvJcGTthjC40ZSDKFEIq_FMcZCu6WFK9q2d4jH4JFUcHxRkgfTb41TbZjELqg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":83,"subs":4,"week":0,"added":461,"person":"Lincoln"},{"id":"UCIYjjKOEiVBAAY7p7AqHq9Q","name":"FLOW Awake","url":"https://www.youtube.com/@flowawake","icon":"https://yt3.googleusercontent.com/mLBrsEvzCc2cKsgba-fe2EGqpzn08T31KAWB0bzZJA2xipAX01URv6n9awn41uQbnreo_Tc2YQ=s176-c-k-c0x00ffffff-no-rj","videos":0,"views":0,"subs":0,"week":0,"added":462,"person":"Lincoln"},{"id":"UCThRgsRMaQStgDXK6mwExcA","name":"FLOW Supernatural","url":"https://www.youtube.com/@flowsupernatural","icon":"https://yt3.googleusercontent.com/5UAsLknaoPmZibfOoRmaX6EFulVIXvd4zGNsZqs_p0hOu0iOnCXVMpUJQhv1QveF3w0cjjEphg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":46,"subs":25,"week":0,"added":463,"person":"Lincoln"}]},{"name":"Natalie","channels":[{"id":"UCXvEWtSvqwwf9-BQiT0c5qA","name":"Parchment House","url":"https://www.youtube.com/@ParchmentHouse","icon":"https://yt3.googleusercontent.com/1k3m1GGfkVW4FraZd2asxeWFCLnbbIoNPAvJ10nfrf-GHqhmOtlsNw7vdNE6UBnK5fcONsMM=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":0,"week":0,"added":464,"person":"Natalie"},{"id":"UC58R1dVGS-u482W2CNKAoug","name":"Pages in Motion","url":"https://www.youtube.com/@PagesinMotion-r1p","icon":"https://yt3.googleusercontent.com/WnKfeJ9YHu7LnWWCvt3v8tgs15m88vojMwHAMuhe6yZaOVtOEjBDi-g1xgeq7Y1vy8PwfwQqceU=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":1,"week":1,"added":465,"person":"Natalie"},{"id":"UC3TItDHvoWlvHggANgeBC9w","name":"Audiobooks: Prayer","sheet":"Audiobooks – Prayer","url":"https://www.youtube.com/@AudiobooksPrayer","icon":"https://yt3.googleusercontent.com/sdUyxkd7eMoq-_UGegbFquD6sGGZ_P-qFETorZZTiU_2uzfOPj68IgPQVWJn9ceUHwL1ESM5XA=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":1,"week":0,"added":466,"person":"Natalie"},{"id":"UCRyMyDzIrvzyjxgloVVxqog","name":"Audiobooks: Finances","sheet":"Audiobooks – Finances","url":"https://www.youtube.com/@AudiobooksFinances","icon":"https://yt3.googleusercontent.com/z82Pfnq6jWA_hVPNrPbCZRukxi9EW8YnFRepWZXGr3Fkd4zUN_-hI9KdCDuaWddsbIwSkd4l8w=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":467,"person":"Natalie"},{"id":"UCn7sSFBM-x8WSv6iXgppNwg","name":"Audiobooks: The Secrets","sheet":"Audiobooks – The Secrets","url":"https://www.youtube.com/@AudiobooksTheSecrets","icon":"https://yt3.googleusercontent.com/6eody0KmS9mhMgydItyk2_ZkntfNpjq0FAutlP83hiqBdtZBC8_XC58hV6FFJcefYYD4aFUzc18=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":468,"person":"Natalie"},{"id":"UC9ebhjnUqhceFkw0HQtGGkw","name":"Audiobooks: Leadership","sheet":"Audiobooks – Leadership","url":"https://www.youtube.com/@AudiobooksLeadership","icon":"https://yt3.googleusercontent.com/2lgI9HzMq4RhbrCdbuv6JrZMQrxOisr8sj2JPJvqY1Cv17VyfhWkOZo4kkZQZ-O8zxBmQTAf6w=s176-c-k-c0x00ffffff-no-rj","videos":10,"views":12,"subs":2,"week":9,"added":469,"person":"Natalie"},{"id":"UCVGACMqVHC6UM_FNN4HaG6w","name":"Audiobooks: The Call of God","sheet":"Audiobooks – The Call of God","url":"https://www.youtube.com/@AudiobooksTheCallofGod","icon":"https://yt3.googleusercontent.com/h4otQrW8Ok-0lCXpfsjR0lbBggFgYVgA99zLxxIXyDPskhRY8kMaH6W3pJ-bPn7RMG6eqOKI=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":470,"person":"Natalie"},{"id":"UC7c9B5rG1i-rlBeGt4O6TEg","name":"Ecclesia Today","url":"https://www.youtube.com/@EcclesiaToday-x3w","icon":"https://yt3.googleusercontent.com/qzIqJLgw_9K68cjpwC5qIDYrCCIetAfsrsn02ACtRhKliVG23ESDOXY8oHDu8nRiMmjbGaj8tQ=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":3,"subs":0,"week":0,"added":471,"person":"Natalie"},{"id":"UCFSxEmDPvZ8D4e6ufvqQ5uQ","name":"Little Followers","url":"https://www.youtube.com/@LittleFollowers-d3o","icon":"https://yt3.googleusercontent.com/ZoAHLaLa5HEhXL8Me89XcYNNcRACvLfMWmKpd-Iit20cihC83frHi-P7IhNqlQ_mj25wXOsO0g=s176-c-k-c0x00ffffff-no-rj","videos":2,"views":3,"subs":1,"week":2,"added":472,"person":"Natalie"},{"id":"UCzvFTV8hGpuD4fGNiXnG2hw","name":"BeStillMoments","sheet":"Be Still Moments","url":"https://www.youtube.com/@BeStillMoments-w3k","icon":"https://yt3.googleusercontent.com/DjU3E3MYdeoIeIBM-57FcqgX-bmzXNS0UdJBQsvOSGqeQMAy63pP2DIdFvIneNBoWexZhXmS=s176-c-k-c0x00ffffff-no-rj","videos":7,"views":0,"subs":2,"week":4,"added":473,"person":"Natalie"},"Kingdom Dispatch","Selah Radio","The Poimano Collection","Audiobooks – Strong Christian","Global Faith Report","Gospel Beat News","Virtuous in Ministry","Generals of the Gospel","Faith Milestones","Nations & Faith","Faithful Pens"]}];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-22T13:19:34.162Z";
+window.UPDATED = "2026-12-22T13:29:10.276Z";
 window.LOG_UPDATED = "2026-12-21 12:41 Accra";
 window.CHANNELS = [
  {
@@ -1365,10 +1365,10 @@ window.CHANNELS = [
   "category": "Men of God channels",
   "url": "https://www.youtube.com/@TrendSphere-b3r",
   "icon": "https://yt3.googleusercontent.com/X7_GDn75nPjGgt0gmISbZ9NiK__jw9L5WKBZDcWL7ScTMHozvZqVjUVwsr_7TqvmHtLCnIcrtQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 21,
+  "videos": 22,
   "views": 15052,
   "subs": 34,
-  "week": 4,
+  "week": 5,
   "added": 37,
   "scheduled": [
    "29 Sep 17:00, Short 29 Sep 12:00",
@@ -1529,10 +1529,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@WarfareKeys",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_nPJ4joKBNG1QXoFUaaTix47BBZ4PIGkUGACXcHu1D3JB7O_rQyCsb15fk7nwY3T_gC1A=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 12,
+  "videos": 13,
   "views": 91,
   "subs": 0,
-  "week": 1,
+  "week": 2,
   "added": 41,
   "scheduled": [
    "28 Sep 18:30",
@@ -1704,7 +1704,7 @@ window.CHANNELS = [
   "name": "A Voice in the Crowd",
   "url": "https://www.youtube.com/@AVoiceintheCrowd123",
   "icon": "https://yt3.googleusercontent.com/RrYvQowtgUjgK0UdED9HbUJzyyzRTxnE9ZjQ55K0tCvIr7Ii9t9ioNb6uX4uHAlQYaWaVRe7Tw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 39,
+  "videos": 40,
   "views": 12109,
   "subs": 44,
   "week": 8,
@@ -1922,10 +1922,10 @@ window.CHANNELS = [
   "name": "Before You Say I Do",
   "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
   "icon": "https://yt3.googleusercontent.com/zoWi0SrTBWqDGBL6mi0OVrMaANIreP3KmjpJB8QT6tVNs7nTbDZwhXcfO_DrMLw9PkRVOCmqrA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 29,
+  "videos": 30,
   "views": 44215,
   "subs": 221,
-  "week": 6,
+  "week": 7,
   "added": 52,
   "scheduled": [
    "29 Sep 18:05, Short 29 Sep 12:05",
@@ -1952,7 +1952,7 @@ window.CHANNELS = [
   "videos": 61,
   "views": 4761,
   "subs": 12,
-  "week": 8,
+  "week": 7,
   "added": 53,
   "scheduled": [
    "28 Sep 17:45, Short 28 Sep 12:45",
@@ -5844,10 +5844,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@ThePerfectMantle",
   "icon": "https://yt3.googleusercontent.com/cOv6WUrEH9-5RAYF3smp1y8RoVXpJPNH_GZjuxyL4JsUAlucpGJWGU03RMC18hrfxjST7aCEsg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 3,
   "subs": 2,
-  "week": 1,
+  "week": 2,
   "added": 156,
   "scheduled": [
    "29 Sep 18:40"

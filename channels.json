@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T13:19:34.322Z",
- "data_updated": "2026-12-22T13:19:34.162Z",
+ "generated": "2026-12-22T13:29:10.436Z",
+ "data_updated": "2026-12-22T13:29:10.276Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600916,
   "views": 24105420,
-  "videos": 17419,
-  "videos_this_week": 1249,
+  "videos": 17424,
+  "videos_this_week": 1252,
   "videos_scheduled": 145
  },
  "channels": [
@@ -789,8 +789,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15052,
-   "videos": 21,
-   "videos_this_week": 4,
+   "videos": 22,
+   "videos_this_week": 5,
    "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -837,8 +837,8 @@
    "url": "https://www.youtube.com/@WarfareKeys",
    "subscribers": 0,
    "views": 91,
-   "videos": 12,
-   "videos_this_week": 1,
+   "videos": 13,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -897,7 +897,7 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 44,
    "views": 12109,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 8,
    "scheduled": 1,
    "ministers": ""
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 221,
    "views": 44215,
-   "videos": 29,
-   "videos_this_week": 6,
+   "videos": 30,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -982,7 +982,7 @@
    "subscribers": 12,
    "views": 4761,
    "videos": 61,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2205,8 +2205,8 @@
    "url": "https://www.youtube.com/@ThePerfectMantle",
    "subscribers": 2,
    "views": 3,
-   "videos": 2,
-   "videos_this_week": 1,
+   "videos": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
