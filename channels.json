@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T12:54:55.918Z",
- "data_updated": "2026-12-22T12:54:55.744Z",
+ "generated": "2026-12-22T13:19:34.322Z",
+ "data_updated": "2026-12-22T13:19:34.162Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600916,
   "views": 24105420,
-  "videos": 17413,
-  "videos_this_week": 1246,
-  "videos_scheduled": 146
+  "videos": 17419,
+  "videos_this_week": 1249,
+  "videos_scheduled": 145
  },
  "channels": [
   {
@@ -21,8 +21,8 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16099069,
-   "videos": 2200,
-   "videos_this_week": 14,
+   "videos": 2201,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -645,8 +645,8 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 3,
    "views": 1423,
-   "videos": 22,
-   "videos_this_week": 6,
+   "videos": 23,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 7206,
-   "videos": 99,
+   "videos": 100,
    "videos_this_week": 32,
    "scheduled": 4,
    "ministers": ""
@@ -911,7 +911,7 @@
    "views": 11768,
    "videos": 44,
    "videos_this_week": 17,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1713,8 +1713,8 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2785,
-   "videos": 31,
-   "videos_this_week": 10,
+   "videos": 32,
+   "videos_this_week": 11,
    "scheduled": 3,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14068,
-   "videos": 156,
+   "videos": 157,
    "videos_this_week": 34,
    "scheduled": 2,
    "ministers": ""
@@ -2073,7 +2073,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 84915,
-   "videos": 301,
+   "videos": 302,
    "videos_this_week": 23,
    "scheduled": 5,
    "ministers": ""
