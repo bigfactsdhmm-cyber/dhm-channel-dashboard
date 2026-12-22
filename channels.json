@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T09:49:02.387Z",
- "data_updated": "2026-12-22T09:49:02.210Z",
+ "generated": "2026-12-22T10:41:21.718Z",
+ "data_updated": "2026-12-22T10:41:21.524Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600911,
-  "views": 24101873,
-  "videos": 17376,
-  "videos_this_week": 1241,
+  "views": 24101874,
+  "videos": 17386,
+  "videos_this_week": 1240,
   "videos_scheduled": 146
  },
  "channels": [
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11601,
+   "views": 11602,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -489,8 +489,8 @@
    "url": "https://www.youtube.com/@KingdomFocus-r5o",
    "subscribers": 11,
    "views": 3593,
-   "videos": 28,
-   "videos_this_week": 2,
+   "videos": 29,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -585,7 +585,7 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 2,
    "views": 1728,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 7,
    "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
@@ -645,7 +645,7 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 3,
    "views": 1422,
-   "videos": 22,
+   "videos": 23,
    "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
@@ -681,8 +681,8 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 5,
    "views": 3311,
-   "videos": 48,
-   "videos_this_week": 13,
+   "videos": 49,
+   "videos_this_week": 14,
    "scheduled": 4,
    "ministers": ""
   },
@@ -789,7 +789,7 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15052,
-   "videos": 21,
+   "videos": 22,
    "videos_this_week": 4,
    "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1070,
    "views": 7149,
-   "videos": 98,
+   "videos": 99,
    "videos_this_week": 32,
    "scheduled": 4,
    "ministers": ""
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 13,
    "views": 11713,
-   "videos": 43,
-   "videos_this_week": 17,
+   "videos": 44,
+   "videos_this_week": 15,
    "scheduled": 5,
    "ministers": ""
   },
@@ -1197,8 +1197,8 @@
    "url": "https://www.youtube.com/@GraceWaveTV-u5j",
    "subscribers": 10,
    "views": 2743,
-   "videos": 25,
-   "videos_this_week": 1,
+   "videos": 26,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 3454,
-   "videos": 25,
-   "videos_this_week": 8,
+   "videos": 26,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2194,7 +2194,7 @@
    "subscribers": 13,
    "views": 2369,
    "videos": 26,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
   },
@@ -4341,7 +4341,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 4990,
    "views": 168314,
-   "videos": 508,
+   "videos": 509,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
