@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T14:08:42.395Z",
- "data_updated": "2026-12-22T14:08:42.238Z",
+ "generated": "2026-12-22T14:16:59.069Z",
+ "data_updated": "2026-12-22T14:16:58.899Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 600916,
   "views": 24103999,
-  "videos": 17428,
+  "videos": 17430,
   "videos_this_week": 1251,
   "videos_scheduled": 141
  },
@@ -609,7 +609,7 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 11,
    "views": 6257,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 17,
    "scheduled": 3,
    "ministers": ""
@@ -729,7 +729,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1160,
    "views": 14963,
-   "videos": 72,
+   "videos": 73,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
