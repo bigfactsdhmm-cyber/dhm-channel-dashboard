@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T11:33:00.079Z",
- "data_updated": "2026-12-22T11:32:59.887Z",
+ "generated": "2026-12-22T12:07:46.338Z",
+ "data_updated": "2026-12-22T12:07:46.165Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600911,
   "views": 24101874,
-  "videos": 17397,
-  "videos_this_week": 1236,
+  "videos": 17402,
+  "videos_this_week": 1237,
   "videos_scheduled": 146
  },
  "channels": [
@@ -393,7 +393,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 14519,
-   "videos": 95,
+   "videos": 96,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -453,8 +453,8 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 14,
    "views": 7364,
-   "videos": 38,
-   "videos_this_week": 5,
+   "videos": 39,
+   "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
   },
@@ -562,7 +562,7 @@
    "subscribers": 96,
    "views": 41357,
    "videos": 38,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1500,
    "views": 56317,
-   "videos": 63,
+   "videos": 64,
    "videos_this_week": 23,
    "scheduled": 0,
    "ministers": ""
@@ -682,7 +682,7 @@
    "subscribers": 5,
    "views": 3311,
    "videos": 49,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1101,7 +1101,7 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2389,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 6,
    "scheduled": 2,
    "ministers": ""
@@ -1137,8 +1137,8 @@
    "url": "https://www.youtube.com/@FrmtheBackRow-0",
    "subscribers": 1,
    "views": 1301,
-   "videos": 17,
-   "videos_this_week": 1,
+   "videos": 18,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1534,7 +1534,7 @@
    "subscribers": 6,
    "views": 2966,
    "videos": 34,
-   "videos_this_week": 6,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
