@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T15:25:12.090Z",
- "data_updated": "2026-12-22T15:25:11.887Z",
+ "generated": "2026-12-22T16:06:09.806Z",
+ "data_updated": "2026-12-22T16:06:09.577Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 600916,
-  "views": 24105420,
-  "videos": 17453,
+  "views": 24104382,
+  "videos": 17458,
   "videos_this_week": 1249,
-  "videos_scheduled": 137
+  "videos_scheduled": 135
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 621,
-   "views": 48118,
+   "views": 48119,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -224,8 +224,8 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 255,
-   "views": 3344,
-   "videos": 125,
+   "views": 2305,
+   "videos": 48,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -250,18 +250,6 @@
    "subscribers": 255,
    "views": 2559,
    "videos": 29,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "Rumble",
-   "name": "Dag Heward-Mills Love First Church Services",
-   "url": "https://rumble.com/c/c-7805020",
-   "subscribers": 70,
-   "views": 1234,
-   "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -334,6 +322,18 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "Rumble",
+   "name": "Dag Heward-Mills Love First Church Services",
+   "url": "https://rumble.com/c/c-7805020",
+   "subscribers": 70,
+   "views": 1234,
+   "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 98,
    "views": 24545,
-   "videos": 34,
+   "videos": 35,
    "videos_this_week": 11,
    "scheduled": 3,
    "ministers": ""
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 221,
    "views": 44215,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 7,
-   "scheduled": 2,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1581,9 +1581,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 15,
    "views": 5407,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 15,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1617,9 +1617,9 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 20,
    "views": 6085,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 11,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14068,
-   "videos": 158,
+   "videos": 159,
    "videos_this_week": 34,
    "scheduled": 2,
    "ministers": ""
@@ -2123,7 +2123,7 @@
    "views": 36881,
    "videos": 140,
    "videos_this_week": 21,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
