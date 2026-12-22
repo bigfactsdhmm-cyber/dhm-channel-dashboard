@@ -8,8 +8,7 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCKzD1RcWFLKLqJCUXYryztQ",
   "videos": 332,
   "followers": 89,
-  "latest": "2026-08-26",
-  "stale": true
+  "latest": "2026-08-26"
  },
  {
   "platform": "Odysee",
@@ -99,8 +98,8 @@
  {
   "platform": "Rumble",
   "url": "https://rumble.com/c/daghewardmillstuesdayservices",
-  "videos": 48,
-  "views": 2305,
+  "videos": 125,
+  "views": 3344,
   "latest": "",
   "name": "Dag Heward-Mills Tuesday Services",
   "icon": "https://hugh.cdn.rumble.cloud/video/z8/Q/E/5/x/QE5xa.baa-DagHewardMillsTuesdayServ-sdl899.jpeg",
@@ -114,8 +113,7 @@
   "latest": "",
   "name": "Dag Heward-Mills Korle Gonno",
   "icon": "https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg",
-  "followers": 240,
-  "stale": true
+  "followers": 240
  },
  {
   "platform": "Rumble",
