@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T16:06:09.806Z",
- "data_updated": "2026-12-22T16:06:09.577Z",
+ "generated": "2026-12-22T16:17:33.967Z",
+ "data_updated": "2026-12-22T16:17:33.785Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600916,
   "views": 24104382,
-  "videos": 17458,
-  "videos_this_week": 1249,
-  "videos_scheduled": 135
+  "videos": 17461,
+  "videos_this_week": 1247,
+  "videos_scheduled": 133
  },
  "channels": [
   {
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 292,
-   "videos": 19,
+   "videos": 20,
    "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1500,
    "views": 56381,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 24,
    "scheduled": 0,
    "ministers": ""
@@ -911,7 +911,7 @@
    "views": 11768,
    "videos": 44,
    "videos_this_week": 17,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1126,7 +1126,7 @@
    "subscribers": 9,
    "views": 5113,
    "videos": 38,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1306,7 +1306,7 @@
    "subscribers": 18,
    "views": 5393,
    "videos": 53,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1713,9 +1713,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2785,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 11,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
