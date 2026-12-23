@@ -39,7 +39,7 @@
   "name": "Dag Heward-Mills Flow Prayer Meetings",
   "url": "https://odysee.com/@FlowChurchServices",
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UC8DKNfwM7rdx1ZxN7JkoZ8g",
-  "videos": 201,
+  "videos": 202,
   "followers": 80,
   "latest": "2026-12-22"
  },
@@ -73,7 +73,8 @@
   "latest": "2026-05-06",
   "name": "Dag Heward-Mills",
   "icon": "https://hugh.cdn.rumble.cloud/video/z8/j/N/x/D/jNxDa.baa-DagHewardMills-svh1xh.jpeg",
-  "followers": 206
+  "followers": 206,
+  "stale": true
  },
  {
   "platform": "Rumble",
@@ -83,112 +84,8 @@
   "latest": "2026-11-11",
   "name": "Dag Heward-Mills Conventions",
   "icon": "https://hugh.cdn.rumble.cloud/video/z8/R/C/4/x/RC4xa.baa-DagHewardMillsConventions-sdk0es.jpeg",
-  "followers": 621
- },
- {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/c-6116724",
-  "videos": 8,
-  "views": 1874,
-  "latest": "",
-  "name": "Dag Heward-Mills Shepherds' Services",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg",
-  "followers": 274
- },
- {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/daghewardmillstuesdayservices",
-  "videos": 125,
-  "views": 3344,
-  "latest": "",
-  "name": "Dag Heward-Mills Tuesday Services",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/Q/E/5/x/QE5xa.baa-DagHewardMillsTuesdayServ-sdl899.jpeg",
-  "followers": 255
- },
- {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/c-6264812",
-  "videos": 273,
-  "views": 4251,
-  "latest": "",
-  "name": "Dag Heward-Mills Korle Gonno",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg",
-  "followers": 240
- },
- {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/c-6257904",
-  "videos": 29,
-  "views": 2562,
-  "latest": "",
-  "name": "Dag Heward-Mills Wisdom Impartation Services",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/W/Z/3/x/WZ3xa.baa-WisdomImpartationDagHewar-sdjbxq.jpeg",
-  "followers": 255
- },
- {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/c-7805020",
-  "videos": 20,
-  "views": 1234,
-  "latest": "2026-09-11",
-  "name": "Dag Heward-Mills Love First Church Services",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg",
-  "followers": 70
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
-  "name": "Dag Heward-Mills Qodesh",
-  "icon": "https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg",
-  "followers": 5,
-  "videos": 131,
-  "views": 5712,
-  "week": 0,
-  "latest": "2025-11-12"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
-  "name": "Dag Heward-Mills Iron Sharpeneth Iron",
-  "icon": "https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg",
-  "followers": 5,
-  "videos": 142,
-  "views": 11606,
-  "week": 0,
-  "latest": "2024-07-03"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
-  "name": "Dag Heward-Mills Miracle Wave Conventions",
-  "icon": "https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg",
-  "followers": 5,
-  "videos": 19,
-  "views": 5154,
-  "week": 0,
-  "latest": "2024-06-14"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
-  "name": "Dag Heward-Mills Overcomers Services",
-  "icon": "https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg",
-  "followers": 5,
-  "videos": 11,
-  "views": 187,
-  "week": 0,
-  "latest": "2024-06-12"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
-  "name": "Dag Heward-Mills Leaders Services",
-  "icon": "https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg",
-  "followers": 5,
-  "videos": 10,
-  "views": 243,
-  "week": 0,
-  "latest": "2024-06-12"
+  "followers": 621,
+  "stale": true
  },
  {
   "platform": "BitChute",
@@ -200,5 +97,120 @@
   "views": 431,
   "week": 0,
   "latest": "2024-06-13"
+ },
+ {
+  "platform": "Rumble",
+  "url": "https://rumble.com/c/c-6116724",
+  "videos": 8,
+  "views": 1874,
+  "latest": "",
+  "name": "Dag Heward-Mills Shepherds' Services",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg",
+  "followers": 274,
+  "stale": true
+ },
+ {
+  "platform": "Rumble",
+  "url": "https://rumble.com/c/daghewardmillstuesdayservices",
+  "videos": 125,
+  "views": 3344,
+  "latest": "",
+  "name": "Dag Heward-Mills Tuesday Services",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/Q/E/5/x/QE5xa.baa-DagHewardMillsTuesdayServ-sdl899.jpeg",
+  "followers": 255,
+  "stale": true
+ },
+ {
+  "platform": "Rumble",
+  "url": "https://rumble.com/c/c-6264812",
+  "videos": 273,
+  "views": 4251,
+  "latest": "",
+  "name": "Dag Heward-Mills Korle Gonno",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg",
+  "followers": 240,
+  "stale": true
+ },
+ {
+  "platform": "Rumble",
+  "url": "https://rumble.com/c/c-6257904",
+  "videos": 29,
+  "views": 2562,
+  "latest": "",
+  "name": "Dag Heward-Mills Wisdom Impartation Services",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/W/Z/3/x/WZ3xa.baa-WisdomImpartationDagHewar-sdjbxq.jpeg",
+  "followers": 255,
+  "stale": true
+ },
+ {
+  "platform": "Rumble",
+  "url": "https://rumble.com/c/c-7805020",
+  "videos": 20,
+  "views": 1234,
+  "latest": "2026-09-11",
+  "name": "Dag Heward-Mills Love First Church Services",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg",
+  "followers": 70,
+  "stale": true
+ },
+ {
+  "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
+  "name": "Dag Heward-Mills Qodesh",
+  "icon": "https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg",
+  "followers": 5,
+  "videos": 131,
+  "views": 5712,
+  "week": 0,
+  "latest": "2025-11-12",
+  "stale": true
+ },
+ {
+  "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
+  "name": "Dag Heward-Mills Iron Sharpeneth Iron",
+  "icon": "https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg",
+  "followers": 5,
+  "videos": 142,
+  "views": 11606,
+  "week": 0,
+  "latest": "2024-07-03",
+  "stale": true
+ },
+ {
+  "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
+  "name": "Dag Heward-Mills Miracle Wave Conventions",
+  "icon": "https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg",
+  "followers": 5,
+  "videos": 19,
+  "views": 5154,
+  "week": 0,
+  "latest": "2024-06-14",
+  "stale": true
+ },
+ {
+  "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
+  "name": "Dag Heward-Mills Overcomers Services",
+  "icon": "https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg",
+  "followers": 5,
+  "videos": 11,
+  "views": 187,
+  "week": 0,
+  "latest": "2024-06-12",
+  "stale": true
+ },
+ {
+  "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
+  "name": "Dag Heward-Mills Leaders Services",
+  "icon": "https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg",
+  "followers": 5,
+  "videos": 10,
+  "views": 243,
+  "week": 0,
+  "latest": "2024-06-12",
+  "stale": true
  }
 ]
