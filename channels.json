@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T09:17:20.977Z",
- "data_updated": "2026-12-23T09:17:20.841Z",
+ "generated": "2026-12-23T09:47:57.520Z",
+ "data_updated": "2026-12-23T09:47:57.388Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 600980,
   "views": 24130725,
-  "videos": 17532,
-  "videos_this_week": 1250,
-  "videos_scheduled": 102
+  "videos": 17539,
+  "videos_this_week": 1251,
+  "videos_scheduled": 101
  },
  "channels": [
   {
@@ -489,8 +489,8 @@
    "url": "https://www.youtube.com/@KingdomFocus-r5o",
    "subscribers": 11,
    "views": 3605,
-   "videos": 29,
-   "videos_this_week": 3,
+   "videos": 30,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -586,7 +586,7 @@
    "subscribers": 3,
    "views": 1746,
    "videos": 28,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -922,7 +922,7 @@
    "subscribers": 135,
    "views": 63272,
    "videos": 41,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1125,8 +1125,8 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 10,
    "views": 5222,
-   "videos": 38,
-   "videos_this_week": 13,
+   "videos": 39,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1366,7 +1366,7 @@
    "subscribers": 189,
    "views": 62171,
    "videos": 37,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1534,7 +1534,7 @@
    "subscribers": 6,
    "views": 3221,
    "videos": 36,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1846,7 +1846,7 @@
    "subscribers": 10,
    "views": 4060,
    "videos": 63,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2025,8 +2025,8 @@
    "url": "https://www.youtube.com/@LovelyDiamondNations",
    "subscribers": 1,
    "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
+   "videos": 1,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,9 +2133,9 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 245457,
-   "videos": 385,
+   "videos": 386,
    "videos_this_week": 18,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2853,8 +2853,8 @@
    "url": "https://www.youtube.com/@LimJiaHui23",
    "subscribers": 10,
    "views": 5233,
-   "videos": 10,
-   "videos_this_week": 0,
+   "videos": 11,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2865,8 +2865,8 @@
    "url": "https://www.youtube.com/@ZawadiMuthoni-d3u",
    "subscribers": 0,
    "views": 258,
-   "videos": 8,
-   "videos_this_week": 0,
+   "videos": 9,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2889,8 +2889,8 @@
    "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
    "subscribers": 7,
    "views": 3061,
-   "videos": 10,
-   "videos_this_week": 0,
+   "videos": 11,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
