@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T18:12:52.376Z",
- "data_updated": "2026-12-23T18:12:52.079Z",
+ "generated": "2026-12-23T18:34:15.037Z",
+ "data_updated": "2026-12-23T18:34:14.837Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601008,
-  "views": 24145184,
-  "videos": 17731,
-  "videos_this_week": 1326,
-  "videos_scheduled": 85
+  "views": 24145186,
+  "videos": 17733,
+  "videos_this_week": 1324,
+  "videos_scheduled": 84
  },
  "channels": [
   {
@@ -256,23 +256,11 @@
   },
   {
    "section": "Alternative Platforms",
-   "platform": "Rumble",
-   "name": "Dag Heward-Mills Love First Church Services",
-   "url": "https://rumble.com/c/c-7805020",
-   "subscribers": 70,
-   "views": 1234,
-   "videos": 20,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
    "platform": "BitChute",
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5711,
+   "views": 5712,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -284,7 +272,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11605,
+   "views": 11606,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -334,6 +322,18 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "Rumble",
+   "name": "Dag Heward-Mills Love First Church Services",
+   "url": "https://rumble.com/c/c-7805020",
+   "subscribers": 70,
+   "views": 1234,
+   "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1510,
    "views": 57449,
-   "videos": 69,
+   "videos": 70,
    "videos_this_week": 25,
    "scheduled": 0,
    "ministers": ""
@@ -814,7 +814,7 @@
    "subscribers": 18,
    "views": 5569,
    "videos": 41,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -849,7 +849,7 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 7,
    "views": 2936,
-   "videos": 33,
+   "videos": 34,
    "videos_this_week": 14,
    "scheduled": 1,
    "ministers": ""
@@ -971,7 +971,7 @@
    "views": 44280,
    "videos": 34,
    "videos_this_week": 11,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1522,7 +1522,7 @@
    "subscribers": 9,
    "views": 1077,
    "videos": 38,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
