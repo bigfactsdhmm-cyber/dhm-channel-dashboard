@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T18:41:53.810Z",
- "data_updated": "2026-12-23T18:41:53.595Z",
+ "generated": "2026-12-23T18:59:20.153Z",
+ "data_updated": "2026-12-23T18:59:19.995Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 601008,
   "views": 24145186,
-  "videos": 17746,
+  "videos": 17749,
   "videos_this_week": 1331,
   "videos_scheduled": 84
  },
@@ -256,6 +256,18 @@
   },
   {
    "section": "Alternative Platforms",
+   "platform": "Rumble",
+   "name": "Dag Heward-Mills Love First Church Services",
+   "url": "https://rumble.com/c/c-7805020",
+   "subscribers": 70,
+   "views": 1234,
+   "videos": 20,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
    "platform": "BitChute",
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
@@ -322,18 +334,6 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "Rumble",
-   "name": "Dag Heward-Mills Love First Church Services",
-   "url": "https://rumble.com/c/c-7805020",
-   "subscribers": 70,
-   "views": 1234,
-   "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -1642,7 +1642,7 @@
    "subscribers": 6,
    "views": 3618,
    "videos": 37,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14248,
-   "videos": 163,
+   "videos": 164,
    "videos_this_week": 34,
    "scheduled": 2,
    "ministers": ""
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 28505,
-   "videos": 226,
+   "videos": 227,
    "videos_this_week": 33,
    "scheduled": 1,
    "ministers": ""
@@ -3189,8 +3189,8 @@
    "url": "https://www.youtube.com/@ExpectGreatThings",
    "subscribers": 0,
    "views": 2,
-   "videos": 5,
-   "videos_this_week": 4,
+   "videos": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },

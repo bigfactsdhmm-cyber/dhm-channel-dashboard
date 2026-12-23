@@ -8,8 +8,7 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbnails.lbry.com/UCKzD1RcWFLKLqJCUXYryztQ",
   "videos": 332,
   "followers": 89,
-  "latest": "2026-08-26",
-  "stale": true
+  "latest": "2026-08-26"
  },
  {
   "platform": "Odysee",
@@ -127,6 +126,16 @@
   "followers": 255
  },
  {
+  "platform": "Rumble",
+  "url": "https://rumble.com/c/c-7805020",
+  "videos": 20,
+  "views": 1234,
+  "latest": "2026-09-11",
+  "name": "Dag Heward-Mills Love First Church Services",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg",
+  "followers": 70
+ },
+ {
   "platform": "BitChute",
   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
   "name": "Dag Heward-Mills Qodesh",
@@ -191,16 +200,5 @@
   "views": 431,
   "week": 0,
   "latest": "2024-06-13"
- },
- {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/c-7805020",
-  "videos": 20,
-  "views": 1234,
-  "latest": "2026-09-11",
-  "name": "Dag Heward-Mills Love First Church Services",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg",
-  "followers": 70,
-  "stale": true
  }
 ]
