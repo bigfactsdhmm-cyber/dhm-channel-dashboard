@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T21:13:36.537Z",
- "data_updated": "2026-12-23T21:13:36.378Z",
+ "generated": "2026-12-23T21:39:53.831Z",
+ "data_updated": "2026-12-23T21:39:53.528Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601035,
-  "views": 24150007,
-  "videos": 17811,
-  "videos_this_week": 1394,
+  "views": 24150008,
+  "videos": 17825,
+  "videos_this_week": 1396,
   "videos_scheduled": 83
  },
  "channels": [
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 2017,
+   "views": 2018,
    "videos": 203,
    "videos_this_week": 1,
    "scheduled": 0,
@@ -393,7 +393,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 14761,
-   "videos": 103,
+   "videos": 104,
    "videos_this_week": 23,
    "scheduled": 0,
    "ministers": ""
@@ -441,7 +441,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7770,
    "views": 140684,
-   "videos": 131,
+   "videos": 132,
    "videos_this_week": 20,
    "scheduled": 1,
    "ministers": ""
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 12139,
-   "videos": 138,
+   "videos": 139,
    "videos_this_week": 33,
    "scheduled": 0,
    "ministers": ""
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1510,
    "views": 57637,
-   "videos": 70,
+   "videos": 72,
    "videos_this_week": 25,
    "scheduled": 0,
    "ministers": ""
@@ -849,7 +849,7 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 7,
    "views": 2937,
-   "videos": 34,
+   "videos": 36,
    "videos_this_week": 15,
    "scheduled": 1,
    "ministers": ""
@@ -1401,8 +1401,8 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 1888,
-   "videos": 43,
-   "videos_this_week": 3,
+   "videos": 44,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 6623,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 22,
    "scheduled": 1,
    "ministers": ""
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 18,
    "views": 6086,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1310,
    "views": 25599,
-   "videos": 218,
+   "videos": 219,
    "videos_this_week": 29,
    "scheduled": 1,
    "ministers": ""
@@ -2121,7 +2121,7 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 37113,
-   "videos": 142,
+   "videos": 143,
    "videos_this_week": 19,
    "scheduled": 1,
    "ministers": ""
@@ -2217,7 +2217,7 @@
    "url": "https://www.youtube.com/@WorldScopeNews-h9f",
    "subscribers": 43,
    "views": 36191,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -2709,8 +2709,8 @@
    "url": "https://www.youtube.com/@AttemptGreatThings",
    "subscribers": 0,
    "views": 59,
-   "videos": 4,
-   "videos_this_week": 3,
+   "videos": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
