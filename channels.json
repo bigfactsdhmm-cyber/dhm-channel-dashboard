@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T21:39:53.831Z",
- "data_updated": "2026-12-23T21:39:53.528Z",
+ "generated": "2026-12-23T21:59:30.141Z",
+ "data_updated": "2026-12-23T21:59:29.981Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601035,
   "views": 24150008,
-  "videos": 17825,
-  "videos_this_week": 1396,
+  "videos": 17838,
+  "videos_this_week": 1390,
   "videos_scheduled": 83
  },
  "channels": [
@@ -861,8 +861,8 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 98,
    "views": 24682,
-   "videos": 38,
-   "videos_this_week": 13,
+   "videos": 39,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1161,8 +1161,8 @@
    "url": "https://www.youtube.com/@GatesofPraise-f7i",
    "subscribers": 1,
    "views": 135,
-   "videos": 10,
-   "videos_this_week": 4,
+   "videos": 11,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2169,8 +2169,8 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 28542,
-   "videos": 228,
-   "videos_this_week": 33,
+   "videos": 229,
+   "videos_this_week": 14,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2218,7 +2218,7 @@
    "subscribers": 43,
    "views": 36191,
    "videos": 41,
-   "videos_this_week": 0,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2229,8 +2229,8 @@
    "url": "https://www.youtube.com/@WorldViewToday-j5q",
    "subscribers": 0,
    "views": 577,
-   "videos": 29,
-   "videos_this_week": 0,
+   "videos": 30,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2253,8 +2253,8 @@
    "url": "https://www.youtube.com/@GlobalFocus24-j1n",
    "subscribers": 2,
    "views": 2095,
-   "videos": 30,
-   "videos_this_week": 0,
+   "videos": 31,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2265,8 +2265,8 @@
    "url": "https://www.youtube.com/@TheWorldDesk-x6j",
    "subscribers": 1,
    "views": 435,
-   "videos": 30,
-   "videos_this_week": 0,
+   "videos": 31,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2277,8 +2277,8 @@
    "url": "https://www.youtube.com/@WorldWatchDaily-x6d",
    "subscribers": 1,
    "views": 93,
-   "videos": 28,
-   "videos_this_week": 0,
+   "videos": 29,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2289,8 +2289,8 @@
    "url": "https://www.youtube.com/@BreakingWorldNews-o8x",
    "subscribers": 3,
    "views": 212,
-   "videos": 20,
-   "videos_this_week": 0,
+   "videos": 21,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2301,8 +2301,8 @@
    "url": "https://www.youtube.com/@WorldLineNews-q3u",
    "subscribers": 2,
    "views": 753,
-   "videos": 31,
-   "videos_this_week": 0,
+   "videos": 32,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2373,8 +2373,8 @@
    "url": "https://www.youtube.com/@WorldPointNews-b6p",
    "subscribers": 2,
    "views": 613,
-   "videos": 31,
-   "videos_this_week": 0,
+   "videos": 32,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2397,8 +2397,8 @@
    "url": "https://www.youtube.com/@NewsCentral24-g5b",
    "subscribers": 0,
    "views": 114,
-   "videos": 19,
-   "videos_this_week": 0,
+   "videos": 20,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2421,8 +2421,8 @@
    "url": "https://www.youtube.com/@GlobalBrief-l3w",
    "subscribers": 0,
    "views": 474,
-   "videos": 20,
-   "videos_this_week": 0,
+   "videos": 21,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2697,8 +2697,8 @@
    "url": "https://www.youtube.com/@IComeSeekingFruits",
    "subscribers": 1,
    "views": 1256,
-   "videos": 10,
-   "videos_this_week": 3,
+   "videos": 11,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
