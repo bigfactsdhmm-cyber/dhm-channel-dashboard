@@ -3,12 +3,12 @@ window.PLATFORMS = [{"platform":"Odysee","week":0,"views":1300,"name":"Pastors C
 window.OFFICIAL = [{"id":"UCmpJUHS40NNiHGCV_K7ya-A","name":"Dag Heward-Mills","url":"https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A","icon":"https://yt3.ggpht.com/e5VUjC_1AfYQvBzY43JZNi2MCfqGqLWi4yJ1v7kd6f-xSuamh78Z0BXPs2ZUj35BBhCqgLrc6A=s176-c-k-c0x00ffffff-no-rj","subs":389000,"videos":2202,"views":16096975,"week":15,"videos_api":2202,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2014-07-09"},{"id":"UCVzCxR3llvWZ_CMwI9m4KsQ","name":"Dag Heward-Mills Books Channel","url":"https://www.youtube.com/channel/UCVzCxR3llvWZ_CMwI9m4KsQ","icon":"https://yt3.ggpht.com/s59XaBmk0vJM_kI1kBV8Bh4VsRQ0lPz1nQdqV8MdvU5lkOTF32dt3fDBHKHQmfp8JWbPzw-wDSc=s176-c-k-c0x00ffffff-no-rj","subs":8960,"videos":888,"views":78803,"week":50,"videos_api":888,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2025-12-10"},{"id":"UCqCPZBYsAPQmy3OpjXbpPew","name":"Dag Heward-Mills Loyalty Channel","url":"https://www.youtube.com/channel/UCqCPZBYsAPQmy3OpjXbpPew","icon":"https://yt3.ggpht.com/eUDB8fKdaJU598OQfQh0pfLuZVBDzChYLqQpYgna5m_NvYXGiDsPaJGZPQ--q9AtxedleVOX=s176-c-k-c0x00ffffff-no-rj","subs":9840,"videos":115,"views":34249,"week":0,"videos_api":115,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2023-08-11"},{"id":"UCkzOt9a_U5VnikkQ0lcmN9w","name":"Dag Heward-Mills Camps Channel","url":"https://www.youtube.com/channel/UCkzOt9a_U5VnikkQ0lcmN9w","icon":"https://yt3.ggpht.com/YGgxlEQVonz5WWrwNsVYGmJ1x0DNYVFGJGVcio4xo_doobofTCxTwwUkUW2WTYL5R3atL2urRw=s176-c-k-c0x00ffffff-no-rj","subs":27400,"videos":1790,"views":1834851,"week":3,"videos_api":1790,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2024-01-30"},{"id":"UChldDpbRRb5tSvmS7S1oNMw","name":"Dag Heward-Mills Conference (GTWC) Channel","url":"https://www.youtube.com/channel/UChldDpbRRb5tSvmS7S1oNMw","icon":"https://yt3.ggpht.com/lbjQyRHToD1FpaQu6IjD9izhS3ExJtA1tRUEKM5p-qUFxBR0V32SQBWl8huMEVWvA4bNvoYd=s176-c-k-c0x00ffffff-no-rj","subs":16000,"videos":475,"views":554249,"week":0,"videos_api":475,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2023-09-07"},{"id":"UCYYQSrD0b_1jtYN649pJOUQ","name":"Dag Heward-Mills Nations Channel","url":"https://www.youtube.com/channel/UCYYQSrD0b_1jtYN649pJOUQ","icon":"https://yt3.ggpht.com/XGmfsgzYcNPd8YvrJ3yGvMRCFq-jan5jUq98twMtmeT7ZrTe_ZqmC1yrmJEyn33JevRl0OmyYA=s176-c-k-c0x00ffffff-no-rj","subs":13700,"videos":239,"views":159485,"week":0,"videos_api":239,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2023-09-28"},{"id":"UCptt7A7_dtkFvYzDNFnufvQ","name":"Dag Heward-Mills Crusades","url":"https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ","icon":"https://yt3.ggpht.com/Xp7qi1i0KAKP41qERvNqqWVGyaMZWOuovjdARdjOMfHLPRWlxWemeU8OXXFqMYf7GnJ4i2LTVg=s176-c-k-c0x00ffffff-no-rj","subs":14400,"videos":491,"views":114374,"week":7,"videos_api":491,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2023-11-06"},{"id":"UCx0MhYkyJZ-bElQhu1Z43qQ","name":"Dag Heward-Mills Docufilms Channel","url":"https://www.youtube.com/channel/UCx0MhYkyJZ-bElQhu1Z43qQ","icon":"https://yt3.ggpht.com/4L3v2RoUlAe0LCX90Jxpz5246fvU2RvFuIyChOUDEG92r1C1gCanvARkps-t3x9mF4bxrrxH8Q=s176-c-k-c0x00ffffff-no-rj","subs":11200,"videos":49,"views":23151,"week":0,"videos_api":49,"api_at":"2026-12-23T08:50:01.854607+00:00","created":"2024-01-09"}];
 window.PENDING = [];
 window.VERIFIED = {"checked":"2026-12-23T07:18:12.463192+00:00","ticks":["UCmpJUHS40NNiHGCV_K7ya-A"],"checkedCount":360,"phone":{"UCtDveNF81LugH7HCpo47h7w":"Not verified (Studio)","UCX2X6huiLLxqMuG6zH6XVUQ":"Not verified (Studio)","UCmlsVIbja531hGrugGED4bA":"Not verified (Studio)","UCYnNrA8eyn1xWCy03cmvWsQ":"Not verified (Studio)","UC81p6dmw29Av54JMNa7EZuA":"Verified (Studio)","UCpgHE7sK6YEVwKt7IyQlSBQ":"Not verified (Studio)","UChAcCPVwHES8nJf7Kk2p57A":"Not verified (Studio)","UCP_E2esfxZ_uCOJxwz6xqsg":"Not verified (Studio)","UCPVj1fH6Dh1Ahty-5HxX2Dw":"Not verified (Studio)","UC9qpNVx6pPnlNk0EQl8RNDA":"Not verified (Studio)","UC_rBJ6m9a0mc0ywEqlQFXPw":"Not verified (Studio)","UCrhezfAlcOxXQ1o9dByozFQ":"Not verified (Studio)","UCQmX0l0R4gs9TabnW8BPkVQ":"Not verified (Studio)","UClNATa0IRpLkNprWW9n06yQ":"Not verified (Studio)","UCiYupMFN-TYAyCalpP8Xmfg":"Not verified (Studio)","UCMuUfzWaIKbWrAGfZMnGLZQ":"Verified (Studio)","UCUn5BOikG5oF9RflXhXbAsg":"Not verified (Studio)","UCzQyLW3Np6nAsuw6aaqvlwQ":"Not verified (Studio)","UCn6LOqCpKASNMcMW_fJZP5A":"Not verified (Studio)","UCkC6zPd1i2ekFBAG3mEOccg":"Not verified (Studio)","UCrzkeuYTiuqGf754MYthliw":"Not verified (Studio)","UCKjeDhw37nVvnTFrwMv4u7Q":"Not verified (Studio)","UCa6xuwvhICLmZ0AxR6h42Vg":"Not verified (Studio)","UCJVkM1JI1ufia2sGQKAMnMg":"Not verified (Studio)","UCDgd9l-bVAwTixCOsfDyb-w":"Not verified (Studio)","UCBJac-E8rhX08ixu1Npo2bA":"Not verified (Studio)","UC1b7qThonWQ4zBG0NBOMAvQ":"Not verified (Studio)","UChm11PMgdz1rgAnQyH0VxDQ":"Not verified (Studio)","UC57e7FUbns-7hjp2SEPYu5g":"Not verified (Studio)","UCiJsDUNuluAfRRgWyvecegQ":"Not verified (Studio)","UC_SokwH0yIMPYE07FNm-Pjw":"Not verified (Studio)","UCtbVSZqNvACoHNtGMZruWuQ":"Not verified (Studio)","UCy47y8UZs82nj2jP5VK8o3w":"Not verified (Studio)","UCQ8m5jDBvcBxTia3MFDsW2Q":"Verified (Studio)","UCc7-EOYc_JaV3LqiIxUACCQ":"Not verified (Studio)","UCGUA84cap7WXEb6gVySjOaA":"Verified (thumbnail/long upload worked)","UCV1uSf5GWaoK1WhwGKhBqOg":"Unknown","UCmZ1YOO8VAhkvRxYRIMyzSg":"Unknown","UCRyOPFCbxbn4nBk7cDPXcyQ":"Not verified (thumbnail blocked)","UCPfEgeLY3qawAh2BQ63lYBA":"Not verified (thumbnail blocked)","UCD1_-BxlMubpaKu9uxShpRw":"Not verified (thumbnail blocked)","UCacTX254VHJwq3RfFwGkMrg":"Not verified (thumbnail blocked)","UCb7PQruB7jr-IvzgtphDYDQ":"Not verified (thumbnail blocked)","UCXzc0QkrxzbwIRmulP91ipQ":"Not verified (thumbnail blocked)","UC85e4UNNroO3tylIVTqJ38w":"Not verified (thumbnail blocked)","UC6kk-PKl_MrnghH861qbWVA":"Not verified (thumbnail blocked)","UCvnbsE2fugFRIFX0xjrQUGg":"Not verified (thumbnail blocked)","UCRLB02nZLdmSpXmXe8YCX1A":"Unknown","UCe5tcUnPx2GTaXffqFxLYjg":"Verified (since Oct 22)","UC1uUXYBUkV1qGkjTTn1mZ1Q":"Not verified (thumbnail blocked)","UCkcpDnYNClbcdiL2c0fK4fw":"Not verified (thumbnail blocked)","UCaVQQZavhWK0XBoIX3OcJQA":"Not verified (thumbnail blocked)","UCUfWqZvR9c5DrrFSseAgy9Q":"Not verified (thumbnail blocked)","UCLewGJrNiNKIQipXMhvALqw":"Verified (thumbnail/long upload worked)","UCls-W6EwKgRY7_4ctdMY5tQ":"Unknown","UC6wFKzusNcSPLpfmBxWqeYQ":"Unknown","UCOiVOTO7t9acFNB1ExEHpDA":"Verified (thumbnail/long upload worked)","UC666T1iW8jZoxLeVgHP8XAA":"Not verified (thumbnail blocked)","UCLtIgnw6E5K4ayEsm1y013g":"Not verified (thumbnail blocked)","UCVQcIMocwhGGRz_WGF0eOMw":"Not verified (thumbnail blocked)","UC0uzFufMIG-JJgASebbGKqA":"Not verified (thumbnail blocked)","UCkir5kIPuQOjc3WDjJrQU3Q":"Not verified (thumbnail blocked)","UCyAPgTnb4byLqUOMKNwuoJQ":"Not verified (thumbnail blocked)","UC0ycz5kPnTWlm8Bx--s7VRA":"Not verified (thumbnail blocked)","UCSowZNxUnxXxQjk4DtCqi1A":"Verified (thumbnail/long upload worked)","UCsELWY4qOjunIFfaTSqLU5w":"Not verified (thumbnail blocked)","UCnvdBWxKHvRbD4QCeI1GhAw":"Not verified (thumbnail blocked)","UCnhgeTPmXsG2E9xXc0h56LQ":"Verified (thumbnail/long upload worked)","UC4ohennwGIOMZSSP9etnOIg":"Not verified (thumbnail blocked)","UCR2yx-7zAAJ1CtxAONTFqcg":"Not verified (thumbnail blocked)","UCncgWhTVSEd9SzhZiEnNfJw":"Unknown","UCLL3DxfCbatloF56doMR5gA":"Not verified (thumbnail blocked)","UCuvLgKLvC5hRCE-jjIfQrCA":"Unknown","UCpXeBKWwIT4CNNpWNVSkb5g":"Not verified (thumbnail blocked)","UCxE2J0Bo8xF4KiNo7zd4H9A":"Verified (thumbnail/long upload worked)","UC2V1xMo25X-0Cfgb4dSBogQ":"Not verified (thumbnail blocked)","UCyf70nm5txSuRWk3aNTWKvA":"Unknown","UCmbbavhZR9-C9rSfXpN8KAA":"Not verified (thumbnail blocked)","UCv6MAV3a1SQf4O7Sx-Nb7xQ":"Not verified (thumbnail blocked)","UCk64IJGoIxbFO70sCx4481g":"Unknown","UC4nfqE5DcsGmSFdvNEOmQuQ":"Unknown","UCSgzV0zNwKyKhHi_Z5sFXQQ":"Unknown","UC1RNdblJ5syOc2BVIZKZjQg":"Unknown","UCg3MekWhVsVLeZ7kHaOro9g":"Verified (thumbnail/long upload worked)","UC_11VSJAwIYXxig8hH3Y0JQ":"Verified (thumbnail/long upload worked)","UC2fl_FLPNSs5fgMtctlEoEg":"Not verified (thumbnail blocked)","UC6F3FNyZM177Ut8dxJrloIg":"Unknown","UCX8B3eLB-WtNZgflYe9msfw":"Not verified (thumbnail blocked)","UC5tKPAOeBrPh_m_FbYfYBXQ":"Not verified (thumbnail blocked)","UCZCYExuDqlV_j8z0SCb9d8w":"Not verified (thumbnail blocked)","UCCpRiEzwMxxs78jiyETKp3A":"Not verified (thumbnail blocked)","UCLxEQsh4HPWnpBJS4bERfvw":"Verified (thumbnail/long upload worked)","UCUkxxzA36D2KrV1_uJDw9ew":"Not verified (thumbnail blocked)","UCbmBsmumns8sQtnmDjL31mA":"Not verified (thumbnail blocked)","UCtCcqt2QmezcP58LG_bC0GQ":"Not verified (thumbnail blocked)","UCnXlIxU_2ygQbQdEIKSA3ZA":"Unknown","UCnOJnMgfHlBYAZt-IXMOUsg":"Not verified (thumbnail blocked)","UCkr4Z1A0PctJWNbcgRZ1ZWg":"Not verified (thumbnail blocked)","UCbnqQHj36QEOz9MjSDcLu6A":"Verified (thumbnail/long upload worked)","UCu84DpIdJgJVN1aXJR07OAw":"Unknown","UCb4HJearfsYyBJOsYzCWnYg":"Unknown","UCD2cDvT9-9c2NDDAV5oMrtw":"Unknown","UC1QaoeOM3Cp0Uz_v_MDI_NQ":"Not verified (thumbnail blocked)","UC31rRiZcZBIVR9fgF88M8NA":"Unknown","UCUTy6KRlWMVNfTvjRYpzPSA":"Not verified (thumbnail blocked)","UCRCshNJyBNAQo30QvLRma7w":"Unknown","UCubMaVszRyDxCm7VeAN0HtA":"Not verified (thumbnail blocked)","UC2jPD0LYVnMd5_xuVSlk-4A":"Not verified (thumbnail blocked)","UCxuLE1pzy6QRKfq8bDXZXxA":"Not verified (thumbnail blocked)","UC3GDLUrwgpv2dtXgLM-0kbw":"Not verified (thumbnail blocked)","UCeFDdX1wr5_5okK-oWoyZqw":"Unknown","UCWTVeWYf5HcU3dWY1S27VWA":"Unknown","UC3TuyKP1A32XxjVjwy1Dopw":"Not verified (thumbnail blocked)","UC-sDV7PYd6JsWE2ZDESwTMA":"Unknown","UCWAEwca4C4CkzKQkHKjcpyw":"Unknown","UCYftfFf2fl24jXxnbDnwFHA":"Unknown","UCluHa42t8EZcpJunV2_aKBw":"Not verified (thumbnail blocked)","UCUrXt0xwo0hDMyiS1EAKN2Q":"Not verified (thumbnail blocked)","UCUCPz4XJrwSf_Pu0H4wwQDA":"Unknown","UC3APRSpr05rnJs6WiHLOmkA":"Not verified (thumbnail blocked)","UC9Brf1Si7crMIWflOHxMezA":"Not verified (thumbnail blocked)","UCX7Q6jojfNZRoFv_5E_kU2Q":"Not verified (thumbnail blocked)","UCkKhRgGU0SMLUg5ugr_8K1A":"Unknown","UC9emOOJQ5lubEv1yO1Dc22g":"Not verified (thumbnail blocked)","UCvve4YQVyrtKBfIkkjBgYfQ":"Not verified (thumbnail blocked)","UCct7kcuwueH0x4DOnUTNeyA":"Not verified (thumbnail blocked)","UC4DActPsR40DnXI0ddimcTw":"Not verified (thumbnail blocked)","UCeGjzfSB8WOTxIfCmEbZw6w":"Not verified (thumbnail blocked)","UCYCzijWg4FhrgjUwp7Jz-rg":"Not verified (thumbnail blocked)","UCJqd0Dwj5RqUle6pAqjXiIw":"Not verified (thumbnail blocked)","UC7-Mj4GDT-iEdItYkOECLbg":"Not verified (thumbnail blocked)","UCZsr2b_3jpgQU59p9KR0fIQ":"Not verified (thumbnail blocked)","UChcMOYcInENxNGIKvDZQZiQ":"Verified (thumbnail/long upload worked)","UCnj7fTOK5O52DBzmPVNsIOQ":"Verified (you confirmed)","UC7EFk8jWkRXrdn6WigkIy7w":"Unknown","UCQxHCe1ID7v-QqLHWTKAT1w":"Removed by YouTube (was verified)","UCphWqNZ7BMta5d1J-48U2Eg":"Unknown","UCxKB9I2slB5B31fkvHVCoiw":"Unknown","UCETD8PXm7fHA8lG_Xr_F7wQ":"Not verified (thumbnail blocked)","UCeDkV_LlHMPtAyPE7x9QKPA":"Not verified (thumbnail blocked)","UCoB8oVgQNXl6fVcIzbF6Qnw":"Not verified (thumbnail blocked)","UCRc1CmMmE7F8rE7JJsQs9eg":"Verified (thumbnail/long upload worked)","UCCCitMAYc8scmhEPXOLjYZQ":"Unknown","UCu2GBbTaTPeQYvP1iuZCuNg":"Unknown","UCqirT0hiSPSdZ3CgfRR2YBg":"Not verified (thumbnail blocked)","UCMRV5FZtVgphJSMiu1-1MGA":"Not verified (thumbnail blocked)","UCZJh-S2JM-NbJRI7VyU9Iww":"Verified (thumbnail/long upload worked)","UCfqT5ySpWEoO3U7DIyPifZg":"Unknown","UCN_7a1S4ndChKhKSICyzpuw":"Verified (you confirmed)","UCG5dpgsrODzadYVQkr0ksRQ":"Verified (you confirmed)","UCl4_8BjtcsejVRIU0EX1PDQ":"Unknown","UCzlixWBwUdM4T9C5BBbvgJA":"Not verified (thumbnail blocked)","UCJj9efuamSzj2TzKpEmKhig":"Unknown","UCl_j55iXxnpNi_Z4uEdI7lA":"Not verified (thumbnail blocked)","UCH2yIb-eVyu5KUK_VYegDCg":"Verified (you confirmed)","UCJyzxreFT24CEHok1TftYEQ":"Not verified (thumbnail blocked)","UCkCXs9ZQsUnOwlc3a1rgiKA":"Verified (thumbnail/long upload worked)","UCsl3JzHZ9U-SgYoNf2P3S_g":"Not verified (thumbnail blocked)","UCjHDxgNoYiOwxkkkOPfgufA":"Not verified (thumbnail blocked)","UCUrF3UkPZ8-dNKhrYwfYiwQ":"Not verified (thumbnail blocked)","UCkluW19my6p6WUPkAQi1hzw":"Not verified (thumbnail blocked)","UClgznoK6GiXG3MnqTGIVzzg":"Not verified (thumbnail blocked)","UCCZ81Jq1jCb_FpKkJSy08Qw":"Not verified (thumbnail blocked)","UCgz0rsDnCiwa2RqbIG8Zzqg":"Not verified (thumbnail blocked)","UCU3MQPjCztWLUU5p3knoDAg":"Not verified (thumbnail blocked)","UCgEYbIlNlgucGWggZfHlPoQ":"Not verified (thumbnail blocked)","UC8QBY6nBohgZXwfylk8G5lQ":"Unknown","UCqdqkn8sk9wcyArLekInuDg":"Not verified (thumbnail blocked)","UC8LcWYcQB5AVlZBFhgwspVQ":"Not verified (thumbnail blocked)","UCU4Cwb4wSw4JxfEsRiQPy4w":"Not verified (thumbnail blocked)","UC8HIr9LUylQgfNlbBp_eMZA":"Not verified (thumbnail blocked)","UCjoZvQSwQs_-fU-VddJRjSQ":"Unknown","UC1k4IfyG-VVb2lzy8xGcM2w":"Not verified (thumbnail blocked)","UCIqCGNokiCBmrnOT6lP1Rjg":"Not verified (thumbnail blocked)","UCbdAO9JMi4rXLkB9qxvH0KA":"Not verified (thumbnail blocked)","UCRrrnyLsItFiMxWotjYYamQ":"Not verified (thumbnail blocked)","UCq1x2OECY3czNkvAF1vfFpA":"Not verified (thumbnail blocked)","UCghaZkuoAmT9eCqH7ZqIZVw":"Not verified (thumbnail blocked)","UCc-z7-CbymF_pT8pc6aGHww":"Verified (thumbnail/long upload worked)","UCPz3_gEHfzA9Sn8E8f94Jyg":"Not verified (thumbnail blocked)","UCg3-ui88SLdrc1_AJtZIvfg":"Not verified (thumbnail blocked)","UCY9RWBe1mODX-DjyUEcOysw":"Not verified (thumbnail blocked)","UCRoo-Yq6C02P1cJV-P4ZPoA":"Not verified (thumbnail blocked)","UCr55ZNc0vEtWxGHH346saqA":"Not verified (thumbnail blocked)","UC0DO7CpQIstt8QUuCgzmkKg":"Not verified (thumbnail blocked)","UCz55KZaI7A0SgfcEV4EjhIw":"Unknown","UCv1P5sFtBWu3UNddL6yy8-g":"Not verified (thumbnail blocked)","UCJ72KGNnboZWSydvoFVwWgA":"Unknown","UCgBxekiShvetV56-BBpuodg":"Not verified (thumbnail blocked)","UCKupt5hf0q8SVojj0Pp05Sw":"Unknown","UC6JtZEveraf2WlBFXrtrG8g":"Not verified (thumbnail blocked)","UCeLwsPeJPjrIXArGJRpzhaw":"Not verified (thumbnail blocked)","UClVnd976LV-TNgBajrYSuaw":"Verified (thumbnail/long upload worked)","UCOXmMApivtkYKdObRtz2yYw":"Unknown","UCzx288MCYqzPuiF4oTnCYQg":"Verified (since Oct 22)","UCyi4IEdtALgUNfn6j-T2mGA":"Unknown","UCfpx07Yl7lXRd7zsGWt5b4w":"Not verified (thumbnail blocked)","UCD5aPN9phbY_RUk21Sk1dSA":"Verified (Studio)","UCBmT9qt1e0y3Tr5SpNrqRww":"Verified (Studio)","UCmKNVqfTfJDfpi5_OM-PKiw":"Verified (Studio)","UC9EMXFQuoOosiQdylFxG0Zw":"Verified (Studio)","UCG04MGVqWh1fdGTrCxRQYoA":"Verified (Studio)","UCFGyvU-4dEcgj-sHucJC3iQ":"Verified (Studio)","UCqCPZBYsAPQmy3OpjXbpPew":"Unknown","UC6im2UxUbXyB6dniNdrTPHQ":"Unknown","UCfnQsovBSVuiR6Rbe7RYMpg":"Not verified (Studio)","UCDfJrRC6t-Mr4mp-h_RjlSw":"Verified (Studio)","UCh9LrG3xmcTZx8ZR27SEQcw":"Not verified (Studio)","UCmBRBScg2QpeFlk6ANrc4_g":"Not verified (Studio)","UCu_jf5ESKrqDfnxCnLlqAfw":"Verified (Studio)","UCtWPGWebBFM3kwz5C9319Bg":"Verified (Studio)","UCc17pOBc8Z11eBMH5Q7VZAA":"Not verified (Studio)","UCkL0ZiSLFzoA0jStg0FHiCA":"Not verified (Studio)","UCvHVWeVBvK14uGWoxhM4pUw":"Not verified (Studio)","UCvUCYkSiLBDvk6mN9T0jKBg":"Verified (Studio)","UCcu1T5GNjhaUXKabA5bt7bw":"Not verified (Studio)","UCZOePeQWUz8itr3a2YE3gXA":"Verified (Studio)","UC3tIriUinkKd0uHUet2UUZA":"Not verified (Studio)","UC7dc1lgTHG5iq1Pt2UCDO-w":"Verified (Studio)","UCIi6DidgNPybm5LgX7mJRDA":"Not verified (Studio)","UCvMv-s32JucXpYiSNHd8s0A":"Not verified (Studio)","UCHDujh2W80w_NxoVAjcR4TQ":"Not verified (Studio)","UC14iQLfsHro95Hp5zBhpa9g":"Verified (Studio)","UCEgHX6qqtRJVJJ7b3hhQkXg":"Verified (Studio)","UC8DKNfwM7rdx1ZxN7JkoZ8g":"Verified (Studio)","UCDuBqDQ3LXblWciwvWeDt4Q":"Verified (Studio)","UC4cQYQXml6h1V1BNODKszsw":"Verified (Studio)","UC8RmfIlvsBhG6VQo2_EgL5A":"Not verified (Studio)","UC_rTdOJHmT8ShcIqaWirEug":"Unknown","UCZJ2UcLYH7XJNzw6fR-YBkg":"Not verified (Studio)","UCC8xDCJ2-HyiijiE_dPvheQ":"Not verified (Studio)","UCKzD1RcWFLKLqJCUXYryztQ":"Verified (Studio)","UC1SiLLOg-Z0wCShPfmTyK5A":"Not verified (Studio)","UCgogmelivB6Q-jPqNxr4zMQ":"Verified (Studio)","UCjiHM9a1nstah9GMG0RpCEA":"Not verified (Studio)","UCIbcrHNfLPRovCd1wHrY7Cg":"Not verified (Studio)","UC4kZIrxs5mEBIfSkdz3cUXg":"Verified (Studio)","UC8vlcurnavd6nHAq8Dws4lA":"Verified (Studio)","UC4yLnebcaIINeMUhhkfYntw":"Verified (Studio)","UCGLs7cwXMeOvbbW_U1wmFcA":"Not verified (Studio)","UCFITaT_WfmDlJ8NL52lYkkw":"Not verified (Studio)","UCgX-8rOtHFbeasQ-zuk5SDg":"Not verified (Studio)","UC1bMuxakFefZpct_HMFD9Dg":"Unknown","UCyFxP5SDNWsBtiXxFLtFqWQ":"Verified (Studio)","UCHn9k1fAwZ7sTXYJq591lTA":"Verified (Studio)","UCKdSWu35fDrLuKZq8PE0ETw":"Not verified (Studio)","UCdWPCIwdeFb-OXJwoLBGozg":"Not verified (Studio)","UC0G9vrl4JkPTpPC_fgCHtgg":"Not verified (Studio)","UCOKsWL6ojvz7Kf0UV3W6CMg":"Not verified (Studio)","UCmpurJvNppjquLDGBdPHwiQ":"Not verified (thumbnail blocked)","UCPPvWFJ-LSyUhxSJN8v8-yA":"Verified (Studio)","UChKffuAMnw86mC7nu5KjlYw":"Not verified (Studio)","UCbggtYpVkLBSN7trwOY6fFw":"Verified (Studio)","UC-W85SWSqgAIYSc0EoFZ5Ug":"Not verified (Studio)","UCEnpKWhD3U0cNr8FjRkzeiQ":"Verified (Studio)","UC4SrG7rvH5_YD-ZUn4JK__w":"Unknown","UCuBLv_Q6rUsL89vOqlg7xgA":"Unknown","UCREVctOlfCOQCKhK2uhDDPg":"Unknown","UCXyJ0isA43nLio9c4T4nfIQ":"Verified (listed)","UC6v-F3ovwL5aHlK2_h8vRTA":"Verified (listed)","UC-Vdh5ExeX9fAFLdjWq1t1g":"Verified (listed)","UCQNf8aIVGJde9ZSFcfUx_9Q":"Unknown","UCK8cML_Sic1iZyJkNmKdDgA":"Unknown","UCOBCbwJSj752PwLMG3FeksA":"Unknown","UCtFJejG7YNqKUsr-0KeUaNw":"Unknown","UCSBvc7BHv4WiIA7PcH1juKw":"Unknown","UChsGhdhupT3n3SqBhZjPF4w":"Unknown","UCC-Ch3E8OTY-63ryWYt4vew":"Unknown","UCMqH0xST0H6y0gLlCmtO6Pg":"Unknown","UChqWWvRu1dBPYihsuSn14nw":"Unknown","UCqds2ffUq48gbhgvUEAghGw":"Unknown","UChDUgHxadXxV_D_LHR_nzyQ":"Unknown","UCzbux_Zd_X_pD5xGOZ0YJHA":"Unknown","UC58MFCWz2YUB3VVKUtRYytg":"Unknown","UCzG5shswjxltcLqiWRovqLg":"Unknown","UCcaTNRcogOJ8obhTBHVT1KQ":"Unknown","UCHCb0VwMa6tElKLLjp6ye-Q":"Unknown","UCAESFBIxLIWwBK9zihLY0pw":"Unknown","UC8i3EAZKMIXDvkSkd7LG_NA":"Unknown","UCrai6aw0uBZLNh_m56RLvIA":"Unknown","UCB7_hZg9qhdSaKXmXTxgflg":"Unknown","UCLQN9QwGbUQ0Q5bDVggy9Vg":"Unknown","UCq3loCiwkDW5DJ-ISYTSWiA":"Unknown","UCXVKh0uGP9bSAHh1ib5u6lQ":"Unknown","UCcqB_zwlnoUhvE8w15Vvt9Q":"Unknown","UCnShzXUfb-0GeK2dOsUhJiA":"Unknown","UCIuAcpU5VWveUbUWa8ySWMQ":"Unknown","UCwTE6cJfk8UgKulEAjzeC_Q":"Unknown","UC90hv6rLuL0BZOSjILvNUPw":"Unknown","UCi_hcgWT40qBEoOqRpivAyg":"Unknown","UCYk3eo35FqobHiU0D16j4dw":"Unknown","UC2Mkn7cJiiRbK8SWYalZe0w":"Unknown","UCIYBI4j978MMARHkq-fIHug":"Unknown","UCx4-qYZcK9t0TqobhOwaHjg":"Unknown","UCFRps9ZDfhZHIIWpfIb37yw":"Unknown","UClFfmtOAy_G9kN6Z9-lyHWA":"Unknown","UCfhj7qow7ke3l3lZrQxlsTA":"Unknown","UCRZ_pgO6BBu0GicNBp2pbPw":"Unknown","UCBhQaKzoojGrFA6JDeDP9UA":"Unknown","UCof_hlRUjqk82N8mGTP2uig":"Unknown","UCmXuffZ7AyIEbIKHKrUkfGw":"Unknown","UCKlYGsQf3-GV_t0OAviXxZg":"Unknown","UC9VTW_Ce-FjwHUkt3qT3TNA":"Unknown","UCf36NQpv4Aq594MkpwOZGNg":"Unknown","UCmZt9_2oBHtPdpSALK89uIQ":"Unknown","UCH6mmI_FaouAGHfb4vLNZ4A":"Unknown","UC61W4UKMM0pZYZxJZI6FckA":"Unknown","UCuuICWr1DNqlvWeSMiWUIwg":"Unknown","UCa2r3vwbEtPvPFmowpzsG8w":"Unknown","UCX2wWY_GHYqjIA79wmGgsrA":"Unknown","UCNIxuLSPUZyF9Hyqmvg1-Kw":"Unknown","UCJ9mmjKSQlrbzQDrrgDzLuw":"Unknown","UC0qgLmmYAltPqENcpX3LhqA":"Unknown","UCl4HAFpNa8ZFexgcvwn5kKg":"Unknown","UCcCIIpeOHOuWgtTG1CPmR1A":"Unknown","UCszZ3NBmpeSmGSJSs4i57Kg":"Unknown","UCwZ5wp0CY5iD2EgRkQCve0w":"Unknown","UCJi5Jv_DlvwUWa1YvKesfPA":"Unknown","UCrht7lsPA4hcBZRtzTJqNSw":"Unknown","UC2pUFvkTpGaTDP9iRhOmWqw":"Unknown","UCUKr9Yr4kZv_CfYVsOkfEZw":"Unknown","UCMFq2s-fhDt422NRzk3zW7g":"Unknown","UCVY171qqzEyf5KaULHP3baw":"Unknown","UCw-r4nDtRz08zBiQlFFAJ7w":"Unknown","UCo7Cc5M4Y0jnRjAYOUvBLTw":"Unknown","UCRiX7ach0KUZu2dlBtXFGQA":"Unknown","UC5ZZNzvKzIBilZaOIID-ArA":"Unknown","UCzjpkB2YjLBCMT28EcedvFw":"Unknown","UC4jyT63rK4SMD0etNzAQM8g":"Unknown","UCgAuJq4BiML8tK9oF4Ri0NA":"Unknown","UCvO2isnc1VMnDimXED-x1Tw":"Unknown","UCJdEt2JF4agZjfI0cDXaF6g":"Unknown","UCEbwxkZK7wlcRRpCefSI9xw":"Unknown","UClG6xD6hNH30kf0koPhpwJA":"Unknown","UC8RWzAGtAJWPBHAw3a_In_A":"Unknown"},"phoneCheck":["The Covenant Keeper","Salt and Light TV","Treasures of Wisdom","Voice of the Cross","Overflowing Cup","Daily Bread Word","The Golden Lampstand","The Remnant Voice","Upper Room Fire","Rooted in Christ","The Prayer Closet","Pillars of Faith","Kingdom Notes","The Watchman's Call","Saints in Training","Everlasting Arms","Spirit Led Living","Refiner's Fire","The Shepherd's Staff","The Faith Walk","Zion's Trumpet","Deep Calls to Deep","Peace Like a River","The Believer's Walk","Rock of Ages TV","The Vine and Branches","The Lord's Army","Crowned With Glory","Good Soil Teachings","Kingdom Minded","The Harvest Field","Voice in the Wilderness","The Potter's House Clips","Trumpet Call Daily","Kingdom Builders","Sword of the Spirit","Ambassadors for Christ","Arise and Shine","Doers of the Word","The Burning Bush","Grace Unfolding","The Daily Wave","Faith Foundations","Mighty Warriors TV","Faithful Servant","Glory to Glory","Holy Ground Moments","Mercy Endures","Shout of Victory","Eagles Rising","Hope Anchored","The Narrow Way","Called and Chosen","Wise Master Builder","The Great Commission","The Anointed Word","Crossroads of Faith"]};
-window.TOPVIDEOS = [{"id":"RWTxHHJHlqs","title":"Les prophéties de Benny Hinn sur l’Afrique!","views":181813,"at":"2025-11-03","channel":"Dag Heward-Mills En Français","official":false},{"id":"BUf1rAbokOI","title":"What I Discovered When I Started Praying More in the Night | Dag Heward-Mills","views":121563,"at":"2026-10-16","channel":"Quiet Fire","official":false},{"id":"vjG38He38qI","title":"I Don't Have an Office, I Don't Have a Desk - All I Do Is Pray | Dag Heward-Mills","views":69326,"at":"2026-10-03","channel":"Kruptos Channel","official":false},{"id":"x00I2TSPr-I","title":"Dag Heward-Mills : Une seule personne peut transformer (ou détruire) tout votre ministère**","views":60832,"at":"2026-06-30","channel":"Dag Heward-Mills En Français","official":false},{"id":"4mkf5TS9AL4","title":"WHEN MY SON DIED I NOTICED WHO SHOWED UP AND WHO DIDN'T | Dag Heward-Mills","views":57727,"at":"2026-10-13","channel":"Ambassadors for Christ","official":false},{"id":"5paffcdeN8k","title":"A 19 YEAR OLD BECOMES A PASTOR ON THE SPOT | Bishop Dag Heward-Mills","views":51766,"at":"2026-11-14","channel":"Eagles Rising","official":false},{"id":"__AZllvvitw","title":"HIS WIFE SLAPPED A CHURCH MEMBER AND 25 YEARS ENDED IN ONE DAY | Bishop Dag Heward-Mills","views":41799,"at":"2026-11-28","channel":"Faithful Servant","official":false},{"id":"gcq2FrNjP2w","title":"LES DIX LOIS DE LA LOYAUTÉ","views":35831,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"oCVDIN19XiA","title":"I Told My Wife Her Hairstyle Was Wrong and It Changed Everything | Dag Heward-Mills","views":33795,"at":"2026-09-29","channel":"Love, God's Way","official":false},{"id":"vMwKiyIo2oE","title":"24/7 TONGUES OF  FIRE!!!! || PROPHET DAG HEWARD-MILLS","views":33429,"at":"2023-03-17","channel":"Called2Ministry","official":false},{"id":"rpNwU1TKQiw","title":"Soyez un attaquant!","views":30728,"at":"2025-11-05","channel":"Dag Heward-Mills En Français","official":false},{"id":"NKrQyAiQpE0","title":"A PRINTING MISTAKE NAMED OUR CHURCH | Dag Heward-Mills","views":28544,"at":"2026-10-11","channel":"Kingdom Minded","official":false},{"id":"C7BEGTRwwrY","title":"WATCH WHAT THEY SAID BEFORE THEY TURNED ON DAG HEWARD-MILLS | Their Own Words Exposed","views":28415,"at":"2026-10-25","channel":"WorldScope News","official":false},{"id":"nboyY7PaSJM","title":"He Married a Virgin Then Understood Why His Father Strayed | Dag Heward-Mills","views":27881,"at":"2026-10-03","channel":"Before You Say I Do","official":false},{"id":"NZup7mYtpmQ","title":"LET HIM BE AS THE YOUNGER | FIRST LOVE NOTTINGHAM | DAG HEWARD-MILLS","views":27267,"at":"2026-09-11","channel":"Dag Heward-Mills Xtra","official":false},{"id":"n41Ln5aM73U","title":"'The Elijah of Our Time' Was Killed By a Car Days Later | Archbishop Nicholas Duncan-Williams","views":27033,"at":"2026-12-02","channel":"Impact World","official":false},{"id":"2NB7-Ao1H2w","title":"THE PANACEA | PLEASANT SURPRISE CHURCH INTERNATIONAL NOTTINGHAM | DAG HEWARD-MILLS","views":26873,"at":"2026-09-10","channel":"Dag Heward-Mills Xtra","official":false},{"id":"-TBtg74G26k","title":"Amplifier votre MINISTÈRE","views":26872,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"kjlalqEgFhk","title":"I USED TO GET RUNNING STOMACH EVERY SATURDAY BEFORE CHURCH | Dag Heward-Mills","views":25455,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"SFZOWDIxlEE","title":"8 RAISONS POUR LESQUELLES UN LEADER AIME LES LIVRES","views":25317,"at":"2017-02-15","channel":"Dag Heward-Mills En Français","official":false},{"id":"UWTS_MHsgRY","title":"LES EFFETS DE L'ONCTION","views":22742,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"ZUoQPzG6kPE","title":"**Dag Heward Mills | Pourquoi l'honneur ouvre la porte aux miracles et à l'onction de guérison**","views":21920,"at":"2026-07-13","channel":"Dag Heward-Mills En Français","official":false},{"id":"EXHhal9d03k","title":"LA LOYAUTÉ DE JÉSUS","views":21740,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"lgRJOF9Eb6k","title":"Praying Like a Bear: When Nobody in Your Family Is Saved | Dag Heward-Mills","views":21295,"at":"2026-09-26","channel":"Witness","official":false},{"id":"Tli6xctA7wI","title":"ALCOHOL IS DEMONS IN SOLUTION | Bishop Dag Heward-Mills #Shorts","views":21012,"at":"2026-11-08","channel":"Rooted in Christ","official":false},{"id":"gcn7Jv2ohX4","title":"IF THE LIE IS HERE THE FATHER MUST BE NEARBY | Dag Heward-Mills #Shorts","views":20612,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"dLkAqQzAEk4","title":"THE MANIFESTATION OF THE UNCTION & THE DEFEAT OF DEMONS | FIRST LOVE BIRMINGHAM | DAG HEWARD-MILLS","views":20071,"at":"2026-09-09","channel":"Dag Heward-Mills Xtra","official":false},{"id":"bNHrR73VgwI","title":"Comment augmenter votre argent | Sermon puissant par Dag Heward-Mills","views":19010,"at":"2024-08-15","channel":"Dag Heward-Mills En Français","official":false},{"id":"rUfbwqYjPew","title":"ONLY SPIRITUAL GIRLS GET MARRIED | Dag Heward-Mills","views":18558,"at":"2026-10-06","channel":"Psalm 23","official":false},{"id":"lSauzpyMQj0","title":"Kenneth Hagin's Real Secret of Success Will Surprise You | Dag Heward-Mills","views":17718,"at":"2026-10-11","channel":"The Prayer Corner","official":false},{"id":"oIeegg1nUSc","title":"The Danger Of Backsliding & How To Escape It| Love First Church | Dag Heward-Mills","views":16558,"at":"2025-08-27","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"MENnq7Uz4Ug","title":"ESLAVEC, BRASIL - ESTÁGIOS DA DESLEALDADE","views":15615,"at":"2018-05-03","channel":"Dag Heward-Mills Português","official":false},{"id":"Z5lF0WCXi58","title":"HE LEFT MEDICINE AND THEY ALL SAID HE WAS WASTING HIS LIFE | Dag Heward-Mills","views":15398,"at":"2026-10-13","channel":"The Lord's Army","official":false},{"id":"UPCakaNp7rQ","title":"THE PROBLEM WITH GOOD PEOPLE | FIRST LOVE LONDON | LOVELY VOICE SERVICE | DAG HEWARD-MILLS | 2026","views":15206,"at":"2026-06-17","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"4r0mRqMqf_M","title":"The Secret to Obedience, Honor, and Long Life (Ephesians 6 Teaching) // Dag Heward-Mills:","views":14694,"at":"2025-09-10","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"o55jjXwUp0s","title":"CONFERÊNCIA  COMO EU FUI UNGIDO  -  Os Níveis da Unção - Parte 1 Dag Heward Mills","views":14544,"at":"2022-11-17","channel":"Dag Heward-Mills Português","official":false},{"id":"QBjd43QqmOE","title":"THE MAN WHO SAID THERE IS NO DEVIL - THEN FOUND OUT | Pastor Chris Oyakhilome","views":14131,"at":"2026-12-03","channel":"Pulse Nation","official":false},{"id":"8x72M4ThoL0","title":"¿Qué significa honrar?| Ministerios El Rey Jesús, Miami | Dag Heward-Mills","views":13759,"at":"2025-06-06","channel":"Dag Heward-Mills en Español","official":false},{"id":"-9BV5oUMUlg","title":"HOW TO DESTROY SATAN COMPLETELY | NEWCASTLE, UK | DAG HEWARD-MILLS | 2026","views":13714,"at":"2026-02-14","channel":"Dag Heward-Mills Xtra","official":false},{"id":"T1nxEuccppo","title":"20 YEARS IN MINISTRY WITH ONLY 20 MEMBERS | Dag Heward-Mills","views":13534,"at":"2026-10-01","channel":"TrendSphere","official":false},{"id":"8cnXzv-mu5o","title":"THE HOLY OIL | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":12561,"at":"2023-09-18","channel":"Psalm 23","official":false},{"id":"bB0LABaBQH0","title":"ESLAVEC, BRASIL -  25 RAZÕES PELAS QUAIS VOCÊ DEVE TER UMA MEGA IGREJA","views":12152,"at":"2018-05-03","channel":"Dag Heward-Mills Português","official":false},{"id":"ZF8Z3mDOzts","title":"RIVERS YOU MUST CROSS | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":12031,"at":"2023-11-29","channel":"Glorious Impartation","official":false},{"id":"hCDCAE0_yzQ","title":"Every Church I Built Was Born in Travailing Prayer | Dag Heward-Mills","views":11378,"at":"2026-10-15","channel":"Quiet Fire","official":false},{"id":"kfmZRxZPmhE","title":"Never Marry Someone Who Gets Hurt Easily — Bishop Dag Heward-Mills","views":11145,"at":"2026-09-21","channel":"Before You Say I Do","official":false},{"id":"WGAFRvRvppg","title":"CHURCH GROWTH IS A SPIRITUAL BATTLE  | ACCRA, GHANA | DAG HEWARD-MILLS","views":11081,"at":"2025-05-06","channel":"Dag Heward-Mills Church Growth Channel","official":false},{"id":"vKtyfJt9l3U","title":"Aqueles que destroem igrejas  - Parte 1","views":10785,"at":"2021-09-12","channel":"Dag Heward-Mills Português","official":false},{"id":"MOt9NqLOxGI","title":"LOVE AND THE PRESENCE OF GOD | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":10642,"at":"2023-11-22","channel":"Glorious Impartation","official":false},{"id":"d6tXzgPlQHE","title":"Love First: The Greatest Commandment Explained! | Love First Church| Dag Heward-Mills","views":10555,"at":"2025-06-19","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"GTH6PY2vBvM","title":"I Was Despised But I Kept Coming Back for 20 Years | Dag Heward-Mills","views":10426,"at":"2026-10-13","channel":"Saint & Stories","official":false},{"id":"LkXCntwn474","title":"Dag Heward-Mills Teaches on the Anointing","views":1725871,"at":"2025-05-02","channel":"Dag Heward-Mills","official":true},{"id":"QBzmRl3nmDc","title":"God Is About to Move!","views":745391,"at":"2025-04-29","channel":"Dag Heward-Mills","official":true},{"id":"_6uLyOhGZIA","title":"How To Wait On God","views":455523,"at":"2021-03-25","channel":"Dag Heward-Mills","official":true},{"id":"Ive5TiaCpT0","title":"Rose of Sharon Song | The Living Waters Singers | HomeComing 2025","views":275597,"at":"2025-11-08","channel":"Dag Heward-Mills","official":true},{"id":"q6bWnhFJIqk","title":"Good Friday Miracle Service with renowned evangelist Dag Heward-Mills #accra #ghana #fyp #Jesus","views":190809,"at":"2024-03-23","channel":"Dag Heward-Mills","official":true},{"id":"ojM9ws2PFCU","title":"Benny Hinn Prophecies over Africa at GTW!","views":167607,"at":"2025-08-06","channel":"Dag Heward-Mills","official":true},{"id":"3R70kvkTAB0","title":"The fastest way you can marry //  Dag Heward-Mills","views":148706,"at":"2024-09-17","channel":"Dag Heward-Mills","official":true},{"id":"vPedeFWiExg","title":"Recieve Resurrection Power!","views":147817,"at":"2025-05-01","channel":"Dag Heward-Mills","official":true},{"id":"9sz9Ux7Ixes","title":"He Was Warned in a Dream but Still Betrayed Jesus","views":141079,"at":"2025-05-16","channel":"Dag Heward-Mills","official":true},{"id":"hPdSEvrONqI","title":"AidaLive - Favourite Child","views":138518,"at":"2019-08-15","channel":"Dag Heward-Mills","official":true},{"id":"oViP2S-0qRs","title":"The Mindset of Church Planters | Mampong, Ghana | Dag Heward-Mills | 2025","views":27402,"at":"2025-08-15","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"21u4_ei0Rbc","title":"WHY IS THIS CHURCH NOT GROWING | MAMPONG, GHANA | DAG HEWARD-MILLS | 2023","views":26058,"at":"2024-02-08","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"Cl6Ok7OWLSQ","title":"The Four Pillars of Self-Education: Day 1, Session 1 with Dag Heward-Mills | Now We Are At War","views":25377,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"UNDe-D60gHM","title":"Y Elements Introduction | Belmopan, Belize | Dag Heward-Mills | 2024","views":24478,"at":"2024-10-26","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"91fAa3-M3q0","title":"SPIRITUAL THINGS THAT LEAD TO RICHES | MAMPONG, GHANA | DAG HEWARD-MILLS | 2017","views":22865,"at":"2024-02-12","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"LD96XmzRCIc","title":"A Church Worker Must Be Serious | Geneva, Switzerland | Dag Heward-Mills | 2026","views":21311,"at":"2026-12-10","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"r5ZDPZL6eh8","title":"The Anointing through the Word of God: Day 1, Session 9 with Benny Hinn | Now We Are At War","views":20605,"at":"2025-08-07","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"_wtOXQFG04k","title":"The Anointing and the Holy Spirit: Day 2, Session 7 with Benny Hinn | Now We Are At War","views":17369,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"eC8BKDF3Wyg","title":"There Is No Salvation in Any Other Name Part 1 | Day 1 | West Bromwich, UK | Dag Heward-Mills | 2026","views":17101,"at":"2026-10-10","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"1tMxtX27KOc","title":"7 Reasons Why Atmosphere Is Important For Christians | Mampong, Ghana| Dag Heward-Mills| 2012","views":15545,"at":"2024-02-09","channel":"Dag Heward-Mills Camps Channel","official":true}];
+window.TOPVIDEOS = [{"id":"RWTxHHJHlqs","title":"Les prophéties de Benny Hinn sur l’Afrique!","views":181813,"at":"2025-11-03","channel":"Dag Heward-Mills En Français","official":false},{"id":"BUf1rAbokOI","title":"What I Discovered When I Started Praying More in the Night | Dag Heward-Mills","views":121563,"at":"2026-10-16","channel":"Quiet Fire","official":false},{"id":"vjG38He38qI","title":"I Don't Have an Office, I Don't Have a Desk - All I Do Is Pray | Dag Heward-Mills","views":69326,"at":"2026-10-03","channel":"Kruptos Channel","official":false},{"id":"x00I2TSPr-I","title":"Dag Heward-Mills : Une seule personne peut transformer (ou détruire) tout votre ministère**","views":60832,"at":"2026-06-30","channel":"Dag Heward-Mills En Français","official":false},{"id":"4mkf5TS9AL4","title":"WHEN MY SON DIED I NOTICED WHO SHOWED UP AND WHO DIDN'T | Dag Heward-Mills","views":57727,"at":"2026-10-13","channel":"Ambassadors for Christ","official":false},{"id":"5paffcdeN8k","title":"A 19 YEAR OLD BECOMES A PASTOR ON THE SPOT | Bishop Dag Heward-Mills","views":51766,"at":"2026-11-14","channel":"Eagles Rising","official":false},{"id":"__AZllvvitw","title":"HIS WIFE SLAPPED A CHURCH MEMBER AND 25 YEARS ENDED IN ONE DAY | Bishop Dag Heward-Mills","views":41799,"at":"2026-11-28","channel":"Faithful Servant","official":false},{"id":"gcq2FrNjP2w","title":"LES DIX LOIS DE LA LOYAUTÉ","views":35831,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"oCVDIN19XiA","title":"I Told My Wife Her Hairstyle Was Wrong and It Changed Everything | Dag Heward-Mills","views":33795,"at":"2026-09-29","channel":"Love, God's Way","official":false},{"id":"vMwKiyIo2oE","title":"24/7 TONGUES OF  FIRE!!!! || PROPHET DAG HEWARD-MILLS","views":33429,"at":"2023-03-17","channel":"Called2Ministry","official":false},{"id":"rpNwU1TKQiw","title":"Soyez un attaquant!","views":30728,"at":"2025-11-05","channel":"Dag Heward-Mills En Français","official":false},{"id":"NKrQyAiQpE0","title":"A PRINTING MISTAKE NAMED OUR CHURCH | Dag Heward-Mills","views":28544,"at":"2026-10-11","channel":"Kingdom Minded","official":false},{"id":"C7BEGTRwwrY","title":"WATCH WHAT THEY SAID BEFORE THEY TURNED ON DAG HEWARD-MILLS | Their Own Words Exposed","views":28415,"at":"2026-10-25","channel":"WorldScope News","official":false},{"id":"nboyY7PaSJM","title":"He Married a Virgin Then Understood Why His Father Strayed | Dag Heward-Mills","views":27881,"at":"2026-10-03","channel":"Before You Say I Do","official":false},{"id":"NZup7mYtpmQ","title":"LET HIM BE AS THE YOUNGER | FIRST LOVE NOTTINGHAM | DAG HEWARD-MILLS","views":27267,"at":"2026-09-11","channel":"Dag Heward-Mills Xtra","official":false},{"id":"n41Ln5aM73U","title":"'The Elijah of Our Time' Was Killed By a Car Days Later | Archbishop Nicholas Duncan-Williams","views":27066,"at":"2026-12-02","channel":"Impact World","official":false},{"id":"2NB7-Ao1H2w","title":"THE PANACEA | PLEASANT SURPRISE CHURCH INTERNATIONAL NOTTINGHAM | DAG HEWARD-MILLS","views":26873,"at":"2026-09-10","channel":"Dag Heward-Mills Xtra","official":false},{"id":"-TBtg74G26k","title":"Amplifier votre MINISTÈRE","views":26872,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"kjlalqEgFhk","title":"I USED TO GET RUNNING STOMACH EVERY SATURDAY BEFORE CHURCH | Dag Heward-Mills","views":25455,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"SFZOWDIxlEE","title":"8 RAISONS POUR LESQUELLES UN LEADER AIME LES LIVRES","views":25317,"at":"2017-02-15","channel":"Dag Heward-Mills En Français","official":false},{"id":"UWTS_MHsgRY","title":"LES EFFETS DE L'ONCTION","views":22742,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"ZUoQPzG6kPE","title":"**Dag Heward Mills | Pourquoi l'honneur ouvre la porte aux miracles et à l'onction de guérison**","views":21920,"at":"2026-07-13","channel":"Dag Heward-Mills En Français","official":false},{"id":"EXHhal9d03k","title":"LA LOYAUTÉ DE JÉSUS","views":21740,"at":"2014-10-06","channel":"Dag Heward-Mills En Français","official":false},{"id":"lgRJOF9Eb6k","title":"Praying Like a Bear: When Nobody in Your Family Is Saved | Dag Heward-Mills","views":21295,"at":"2026-09-26","channel":"Witness","official":false},{"id":"Tli6xctA7wI","title":"ALCOHOL IS DEMONS IN SOLUTION | Bishop Dag Heward-Mills #Shorts","views":21012,"at":"2026-11-08","channel":"Rooted in Christ","official":false},{"id":"gcn7Jv2ohX4","title":"IF THE LIE IS HERE THE FATHER MUST BE NEARBY | Dag Heward-Mills #Shorts","views":20612,"at":"2026-10-01","channel":"Mighty Warriors TV","official":false},{"id":"dLkAqQzAEk4","title":"THE MANIFESTATION OF THE UNCTION & THE DEFEAT OF DEMONS | FIRST LOVE BIRMINGHAM | DAG HEWARD-MILLS","views":20071,"at":"2026-09-09","channel":"Dag Heward-Mills Xtra","official":false},{"id":"bNHrR73VgwI","title":"Comment augmenter votre argent | Sermon puissant par Dag Heward-Mills","views":19010,"at":"2024-08-15","channel":"Dag Heward-Mills En Français","official":false},{"id":"rUfbwqYjPew","title":"ONLY SPIRITUAL GIRLS GET MARRIED | Dag Heward-Mills","views":18558,"at":"2026-10-06","channel":"Psalm 23","official":false},{"id":"lSauzpyMQj0","title":"Kenneth Hagin's Real Secret of Success Will Surprise You | Dag Heward-Mills","views":17718,"at":"2026-10-11","channel":"The Prayer Corner","official":false},{"id":"oIeegg1nUSc","title":"The Danger Of Backsliding & How To Escape It| Love First Church | Dag Heward-Mills","views":16558,"at":"2025-08-27","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"MENnq7Uz4Ug","title":"ESLAVEC, BRASIL - ESTÁGIOS DA DESLEALDADE","views":15615,"at":"2018-05-03","channel":"Dag Heward-Mills Português","official":false},{"id":"Z5lF0WCXi58","title":"HE LEFT MEDICINE AND THEY ALL SAID HE WAS WASTING HIS LIFE | Dag Heward-Mills","views":15398,"at":"2026-10-13","channel":"The Lord's Army","official":false},{"id":"UPCakaNp7rQ","title":"THE PROBLEM WITH GOOD PEOPLE | FIRST LOVE LONDON | LOVELY VOICE SERVICE | DAG HEWARD-MILLS | 2026","views":15206,"at":"2026-06-17","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"4r0mRqMqf_M","title":"The Secret to Obedience, Honor, and Long Life (Ephesians 6 Teaching) // Dag Heward-Mills:","views":14694,"at":"2025-09-10","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"o55jjXwUp0s","title":"CONFERÊNCIA  COMO EU FUI UNGIDO  -  Os Níveis da Unção - Parte 1 Dag Heward Mills","views":14544,"at":"2022-11-17","channel":"Dag Heward-Mills Português","official":false},{"id":"QBjd43QqmOE","title":"THE MAN WHO SAID THERE IS NO DEVIL - THEN FOUND OUT | Pastor Chris Oyakhilome","views":14131,"at":"2026-12-03","channel":"Pulse Nation","official":false},{"id":"8x72M4ThoL0","title":"¿Qué significa honrar?| Ministerios El Rey Jesús, Miami | Dag Heward-Mills","views":13759,"at":"2025-06-06","channel":"Dag Heward-Mills en Español","official":false},{"id":"-9BV5oUMUlg","title":"HOW TO DESTROY SATAN COMPLETELY | NEWCASTLE, UK | DAG HEWARD-MILLS | 2026","views":13714,"at":"2026-02-14","channel":"Dag Heward-Mills Xtra","official":false},{"id":"T1nxEuccppo","title":"20 YEARS IN MINISTRY WITH ONLY 20 MEMBERS | Dag Heward-Mills","views":13534,"at":"2026-10-01","channel":"TrendSphere","official":false},{"id":"8cnXzv-mu5o","title":"THE HOLY OIL | SHEPHERDS' SERVICE | DAG HEWARD-MILLS","views":12561,"at":"2023-09-18","channel":"Psalm 23","official":false},{"id":"bB0LABaBQH0","title":"ESLAVEC, BRASIL -  25 RAZÕES PELAS QUAIS VOCÊ DEVE TER UMA MEGA IGREJA","views":12152,"at":"2018-05-03","channel":"Dag Heward-Mills Português","official":false},{"id":"ZF8Z3mDOzts","title":"RIVERS YOU MUST CROSS | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":12031,"at":"2023-11-29","channel":"Glorious Impartation","official":false},{"id":"hCDCAE0_yzQ","title":"Every Church I Built Was Born in Travailing Prayer | Dag Heward-Mills","views":11378,"at":"2026-10-15","channel":"Quiet Fire","official":false},{"id":"kfmZRxZPmhE","title":"Never Marry Someone Who Gets Hurt Easily — Bishop Dag Heward-Mills","views":11145,"at":"2026-09-21","channel":"Before You Say I Do","official":false},{"id":"WGAFRvRvppg","title":"CHURCH GROWTH IS A SPIRITUAL BATTLE  | ACCRA, GHANA | DAG HEWARD-MILLS","views":11081,"at":"2025-05-06","channel":"Dag Heward-Mills Church Growth Channel","official":false},{"id":"vKtyfJt9l3U","title":"Aqueles que destroem igrejas  - Parte 1","views":10785,"at":"2021-09-12","channel":"Dag Heward-Mills Português","official":false},{"id":"MOt9NqLOxGI","title":"LOVE AND THE PRESENCE OF GOD | IMPARTATION SERVICES | DAG HEWARD-MILLS","views":10642,"at":"2023-11-22","channel":"Glorious Impartation","official":false},{"id":"d6tXzgPlQHE","title":"Love First: The Greatest Commandment Explained! | Love First Church| Dag Heward-Mills","views":10555,"at":"2025-06-19","channel":"Dag Heward-Mills Church Channel","official":false},{"id":"GTH6PY2vBvM","title":"I Was Despised But I Kept Coming Back for 20 Years | Dag Heward-Mills","views":10426,"at":"2026-10-13","channel":"Saint & Stories","official":false},{"id":"LkXCntwn474","title":"Dag Heward-Mills Teaches on the Anointing","views":1725871,"at":"2025-05-02","channel":"Dag Heward-Mills","official":true},{"id":"QBzmRl3nmDc","title":"God Is About to Move!","views":745391,"at":"2025-04-29","channel":"Dag Heward-Mills","official":true},{"id":"_6uLyOhGZIA","title":"How To Wait On God","views":455523,"at":"2021-03-25","channel":"Dag Heward-Mills","official":true},{"id":"Ive5TiaCpT0","title":"Rose of Sharon Song | The Living Waters Singers | HomeComing 2025","views":275597,"at":"2025-11-08","channel":"Dag Heward-Mills","official":true},{"id":"q6bWnhFJIqk","title":"Good Friday Miracle Service with renowned evangelist Dag Heward-Mills #accra #ghana #fyp #Jesus","views":190809,"at":"2024-03-23","channel":"Dag Heward-Mills","official":true},{"id":"ojM9ws2PFCU","title":"Benny Hinn Prophecies over Africa at GTW!","views":167607,"at":"2025-08-06","channel":"Dag Heward-Mills","official":true},{"id":"3R70kvkTAB0","title":"The fastest way you can marry //  Dag Heward-Mills","views":148706,"at":"2024-09-17","channel":"Dag Heward-Mills","official":true},{"id":"vPedeFWiExg","title":"Recieve Resurrection Power!","views":147817,"at":"2025-05-01","channel":"Dag Heward-Mills","official":true},{"id":"9sz9Ux7Ixes","title":"He Was Warned in a Dream but Still Betrayed Jesus","views":141079,"at":"2025-05-16","channel":"Dag Heward-Mills","official":true},{"id":"hPdSEvrONqI","title":"AidaLive - Favourite Child","views":138518,"at":"2019-08-15","channel":"Dag Heward-Mills","official":true},{"id":"oViP2S-0qRs","title":"The Mindset of Church Planters | Mampong, Ghana | Dag Heward-Mills | 2025","views":27402,"at":"2025-08-15","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"21u4_ei0Rbc","title":"WHY IS THIS CHURCH NOT GROWING | MAMPONG, GHANA | DAG HEWARD-MILLS | 2023","views":26058,"at":"2024-02-08","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"Cl6Ok7OWLSQ","title":"The Four Pillars of Self-Education: Day 1, Session 1 with Dag Heward-Mills | Now We Are At War","views":25377,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"UNDe-D60gHM","title":"Y Elements Introduction | Belmopan, Belize | Dag Heward-Mills | 2024","views":24478,"at":"2024-10-26","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"91fAa3-M3q0","title":"SPIRITUAL THINGS THAT LEAD TO RICHES | MAMPONG, GHANA | DAG HEWARD-MILLS | 2017","views":22865,"at":"2024-02-12","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"LD96XmzRCIc","title":"A Church Worker Must Be Serious | Geneva, Switzerland | Dag Heward-Mills | 2026","views":21311,"at":"2026-12-10","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"r5ZDPZL6eh8","title":"The Anointing through the Word of God: Day 1, Session 9 with Benny Hinn | Now We Are At War","views":20605,"at":"2025-08-07","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"_wtOXQFG04k","title":"The Anointing and the Holy Spirit: Day 2, Session 7 with Benny Hinn | Now We Are At War","views":17369,"at":"2025-08-08","channel":"Dag Heward-Mills Conference (GTWC) Channel","official":true},{"id":"eC8BKDF3Wyg","title":"There Is No Salvation in Any Other Name Part 1 | Day 1 | West Bromwich, UK | Dag Heward-Mills | 2026","views":17101,"at":"2026-10-10","channel":"Dag Heward-Mills Camps Channel","official":true},{"id":"1tMxtX27KOc","title":"7 Reasons Why Atmosphere Is Important For Christians | Mampong, Ghana| Dag Heward-Mills| 2012","views":15545,"at":"2024-02-09","channel":"Dag Heward-Mills Camps Channel","official":true}];
 window.MONETIZED = {"checked":"2026-12-23T07:18:13.604100+00:00","ids":["UCmpJUHS40NNiHGCV_K7ya-A","UCkzOt9a_U5VnikkQ0lcmN9w","UChldDpbRRb5tSvmS7S1oNMw","UCptt7A7_dtkFvYzDNFnufvQ","UCx0MhYkyJZ-bElQhu1Z43qQ","UCvUCYkSiLBDvk6mN9T0jKBg","UCEgHX6qqtRJVJJ7b3hhQkXg","UC4kZIrxs5mEBIfSkdz3cUXg","UCKzD1RcWFLKLqJCUXYryztQ","UC9EMXFQuoOosiQdylFxG0Zw","UCZOePeQWUz8itr3a2YE3gXA","UCu_jf5ESKrqDfnxCnLlqAfw","UCPPvWFJ-LSyUhxSJN8v8-yA","UC8vlcurnavd6nHAq8Dws4lA","UC4yLnebcaIINeMUhhkfYntw","UCgogmelivB6Q-jPqNxr4zMQ","UCYYQSrD0b_1jtYN649pJOUQ","UCPX9bmZp9xCtGrOq1X_ybOA","UC0xnZ38a1-Aw8MdJmFK8lXg","UCQ2o9jf_qLY7cGWN2edzAbg","UCzm8gUnon7rqPhwuXs0C7tg","UCVzCxR3llvWZ_CMwI9m4KsQ"]};
-window.OFFICE = [{"name":"Lincoln","channels":[{"id":"UCrbjaxAVgr7MDsS75KnDBfg","name":"FLOW Moments","url":"https://www.youtube.com/@flowhqmoments","icon":"https://yt3.googleusercontent.com/ytc/AIdro_nwfT50htsthWKbQG8XZyTVXCJKIY_cr3d_ec0f87HyoTEKTHQKJHAeBtG6dhmYybmTcg=s176-c-k-c0x00ffffff-no-rj","videos":3,"views":33,"subs":5,"week":0,"added":457,"person":"Lincoln"},{"id":"UCQR9kCSgxwXuTYuyYxYGdPQ","name":"FLOW Room","url":"https://www.youtube.com/@flowroomtv","icon":"https://yt3.googleusercontent.com/ytc/AIdro_lglEVmFFvJcGTthjC40ZSDKFEIq_FMcZCu6WFK9q2d4jH4JFUcHxRkgfTb41TbZjELqg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":83,"subs":4,"week":0,"added":458,"person":"Lincoln"},{"id":"UCIYjjKOEiVBAAY7p7AqHq9Q","name":"FLOW Awake","url":"https://www.youtube.com/@flowawake","icon":"https://yt3.googleusercontent.com/mLBrsEvzCc2cKsgba-fe2EGqpzn08T31KAWB0bzZJA2xipAX01URv6n9awn41uQbnreo_Tc2YQ=s176-c-k-c0x00ffffff-no-rj","videos":0,"views":0,"subs":0,"week":0,"added":459,"person":"Lincoln"},{"id":"UCThRgsRMaQStgDXK6mwExcA","name":"FLOW Supernatural","url":"https://www.youtube.com/@flowsupernatural","icon":"https://yt3.googleusercontent.com/5UAsLknaoPmZibfOoRmaX6EFulVIXvd4zGNsZqs_p0hOu0iOnCXVMpUJQhv1QveF3w0cjjEphg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":46,"subs":25,"week":0,"added":460,"person":"Lincoln"}]},{"name":"Natalie","channels":[{"id":"UCXvEWtSvqwwf9-BQiT0c5qA","name":"Parchment House","url":"https://www.youtube.com/@ParchmentHouse","icon":"https://yt3.googleusercontent.com/1k3m1GGfkVW4FraZd2asxeWFCLnbbIoNPAvJ10nfrf-GHqhmOtlsNw7vdNE6UBnK5fcONsMM=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":0,"week":0,"added":461,"person":"Natalie"},{"id":"UC58R1dVGS-u482W2CNKAoug","name":"Pages in Motion","url":"https://www.youtube.com/@PagesinMotion-r1p","icon":"https://yt3.googleusercontent.com/WnKfeJ9YHu7LnWWCvt3v8tgs15m88vojMwHAMuhe6yZaOVtOEjBDi-g1xgeq7Y1vy8PwfwQqceU=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":1,"week":0,"added":462,"person":"Natalie"},{"id":"UC3TItDHvoWlvHggANgeBC9w","name":"Audiobooks: Prayer","sheet":"Audiobooks – Prayer","url":"https://www.youtube.com/@AudiobooksPrayer","icon":"https://yt3.googleusercontent.com/sdUyxkd7eMoq-_UGegbFquD6sGGZ_P-qFETorZZTiU_2uzfOPj68IgPQVWJn9ceUHwL1ESM5XA=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":1,"week":0,"added":463,"person":"Natalie"},{"id":"UCRyMyDzIrvzyjxgloVVxqog","name":"Audiobooks: Finances","sheet":"Audiobooks – Finances","url":"https://www.youtube.com/@AudiobooksFinances","icon":"https://yt3.googleusercontent.com/z82Pfnq6jWA_hVPNrPbCZRukxi9EW8YnFRepWZXGr3Fkd4zUN_-hI9KdCDuaWddsbIwSkd4l8w=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":464,"person":"Natalie"},{"id":"UCn7sSFBM-x8WSv6iXgppNwg","name":"Audiobooks: The Secrets","sheet":"Audiobooks – The Secrets","url":"https://www.youtube.com/@AudiobooksTheSecrets","icon":"https://yt3.googleusercontent.com/6eody0KmS9mhMgydItyk2_ZkntfNpjq0FAutlP83hiqBdtZBC8_XC58hV6FFJcefYYD4aFUzc18=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":465,"person":"Natalie"},{"id":"UC9ebhjnUqhceFkw0HQtGGkw","name":"Audiobooks: Leadership","sheet":"Audiobooks – Leadership","url":"https://www.youtube.com/@AudiobooksLeadership","icon":"https://yt3.googleusercontent.com/2lgI9HzMq4RhbrCdbuv6JrZMQrxOisr8sj2JPJvqY1Cv17VyfhWkOZo4kkZQZ-O8zxBmQTAf6w=s176-c-k-c0x00ffffff-no-rj","videos":10,"views":14,"subs":2,"week":9,"added":466,"person":"Natalie"},{"id":"UCVGACMqVHC6UM_FNN4HaG6w","name":"Audiobooks: The Call of God","sheet":"Audiobooks – The Call of God","url":"https://www.youtube.com/@AudiobooksTheCallofGod","icon":"https://yt3.googleusercontent.com/h4otQrW8Ok-0lCXpfsjR0lbBggFgYVgA99zLxxIXyDPskhRY8kMaH6W3pJ-bPn7RMG6eqOKI=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":467,"person":"Natalie"},{"id":"UC7c9B5rG1i-rlBeGt4O6TEg","name":"Ecclesia Today","url":"https://www.youtube.com/@EcclesiaToday-x3w","icon":"https://yt3.googleusercontent.com/qzIqJLgw_9K68cjpwC5qIDYrCCIetAfsrsn02ACtRhKliVG23ESDOXY8oHDu8nRiMmjbGaj8tQ=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":4,"subs":0,"week":0,"added":468,"person":"Natalie"},{"id":"UCFSxEmDPvZ8D4e6ufvqQ5uQ","name":"Little Followers","url":"https://www.youtube.com/@LittleFollowers-d3o","icon":"https://yt3.googleusercontent.com/ZoAHLaLa5HEhXL8Me89XcYNNcRACvLfMWmKpd-Iit20cihC83frHi-P7IhNqlQ_mj25wXOsO0g=s176-c-k-c0x00ffffff-no-rj","videos":2,"views":3,"subs":1,"week":0,"added":469,"person":"Natalie"},{"id":"UCzvFTV8hGpuD4fGNiXnG2hw","name":"BeStillMoments","sheet":"Be Still Moments","url":"https://www.youtube.com/@BeStillMoments-w3k","icon":"https://yt3.googleusercontent.com/DjU3E3MYdeoIeIBM-57FcqgX-bmzXNS0UdJBQsvOSGqeQMAy63pP2DIdFvIneNBoWexZhXmS=s176-c-k-c0x00ffffff-no-rj","videos":7,"views":0,"subs":2,"week":4,"added":470,"person":"Natalie"},"Kingdom Dispatch","Selah Radio","The Poimano Collection","Audiobooks – Strong Christian","Global Faith Report","Gospel Beat News","Virtuous in Ministry","Generals of the Gospel","Faith Milestones","Nations & Faith","Faithful Pens"]}];
+window.OFFICE = [{"name":"Lincoln","channels":[{"id":"UCrbjaxAVgr7MDsS75KnDBfg","name":"FLOW Moments","url":"https://www.youtube.com/@flowhqmoments","icon":"https://yt3.googleusercontent.com/ytc/AIdro_nwfT50htsthWKbQG8XZyTVXCJKIY_cr3d_ec0f87HyoTEKTHQKJHAeBtG6dhmYybmTcg=s176-c-k-c0x00ffffff-no-rj","videos":3,"views":33,"subs":5,"week":0,"added":454,"person":"Lincoln"},{"id":"UCQR9kCSgxwXuTYuyYxYGdPQ","name":"FLOW Room","url":"https://www.youtube.com/@flowroomtv","icon":"https://yt3.googleusercontent.com/ytc/AIdro_lglEVmFFvJcGTthjC40ZSDKFEIq_FMcZCu6WFK9q2d4jH4JFUcHxRkgfTb41TbZjELqg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":83,"subs":4,"week":0,"added":455,"person":"Lincoln"},{"id":"UCIYjjKOEiVBAAY7p7AqHq9Q","name":"FLOW Awake","url":"https://www.youtube.com/@flowawake","icon":"https://yt3.googleusercontent.com/mLBrsEvzCc2cKsgba-fe2EGqpzn08T31KAWB0bzZJA2xipAX01URv6n9awn41uQbnreo_Tc2YQ=s176-c-k-c0x00ffffff-no-rj","videos":0,"views":0,"subs":0,"week":0,"added":456,"person":"Lincoln"},{"id":"UCThRgsRMaQStgDXK6mwExcA","name":"FLOW Supernatural","url":"https://www.youtube.com/@flowsupernatural","icon":"https://yt3.googleusercontent.com/5UAsLknaoPmZibfOoRmaX6EFulVIXvd4zGNsZqs_p0hOu0iOnCXVMpUJQhv1QveF3w0cjjEphg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":46,"subs":25,"week":0,"added":457,"person":"Lincoln"}]},{"name":"Natalie","channels":[{"id":"UCXvEWtSvqwwf9-BQiT0c5qA","name":"Parchment House","url":"https://www.youtube.com/@ParchmentHouse","icon":"https://yt3.googleusercontent.com/1k3m1GGfkVW4FraZd2asxeWFCLnbbIoNPAvJ10nfrf-GHqhmOtlsNw7vdNE6UBnK5fcONsMM=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":0,"week":0,"added":458,"person":"Natalie"},{"id":"UC58R1dVGS-u482W2CNKAoug","name":"Pages in Motion","url":"https://www.youtube.com/@PagesinMotion-r1p","icon":"https://yt3.googleusercontent.com/WnKfeJ9YHu7LnWWCvt3v8tgs15m88vojMwHAMuhe6yZaOVtOEjBDi-g1xgeq7Y1vy8PwfwQqceU=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":1,"week":0,"added":459,"person":"Natalie"},{"id":"UC3TItDHvoWlvHggANgeBC9w","name":"Audiobooks: Prayer","sheet":"Audiobooks – Prayer","url":"https://www.youtube.com/@AudiobooksPrayer","icon":"https://yt3.googleusercontent.com/sdUyxkd7eMoq-_UGegbFquD6sGGZ_P-qFETorZZTiU_2uzfOPj68IgPQVWJn9ceUHwL1ESM5XA=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":1,"week":0,"added":460,"person":"Natalie"},{"id":"UCRyMyDzIrvzyjxgloVVxqog","name":"Audiobooks: Finances","sheet":"Audiobooks – Finances","url":"https://www.youtube.com/@AudiobooksFinances","icon":"https://yt3.googleusercontent.com/z82Pfnq6jWA_hVPNrPbCZRukxi9EW8YnFRepWZXGr3Fkd4zUN_-hI9KdCDuaWddsbIwSkd4l8w=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":461,"person":"Natalie"},{"id":"UCn7sSFBM-x8WSv6iXgppNwg","name":"Audiobooks: The Secrets","sheet":"Audiobooks – The Secrets","url":"https://www.youtube.com/@AudiobooksTheSecrets","icon":"https://yt3.googleusercontent.com/6eody0KmS9mhMgydItyk2_ZkntfNpjq0FAutlP83hiqBdtZBC8_XC58hV6FFJcefYYD4aFUzc18=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":462,"person":"Natalie"},{"id":"UC9ebhjnUqhceFkw0HQtGGkw","name":"Audiobooks: Leadership","sheet":"Audiobooks – Leadership","url":"https://www.youtube.com/@AudiobooksLeadership","icon":"https://yt3.googleusercontent.com/2lgI9HzMq4RhbrCdbuv6JrZMQrxOisr8sj2JPJvqY1Cv17VyfhWkOZo4kkZQZ-O8zxBmQTAf6w=s176-c-k-c0x00ffffff-no-rj","videos":10,"views":14,"subs":2,"week":9,"added":463,"person":"Natalie"},{"id":"UCVGACMqVHC6UM_FNN4HaG6w","name":"Audiobooks: The Call of God","sheet":"Audiobooks – The Call of God","url":"https://www.youtube.com/@AudiobooksTheCallofGod","icon":"https://yt3.googleusercontent.com/h4otQrW8Ok-0lCXpfsjR0lbBggFgYVgA99zLxxIXyDPskhRY8kMaH6W3pJ-bPn7RMG6eqOKI=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":464,"person":"Natalie"},{"id":"UC7c9B5rG1i-rlBeGt4O6TEg","name":"Ecclesia Today","url":"https://www.youtube.com/@EcclesiaToday-x3w","icon":"https://yt3.googleusercontent.com/qzIqJLgw_9K68cjpwC5qIDYrCCIetAfsrsn02ACtRhKliVG23ESDOXY8oHDu8nRiMmjbGaj8tQ=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":4,"subs":0,"week":0,"added":465,"person":"Natalie"},{"id":"UCFSxEmDPvZ8D4e6ufvqQ5uQ","name":"Little Followers","url":"https://www.youtube.com/@LittleFollowers-d3o","icon":"https://yt3.googleusercontent.com/ZoAHLaLa5HEhXL8Me89XcYNNcRACvLfMWmKpd-Iit20cihC83frHi-P7IhNqlQ_mj25wXOsO0g=s176-c-k-c0x00ffffff-no-rj","videos":2,"views":3,"subs":1,"week":0,"added":466,"person":"Natalie"},{"id":"UCzvFTV8hGpuD4fGNiXnG2hw","name":"BeStillMoments","sheet":"Be Still Moments","url":"https://www.youtube.com/@BeStillMoments-w3k","icon":"https://yt3.googleusercontent.com/DjU3E3MYdeoIeIBM-57FcqgX-bmzXNS0UdJBQsvOSGqeQMAy63pP2DIdFvIneNBoWexZhXmS=s176-c-k-c0x00ffffff-no-rj","videos":7,"views":0,"subs":2,"week":4,"added":467,"person":"Natalie"},"Kingdom Dispatch","Selah Radio","The Poimano Collection","Audiobooks – Strong Christian","Global Faith Report","Gospel Beat News","Virtuous in Ministry","Generals of the Gospel","Faith Milestones","Nations & Faith","Faithful Pens"]}];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-23T15:14:47.217Z";
+window.UPDATED = "2026-12-23T16:05:18.318Z";
 window.LOG_UPDATED = "2026-12-21 12:41 Accra";
 window.CHANNELS = [
  {
@@ -105,7 +105,7 @@ window.CHANNELS = [
   "videos": 104,
   "views": 22081,
   "subs": 1160,
-  "week": 13,
+  "week": 15,
   "added": 2,
   "scheduled": [
    "29 Sep 18:40",
@@ -201,7 +201,7 @@ window.CHANNELS = [
   "videos": 100,
   "views": 14691,
   "subs": 1280,
-  "week": 14,
+  "week": 15,
   "added": 4,
   "scheduled": [
    "28 Sep 18:50",
@@ -230,7 +230,7 @@ window.CHANNELS = [
   "videos": 44,
   "views": 3856,
   "subs": 11,
-  "week": 5,
+  "week": 4,
   "added": 5,
   "scheduled": [
    "29 Sep 17:40",
@@ -331,7 +331,7 @@ window.CHANNELS = [
   "videos": 131,
   "views": 140491,
   "subs": 7770,
-  "week": 14,
+  "week": 15,
   "added": 8,
   "scheduled": [
    "29 Sep 17:30",
@@ -378,7 +378,7 @@ window.CHANNELS = [
   "videos": 43,
   "views": 7421,
   "subs": 14,
-  "week": 8,
+  "week": 7,
   "added": 9,
   "scheduled": [
    "29 Sep 17:10",
@@ -522,7 +522,7 @@ window.CHANNELS = [
   "videos": 83,
   "views": 41330,
   "subs": 70,
-  "week": 5,
+  "week": 4,
   "added": 13,
   "scheduled": [
    "28 Sep 18:40",
@@ -645,7 +645,7 @@ window.CHANNELS = [
   "name": "Kruptos Channel",
   "url": "https://www.youtube.com/@KruptosChannel",
   "icon": "https://yt3.googleusercontent.com/28373B4-DNYrliXf1qYbVWlYwxvAUyS0Qs3Nkd8OanDLrO7jntP1zXSexM_womm5R74ibkBX=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 37,
+  "videos": 38,
   "views": 73829,
   "subs": 324,
   "week": 6,
@@ -675,7 +675,7 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@LetItFlow1",
   "icon": "https://yt3.googleusercontent.com/-C9YJlVgRKGyqIQzBM7tH9n_IGI2Bz-ptzMu2su6XcAscYHazvNSt82Mf2lSnKzUDAbU2bzrB8U=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 134,
+  "videos": 136,
   "views": 12057,
   "subs": 2880,
   "week": 33,
@@ -715,7 +715,7 @@ window.CHANNELS = [
   "videos": 42,
   "views": 41389,
   "subs": 96,
-  "week": 8,
+  "week": 9,
   "added": 18,
   "scheduled": [
    "29 Sep 18:05",
@@ -750,7 +750,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 299,
   "subs": 1,
-  "week": 11,
+  "week": 12,
   "added": 19,
   "scheduled": [
    "29 Sep 17:55, Short 29 Sep 12:55",
@@ -800,10 +800,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@NotANoviceGh",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_mvRD3li-d41yRn_E5Os_4vOsBVZjneUdJDuG7vaq5mQf2ukH8_J5e7d4ICjs5ajyz-7g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 16,
+  "videos": 17,
   "views": 197,
   "subs": 3,
-  "week": 3,
+  "week": 4,
   "added": 21,
   "scheduled": [
    "28 Sep 18:10",
@@ -826,7 +826,7 @@ window.CHANNELS = [
   "videos": 42,
   "views": 6542,
   "subs": 16,
-  "week": 14,
+  "week": 15,
   "added": 22,
   "scheduled": [
    "29 Sep 17:30",
@@ -863,7 +863,7 @@ window.CHANNELS = [
   "videos": 69,
   "views": 57165,
   "subs": 1510,
-  "week": 14,
+  "week": 15,
   "added": 23,
   "scheduled": [
    "29 Sep 18:40",
@@ -887,7 +887,7 @@ window.CHANNELS = [
   "videos": 48,
   "views": 31882,
   "subs": 78,
-  "week": 6,
+  "week": 5,
   "added": 24,
   "scheduled": [
    "29 Sep 17:30",
@@ -950,7 +950,7 @@ window.CHANNELS = [
   "name": "Quiet Fire",
   "url": "https://www.youtube.com/@QuietFire123",
   "icon": "https://yt3.googleusercontent.com/UEY4h7FhF9dz5XZswQJ9lX4HNhFWDKcd5iSmUVg93IZUFHeqlFTExR0zn2rwZNkQOXI1CgFe=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 65,
+  "videos": 66,
   "views": 137824,
   "subs": 611,
   "week": 43,
@@ -1028,7 +1028,7 @@ window.CHANNELS = [
   "videos": 51,
   "views": 3315,
   "subs": 5,
-  "week": 11,
+  "week": 12,
   "added": 28,
   "scheduled": [
    "29 Sep 18:25",
@@ -1072,7 +1072,7 @@ window.CHANNELS = [
   "videos": 40,
   "views": 7658,
   "subs": 31,
-  "week": 6,
+  "week": 5,
   "added": 29,
   "scheduled": [
    "29 Sep 17:30",
@@ -1188,10 +1188,10 @@ window.CHANNELS = [
   "name": "The Overcomers Channel",
   "url": "https://www.youtube.com/@TheOvercomersChannel1",
   "icon": "https://yt3.googleusercontent.com/VJwH9LxOJYcG9rmDDm4E1kGzhiEwv7lCk0t8nGZdt4eZ5EbMkM24EY7sZImiGWUomzhV9_L-Tg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 76,
+  "videos": 77,
   "views": 15197,
   "subs": 1160,
-  "week": 14,
+  "week": 15,
   "added": 32,
   "scheduled": [
    "28 Sep 17:40",
@@ -1334,7 +1334,7 @@ window.CHANNELS = [
   "videos": 35,
   "views": 5177,
   "subs": 36,
-  "week": 11,
+  "week": 10,
   "added": 36,
   "scheduled": [
    "29 Sep 17:30",
@@ -1441,7 +1441,7 @@ window.CHANNELS = [
   "videos": 41,
   "views": 5556,
   "subs": 18,
-  "week": 7,
+  "week": 6,
   "added": 39,
   "scheduled": [
    "29 Sep 17:35",
@@ -1556,7 +1556,7 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kmZYzKVWQjJAUlnH7IlLfloqTLqWwElYOqabfpVNV6I-jDwgTR-fRhzJ0ofbX0v5rhbA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 31,
+  "videos": 32,
   "views": 2937,
   "subs": 7,
   "week": 13,
@@ -1591,7 +1591,7 @@ window.CHANNELS = [
   "videos": 37,
   "views": 24671,
   "subs": 98,
-  "week": 11,
+  "week": 12,
   "added": 43,
   "scheduled": [
    "29 Sep 18:10, Short 29 Sep 12:10",
@@ -1623,7 +1623,7 @@ window.CHANNELS = [
   "videos": 106,
   "views": 7614,
   "subs": 1070,
-  "week": 14,
+  "week": 15,
   "added": 44,
   "scheduled": [
    "28 Sep 18:05",
@@ -1705,10 +1705,10 @@ window.CHANNELS = [
   "name": "A Voice in the Crowd",
   "url": "https://www.youtube.com/@AVoiceintheCrowd123",
   "icon": "https://yt3.googleusercontent.com/RrYvQowtgUjgK0UdED9HbUJzyyzRTxnE9ZjQ55K0tCvIr7Ii9t9ioNb6uX4uHAlQYaWaVRe7Tw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 42,
+  "videos": 43,
   "views": 12162,
   "subs": 45,
-  "week": 9,
+  "week": 10,
   "added": 46,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -1821,7 +1821,7 @@ window.CHANNELS = [
   "videos": 30,
   "views": 2395,
   "subs": 6,
-  "week": 8,
+  "week": 9,
   "added": 49,
   "scheduled": [
    "29 Sep 17:45, Short 29 Sep 12:45",
@@ -1923,10 +1923,10 @@ window.CHANNELS = [
   "name": "Before You Say I Do",
   "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
   "icon": "https://yt3.googleusercontent.com/zoWi0SrTBWqDGBL6mi0OVrMaANIreP3KmjpJB8QT6tVNs7nTbDZwhXcfO_DrMLw9PkRVOCmqrA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 31,
+  "videos": 34,
   "views": 44276,
   "subs": 221,
-  "week": 8,
+  "week": 10,
   "added": 52,
   "scheduled": [
    "29 Sep 18:05, Short 29 Sep 12:05",
@@ -1942,7 +1942,8 @@ window.CHANNELS = [
    "29 Dec 15:30, Short 29 Dec 18:30",
    "Short 13 Oct 12:05",
    "21 Dec 15:30, Short 21 Dec 18:30",
-   "22 Dec 15:30, Short 22 Dec 18:30"
+   "22 Dec 15:30, Short 22 Dec 18:30",
+   "23 Dec 15:30, Short 23 Dec 18:30"
   ],
   "created": "2026-09-19"
  },
@@ -1954,7 +1955,7 @@ window.CHANNELS = [
   "videos": 61,
   "views": 4789,
   "subs": 12,
-  "week": 6,
+  "week": 5,
   "added": 53,
   "scheduled": [
    "28 Sep 17:45, Short 28 Sep 12:45",
@@ -2003,7 +2004,7 @@ window.CHANNELS = [
   "videos": 22,
   "views": 2154,
   "subs": 11,
-  "week": 1,
+  "week": 0,
   "added": 54,
   "scheduled": [
    "29 Sep 17:30, Short 29 Sep 12:30",
@@ -2311,10 +2312,10 @@ window.CHANNELS = [
   "name": "Faith After Midnight",
   "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
   "icon": "https://yt3.googleusercontent.com/b3SJaq8l-56mgVGU8gpTh1aGR8Fxf_jjiyDtloelVdt4hRKK36xGuLxsBQ-bNCee7BhfQdxIMA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 30,
+  "videos": 34,
   "views": 1588,
   "subs": 6,
-  "week": 14,
+  "week": 15,
   "added": 61,
   "scheduled": [
    "29 Sep 18:20, Short 29 Sep 12:20",
@@ -2330,7 +2331,8 @@ window.CHANNELS = [
    "19 Dec 12:35, Short 19 Dec 12:35",
    "Short 13 Oct 12:20",
    "21 Dec 14:30, Short 21 Dec 17:30",
-   "22 Dec 14:30, Short 22 Dec 17:30"
+   "22 Dec 14:30, Short 22 Dec 17:30",
+   "23 Dec 14:30, Short 23 Dec 17:30"
   ],
   "created": "2026-09-19"
  },
@@ -2446,10 +2448,10 @@ window.CHANNELS = [
   "name": "Found in the Message",
   "url": "https://www.youtube.com/@FoundintheMessage",
   "icon": "https://yt3.googleusercontent.com/_XaLTwhe216cESZf6S2l2omn7_u7eEBnaZS0QusJMSRpOzDERkehkpuyIJVtjbHSOPMVPTeU0YA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 40,
+  "videos": 42,
   "views": 5222,
   "subs": 10,
-  "week": 14,
+  "week": 15,
   "added": 65,
   "scheduled": [
    "29 Sep 17:05, Short 29 Sep 12:05",
@@ -2483,10 +2485,10 @@ window.CHANNELS = [
   "name": "From the Back Row",
   "url": "https://www.youtube.com/@FrmtheBackRow-0",
   "icon": "https://yt3.googleusercontent.com/AvKW_ygxfIHRP3O5LTZ5hWdopfrORWsd4NPrQWulw6LD3aJoAYLbRmeTfmy9HEpjm4ZW-Tzr=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 20,
+  "videos": 23,
   "views": 1301,
   "subs": 1,
-  "week": 4,
+  "week": 7,
   "added": 66,
   "scheduled": [
    "29 Sep 17:25",
@@ -2508,10 +2510,10 @@ window.CHANNELS = [
   "name": "Fruit of the Spirit TV",
   "url": "https://www.youtube.com/@FruitoftheSpiritTV-s1y",
   "icon": "https://yt3.googleusercontent.com/qHziwxPZ229RisOcqO5gmmu0mCVUG4JnCbpmPLZFyS72IgizrwPqy2t9iJ81njafz3rjBpFN=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 40,
+  "videos": 41,
   "views": 5870,
   "subs": 17,
-  "week": 4,
+  "week": 5,
   "added": 67,
   "scheduled": [
    "5 Nov 16:20, Short 5 Nov 16:21",
@@ -2544,10 +2546,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@GatesofPraise-f7i",
   "icon": "https://yt3.googleusercontent.com/t1UZIDJaucbiJEdeLHRHhrE_aBVlfwQncfLur16SVY_YXAcqpClh7OKQZpafs4i8Zn9i849J4Q=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 7,
+  "videos": 8,
   "views": 135,
   "subs": 1,
-  "week": 1,
+  "week": 2,
   "added": 68,
   "scheduled": [
    "29 Sep 18:40, Short 29 Sep 12:40",
@@ -2667,10 +2669,10 @@ window.CHANNELS = [
   "name": "Happy Marriage",
   "url": "https://www.youtube.com/@HappyMarriage-n7j",
   "icon": "https://yt3.googleusercontent.com/xREggn-UB9MmhOhILakPKO3M8ljFtwWk34IupPjBQquopUtEFQC5i_v_MyEvxVe68lzeITN6lm8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 18,
+  "videos": 19,
   "views": 1473,
   "subs": 11,
-  "week": 1,
+  "week": 2,
   "added": 72,
   "scheduled": [
    "29 Sep 18:00, Short 29 Sep 12:00",
@@ -2928,7 +2930,7 @@ window.CHANNELS = [
   "videos": 74,
   "views": 12645,
   "subs": 41,
-  "week": 6,
+  "week": 5,
   "added": 79,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -2985,7 +2987,7 @@ window.CHANNELS = [
   "videos": 58,
   "views": 5418,
   "subs": 18,
-  "week": 11,
+  "week": 13,
   "added": 80,
   "scheduled": [
    "29 Sep 18:25, Short 29 Sep 12:25",
@@ -3030,10 +3032,10 @@ window.CHANNELS = [
   "name": "Letters to the Church",
   "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
   "icon": "https://yt3.googleusercontent.com/YaEM0naNLrflUBrolQF7XJGm45unVgXqAsHP4GmtW_HQ2DalMWk_lzdxgwopKr1RL4cNODDOZ8E=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 34,
+  "videos": 36,
   "views": 3709,
   "subs": 8,
-  "week": 2,
+  "week": 4,
   "added": 81,
   "scheduled": [
    "29 Sep 17:35, Short 29 Sep 12:35",
@@ -3064,7 +3066,7 @@ window.CHANNELS = [
   "videos": 30,
   "views": 1988,
   "subs": 9,
-  "week": 4,
+  "week": 5,
   "added": 82,
   "scheduled": [
    "31 Oct 07:25, Short 31 Oct 07:32",
@@ -3090,10 +3092,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@LivingWatersTV-z5l",
   "icon": "https://yt3.googleusercontent.com/NAoMuUlXcZFkN-ery-nWCJQ0-IAQGhFFbjTMlAYXPfCc71mI9wJUk10U0EpY5Ri3wesVKBbGgA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 6,
+  "videos": 8,
   "views": 81,
   "subs": 0,
-  "week": 1,
+  "week": 3,
   "added": 83,
   "scheduled": [
    "29 Sep 17:25, Short 29 Sep 12:25",
@@ -3159,7 +3161,7 @@ window.CHANNELS = [
   "videos": 37,
   "views": 62171,
   "subs": 189,
-  "week": 3,
+  "week": 2,
   "added": 85,
   "scheduled": [
    "30 Oct 17:20",
@@ -3194,10 +3196,10 @@ window.CHANNELS = [
   "name": "Model Marriage",
   "url": "https://www.youtube.com/@ModelMarriage-k2k",
   "icon": "https://yt3.googleusercontent.com/GSacAz9_Fny8ZNaBKLa8rTkxDxWoFEeKERcJJJoe7cTW58MoxIfxMeX_uXrF2p7VmmV8lNMUjw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 22,
+  "videos": 26,
   "views": 3516,
   "subs": 2,
-  "week": 4,
+  "week": 6,
   "added": 86,
   "scheduled": [
    "29 Sep 17:40, Short 29 Sep 12:40",
@@ -3247,10 +3249,10 @@ window.CHANNELS = [
   "category": "FLOW Prayer Meeting channels",
   "url": "https://www.youtube.com/@MountCarmelFire",
   "icon": "https://yt3.googleusercontent.com/Ur5Kynrvt1hpdWaqWLh2j3BWj4_Cvtt56HMCU8WgP7_oK9fZp9cbQ4BY72opgc-TQOM4Uq_WUls=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 40,
+  "videos": 41,
   "views": 1888,
   "subs": 8,
-  "week": 0,
+  "week": 1,
   "added": 88,
   "scheduled": [
    "29 Sep 18:35, Short 29 Sep 12:35",
@@ -3660,7 +3662,7 @@ window.CHANNELS = [
   "videos": 38,
   "views": 1077,
   "subs": 9,
-  "week": 4,
+  "week": 3,
   "added": 98,
   "scheduled": [
    "28 Sep 17:45, Short 28 Sep 12:45",
@@ -3699,7 +3701,7 @@ window.CHANNELS = [
   "name": "Scripture & Dust",
   "url": "https://www.youtube.com/@ScriptureandDust",
   "icon": "https://yt3.googleusercontent.com/VFQZivKOhhRuj_xv6pjHBuKSt-dQCqCsqRv6daoZ_tmb-DKagyuKmHwMxzJARH3AJmvV8A5G=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 37,
+  "videos": 38,
   "views": 3221,
   "subs": 6,
   "week": 7,
@@ -3891,7 +3893,7 @@ window.CHANNELS = [
   "videos": 27,
   "views": 1621,
   "subs": 5,
-  "week": 2,
+  "week": 1,
   "added": 104,
   "scheduled": [
    "28 Sep 17:10, Short 28 Sep 12:10",
@@ -3953,7 +3955,7 @@ window.CHANNELS = [
   "name": "The Believer's Desk",
   "url": "https://www.youtube.com/@TheBelieversDesk",
   "icon": "https://yt3.googleusercontent.com/i6B8qoWPGMAhYM49ykm7IBLiETkwjwI3SDcV1C06VRegkTK3rxU1S9mDqjINaKHU4YROff9l=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 46,
+  "videos": 47,
   "views": 7713,
   "subs": 23,
   "week": 12,
@@ -3994,7 +3996,7 @@ window.CHANNELS = [
   "videos": 73,
   "views": 9255,
   "subs": 18,
-  "week": 4,
+  "week": 3,
   "added": 107,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -4130,7 +4132,7 @@ window.CHANNELS = [
   "videos": 50,
   "views": 7253,
   "subs": 32,
-  "week": 4,
+  "week": 3,
   "added": 110,
   "scheduled": [
    "28 Oct 18:30, Short 28 Oct 18:31",
@@ -4367,7 +4369,7 @@ window.CHANNELS = [
   "name": "The Pilgrim Radio",
   "url": "https://www.youtube.com/@ThePilgrimRadio",
   "icon": "https://yt3.googleusercontent.com/oMR_aeWmYXVqdGG_BBHODfpZ3t27kHZZkI-U_jxm-ScjKBJfAcpPXyjOSmqnPA4GP_YReiKIRmw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 49,
+  "videos": 50,
   "views": 6603,
   "subs": 4,
   "week": 18,
@@ -4453,7 +4455,7 @@ window.CHANNELS = [
   "name": "The Prayer Corner",
   "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
   "icon": "https://yt3.googleusercontent.com/Po0bVN1KMdcHUrut_1YrikTqdCJUjqfH4AihAmMkqAxRA8B8Za5ZcJH8kJL-st4YH4sG3elvfg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 48,
+  "videos": 50,
   "views": 25353,
   "subs": 95,
   "week": 16,
@@ -4483,7 +4485,8 @@ window.CHANNELS = [
    "Short 19 Oct 13:08",
    "Short 14 Oct 12:50",
    "Short 11 Oct 12:50",
-   "Short 23 Oct 12:50"
+   "Short 23 Oct 12:50",
+   "23 Dec 13:30, Short 23 Dec 16:30"
   ],
   "created": "2026-09-19"
  },
@@ -4492,10 +4495,10 @@ window.CHANNELS = [
   "name": "The Red Letter Room",
   "url": "https://www.youtube.com/@TheRedLetterRoom3",
   "icon": "https://yt3.googleusercontent.com/50GD7urENxk4lt_2d_wzeudSfOC6q8CoEEB2xw9gk1XF8w3YF1Ea7nUubCp3xbSPMDhBWK7Arg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 31,
+  "videos": 33,
   "views": 1512,
   "subs": 8,
-  "week": 10,
+  "week": 12,
   "added": 119,
   "scheduled": [
    "29 Sep 18:30, Short 29 Sep 12:30",
@@ -4926,7 +4929,7 @@ window.CHANNELS = [
   "videos": 27,
   "views": 3089,
   "subs": 12,
-  "week": 7,
+  "week": 5,
   "added": 129,
   "scheduled": [
    "29 Sep 17:50, Short 29 Sep 12:50",
@@ -5026,7 +5029,7 @@ window.CHANNELS = [
   "videos": 63,
   "views": 6149,
   "subs": 12,
-  "week": 5,
+  "week": 4,
   "added": 132,
   "scheduled": [
    "26 Oct 18:20, Short 26 Oct 12:20",
@@ -5135,10 +5138,10 @@ window.CHANNELS = [
   "name": "When Love Hurts",
   "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
   "icon": "https://yt3.googleusercontent.com/H9NIvS6P9xkdf45KMoKWaF27CZYFXKDk6kRX6wBf6zIIKDR_hRwX5EOIJs79mk1nnNfmFdq8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 20,
+  "videos": 22,
   "views": 719,
   "subs": 1,
-  "week": 7,
+  "week": 8,
   "added": 135,
   "scheduled": [
    "14 Oct 18:10",
@@ -5157,10 +5160,10 @@ window.CHANNELS = [
   "name": "Keep This Word",
   "url": "https://www.youtube.com/@KeepThisWord",
   "icon": "https://yt3.googleusercontent.com/SPFnwDgiR20TU58lzy4eEj2ETQW8FRr-lAdVLV0Jz07k-mp1l1PjjtfGThA9j0idHyLB2-Aj9-4=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 31,
+  "videos": 33,
   "views": 1130,
   "subs": 4,
-  "week": 2,
+  "week": 3,
   "added": 136,
   "scheduled": [
    "30 Sep 17:55, Short 30 Sep 12:55",
@@ -5191,10 +5194,10 @@ window.CHANNELS = [
   "name": "Carry the Cross",
   "url": "https://www.youtube.com/@CarrytheCross-u1v",
   "icon": "https://yt3.googleusercontent.com/OXVGmVtj-vscbohIOE0So-EhirjE43NpmgBnAUMEmonH3sQfHI82uYUBaLh6ctpUBVr2gm6g=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 38,
+  "videos": 39,
   "views": 9714,
   "subs": 22,
-  "week": 11,
+  "week": 12,
   "added": 137,
   "scheduled": [
    "30 Sep 18:40, Short 30 Sep 12:40",
@@ -5229,10 +5232,10 @@ window.CHANNELS = [
   "name": "Leadership International",
   "url": "https://www.youtube.com/@LeadershipInternational",
   "icon": "https://yt3.googleusercontent.com/Pl6NlvOkFprKJ5R5mcktvN2EV2DTWrGOHyzpl3Kb1PQrXtuNpaAI1QfC0ljYns4ozjAcSTt0Ws8=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 55,
+  "videos": 57,
   "views": 6174,
   "subs": 1230,
-  "week": 9,
+  "week": 11,
   "added": 138,
   "scheduled": [
    "8 Oct 18:20",
@@ -5248,7 +5251,7 @@ window.CHANNELS = [
   "name": "Many Are Called",
   "url": "https://www.youtube.com/@manyarecalled123",
   "icon": "https://yt3.googleusercontent.com/njA9PYdoWqnwhBmOhgvKyMoCwGuVwrO2N9wXciDcZuwpy21mfGJkOFYaWUoxcj11Z1Hwt777=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 161,
+  "videos": 163,
   "views": 14196,
   "subs": 1150,
   "week": 36,
@@ -5315,10 +5318,10 @@ window.CHANNELS = [
   "category": "Lovely Diamond channels",
   "url": "https://www.youtube.com/@LovelyDiamondNations",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_la-H9d58afKmA1gx1QVtyU-KPQL-P_-zFly6BX3pJlvct2ymNDOK1_281YXJGJXUfWug=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 3,
   "views": 0,
   "subs": 1,
-  "week": 2,
+  "week": 3,
   "added": 140,
   "created": "2026-11-18",
   "addedOn": "2026-11-19"
@@ -5328,10 +5331,10 @@ window.CHANNELS = [
   "name": "Word Alive Daily",
   "url": "https://www.youtube.com/@WordAliveDaily-y9l",
   "icon": "https://yt3.googleusercontent.com/fL45TcYN-RAs6VthYb7MAXCPxACHP7tyXZFJcM5m7xo-PbCt-8wFOQT8i7FAt8UsDr6LhO7t1Hk=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 56,
+  "videos": 57,
   "views": 5937,
   "subs": 17,
-  "week": 1,
+  "week": 2,
   "added": 141,
   "scheduled": [
    "8 Nov 05:50, Short 8 Nov 05:53",
@@ -5394,10 +5397,10 @@ window.CHANNELS = [
   "name": "Listen Again",
   "url": "https://www.youtube.com/@listenagain-r4k",
   "icon": "https://yt3.googleusercontent.com/2-NJ6D-XRKQ73ynZ5CZ0eS4Kpq-LgiCYC9eVJFK32nGNRjtyZvd-APVplYDcHCJl9uqY6b_A=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 40,
+  "videos": 42,
   "views": 5976,
   "subs": 17,
-  "week": 14,
+  "week": 15,
   "added": 143,
   "scheduled": [
    "22 Oct 18:40",
@@ -5434,7 +5437,7 @@ window.CHANNELS = [
   "name": "Pastors and Leaders Channel",
   "url": "https://www.youtube.com/@PastorsandLeaders",
   "icon": "https://yt3.googleusercontent.com/stKw4h4sYWWrSUqIwRV44YXqGRPNPOtIVzbCBXgzrYOzmQ94SLyrxhIShTlpTEh2bRyzgZxzLg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 303,
+  "videos": 304,
   "views": 85448,
   "subs": 4960,
   "week": 23,
@@ -5485,7 +5488,7 @@ window.CHANNELS = [
   "name": "Holy Hill",
   "url": "https://www.youtube.com/@HolyHill100",
   "icon": "https://yt3.googleusercontent.com/JjImjx5lOtYfDg8CfGMCCb6D7A68s5Dk4aPw2g11wiMCWBaO4kvSIObBaAnzJfif-qWAr90eKlM=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 196,
+  "videos": 197,
   "views": 17368,
   "subs": 1160,
   "week": 21,
@@ -5553,7 +5556,7 @@ window.CHANNELS = [
   "name": "The Art Of Ministry",
   "url": "https://www.youtube.com/@TheArtOfMinistry",
   "icon": "https://yt3.googleusercontent.com/QHmppk25RXS4V-xvQsCBfRniw3A6bQEjNeoxaITNv2s0L94zDcH9f4GlqILfXLm1O4isHYUWvw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 215,
+  "videos": 217,
   "views": 24628,
   "subs": 1300,
   "week": 30,
@@ -5608,7 +5611,7 @@ window.CHANNELS = [
   "name": "Revival Watch TV ",
   "url": "https://www.youtube.com/@RevivalWatchTV1",
   "icon": "https://yt3.googleusercontent.com/OruKlT-z5asJix-RCGV1r3zriEUN7KpYBQAeUTiuLCNye0FU8J5scCJern82hG4V1nzVXK_T0w=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 140,
+  "videos": 141,
   "views": 37087,
   "subs": 2240,
   "week": 19,
@@ -5646,7 +5649,7 @@ window.CHANNELS = [
   "name": "Dag Heward-Mills Church Channel",
   "url": "https://www.youtube.com/@DagHeward-MillsChurch",
   "icon": "https://yt3.googleusercontent.com/KmJeoAODZZiGAYOp8tqT9uo-cXGiHSTm6t1uSThg-8FxkL6v17Qv0CuNfkSrNQQoZ4OOHQDe=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 386,
+  "videos": 387,
   "views": 245457,
   "subs": 14400,
   "week": 18,
@@ -5695,10 +5698,10 @@ window.CHANNELS = [
   "name": "Single With Purpose",
   "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
   "icon": "https://yt3.googleusercontent.com/ksqaxLDeAOmimcdVQ4vk2LT8ZKMWRiEE4WcNTwuGWtKmDSfyfwwU0-fya4jw8G67v9XVnCPP=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 15,
+  "videos": 16,
   "views": 431,
   "subs": 0,
-  "week": 7,
+  "week": 8,
   "added": 150,
   "scheduled": [
    "15 Oct 18:10",
@@ -5746,7 +5749,7 @@ window.CHANNELS = [
   "name": "Stir It Up Official",
   "url": "https://www.youtube.com/@StirItUp123",
   "icon": "https://yt3.googleusercontent.com/jcS4Dpl7LxBj3zDAMai5sxiuwd_Pg-Q2E-calYz5xiW2yr322kfqJ_QsFCR1kYVA_6YSpD7WeA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 225,
+  "videos": 227,
   "views": 28420,
   "subs": 1410,
   "week": 34,
@@ -6720,10 +6723,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@ChooseMeUseMe",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_ldQNCJoqb2ACiWS5tI0fa5OHsUN-DbrYZMr0kII7wBc0yO3d9TcCxQjkS5SREDdYZ3kA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 1,
+  "videos": 3,
   "views": 20,
   "subs": 0,
-  "week": 0,
+  "week": 2,
   "added": 197,
   "scheduled": [
    "Short 20 Nov 21:30"
@@ -6753,10 +6756,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@IComeSeekingFruits",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_l01BbL5lABX-SbH32JPbtxYFTw0q_8IG6OWmxVRCh7FG4ikXjaFwgCw3dicMdaW20FGg=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 7,
+  "videos": 8,
   "views": 1256,
   "subs": 1,
-  "week": 0,
+  "week": 1,
   "added": 199,
   "scheduled": [
    "Short 20 Nov 21:30",
@@ -6773,10 +6776,10 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@AttemptGreatThings",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_k489dbUjVHiavMXCVBLGMHjuZ1MbGhFgMATRJyE25ZAk1KhQl3s6Hf7REnBDXFhbKjBA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 1,
+  "videos": 2,
   "views": 59,
   "subs": 0,
-  "week": 0,
+  "week": 1,
   "added": 200,
   "scheduled": [
    "Short 20 Nov 18:02"
@@ -7217,7 +7220,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 344,
+  "added": 341,
   "created": "2026-09-17"
  },
  {
@@ -7229,7 +7232,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 345,
+  "added": 342,
   "created": "2026-09-17"
  },
  {
@@ -7241,7 +7244,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 346,
+  "added": 343,
   "created": "2026-09-17"
  },
  {
@@ -7253,7 +7256,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 347,
+  "added": 344,
   "created": "2026-09-17"
  },
  {
@@ -7265,7 +7268,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 348,
+  "added": 345,
   "created": "2026-09-17"
  },
  {
@@ -7277,7 +7280,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 349,
+  "added": 346,
   "created": "2026-09-17"
  },
  {
@@ -7289,7 +7292,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 350,
+  "added": 347,
   "created": "2026-09-17"
  },
  {
@@ -7301,7 +7304,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 351,
+  "added": 348,
   "created": "2026-09-17"
  },
  {
@@ -7313,7 +7316,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 352,
+  "added": 349,
   "created": "2026-09-17"
  },
  {
@@ -7325,7 +7328,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 353,
+  "added": 350,
   "created": "2026-09-17"
  },
  {
@@ -7337,7 +7340,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 354,
+  "added": 351,
   "created": "2026-09-17"
  },
  {
@@ -7349,7 +7352,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 355,
+  "added": 352,
   "created": "2026-09-17"
  },
  {
@@ -7361,7 +7364,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 356,
+  "added": 353,
   "created": "2026-09-17"
  },
  {
@@ -7373,7 +7376,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 357,
+  "added": 354,
   "created": "2026-09-23"
  },
  {
@@ -7385,7 +7388,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 358,
+  "added": 355,
   "created": "2026-09-17"
  },
  {
@@ -7398,7 +7401,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 359,
+  "added": 356,
   "created": "2026-09-19"
  },
  {
@@ -7407,11 +7410,11 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@ExpectGreatThings",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_k9jCJGi8-Zs-Lb2gCzSuU9Z0tDjgr5okVNTMG3d1x_7RNl82qb8GwuEqEE0jPXvJuHrQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 2,
+  "videos": 5,
   "views": 2,
   "subs": 0,
-  "week": 1,
-  "added": 360,
+  "week": 4,
+  "added": 357,
   "created": "2026-09-19"
  },
  {
@@ -7420,11 +7423,11 @@ window.CHANNELS = [
   "category": "Camps channels",
   "url": "https://www.youtube.com/@ThatMyHouseMayBeFilled",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_ntgPrUcHyzZ9-vVtMugfOvEyfrYUXSF9CNTYHBl3ld87eoFostv-kIwHbSagae3U3GEw=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 1,
+  "videos": 3,
   "views": 76,
   "subs": 0,
-  "week": 0,
-  "added": 361,
+  "week": 2,
+  "added": 358,
   "created": "2026-09-19"
  },
  {
@@ -7436,7 +7439,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 362,
+  "added": 359,
   "created": "2026-09-27"
  },
  {
@@ -7448,7 +7451,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 363,
+  "added": 360,
   "created": "2026-09-27"
  },
  {
@@ -7460,7 +7463,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 364,
+  "added": 361,
   "created": "2026-09-27"
  },
  {
@@ -7469,11 +7472,11 @@ window.CHANNELS = [
   "category": "Lovely Diamond channels",
   "url": "https://www.youtube.com/@lovelydiamond-l9e",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_m0TWGDJ1pPXYKd1OWZSHyNjjQEhHTuPiVpVP_rKDXXx93mplIIvtbIMrbtzIhsrc4YVA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 92,
+  "videos": 94,
   "views": 437,
   "subs": 3,
-  "week": 1,
-  "added": 365,
+  "week": 3,
+  "added": 362,
   "created": "2026-09-17",
   "addedOn": "2026-11-18"
  },
@@ -7486,7 +7489,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 366,
+  "added": 363,
   "created": "2026-09-27"
  },
  {
@@ -7494,11 +7497,11 @@ window.CHANNELS = [
   "name": "Called2Ministry",
   "url": "https://www.youtube.com/@Called2MinistryDHMM",
   "icon": "https://yt3.googleusercontent.com/w_k6dtvCRkHyIxaddmYgSZyAbrwpbhC_wlCRp6mM--QCmyz6NZpFRJKZ-un4Y-alwksvm8ukpQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 74,
+  "videos": 75,
   "views": 48057,
   "subs": 1700,
   "week": 21,
-  "added": 367,
+  "added": 364,
   "created": "2023-02-09"
  },
  {
@@ -7506,11 +7509,11 @@ window.CHANNELS = [
   "name": "Dag Heward-Mills Church Growth Channel",
   "url": "https://www.youtube.com/@DagChurchGrowthChannel",
   "icon": "https://yt3.googleusercontent.com/g8Lesvk4Q6qI6SJSVCVuRuPoWIFEIz7BRsMozGEPMBLdvFsACl41c_hxPcBEmR0ArpLb1BwPqGQ=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 83,
+  "videos": 84,
   "views": 22666,
   "subs": 1370,
   "week": 21,
-  "added": 369,
+  "added": 366,
   "created": "2025-04-02"
  },
  {
@@ -7518,11 +7521,11 @@ window.CHANNELS = [
   "name": "Dag Heward-Mills Leadership Channel",
   "url": "https://www.youtube.com/@daghewardmillsleadership",
   "icon": "https://yt3.googleusercontent.com/aSuJULCx7aXQsMfV5Ldt59CZLrPOMDNljN_iYb1hsr8O8SPHjT-sJUMv9FcjZP3t7-r1xDnX=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 79,
+  "videos": 80,
   "views": 5980,
   "subs": 1120,
   "week": 21,
-  "added": 370,
+  "added": 367,
   "created": "2025-04-02"
  },
  {
@@ -7534,7 +7537,7 @@ window.CHANNELS = [
   "views": 34249,
   "subs": 9840,
   "week": 0,
-  "added": 371,
+  "added": 368,
   "created": "2023-08-11"
  },
  {
@@ -7547,7 +7550,7 @@ window.CHANNELS = [
   "views": 1695,
   "subs": 33,
   "week": 0,
-  "added": 372,
+  "added": 369,
   "created": "2024-01-26"
  },
  {
@@ -7559,7 +7562,7 @@ window.CHANNELS = [
   "views": 2001,
   "subs": 42,
   "week": 0,
-  "added": 373,
+  "added": 370,
   "created": "2021-11-26"
  },
  {
@@ -7571,7 +7574,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 1,
   "week": 0,
-  "added": 374,
+  "added": 371,
   "created": "2026-09-27"
  },
  {
@@ -7583,7 +7586,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 375,
+  "added": 372,
   "created": "2026-12-03",
   "addedOn": "2026-12-05"
  },
@@ -7596,7 +7599,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 376,
+  "added": 373,
   "created": "2026-12-03",
   "addedOn": "2026-12-05"
  },
@@ -7605,11 +7608,11 @@ window.CHANNELS = [
   "name": "FLOWmatic ",
   "url": "https://www.youtube.com/@FLOWmatic-123",
   "icon": "https://yt3.googleusercontent.com/MhUJ4GiiKnDWpRVGPPOCfI4T8HeeK-h8yDtjKJH_7ieZCPvTjAq96bEY-SGL4A1qyXmpjwlM0w=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 8,
+  "videos": 10,
   "views": 177,
   "subs": 31,
-  "week": 1,
-  "added": 377,
+  "week": 3,
+  "added": 374,
   "created": "2015-06-17",
   "addedOn": "2026-12-05"
  },
@@ -7622,7 +7625,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 378,
+  "added": 375,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7635,7 +7638,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 379,
+  "added": 376,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7648,7 +7651,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 380,
+  "added": 377,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7661,7 +7664,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 381,
+  "added": 378,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7674,7 +7677,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 382,
+  "added": 379,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7687,7 +7690,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 383,
+  "added": 380,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7700,7 +7703,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 384,
+  "added": 381,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7713,7 +7716,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 385,
+  "added": 382,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7726,7 +7729,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 386,
+  "added": 383,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7739,7 +7742,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 387,
+  "added": 384,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7752,7 +7755,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 388,
+  "added": 385,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7765,7 +7768,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 389,
+  "added": 386,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7778,7 +7781,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 390,
+  "added": 387,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7791,7 +7794,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 391,
+  "added": 388,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7804,7 +7807,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 392,
+  "added": 389,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7817,7 +7820,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 393,
+  "added": 390,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7830,7 +7833,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 394,
+  "added": 391,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7843,7 +7846,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 395,
+  "added": 392,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7856,7 +7859,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 396,
+  "added": 393,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7869,7 +7872,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 397,
+  "added": 394,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7882,7 +7885,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 398,
+  "added": 395,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7895,7 +7898,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 399,
+  "added": 396,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7908,7 +7911,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 400,
+  "added": 397,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7921,7 +7924,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 401,
+  "added": 398,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7934,7 +7937,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 402,
+  "added": 399,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7947,7 +7950,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 403,
+  "added": 400,
   "created": "2026-12-05",
   "addedOn": "2026-12-05"
  },
@@ -7960,7 +7963,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 404,
+  "added": 401,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -7973,7 +7976,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 405,
+  "added": 402,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -7986,7 +7989,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 406,
+  "added": 403,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -7999,7 +8002,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 407,
+  "added": 404,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8012,7 +8015,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 408,
+  "added": 405,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8025,7 +8028,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 409,
+  "added": 406,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8038,7 +8041,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 410,
+  "added": 407,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8051,7 +8054,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 411,
+  "added": 408,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8064,7 +8067,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 412,
+  "added": 409,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8077,7 +8080,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 413,
+  "added": 410,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8090,7 +8093,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 414,
+  "added": 411,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8103,7 +8106,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 415,
+  "added": 412,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8116,7 +8119,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 416,
+  "added": 413,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8129,7 +8132,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 417,
+  "added": 414,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8142,7 +8145,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 418,
+  "added": 415,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8155,7 +8158,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 419,
+  "added": 416,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8168,7 +8171,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 420,
+  "added": 417,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8181,7 +8184,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 421,
+  "added": 418,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8194,7 +8197,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 422,
+  "added": 419,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8208,7 +8211,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 423,
+  "added": 420,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8221,7 +8224,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 424,
+  "added": 421,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8234,7 +8237,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 425,
+  "added": 422,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8247,7 +8250,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 426,
+  "added": 423,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8260,7 +8263,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 427,
+  "added": 424,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8273,7 +8276,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 428,
+  "added": 425,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8286,7 +8289,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 429,
+  "added": 426,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8299,7 +8302,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 430,
+  "added": 427,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8312,7 +8315,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 431,
+  "added": 428,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8325,7 +8328,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 432,
+  "added": 429,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8338,7 +8341,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 433,
+  "added": 430,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8351,7 +8354,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 434,
+  "added": 431,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8364,7 +8367,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 435,
+  "added": 432,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8377,7 +8380,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 436,
+  "added": 433,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8390,7 +8393,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 437,
+  "added": 434,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8403,7 +8406,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 438,
+  "added": 435,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8416,7 +8419,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 439,
+  "added": 436,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8429,7 +8432,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 440,
+  "added": 437,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8442,7 +8445,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 441,
+  "added": 438,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8455,7 +8458,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 442,
+  "added": 439,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8468,7 +8471,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 443,
+  "added": 440,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8481,7 +8484,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 444,
+  "added": 441,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8494,7 +8497,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 445,
+  "added": 442,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8507,7 +8510,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 446,
+  "added": 443,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8520,7 +8523,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 447,
+  "added": 444,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8533,7 +8536,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 448,
+  "added": 445,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8546,7 +8549,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 449,
+  "added": 446,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8559,7 +8562,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 450,
+  "added": 447,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8572,7 +8575,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 451,
+  "added": 448,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8585,7 +8588,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 452,
+  "added": 449,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8598,7 +8601,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 453,
+  "added": 450,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8611,7 +8614,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 454,
+  "added": 451,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8624,7 +8627,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 455,
+  "added": 452,
   "created": "2026-12-06",
   "addedOn": "2026-12-06"
  },
@@ -8637,7 +8640,7 @@ window.CHANNELS = [
   "views": 112753,
   "subs": 2860,
   "week": 13,
-  "added": 456,
+  "added": 453,
   "created": "2023-09-07",
   "addedOn": "2026-12-20"
  },
@@ -8651,7 +8654,7 @@ window.CHANNELS = [
   "views": 2349388,
   "subs": 40600,
   "week": 7,
-  "added": 471,
+  "added": 468,
   "created": "2010-11-13",
   "addedOn": "2026-12-12"
  },
@@ -8665,7 +8668,7 @@ window.CHANNELS = [
   "views": 168478,
   "subs": 4990,
   "week": 5,
-  "added": 472,
+  "added": 469,
   "created": "2012-08-10",
   "addedOn": "2026-12-12"
  },
@@ -8679,7 +8682,7 @@ window.CHANNELS = [
   "views": 332738,
   "subs": 6590,
   "week": 5,
-  "added": 473,
+  "added": 470,
   "created": "2017-05-23",
   "addedOn": "2026-12-12"
  }

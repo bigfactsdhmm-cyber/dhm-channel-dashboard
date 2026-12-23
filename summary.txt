@@ -1,23 +1,23 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-23T15:14:47.390Z   Numbers refreshed: 2026-12-23T15:14:47.217Z   Upload log: 2026-12-21 12:41 Accra
+Generated: 2026-12-23T16:05:18.559Z   Numbers refreshed: 2026-12-23T16:05:18.318Z   Upload log: 2026-12-21 12:41 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 600,980
   Views: 24,130,726
-  Videos on YouTube: 17,607
-  Videos posted in the last 7 days: 1,201
-  Videos scheduled (go-live time still ahead): 91
+  Videos on YouTube: 17,684
+  Videos posted in the last 7 days: 1,242
+  Videos scheduled (go-live time still ahead): 92
 
 SECTIONS
   Official YouTube channels: 8 channels, 490,500 subscribers, 18,896,137 views, 75 videos this week
   Alternative Platforms: 19 channels, 2,315 subscribers, 89,167 views, 1 videos this week
-  Fan channels: 227 channels, 52,472 subscribers, 2,042,538 views, 957 videos this week
-  Men of God channels: 12 channels, 333 subscribers, 116,008 views, 68 videos this week
-  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,514 views, 49 videos this week
-  Camps channels: 40 channels, 40 subscribers, 11,440 views, 25 videos this week
-  Lovely Diamond channels: 3 channels, 5 subscribers, 615 views, 3 videos this week
+  Fan channels: 227 channels, 52,472 subscribers, 2,042,538 views, 986 videos this week
+  Men of God channels: 12 channels, 333 subscribers, 116,008 views, 63 videos this week
+  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,514 views, 53 videos this week
+  Camps channels: 40 channels, 40 subscribers, 11,440 views, 35 videos this week
+  Lovely Diamond channels: 3 channels, 5 subscribers, 615 views, 6 videos this week
   Christian Gist channels: 11 channels, 50 subscribers, 38,737 views, 0 videos this week
   People channels: 14 channels, 31 subscribers, 18,966 views, 6 videos this week
   Other Languages: 3 channels, 52,180 subscribers, 2,850,604 views, 17 videos this week
