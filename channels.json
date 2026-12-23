@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-22T22:07:14.419Z",
- "data_updated": "2026-12-22T22:07:14.187Z",
+ "generated": "2026-12-23T07:18:14.522Z",
+ "data_updated": "2026-12-23T07:18:14.380Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 600946,
   "views": 24101625,
-  "videos": 17514,
-  "videos_this_week": 1257,
+  "videos": 17515,
+  "videos_this_week": 1256,
   "videos_scheduled": 104
  },
  "channels": [
@@ -909,7 +909,7 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 15,
    "views": 11936,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 18,
    "scheduled": 3,
    "ministers": ""
@@ -1846,7 +1846,7 @@
    "subscribers": 10,
    "views": 4052,
    "videos": 63,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
