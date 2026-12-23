@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T20:25:26.388Z",
- "data_updated": "2026-12-23T20:25:26.214Z",
+ "generated": "2026-12-23T20:34:20.773Z",
+ "data_updated": "2026-12-23T20:34:20.618Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601035,
   "views": 24150006,
-  "videos": 17792,
-  "videos_this_week": 1382,
+  "videos": 17796,
+  "videos_this_week": 1384,
   "videos_scheduled": 83
  },
  "channels": [
@@ -573,8 +573,8 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 1,
    "views": 459,
-   "videos": 25,
-   "videos_this_week": 13,
+   "videos": 26,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -969,8 +969,8 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 221,
    "views": 44283,
-   "videos": 36,
-   "videos_this_week": 13,
+   "videos": 37,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 95,
    "views": 25459,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1710,
    "views": 48170,
-   "videos": 78,
+   "videos": 79,
    "videos_this_week": 23,
    "scheduled": 0,
    "ministers": ""
