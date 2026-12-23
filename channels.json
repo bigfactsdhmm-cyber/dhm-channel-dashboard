@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T17:01:17.573Z",
- "data_updated": "2026-12-23T17:01:17.192Z",
+ "generated": "2026-12-23T17:25:23.548Z",
+ "data_updated": "2026-12-23T17:25:23.328Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 601008,
   "views": 24145180,
-  "videos": 17693,
-  "videos_this_week": 1324,
-  "videos_scheduled": 88
+  "videos": 17705,
+  "videos_this_week": 1330,
+  "videos_scheduled": 87
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16102598,
-   "videos": 2202,
+   "videos": 2203,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -209,18 +209,6 @@
   {
    "section": "Alternative Platforms",
    "platform": "Rumble",
-   "name": "Dag Heward-Mills Shepherds' Services",
-   "url": "https://rumble.com/c/c-6116724",
-   "subscribers": 274,
-   "views": 1874,
-   "videos": 8,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "Rumble",
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 255,
@@ -262,18 +250,6 @@
    "subscribers": 70,
    "views": 1234,
    "videos": 20,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Qodesh",
-   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
-   "subscribers": 5,
-   "views": 5708,
-   "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -334,6 +310,30 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "Rumble",
+   "name": "Dag Heward-Mills Shepherds' Services",
+   "url": "https://rumble.com/c/c-6116724",
+   "subscribers": 274,
+   "views": 1874,
+   "videos": 8,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Qodesh",
+   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
+   "subscribers": 5,
+   "views": 5708,
+   "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 42,
    "views": 21008,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 17,
    "scheduled": 3,
    "ministers": ""
@@ -729,7 +729,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1160,
    "views": 15254,
-   "videos": 77,
+   "videos": 78,
    "videos_this_week": 22,
    "scheduled": 0,
    "ministers": ""
@@ -803,7 +803,7 @@
    "views": 4249,
    "videos": 48,
    "videos_this_week": 17,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1149,8 +1149,8 @@
    "url": "https://www.youtube.com/@FruitoftheSpiritTV-s1y",
    "subscribers": 17,
    "views": 5870,
-   "videos": 41,
-   "videos_this_week": 5,
+   "videos": 42,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1329,8 +1329,8 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 9,
    "views": 1988,
-   "videos": 30,
-   "videos_this_week": 5,
+   "videos": 31,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1341,8 +1341,8 @@
    "url": "https://www.youtube.com/@LivingWatersTV-z5l",
    "subscribers": 0,
    "views": 81,
-   "videos": 8,
-   "videos_this_week": 3,
+   "videos": 9,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 18,
    "views": 9262,
    "videos": 73,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 6,
    "views": 3139,
-   "videos": 55,
+   "videos": 56,
    "videos_this_week": 18,
    "scheduled": 2,
    "ministers": ""
@@ -2001,8 +2001,8 @@
    "url": "https://www.youtube.com/@LeadershipInternational",
    "subscribers": 1230,
    "views": 6177,
-   "videos": 57,
-   "videos_this_week": 11,
+   "videos": 58,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2037,8 +2037,8 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 17,
    "views": 5940,
-   "videos": 57,
-   "videos_this_week": 2,
+   "videos": 58,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
    "subscribers": 0,
    "views": 442,
-   "videos": 16,
+   "videos": 17,
    "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
@@ -2697,8 +2697,8 @@
    "url": "https://www.youtube.com/@IComeSeekingFruits",
    "subscribers": 1,
    "views": 1256,
-   "videos": 8,
-   "videos_this_week": 1,
+   "videos": 9,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3249,8 +3249,8 @@
    "url": "https://www.youtube.com/@lovelydiamond-l9e",
    "subscribers": 3,
    "views": 445,
-   "videos": 94,
-   "videos_this_week": 3,
+   "videos": 95,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
