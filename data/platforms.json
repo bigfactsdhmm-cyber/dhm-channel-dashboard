@@ -87,6 +87,16 @@
  },
  {
   "platform": "Rumble",
+  "url": "https://rumble.com/c/c-6116724",
+  "videos": 8,
+  "views": 1874,
+  "latest": "",
+  "name": "Dag Heward-Mills Shepherds' Services",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg",
+  "followers": 274
+ },
+ {
+  "platform": "Rumble",
   "url": "https://rumble.com/c/daghewardmillstuesdayservices",
   "videos": 125,
   "views": 3344,
@@ -124,6 +134,17 @@
   "name": "Dag Heward-Mills Love First Church Services",
   "icon": "https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg",
   "followers": 70
+ },
+ {
+  "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
+  "name": "Dag Heward-Mills Qodesh",
+  "icon": "https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg",
+  "followers": 5,
+  "videos": 131,
+  "views": 5711,
+  "week": 0,
+  "latest": "2025-11-12"
  },
  {
   "platform": "BitChute",
@@ -179,28 +200,5 @@
   "views": 431,
   "week": 0,
   "latest": "2024-06-13"
- },
- {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/c-6116724",
-  "videos": 8,
-  "views": 1874,
-  "latest": "",
-  "name": "Dag Heward-Mills Shepherds' Services",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/0/v/v/x/0vvxa.baa-daghewardmillsshepherdsse-sdj5p1.jpeg",
-  "followers": 274,
-  "stale": true
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
-  "name": "Dag Heward-Mills Qodesh",
-  "icon": "https://static-3.bitchute.com/live/channel_images/Mg7id7fz3eCF/0CUPwgjbJrBaT2i0wDeEI4eW_large.jpg",
-  "followers": 5,
-  "videos": 131,
-  "views": 5708,
-  "week": 0,
-  "latest": "2025-11-12",
-  "stale": true
  }
 ]
