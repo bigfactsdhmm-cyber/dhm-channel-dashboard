@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T22:27:17.056Z",
- "data_updated": "2026-12-23T22:27:16.896Z",
+ "generated": "2026-12-23T22:50:11.192Z",
+ "data_updated": "2026-12-23T22:50:11.029Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601035,
   "views": 24150009,
-  "videos": 17845,
-  "videos_this_week": 1397,
+  "videos": 17855,
+  "videos_this_week": 1398,
   "videos_scheduled": 83
  },
  "channels": [
@@ -609,7 +609,7 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 17,
    "views": 6726,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 18,
    "scheduled": 1,
    "ministers": ""
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 44,
    "views": 21391,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 20,
    "scheduled": 3,
    "ministers": ""
@@ -765,7 +765,7 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 8,
    "views": 2642,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -909,7 +909,7 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 17,
    "views": 12649,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 18,
    "scheduled": 3,
    "ministers": ""
@@ -1581,7 +1581,7 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 15,
    "views": 5774,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 18,
    "scheduled": 2,
    "ministers": ""
@@ -1713,8 +1713,8 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 10,
    "views": 2805,
-   "videos": 35,
-   "videos_this_week": 12,
+   "videos": 36,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 6,
    "views": 3153,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14287,
-   "videos": 166,
+   "videos": 167,
    "videos_this_week": 37,
    "scheduled": 2,
    "ministers": ""
@@ -2073,7 +2073,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4960,
    "views": 86038,
-   "videos": 306,
+   "videos": 307,
    "videos_this_week": 24,
    "scheduled": 2,
    "ministers": ""
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1160,
    "views": 17540,
-   "videos": 199,
+   "videos": 200,
    "videos_this_week": 22,
    "scheduled": 2,
    "ministers": ""
