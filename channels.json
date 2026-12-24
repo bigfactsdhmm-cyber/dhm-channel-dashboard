@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T17:49:32.981Z",
- "data_updated": "2026-12-24T17:49:32.847Z",
+ "generated": "2026-12-24T18:19:50.315Z",
+ "data_updated": "2026-12-24T18:19:50.183Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601221,
   "views": 24190022,
-  "videos": 17965,
-  "videos_this_week": 1424,
+  "videos": 17968,
+  "videos_this_week": 1423,
   "videos_scheduled": 74
  },
  "channels": [
@@ -93,7 +93,7 @@
    "url": "https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ",
    "subscribers": 14400,
    "views": 114589,
-   "videos": 492,
+   "videos": 493,
    "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
@@ -681,8 +681,8 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 5,
    "views": 3325,
-   "videos": 51,
-   "videos_this_week": 12,
+   "videos": 52,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1414,7 +1414,7 @@
    "subscribers": 14,
    "views": 6571,
    "videos": 59,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 5,
    "views": 4071,
-   "videos": 27,
-   "videos_this_week": 8,
+   "videos": 28,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1990,7 +1990,7 @@
    "subscribers": 25,
    "views": 10128,
    "videos": 40,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2002,7 +2002,7 @@
    "subscribers": 1230,
    "views": 6179,
    "videos": 60,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
