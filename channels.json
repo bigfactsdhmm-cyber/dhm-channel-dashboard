@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T06:05:52.761Z",
- "data_updated": "2026-12-24T06:05:52.629Z",
+ "generated": "2026-12-24T08:10:15.228Z",
+ "data_updated": "2026-12-24T08:10:15.085Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601073,
-  "views": 24160415,
-  "videos": 17901,
-  "videos_this_week": 1488,
-  "videos_scheduled": 82
+  "views": 24160418,
+  "videos": 17907,
+  "videos_this_week": 1484,
+  "videos_scheduled": 80
  },
  "channels": [
   {
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2562,
+   "views": 2563,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5716,
+   "views": 5718,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -765,7 +765,7 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 8,
    "views": 2696,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 22,
    "scheduled": 2,
    "ministers": ""
@@ -909,9 +909,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 18,
    "views": 12736,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 20,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "subscribers": 35,
    "views": 10164,
    "videos": 70,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1125,7 +1125,7 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 11,
    "views": 5427,
-   "videos": 41,
+   "videos": 42,
    "videos_this_week": 16,
    "scheduled": 1,
    "ministers": ""
@@ -1306,7 +1306,7 @@
    "subscribers": 18,
    "views": 5468,
    "videos": 60,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1581,7 +1581,7 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 15,
    "views": 5792,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -1714,7 +1714,7 @@
    "subscribers": 10,
    "views": 2808,
    "videos": 37,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1726,7 +1726,7 @@
    "subscribers": 54,
    "views": 9287,
    "videos": 58,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 18,
    "views": 6211,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 21,
    "scheduled": 2,
    "ministers": ""
@@ -2111,7 +2111,7 @@
    "views": 26111,
    "videos": 219,
    "videos_this_week": 30,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1410,
    "views": 28660,
-   "videos": 229,
+   "videos": 230,
    "videos_this_week": 34,
    "scheduled": 0,
    "ministers": ""
