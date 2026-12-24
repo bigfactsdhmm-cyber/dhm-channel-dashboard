@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T00:28:29.825Z",
- "data_updated": "2026-12-24T00:28:29.665Z",
+ "generated": "2026-12-24T00:50:02.239Z",
+ "data_updated": "2026-12-24T00:50:02.066Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601062,
   "views": 24156413,
-  "videos": 17862,
-  "videos_this_week": 1450,
+  "videos": 17868,
+  "videos_this_week": 1454,
   "videos_scheduled": 83
  },
  "channels": [
@@ -849,7 +849,7 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 7,
    "views": 3012,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 17,
    "scheduled": 1,
    "ministers": ""
@@ -862,7 +862,7 @@
    "subscribers": 98,
    "views": 24684,
    "videos": 39,
-   "videos_this_week": 14,
+   "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1401,8 +1401,8 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 1889,
-   "videos": 44,
-   "videos_this_week": 4,
+   "videos": 45,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 6673,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 23,
    "scheduled": 1,
    "ministers": ""
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 18,
    "views": 6174,
-   "videos": 46,
+   "videos": 47,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -2673,8 +2673,8 @@
    "url": "https://www.youtube.com/@ChooseMeUseMe",
    "subscribers": 0,
    "views": 20,
-   "videos": 5,
-   "videos_this_week": 4,
+   "videos": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3201,8 +3201,8 @@
    "url": "https://www.youtube.com/@ThatMyHouseMayBeFilled",
    "subscribers": 0,
    "views": 76,
-   "videos": 5,
-   "videos_this_week": 4,
+   "videos": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
