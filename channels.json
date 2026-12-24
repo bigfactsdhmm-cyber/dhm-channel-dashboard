@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T11:13:05.538Z",
- "data_updated": "2026-12-24T11:13:05.409Z",
+ "generated": "2026-12-24T11:43:23.953Z",
+ "data_updated": "2026-12-24T11:43:23.821Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601090,
   "views": 24172393,
-  "videos": 17930,
-  "videos_this_week": 1475,
+  "videos": 17934,
+  "videos_this_week": 1478,
   "videos_scheduled": 78
  },
  "channels": [
@@ -837,8 +837,8 @@
    "url": "https://www.youtube.com/@WarfareKeys",
    "subscribers": 0,
    "views": 132,
-   "videos": 15,
-   "videos_this_week": 3,
+   "videos": 16,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -885,7 +885,7 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 15,
    "views": 3325,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 10,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
@@ -1533,8 +1533,8 @@
    "url": "https://www.youtube.com/@ScriptureandDust",
    "subscribers": 6,
    "views": 3237,
-   "videos": 37,
-   "videos_this_week": 7,
+   "videos": 38,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1617,8 +1617,8 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 24,
    "views": 7973,
-   "videos": 48,
-   "videos_this_week": 13,
+   "videos": 49,
+   "videos_this_week": 14,
    "scheduled": 1,
    "ministers": ""
   },
