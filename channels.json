@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T16:28:23.887Z",
- "data_updated": "2026-12-24T16:28:23.757Z",
+ "generated": "2026-12-24T16:48:28.796Z",
+ "data_updated": "2026-12-24T16:48:28.669Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 601221,
   "views": 24190022,
-  "videos": 17950,
-  "videos_this_week": 1430,
-  "videos_scheduled": 76
+  "videos": 17955,
+  "videos_this_week": 1429,
+  "videos_scheduled": 75
  },
  "channels": [
   {
@@ -346,7 +346,7 @@
    "subscribers": 35,
    "views": 10748,
    "videos": 76,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -609,7 +609,7 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 17,
    "views": 6903,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
@@ -801,7 +801,7 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 11,
    "views": 4303,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 16,
    "scheduled": 2,
    "ministers": ""
@@ -982,7 +982,7 @@
    "subscribers": 13,
    "views": 4810,
    "videos": 62,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 6676,
-   "videos": 55,
+   "videos": 56,
    "videos_this_week": 22,
    "scheduled": 1,
    "ministers": ""
@@ -1761,9 +1761,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 96,
    "views": 25516,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 20,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2193,8 +2193,8 @@
    "url": "https://www.youtube.com/@CharisTV_",
    "subscribers": 13,
    "views": 2403,
-   "videos": 28,
-   "videos_this_week": 3,
+   "videos": 29,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
