@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T09:42:18.086Z",
- "data_updated": "2026-12-24T09:42:17.956Z",
+ "generated": "2026-12-24T10:12:36.475Z",
+ "data_updated": "2026-12-24T10:12:36.341Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 601090,
   "views": 24172393,
-  "videos": 17921,
-  "videos_this_week": 1481,
-  "videos_scheduled": 80
+  "videos": 17924,
+  "videos_this_week": 1479,
+  "videos_scheduled": 79
  },
  "channels": [
   {
@@ -1581,7 +1581,7 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 15,
    "views": 5802,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -1726,7 +1726,7 @@
    "subscribers": 54,
    "views": 9289,
    "videos": 58,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1798,7 +1798,7 @@
    "subscribers": 44,
    "views": 10749,
    "videos": 72,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1991,7 +1991,7 @@
    "views": 9893,
    "videos": 39,
    "videos_this_week": 12,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1310,
    "views": 26181,
-   "videos": 220,
+   "videos": 221,
    "videos_this_week": 30,
    "scheduled": 0,
    "ministers": ""
@@ -2157,7 +2157,7 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 18,
    "views": 1058,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
