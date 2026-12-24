@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T15:16:22.978Z",
- "data_updated": "2026-12-24T15:16:22.848Z",
+ "generated": "2026-12-24T15:46:50.618Z",
+ "data_updated": "2026-12-24T15:46:50.489Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601204,
-  "views": 24176876,
-  "videos": 17957,
-  "videos_this_week": 1465,
+  "views": 24176879,
+  "videos": 17961,
+  "videos_this_week": 1462,
   "videos_scheduled": 76
  },
  "channels": [
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 621,
-   "views": 48119,
+   "views": 48121,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5722,
+   "views": 5723,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -357,7 +357,7 @@
    "url": "https://www.youtube.com/@DivineVoiceTV-k5c",
    "subscribers": 1,
    "views": 501,
-   "videos": 26,
+   "videos": 27,
    "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
@@ -778,7 +778,7 @@
    "subscribers": 37,
    "views": 5340,
    "videos": 36,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 98,
    "views": 24701,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
@@ -969,7 +969,7 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 221,
    "views": 44352,
-   "videos": 38,
+   "videos": 39,
    "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
@@ -1234,7 +1234,7 @@
    "subscribers": 10,
    "views": 4379,
    "videos": 73,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1414,7 +1414,7 @@
    "subscribers": 14,
    "views": 6570,
    "videos": 59,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2073,7 +2073,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4970,
    "views": 87388,
-   "videos": 308,
+   "videos": 309,
    "videos_this_week": 24,
    "scheduled": 2,
    "ministers": ""
