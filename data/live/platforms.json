@@ -159,6 +159,17 @@
  },
  {
   "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
+  "name": "Dag Heward-Mills Miracle Wave Conventions",
+  "icon": "https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg",
+  "followers": 5,
+  "videos": 19,
+  "views": 5154,
+  "week": 0,
+  "latest": "2024-06-14"
+ },
+ {
+  "platform": "BitChute",
   "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
   "name": "Dag Heward-Mills Overcomers Services",
   "icon": "https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg",
@@ -189,17 +200,5 @@
   "views": 431,
   "week": 0,
   "latest": "2024-06-13"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
-  "name": "Dag Heward-Mills Miracle Wave Conventions",
-  "icon": "https://static-3.bitchute.com/live/channel_images/11UXeAys0iQY/mOHtGNipKH79lfACcZkPkSpl_large.jpg",
-  "followers": 5,
-  "videos": 19,
-  "views": 5154,
-  "week": 0,
-  "latest": "2024-06-14",
-  "stale": true
  }
 ]
