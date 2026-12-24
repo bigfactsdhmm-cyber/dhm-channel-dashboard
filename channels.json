@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T15:46:50.618Z",
- "data_updated": "2026-12-24T15:46:50.489Z",
+ "generated": "2026-12-24T16:17:10.562Z",
+ "data_updated": "2026-12-24T16:17:10.433Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601204,
-  "views": 24176879,
-  "videos": 17961,
-  "videos_this_week": 1462,
+  "views": 24176881,
+  "videos": 17965,
+  "videos_this_week": 1459,
   "videos_scheduled": 76
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5723,
+   "views": 5725,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -405,7 +405,7 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 11,
    "views": 3856,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
@@ -441,7 +441,7 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7770,
    "views": 140971,
-   "videos": 132,
+   "videos": 133,
    "videos_this_week": 19,
    "scheduled": 0,
    "ministers": ""
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 2,
    "views": 791,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 8397,
-   "videos": 113,
+   "videos": 114,
    "videos_this_week": 38,
    "scheduled": 2,
    "ministers": ""
@@ -1510,7 +1510,7 @@
    "subscribers": 18,
    "views": 7558,
    "videos": 65,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1534,7 +1534,7 @@
    "subscribers": 6,
    "views": 3238,
    "videos": 38,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1786,7 +1786,7 @@
    "subscribers": 20,
    "views": 8126,
    "videos": 65,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
