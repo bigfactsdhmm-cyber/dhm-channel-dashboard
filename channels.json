@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T08:25:23.438Z",
- "data_updated": "2026-12-24T08:25:23.291Z",
+ "generated": "2026-12-24T08:41:17.226Z",
+ "data_updated": "2026-12-24T08:41:17.054Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601090,
-  "views": 24172389,
-  "videos": 17901,
+  "views": 24172390,
+  "videos": 17902,
   "videos_this_week": 1482,
   "videos_scheduled": 80
  },
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2563,
+   "views": 2564,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1617,7 +1617,7 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 24,
    "views": 7973,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 13,
    "scheduled": 1,
    "ministers": ""
