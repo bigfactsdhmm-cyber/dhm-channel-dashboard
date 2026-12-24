@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-23T23:37:45.201Z",
- "data_updated": "2026-12-23T23:37:45.046Z",
+ "generated": "2026-12-24T00:12:00.031Z",
+ "data_updated": "2026-12-24T00:11:59.859Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601035,
   "views": 24150009,
-  "videos": 17855,
-  "videos_this_week": 1398,
+  "videos": 17856,
+  "videos_this_week": 1397,
   "videos_scheduled": 83
  },
  "channels": [
@@ -293,18 +293,6 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
-   "name": "Dag Heward-Mills Miracle Wave Conventions",
-   "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
-   "subscribers": 5,
-   "views": 5154,
-   "videos": 19,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
    "name": "Dag Heward-Mills Overcomers Services",
    "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
    "subscribers": 5,
@@ -334,6 +322,18 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Miracle Wave Conventions",
+   "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
+   "subscribers": 5,
+   "views": 5154,
+   "videos": 19,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 95,
    "views": 25459,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -4318,7 +4318,7 @@
    "subscribers": 2870,
    "views": 112999,
    "videos": 77,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
