@@ -1,21 +1,21 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-24T18:19:50.315Z   Numbers refreshed: 2026-12-24T18:19:50.183Z   Upload log: 2026-12-21 12:41 Accra
+Generated: 2026-12-24T18:50:15.332Z   Numbers refreshed: 2026-12-24T18:50:15.203Z   Upload log: 2026-12-21 12:41 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 601,221
   Views: 24,190,022
-  Videos on YouTube: 17,968
-  Videos posted in the last 7 days: 1,423
+  Videos on YouTube: 17,972
+  Videos posted in the last 7 days: 1,377
   Videos scheduled (go-live time still ahead): 74
 
 SECTIONS
-  Official YouTube channels: 8 channels, 490,620 subscribers, 18,922,754 views, 73 videos this week
+  Official YouTube channels: 8 channels, 490,620 subscribers, 18,922,754 views, 28 videos this week
   Alternative Platforms: 19 channels, 2,315 subscribers, 89,196 views, 1 videos this week
   Fan channels: 227 channels, 52,582 subscribers, 2,066,793 views, 1,142 videos this week
   Men of God channels: 12 channels, 338 subscribers, 117,817 views, 61 videos this week
-  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,935 views, 44 videos this week
+  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,935 views, 43 videos this week
   Camps channels: 40 channels, 41 subscribers, 11,679 views, 63 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 633 views, 10 videos this week
   Christian Gist channels: 11 channels, 50 subscribers, 38,799 views, 6 videos this week
@@ -47,16 +47,16 @@ TOP 10 BY VIEWS
   10. Quiet Fire (Fan channels): 138,254
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
-  1. Dag Heward-Mills Books Channel (Official YouTube channels): 49
-  2. Quiet Fire (Fan channels): 44
-  3. Word Signs Wonders (Fan channels): 38
-  4. Many Are Called (Fan channels): 38
-  5. Stir It Up Official (Fan channels): 34
-  6. Evangelism By Fire (Fan channels): 31
-  7. The Art Of Ministry (Fan channels): 31
-  8. Psalm 23 (Fan channels): 27
-  9. Fire Power Network (Fan channels): 25
-  10. The Overcomers Channel (Fan channels): 25
+  1. Quiet Fire (Fan channels): 44
+  2. Word Signs Wonders (Fan channels): 38
+  3. Many Are Called (Fan channels): 38
+  4. Stir It Up Official (Fan channels): 34
+  5. Evangelism By Fire (Fan channels): 31
+  6. The Art Of Ministry (Fan channels): 31
+  7. Psalm 23 (Fan channels): 27
+  8. Fire Power Network (Fan channels): 25
+  9. The Overcomers Channel (Fan channels): 25
+  10. Pastors and Leaders Channel (Fan channels): 24
 
 MEN OF GOD CHANNELS
   Next Wave TV: Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)
