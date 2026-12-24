@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T14:15:41.073Z",
- "data_updated": "2026-12-24T14:15:40.941Z",
+ "generated": "2026-12-24T14:45:59.561Z",
+ "data_updated": "2026-12-24T14:45:59.434Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601204,
-  "views": 24176876,
-  "videos": 17948,
-  "videos_this_week": 1471,
-  "videos_scheduled": 77
+  "views": 24176875,
+  "videos": 17953,
+  "videos_this_week": 1469,
+  "videos_scheduled": 76
  },
  "channels": [
   {
@@ -176,7 +176,7 @@
    "name": "Flow Church Services - Dag Heward-Mills",
    "url": "https://odysee.com/@daghewardmillsflowchurchservices",
    "subscribers": 49,
-   "views": 607,
+   "views": 606,
    "videos": 185,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -657,7 +657,7 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 612,
    "views": 138137,
-   "videos": 66,
+   "videos": 67,
    "videos_this_week": 44,
    "scheduled": 0,
    "ministers": ""
@@ -669,9 +669,9 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 45,
    "views": 22756,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 22,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 15,
    "views": 3358,
-   "videos": 30,
-   "videos_this_week": 10,
+   "videos": 31,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1077,9 +1077,9 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 6,
    "views": 1597,
-   "videos": 35,
+   "videos": 36,
    "videos_this_week": 17,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1102,7 +1102,7 @@
    "subscribers": 5,
    "views": 2434,
    "videos": 32,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1498,7 +1498,7 @@
    "subscribers": 64,
    "views": 30962,
    "videos": 62,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1618,7 +1618,7 @@
    "subscribers": 24,
    "views": 7988,
    "videos": 48,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2121,9 +2121,9 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 37345,
-   "videos": 143,
+   "videos": 144,
    "videos_this_week": 18,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
