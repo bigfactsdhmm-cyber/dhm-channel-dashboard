@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T11:43:23.953Z",
- "data_updated": "2026-12-24T11:43:23.821Z",
+ "generated": "2026-12-24T12:13:39.958Z",
+ "data_updated": "2026-12-24T12:13:39.824Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601090,
-  "views": 24172393,
-  "videos": 17934,
-  "videos_this_week": 1478,
+  "views": 24172395,
+  "videos": 17937,
+  "videos_this_week": 1476,
   "videos_scheduled": 78
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5720,
+   "views": 5722,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -514,7 +514,7 @@
    "subscribers": 2,
    "views": 2085,
    "videos": 36,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 108,
    "views": 48858,
    "videos": 68,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 7,
    "views": 3544,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 22,
    "scheduled": 2,
    "ministers": ""
@@ -1822,7 +1822,7 @@
    "subscribers": 13,
    "views": 5808,
    "videos": 56,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14432,
-   "videos": 168,
+   "videos": 169,
    "videos_this_week": 38,
    "scheduled": 2,
    "ministers": ""
@@ -2205,8 +2205,8 @@
    "url": "https://www.youtube.com/@ThePerfectMantle",
    "subscribers": 3,
    "views": 304,
-   "videos": 5,
-   "videos_this_week": 3,
+   "videos": 6,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
