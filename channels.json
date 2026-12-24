@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T13:45:24.071Z",
- "data_updated": "2026-12-24T13:45:23.936Z",
+ "generated": "2026-12-24T14:15:41.073Z",
+ "data_updated": "2026-12-24T14:15:40.941Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601204,
   "views": 24176876,
-  "videos": 17935,
-  "videos_this_week": 1473,
+  "videos": 17948,
+  "videos_this_week": 1471,
   "videos_scheduled": 77
  },
  "channels": [
@@ -369,7 +369,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1160,
    "views": 23528,
-   "videos": 108,
+   "videos": 109,
    "videos_this_week": 32,
    "scheduled": 0,
    "ministers": ""
@@ -393,7 +393,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 14846,
-   "videos": 105,
+   "videos": 106,
    "videos_this_week": 25,
    "scheduled": 0,
    "ministers": ""
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1510,
    "views": 58693,
-   "videos": 73,
+   "videos": 74,
    "videos_this_week": 27,
    "scheduled": 0,
    "ministers": ""
@@ -729,7 +729,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1160,
    "views": 15389,
-   "videos": 82,
+   "videos": 83,
    "videos_this_week": 25,
    "scheduled": 0,
    "ministers": ""
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 8397,
-   "videos": 112,
+   "videos": 113,
    "videos_this_week": 38,
    "scheduled": 2,
    "ministers": ""
@@ -982,7 +982,7 @@
    "subscribers": 12,
    "views": 4806,
    "videos": 62,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1101,7 +1101,7 @@
    "url": "https://www.youtube.com/@FaithNetwork-q3b",
    "subscribers": 5,
    "views": 2434,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
@@ -1654,7 +1654,7 @@
    "subscribers": 4,
    "views": 754,
    "videos": 33,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1965,7 +1965,7 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 2,
    "views": 737,
-   "videos": 25,
+   "videos": 26,
    "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 14466,
-   "videos": 168,
+   "videos": 169,
    "videos_this_week": 38,
    "scheduled": 2,
    "ministers": ""
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1310,
    "views": 26437,
-   "videos": 221,
+   "videos": 222,
    "videos_this_week": 31,
    "scheduled": 0,
    "ministers": ""
@@ -2133,7 +2133,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 246534,
-   "videos": 386,
+   "videos": 387,
    "videos_this_week": 17,
    "scheduled": 0,
    "ministers": ""
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1420,
    "views": 28938,
-   "videos": 231,
+   "videos": 232,
    "videos_this_week": 35,
    "scheduled": 0,
    "ministers": ""
@@ -3285,7 +3285,7 @@
    "url": "https://www.youtube.com/@DagChurchGrowthChannel",
    "subscribers": 1370,
    "views": 23019,
-   "videos": 86,
+   "videos": 87,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -3297,7 +3297,7 @@
    "url": "https://www.youtube.com/@daghewardmillsleadership",
    "subscribers": 1120,
    "views": 6081,
-   "videos": 82,
+   "videos": 83,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
