@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-24T19:51:14.320Z",
- "data_updated": "2026-12-24T19:51:14.189Z",
+ "generated": "2026-12-24T20:21:33.654Z",
+ "data_updated": "2026-12-24T20:21:33.524Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601221,
   "views": 24190025,
-  "videos": 17990,
-  "videos_this_week": 1372,
+  "videos": 17992,
+  "videos_this_week": 1373,
   "videos_scheduled": 74
  },
  "channels": [
@@ -1773,7 +1773,7 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 8,
    "views": 1546,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 16,
    "scheduled": 1,
    "ministers": ""
@@ -2145,8 +2145,8 @@
    "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
    "subscribers": 0,
    "views": 627,
-   "videos": 19,
-   "videos_this_week": 10,
+   "videos": 20,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
