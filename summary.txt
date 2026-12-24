@@ -1,26 +1,26 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-24T08:10:15.228Z   Numbers refreshed: 2026-12-24T08:10:15.085Z   Upload log: 2026-12-21 12:41 Accra
+Generated: 2026-12-24T08:25:23.438Z   Numbers refreshed: 2026-12-24T08:25:23.291Z   Upload log: 2026-12-21 12:41 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
-  Subscribers/followers: 601,073
-  Views: 24,160,418
-  Videos on YouTube: 17,907
-  Videos posted in the last 7 days: 1,484
+  Subscribers/followers: 601,090
+  Views: 24,172,389
+  Videos on YouTube: 17,901
+  Videos posted in the last 7 days: 1,482
   Videos scheduled (go-live time still ahead): 80
 
 SECTIONS
-  Official YouTube channels: 8 channels, 490,520 subscribers, 18,905,947 views, 74 videos this week
+  Official YouTube channels: 8 channels, 490,520 subscribers, 18,914,338 views, 74 videos this week
   Alternative Platforms: 19 channels, 2,315 subscribers, 89,184 views, 1 videos this week
-  Fan channels: 227 channels, 52,541 subscribers, 2,057,243 views, 1,184 videos this week
-  Men of God channels: 12 channels, 334 subscribers, 117,257 views, 60 videos this week
-  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,633 views, 66 videos this week
-  Camps channels: 40 channels, 40 subscribers, 11,588 views, 60 videos this week
-  Lovely Diamond channels: 3 channels, 5 subscribers, 629 views, 10 videos this week
-  Christian Gist channels: 11 channels, 50 subscribers, 38,769 views, 6 videos this week
-  People channels: 14 channels, 34 subscribers, 21,967 views, 6 videos this week
-  Other Languages: 3 channels, 52,180 subscribers, 2,851,201 views, 17 videos this week
+  Fan channels: 227 channels, 52,555 subscribers, 2,059,712 views, 1,182 videos this week
+  Men of God channels: 12 channels, 335 subscribers, 117,420 views, 60 videos this week
+  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,780 views, 66 videos this week
+  Camps channels: 40 channels, 40 subscribers, 11,604 views, 60 videos this week
+  Lovely Diamond channels: 3 channels, 5 subscribers, 630 views, 10 videos this week
+  Christian Gist channels: 11 channels, 50 subscribers, 38,777 views, 6 videos this week
+  People channels: 14 channels, 36 subscribers, 22,146 views, 6 videos this week
+  Other Languages: 3 channels, 52,180 subscribers, 2,851,798 views, 17 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -35,16 +35,16 @@ TOP 10 BY SUBSCRIBERS
   10. Dag Heward-Mills Books Channel (Official YouTube channels): 8,970
 
 TOP 10 BY VIEWS
-  1. Dag Heward-Mills (Official YouTube channels): 16,102,598
-  2. Dag Heward-Mills En Français (Other Languages): 2,349,929
-  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,838,046
-  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 554,731
-  5. Dag Heward-Mills Português (Other Languages): 332,774
-  6. Dag Heward-Mills Church Channel (Fan channels): 246,322
-  7. Dag Heward-Mills en Español (Other Languages): 168,498
-  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 159,645
-  9. Glorious Impartation (Fan channels): 140,845
-  10. Quiet Fire (Fan channels): 138,012
+  1. Dag Heward-Mills (Official YouTube channels): 16,110,290
+  2. Dag Heward-Mills En Français (Other Languages): 2,350,470
+  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,838,583
+  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 554,830
+  5. Dag Heward-Mills Português (Other Languages): 332,815
+  6. Dag Heward-Mills Church Channel (Fan channels): 246,406
+  7. Dag Heward-Mills en Español (Other Languages): 168,513
+  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 159,668
+  9. Glorious Impartation (Fan channels): 140,916
+  10. Quiet Fire (Fan channels): 138,071
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Dag Heward-Mills Books Channel (Official YouTube channels): 49
