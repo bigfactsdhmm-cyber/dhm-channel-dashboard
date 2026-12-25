@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T19:19:58.006Z",
- "data_updated": "2026-12-25T19:19:57.874Z",
+ "generated": "2026-12-25T19:50:10.305Z",
+ "data_updated": "2026-12-25T19:50:10.147Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601277,
-  "views": 24241063,
-  "videos": 18179,
+  "views": 24241065,
+  "videos": 18182,
   "videos_this_week": 1443,
   "videos_scheduled": 74
  },
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11694,
+   "views": 11696,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -466,7 +466,7 @@
    "subscribers": 23,
    "views": 5661,
    "videos": 44,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -789,8 +789,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15068,
-   "videos": 22,
-   "videos_this_week": 5,
+   "videos": 23,
+   "videos_this_week": 6,
    "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 6,
    "views": 2462,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 16,
    "scheduled": 2,
    "ministers": ""
@@ -982,7 +982,7 @@
    "subscribers": 13,
    "views": 4827,
    "videos": 64,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1665,8 +1665,8 @@
    "url": "https://www.youtube.com/@TheFaithWalk-p5z",
    "subscribers": 32,
    "views": 7264,
-   "videos": 50,
-   "videos_this_week": 3,
+   "videos": 51,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
