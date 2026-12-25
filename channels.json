@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T20:21:12.719Z",
- "data_updated": "2026-12-25T20:21:12.587Z",
+ "generated": "2026-12-25T20:54:32.699Z",
+ "data_updated": "2026-12-25T20:54:32.568Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 601283,
   "views": 24245047,
-  "videos": 18179,
+  "videos": 18181,
   "videos_this_week": 1439,
   "videos_scheduled": 74
  },
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 38,
    "views": 5472,
-   "videos": 39,
-   "videos_this_week": 12,
+   "videos": 40,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1294,7 +1294,7 @@
    "subscribers": 41,
    "views": 12679,
    "videos": 74,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1701,8 +1701,8 @@
    "url": "https://www.youtube.com/@TheLordsArmy-c8d",
    "subscribers": 56,
    "views": 19637,
-   "videos": 41,
-   "videos_this_week": 1,
+   "videos": 42,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4354,7 +4354,7 @@
    "subscribers": 6600,
    "views": 333030,
    "videos": 526,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   }
