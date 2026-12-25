@@ -1,26 +1,26 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-25T03:16:55.228Z   Numbers refreshed: 2026-12-25T03:16:55.100Z   Upload log: 2026-12-21 12:41 Accra
+Generated: 2026-12-25T04:33:53.584Z   Numbers refreshed: 2026-12-25T04:33:53.455Z   Upload log: 2026-12-21 12:41 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
-  Subscribers/followers: 601,239
-  Views: 24,200,716
-  Videos on YouTube: 17,987
-  Videos posted in the last 7 days: 1,386
+  Subscribers/followers: 601,241
+  Views: 24,214,599
+  Videos on YouTube: 17,984
+  Videos posted in the last 7 days: 1,387
   Videos scheduled (go-live time still ahead): 74
 
 SECTIONS
-  Official YouTube channels: 8 channels, 490,620 subscribers, 18,924,374 views, 27 videos this week
-  Alternative Platforms: 19 channels, 2,315 subscribers, 89,228 views, 1 videos this week
-  Fan channels: 227 channels, 52,599 subscribers, 2,074,463 views, 1,133 videos this week
-  Men of God channels: 12 channels, 339 subscribers, 118,381 views, 61 videos this week
-  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,943 views, 60 videos this week
-  Camps channels: 40 channels, 41 subscribers, 11,776 views, 63 videos this week
+  Official YouTube channels: 8 channels, 490,620 subscribers, 18,933,841 views, 27 videos this week
+  Alternative Platforms: 19 channels, 2,315 subscribers, 89,234 views, 1 videos this week
+  Fan channels: 227 channels, 52,601 subscribers, 2,078,031 views, 1,133 videos this week
+  Men of God channels: 12 channels, 339 subscribers, 118,599 views, 61 videos this week
+  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 66,957 views, 60 videos this week
+  Camps channels: 40 channels, 41 subscribers, 11,799 views, 63 videos this week
   Lovely Diamond channels: 3 channels, 5 subscribers, 636 views, 10 videos this week
-  Christian Gist channels: 11 channels, 50 subscribers, 38,813 views, 6 videos this week
-  People channels: 14 channels, 36 subscribers, 23,864 views, 6 videos this week
-  Other Languages: 3 channels, 52,180 subscribers, 2,852,238 views, 19 videos this week
+  Christian Gist channels: 11 channels, 50 subscribers, 38,818 views, 6 videos this week
+  People channels: 14 channels, 36 subscribers, 24,012 views, 6 videos this week
+  Other Languages: 3 channels, 52,180 subscribers, 2,852,672 views, 20 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 389,000
@@ -35,16 +35,16 @@ TOP 10 BY SUBSCRIBERS
   10. Dag Heward-Mills Books Channel (Official YouTube channels): 8,970
 
 TOP 10 BY VIEWS
-  1. Dag Heward-Mills (Official YouTube channels): 16,116,982
-  2. Dag Heward-Mills En Français (Other Languages): 2,350,828
-  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,840,954
-  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 555,273
-  5. Dag Heward-Mills Português (Other Languages): 332,858
-  6. Dag Heward-Mills Church Channel (Fan channels): 247,783
-  7. Dag Heward-Mills en Español (Other Languages): 168,552
-  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 159,817
-  9. Glorious Impartation (Fan channels): 141,141
-  10. Quiet Fire (Fan channels): 138,407
+  1. Dag Heward-Mills (Official YouTube channels): 16,125,926
+  2. Dag Heward-Mills En Français (Other Languages): 2,351,162
+  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,841,306
+  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 555,348
+  5. Dag Heward-Mills Português (Other Languages): 332,940
+  6. Dag Heward-Mills Church Channel (Fan channels): 248,044
+  7. Dag Heward-Mills en Español (Other Languages): 168,570
+  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 159,860
+  9. Glorious Impartation (Fan channels): 141,194
+  10. Quiet Fire (Fan channels): 138,450
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Quiet Fire (Fan channels): 45
