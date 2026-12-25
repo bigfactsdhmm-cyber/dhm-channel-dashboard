@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T06:46:56.137Z",
- "data_updated": "2026-12-25T06:46:55.960Z",
+ "generated": "2026-12-25T08:28:10.062Z",
+ "data_updated": "2026-12-25T08:28:09.874Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601241,
-  "views": 24214608,
-  "videos": 17984,
-  "videos_this_week": 1386,
+  "views": 24214610,
+  "videos": 17991,
+  "videos_this_week": 1380,
   "videos_scheduled": 74
  },
  "channels": [
@@ -34,7 +34,7 @@
    "subscribers": 8970,
    "views": 79007,
    "videos": 888,
-   "videos_this_week": 3,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11648,
+   "views": 11650,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1510,
    "views": 59213,
-   "videos": 75,
+   "videos": 76,
    "videos_this_week": 27,
    "scheduled": 0,
    "ministers": ""
@@ -909,7 +909,7 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 18,
    "views": 12825,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 21,
    "scheduled": 2,
    "ministers": ""
@@ -1042,7 +1042,7 @@
    "subscribers": 35,
    "views": 10174,
    "videos": 70,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1125,7 +1125,7 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 11,
    "views": 5683,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 15,
    "scheduled": 1,
    "ministers": ""
@@ -1305,7 +1305,7 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5510,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 13,
    "scheduled": 1,
    "ministers": ""
@@ -1714,7 +1714,7 @@
    "subscribers": 11,
    "views": 2822,
    "videos": 38,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1726,7 +1726,7 @@
    "subscribers": 54,
    "views": 9295,
    "videos": 58,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1977,7 +1977,7 @@
    "url": "https://www.youtube.com/@KeepThisWord",
    "subscribers": 4,
    "views": 1131,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
@@ -2865,7 +2865,7 @@
    "url": "https://www.youtube.com/@ZawadiMuthoni-d3u",
    "subscribers": 0,
    "views": 258,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -2901,7 +2901,7 @@
    "url": "https://www.youtube.com/@NgoziEze-p9x",
    "subscribers": 0,
    "views": 474,
-   "videos": 9,
+   "videos": 10,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
