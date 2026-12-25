@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T20:05:14.821Z",
- "data_updated": "2026-12-25T20:05:14.688Z",
+ "generated": "2026-12-25T20:21:12.719Z",
+ "data_updated": "2026-12-25T20:21:12.587Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601283,
-  "views": 24245046,
-  "videos": 18178,
+  "views": 24245047,
+  "videos": 18179,
   "videos_this_week": 1439,
   "videos_scheduled": 74
  },
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11696,
+   "views": 11697,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1773,7 +1773,7 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 8,
    "views": 1586,
-   "videos": 41,
+   "videos": 42,
    "videos_this_week": 18,
    "scheduled": 1,
    "ministers": ""
