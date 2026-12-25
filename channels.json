@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T18:18:38.132Z",
- "data_updated": "2026-12-25T18:18:37.991Z",
+ "generated": "2026-12-25T18:49:37.242Z",
+ "data_updated": "2026-12-25T18:49:37.067Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601277,
   "views": 24241063,
-  "videos": 18157,
-  "videos_this_week": 1447,
+  "videos": 18164,
+  "videos_this_week": 1449,
   "videos_scheduled": 74
  },
  "channels": [
@@ -21,8 +21,8 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 389000,
    "views": 16137930,
-   "videos": 2207,
-   "videos_this_week": 14,
+   "videos": 2208,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -645,8 +645,8 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 4,
    "views": 1463,
-   "videos": 23,
-   "videos_this_week": 7,
+   "videos": 24,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 99,
    "views": 24769,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 18,
    "scheduled": 2,
    "ministers": ""
@@ -969,7 +969,7 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 222,
    "views": 44453,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -1161,8 +1161,8 @@
    "url": "https://www.youtube.com/@GatesofPraise-f7i",
    "subscribers": 1,
    "views": 135,
-   "videos": 13,
-   "videos_this_week": 7,
+   "videos": 14,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1630,7 +1630,7 @@
    "subscribers": 18,
    "views": 9289,
    "videos": 73,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1929,7 +1929,7 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 12,
    "views": 6196,
-   "videos": 63,
+   "videos": 64,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -2073,7 +2073,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4970,
    "views": 87928,
-   "videos": 308,
+   "videos": 309,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
