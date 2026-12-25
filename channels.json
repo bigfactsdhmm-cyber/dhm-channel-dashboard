@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T21:53:04.765Z",
- "data_updated": "2026-12-25T21:53:04.634Z",
+ "generated": "2026-12-25T22:23:30.651Z",
+ "data_updated": "2026-12-25T22:23:30.512Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 601283,
   "views": 24245050,
-  "videos": 18188,
+  "videos": 18189,
   "videos_this_week": 1440,
   "videos_scheduled": 74
  },
@@ -4329,7 +4329,7 @@
    "url": "https://www.youtube.com/@DagHewardMillsFrançais",
    "subscribers": 40600,
    "views": 2351733,
-   "videos": 1336,
+   "videos": 1337,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
