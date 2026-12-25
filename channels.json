@@ -1,15 +1,15 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T20:54:32.699Z",
- "data_updated": "2026-12-25T20:54:32.568Z",
+ "generated": "2026-12-25T21:22:48.336Z",
+ "data_updated": "2026-12-25T21:22:48.196Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601283,
-  "views": 24245047,
-  "videos": 18181,
+  "views": 24245048,
+  "videos": 18184,
   "videos_this_week": 1439,
   "videos_scheduled": 74
  },
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11697,
+   "views": 11698,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 8720,
-   "videos": 117,
+   "videos": 118,
    "videos_this_week": 36,
    "scheduled": 2,
    "ministers": ""
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 15,
    "views": 3526,
-   "videos": 31,
-   "videos_this_week": 11,
+   "videos": 32,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1990,7 +1990,7 @@
    "subscribers": 26,
    "views": 10315,
    "videos": 40,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -4317,8 +4317,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsXtra",
    "subscribers": 2880,
    "views": 115407,
-   "videos": 81,
-   "videos_this_week": 14,
+   "videos": 82,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4342,7 +4342,7 @@
    "subscribers": 4990,
    "views": 168612,
    "videos": 509,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
