@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-25T17:48:17.801Z",
- "data_updated": "2026-12-25T17:48:17.665Z",
+ "generated": "2026-12-25T18:18:38.132Z",
+ "data_updated": "2026-12-25T18:18:37.991Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601277,
-  "views": 24241062,
-  "videos": 18152,
-  "videos_this_week": 1451,
+  "views": 24241063,
+  "videos": 18157,
+  "videos_this_week": 1447,
   "videos_scheduled": 74
  },
  "channels": [
@@ -93,7 +93,7 @@
    "url": "https://www.youtube.com/channel/UCptt7A7_dtkFvYzDNFnufvQ",
    "subscribers": 14400,
    "views": 114841,
-   "videos": 493,
+   "videos": 494,
    "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5730,
+   "views": 5731,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -562,7 +562,7 @@
    "subscribers": 96,
    "views": 41430,
    "videos": 49,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -585,8 +585,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 3,
    "views": 1749,
-   "videos": 28,
-   "videos_this_week": 6,
+   "videos": 29,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 8690,
-   "videos": 116,
+   "videos": 117,
    "videos_this_week": 36,
    "scheduled": 2,
    "ministers": ""
@@ -885,7 +885,7 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 15,
    "views": 3510,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 11,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
@@ -946,7 +946,7 @@
    "subscribers": 6,
    "views": 4938,
    "videos": 49,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1113,8 +1113,8 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 108,
    "views": 48943,
-   "videos": 68,
-   "videos_this_week": 2,
+   "videos": 69,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1930,7 +1930,7 @@
    "subscribers": 12,
    "views": 6196,
    "videos": 63,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1990,7 +1990,7 @@
    "subscribers": 26,
    "views": 10299,
    "videos": 40,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2002,7 +2002,7 @@
    "subscribers": 1230,
    "views": 6179,
    "videos": 60,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2122,7 +2122,7 @@
    "subscribers": 2240,
    "views": 37723,
    "videos": 144,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
