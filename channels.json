@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T09:54:52.161Z",
- "data_updated": "2026-12-26T09:54:52.013Z",
+ "generated": "2026-12-26T10:25:10.794Z",
+ "data_updated": "2026-12-26T10:25:10.645Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601412,
   "views": 24271835,
-  "videos": 18227,
-  "videos_this_week": 1444,
+  "videos": 18237,
+  "videos_this_week": 1451,
   "videos_scheduled": 74
  },
  "channels": [
@@ -634,7 +634,7 @@
    "subscribers": 79,
    "views": 32013,
    "videos": 48,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -922,7 +922,7 @@
    "subscribers": 135,
    "views": 63332,
    "videos": 44,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -957,8 +957,8 @@
    "url": "https://www.youtube.com/@BeautifulFeet-p5s",
    "subscribers": 7,
    "views": 3558,
-   "videos": 32,
-   "videos_this_week": 3,
+   "videos": 33,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1041,8 +1041,8 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 35,
    "views": 10184,
-   "videos": 71,
-   "videos_this_week": 3,
+   "videos": 72,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1113,8 +1113,8 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 108,
    "views": 49014,
-   "videos": 69,
-   "videos_this_week": 3,
+   "videos": 70,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2049,8 +2049,8 @@
    "url": "https://www.youtube.com/@KruptosMangh",
    "subscribers": 9,
    "views": 859,
-   "videos": 12,
-   "videos_this_week": 2,
+   "videos": 13,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2133,7 +2133,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 250967,
-   "videos": 388,
+   "videos": 389,
    "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
@@ -2805,8 +2805,8 @@
    "url": "https://www.youtube.com/@FatimaBello-x3w",
    "subscribers": 1,
    "views": 1122,
-   "videos": 12,
-   "videos_this_week": 0,
+   "videos": 13,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2817,8 +2817,8 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 5,
    "views": 3789,
-   "videos": 8,
-   "videos_this_week": 0,
+   "videos": 9,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2829,8 +2829,8 @@
    "url": "https://www.youtube.com/@TanWeiMing9",
    "subscribers": 0,
    "views": 193,
-   "videos": 10,
-   "videos_this_week": 0,
+   "videos": 11,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2841,8 +2841,8 @@
    "url": "https://www.youtube.com/@ChineduOkafor-o3h",
    "subscribers": 2,
    "views": 986,
-   "videos": 11,
-   "videos_this_week": 1,
+   "videos": 12,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2961,8 +2961,8 @@
    "url": "https://www.youtube.com/@YawOfori-y1g",
    "subscribers": 1,
    "views": 268,
-   "videos": 8,
-   "videos_this_week": 0,
+   "videos": 9,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
