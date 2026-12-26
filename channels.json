@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T10:25:10.794Z",
- "data_updated": "2026-12-26T10:25:10.645Z",
+ "generated": "2026-12-26T10:55:18.955Z",
+ "data_updated": "2026-12-26T10:55:18.821Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601412,
   "views": 24271835,
-  "videos": 18237,
-  "videos_this_week": 1451,
+  "videos": 18247,
+  "videos_this_week": 1457,
   "videos_scheduled": 74
  },
  "channels": [
@@ -501,8 +501,8 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 41582,
-   "videos": 84,
-   "videos_this_week": 4,
+   "videos": 85,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -609,7 +609,7 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 18,
    "views": 7185,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -682,7 +682,7 @@
    "subscribers": 6,
    "views": 3589,
    "videos": 52,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1077,7 +1077,7 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 7,
    "views": 1609,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -1270,7 +1270,7 @@
    "subscribers": 10,
    "views": 4668,
    "videos": 47,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1293,8 +1293,8 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 41,
    "views": 12683,
-   "videos": 74,
-   "videos_this_week": 0,
+   "videos": 75,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1521,8 +1521,8 @@
    "url": "https://www.youtube.com/@SaltandLightTV-e8t",
    "subscribers": 9,
    "views": 1082,
-   "videos": 38,
-   "videos_this_week": 0,
+   "videos": 39,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1785,8 +1785,8 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 20,
    "views": 8137,
-   "videos": 65,
-   "videos_this_week": 2,
+   "videos": 66,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1797,8 +1797,8 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 44,
    "views": 10780,
-   "videos": 72,
-   "videos_this_week": 0,
+   "videos": 73,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2841,8 +2841,8 @@
    "url": "https://www.youtube.com/@ChineduOkafor-o3h",
    "subscribers": 2,
    "views": 986,
-   "videos": 12,
-   "videos_this_week": 2,
+   "videos": 13,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2853,8 +2853,8 @@
    "url": "https://www.youtube.com/@LimJiaHui23",
    "subscribers": 18,
    "views": 11885,
-   "videos": 12,
-   "videos_this_week": 2,
+   "videos": 13,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2865,8 +2865,8 @@
    "url": "https://www.youtube.com/@ZawadiMuthoni-d3u",
    "subscribers": 0,
    "views": 258,
-   "videos": 10,
-   "videos_this_week": 2,
+   "videos": 11,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
