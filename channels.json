@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T16:29:12.127Z",
- "data_updated": "2026-12-26T16:29:11.990Z",
+ "generated": "2026-12-26T17:02:11.751Z",
+ "data_updated": "2026-12-26T17:02:11.594Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601443,
   "views": 24291603,
-  "videos": 18364,
-  "videos_this_week": 1534,
+  "videos": 18376,
+  "videos_this_week": 1536,
   "videos_scheduled": 74
  },
  "channels": [
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 9491,
-   "videos": 120,
+   "videos": 121,
    "videos_this_week": 37,
    "scheduled": 2,
    "ministers": ""
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 7,
    "views": 2556,
-   "videos": 41,
+   "videos": 42,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -1269,7 +1269,7 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 10,
    "views": 4675,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
@@ -1341,8 +1341,8 @@
    "url": "https://www.youtube.com/@LivingWatersTV-z5l",
    "subscribers": 0,
    "views": 81,
-   "videos": 14,
-   "videos_this_week": 9,
+   "videos": 15,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1377,8 +1377,8 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 3,
    "views": 4014,
-   "videos": 31,
-   "videos_this_week": 12,
+   "videos": 32,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1414,7 +1414,7 @@
    "subscribers": 14,
    "views": 6576,
    "videos": 64,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1462,7 +1462,7 @@
    "subscribers": 20,
    "views": 5918,
    "videos": 27,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
@@ -1581,7 +1581,7 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 20,
    "views": 6375,
-   "videos": 51,
+   "videos": 52,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -1617,8 +1617,8 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 26,
    "views": 8623,
-   "videos": 50,
-   "videos_this_week": 12,
+   "videos": 51,
+   "videos_this_week": 13,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 97,
    "views": 26043,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 25,
    "scheduled": 0,
    "ministers": ""
@@ -1786,7 +1786,7 @@
    "subscribers": 20,
    "views": 8141,
    "videos": 68,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1881,7 +1881,7 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 6,
    "views": 4478,
-   "videos": 29,
+   "videos": 30,
    "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 12,
    "views": 6207,
-   "videos": 66,
-   "videos_this_week": 4,
+   "videos": 67,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1170,
    "views": 18004,
-   "videos": 202,
+   "videos": 203,
    "videos_this_week": 18,
    "scheduled": 2,
    "ministers": ""
@@ -2817,8 +2817,8 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 5,
    "views": 3789,
-   "videos": 10,
-   "videos_this_week": 2,
+   "videos": 11,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
