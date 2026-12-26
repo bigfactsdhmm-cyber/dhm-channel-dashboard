@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T20:23:17.071Z",
- "data_updated": "2026-12-26T20:23:16.912Z",
+ "generated": "2026-12-26T20:32:46.357Z",
+ "data_updated": "2026-12-26T20:32:46.211Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601471,
   "views": 24300950,
-  "videos": 18458,
-  "videos_this_week": 1560,
+  "videos": 18461,
+  "videos_this_week": 1561,
   "videos_scheduled": 74
  },
  "channels": [
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 100,
    "views": 24914,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 21,
    "scheduled": 2,
    "ministers": ""
@@ -1293,8 +1293,8 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 41,
    "views": 12689,
-   "videos": 78,
-   "videos_this_week": 4,
+   "videos": 79,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1942,7 +1942,7 @@
    "subscribers": 8,
    "views": 2364,
    "videos": 22,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
@@ -2841,8 +2841,8 @@
    "url": "https://www.youtube.com/@ChineduOkafor-o3h",
    "subscribers": 2,
    "views": 1140,
-   "videos": 16,
-   "videos_this_week": 6,
+   "videos": 17,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
