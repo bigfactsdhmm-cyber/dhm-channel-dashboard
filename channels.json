@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T12:56:11.323Z",
- "data_updated": "2026-12-26T12:56:11.153Z",
+ "generated": "2026-12-26T13:26:33.603Z",
+ "data_updated": "2026-12-26T13:26:33.460Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601325,
   "views": 24276795,
-  "videos": 18283,
-  "videos_this_week": 1493,
+  "videos": 18297,
+  "videos_this_week": 1500,
   "videos_scheduled": 74
  },
  "channels": [
@@ -22,7 +22,7 @@
    "subscribers": 389000,
    "views": 16148256,
    "videos": 2208,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 47,
    "views": 23617,
-   "videos": 55,
+   "videos": 56,
    "videos_this_week": 23,
    "scheduled": 2,
    "ministers": ""
@@ -789,7 +789,7 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15109,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 6,
    "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
@@ -1041,8 +1041,8 @@
    "url": "https://www.youtube.com/@DoersoftheWord-u4y",
    "subscribers": 35,
    "views": 10186,
-   "videos": 72,
-   "videos_this_week": 4,
+   "videos": 73,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1330,7 +1330,7 @@
    "subscribers": 9,
    "views": 1993,
    "videos": 36,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1509,8 +1509,8 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 18,
    "views": 7582,
-   "videos": 66,
-   "videos_this_week": 1,
+   "videos": 67,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 13,
    "views": 5822,
-   "videos": 57,
-   "videos_this_week": 1,
+   "videos": 58,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 19,
    "views": 7725,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 23,
    "scheduled": 2,
    "ministers": ""
@@ -2133,8 +2133,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14400,
    "views": 251622,
-   "videos": 388,
-   "videos_this_week": 14,
+   "videos": 389,
+   "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2673,8 +2673,8 @@
    "url": "https://www.youtube.com/@ChooseMeUseMe",
    "subscribers": 0,
    "views": 20,
-   "videos": 9,
-   "videos_this_week": 8,
+   "videos": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2913,8 +2913,8 @@
    "url": "https://www.youtube.com/@TundeAdeyemi-s8g",
    "subscribers": 0,
    "views": 551,
-   "videos": 9,
-   "videos_this_week": 1,
+   "videos": 10,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2925,8 +2925,8 @@
    "url": "https://www.youtube.com/@AminaHassanAli-z6j",
    "subscribers": 1,
    "views": 1156,
-   "videos": 9,
-   "videos_this_week": 1,
+   "videos": 10,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2949,8 +2949,8 @@
    "url": "https://www.youtube.com/@WanjikuNjeri-e4f",
    "subscribers": 0,
    "views": 378,
-   "videos": 9,
-   "videos_this_week": 3,
+   "videos": 10,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3201,8 +3201,8 @@
    "url": "https://www.youtube.com/@ThatMyHouseMayBeFilled",
    "subscribers": 0,
    "views": 76,
-   "videos": 9,
-   "videos_this_week": 8,
+   "videos": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3369,7 +3369,7 @@
    "url": "https://www.youtube.com/@FLOWmatic-123",
    "subscribers": 31,
    "views": 181,
-   "videos": 12,
+   "videos": 13,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -4317,7 +4317,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsXtra",
    "subscribers": 2890,
    "views": 117149,
-   "videos": 83,
+   "videos": 84,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
