@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T16:11:21.905Z",
- "data_updated": "2026-12-26T16:11:21.740Z",
+ "generated": "2026-12-26T16:29:12.127Z",
+ "data_updated": "2026-12-26T16:29:11.990Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601443,
   "views": 24291603,
-  "videos": 18359,
-  "videos_this_week": 1533,
+  "videos": 18364,
+  "videos_this_week": 1534,
   "videos_scheduled": 74
  },
  "channels": [
@@ -789,8 +789,8 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15109,
-   "videos": 23,
-   "videos_this_week": 6,
+   "videos": 24,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -886,7 +886,7 @@
    "subscribers": 15,
    "views": 3628,
    "videos": 32,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1282,7 +1282,7 @@
    "subscribers": 11,
    "views": 2420,
    "videos": 27,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 1,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
@@ -1366,7 +1366,7 @@
    "subscribers": 192,
    "views": 62781,
    "videos": 37,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1413,8 +1413,8 @@
    "url": "https://www.youtube.com/@OverflowingCup-o4e",
    "subscribers": 14,
    "views": 6576,
-   "videos": 63,
-   "videos_this_week": 5,
+   "videos": 64,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 7328,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 26,
    "scheduled": 1,
    "ministers": ""
@@ -1845,8 +1845,8 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 10,
    "views": 4117,
-   "videos": 65,
-   "videos_this_week": 2,
+   "videos": 66,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3369,8 +3369,8 @@
    "url": "https://www.youtube.com/@FLOWmatic-123",
    "subscribers": 31,
    "views": 181,
-   "videos": 12,
-   "videos_this_week": 5,
+   "videos": 13,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
