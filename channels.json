@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T20:32:46.357Z",
- "data_updated": "2026-12-26T20:32:46.211Z",
+ "generated": "2026-12-26T21:03:10.222Z",
+ "data_updated": "2026-12-26T21:03:10.076Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601471,
   "views": 24300950,
-  "videos": 18461,
-  "videos_this_week": 1561,
+  "videos": 18473,
+  "videos_this_week": 1571,
   "videos_scheduled": 74
  },
  "channels": [
@@ -885,8 +885,8 @@
    "url": "https://www.youtube.com/@WorldConnect-m9q",
    "subscribers": 15,
    "views": 3684,
-   "videos": 32,
-   "videos_this_week": 12,
+   "videos": 33,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -897,8 +897,8 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 46,
    "views": 12443,
-   "videos": 49,
-   "videos_this_week": 13,
+   "videos": 50,
+   "videos_this_week": 14,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1521,8 +1521,8 @@
    "url": "https://www.youtube.com/@SaltandLightTV-e8t",
    "subscribers": 9,
    "views": 1087,
-   "videos": 42,
-   "videos_this_week": 4,
+   "videos": 43,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 8,
    "views": 3571,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 21,
    "scheduled": 2,
    "ministers": ""
@@ -2829,8 +2829,8 @@
    "url": "https://www.youtube.com/@TanWeiMing9",
    "subscribers": 0,
    "views": 193,
-   "videos": 14,
-   "videos_this_week": 4,
+   "videos": 15,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2853,8 +2853,8 @@
    "url": "https://www.youtube.com/@LimJiaHui23",
    "subscribers": 20,
    "views": 12366,
-   "videos": 16,
-   "videos_this_week": 6,
+   "videos": 17,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2865,8 +2865,8 @@
    "url": "https://www.youtube.com/@ZawadiMuthoni-d3u",
    "subscribers": 0,
    "views": 259,
-   "videos": 14,
-   "videos_this_week": 6,
+   "videos": 15,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2877,8 +2877,8 @@
    "url": "https://www.youtube.com/@OtienoOchieng-l9n",
    "subscribers": 2,
    "views": 465,
-   "videos": 12,
-   "videos_this_week": 4,
+   "videos": 13,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2889,8 +2889,8 @@
    "url": "https://www.youtube.com/@AishaIbrahimMusa-x9p",
    "subscribers": 7,
    "views": 3278,
-   "videos": 16,
-   "videos_this_week": 6,
+   "videos": 17,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2937,8 +2937,8 @@
    "url": "https://www.youtube.com/@KwameMensah-l8t",
    "subscribers": 2,
    "views": 1058,
-   "videos": 10,
-   "videos_this_week": 4,
+   "videos": 11,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2961,8 +2961,8 @@
    "url": "https://www.youtube.com/@YawOfori-y1g",
    "subscribers": 1,
    "views": 268,
-   "videos": 12,
-   "videos_this_week": 4,
+   "videos": 13,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4317,7 +4317,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsXtra",
    "subscribers": 2890,
    "views": 118024,
-   "videos": 85,
+   "videos": 86,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
