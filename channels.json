@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T11:25:34.604Z",
- "data_updated": "2026-12-26T11:25:34.460Z",
+ "generated": "2026-12-26T11:55:50.121Z",
+ "data_updated": "2026-12-26T11:55:49.944Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601412,
   "views": 24271836,
-  "videos": 18258,
-  "videos_this_week": 1460,
+  "videos": 18273,
+  "videos_this_week": 1467,
   "videos_scheduled": 74
  },
  "channels": [
@@ -501,7 +501,7 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 41582,
-   "videos": 85,
+   "videos": 86,
    "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
@@ -777,8 +777,8 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 38,
    "views": 5512,
-   "videos": 41,
-   "videos_this_week": 14,
+   "videos": 42,
+   "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
   },
@@ -801,7 +801,7 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 12,
    "views": 4404,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 100,
    "views": 24884,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 17,
    "scheduled": 2,
    "ministers": ""
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 7,
    "views": 2553,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 17,
    "scheduled": 2,
    "ministers": ""
@@ -1113,8 +1113,8 @@
    "url": "https://www.youtube.com/@FaithfulServant-w8q",
    "subscribers": 108,
    "views": 49014,
-   "videos": 70,
-   "videos_this_week": 4,
+   "videos": 71,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1293,8 +1293,8 @@
    "url": "https://www.youtube.com/@KingdomBuilders-d1p",
    "subscribers": 41,
    "views": 12683,
-   "videos": 75,
-   "videos_this_week": 1,
+   "videos": 76,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1329,7 +1329,7 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 9,
    "views": 1993,
-   "videos": 36,
+   "videos": 37,
    "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
@@ -1773,7 +1773,7 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 8,
    "views": 1662,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 19,
    "scheduled": 1,
    "ministers": ""
@@ -1785,8 +1785,8 @@
    "url": "https://www.youtube.com/@TheRemnantVoice-f7y",
    "subscribers": 20,
    "views": 8137,
-   "videos": 66,
-   "videos_this_week": 3,
+   "videos": 67,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1797,8 +1797,8 @@
    "url": "https://www.youtube.com/@TheShepherdsStaff-p3s",
    "subscribers": 44,
    "views": 10780,
-   "videos": 73,
-   "videos_this_week": 1,
+   "videos": 74,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2025,7 +2025,7 @@
    "url": "https://www.youtube.com/@LovelyDiamondNations",
    "subscribers": 1,
    "views": 89,
-   "videos": 6,
+   "videos": 7,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
@@ -2145,7 +2145,7 @@
    "url": "https://www.youtube.com/@SingleWithPurpose-u1o",
    "subscribers": 0,
    "views": 658,
-   "videos": 23,
+   "videos": 24,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -2853,8 +2853,8 @@
    "url": "https://www.youtube.com/@LimJiaHui23",
    "subscribers": 18,
    "views": 11885,
-   "videos": 13,
-   "videos_this_week": 3,
+   "videos": 14,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2949,8 +2949,8 @@
    "url": "https://www.youtube.com/@WanjikuNjeri-e4f",
    "subscribers": 0,
    "views": 371,
-   "videos": 9,
-   "videos_this_week": 2,
+   "videos": 10,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
