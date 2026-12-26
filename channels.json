@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T09:24:36.258Z",
- "data_updated": "2026-12-26T09:24:36.099Z",
+ "generated": "2026-12-26T09:54:52.161Z",
+ "data_updated": "2026-12-26T09:54:52.013Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601412,
   "views": 24271835,
-  "videos": 18216,
-  "videos_this_week": 1437,
+  "videos": 18227,
+  "videos_this_week": 1444,
   "videos_scheduled": 74
  },
  "channels": [
@@ -501,8 +501,8 @@
    "url": "https://www.youtube.com/@KingdomMinded-h4d",
    "subscribers": 71,
    "views": 41582,
-   "videos": 83,
-   "videos_this_week": 3,
+   "videos": 84,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -585,8 +585,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 3,
    "views": 1768,
-   "videos": 29,
-   "videos_this_week": 7,
+   "videos": 30,
+   "videos_this_week": 8,
    "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 47,
    "views": 23605,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 22,
    "scheduled": 2,
    "ministers": ""
@@ -1234,7 +1234,7 @@
    "subscribers": 10,
    "views": 4386,
    "videos": 73,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1509,8 +1509,8 @@
    "url": "https://www.youtube.com/@SaintsinTraining-x1p",
    "subscribers": 18,
    "views": 7579,
-   "videos": 65,
-   "videos_this_week": 0,
+   "videos": 66,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1618,7 +1618,7 @@
    "subscribers": 26,
    "views": 8585,
    "videos": 49,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2877,8 +2877,8 @@
    "url": "https://www.youtube.com/@OtienoOchieng-l9n",
    "subscribers": 2,
    "views": 464,
-   "videos": 8,
-   "videos_this_week": 0,
+   "videos": 9,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2901,8 +2901,8 @@
    "url": "https://www.youtube.com/@NgoziEze-p9x",
    "subscribers": 1,
    "views": 904,
-   "videos": 10,
-   "videos_this_week": 2,
+   "videos": 11,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2925,8 +2925,8 @@
    "url": "https://www.youtube.com/@AminaHassanAli-z6j",
    "subscribers": 1,
    "views": 1156,
-   "videos": 8,
-   "videos_this_week": 0,
+   "videos": 9,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2937,8 +2937,8 @@
    "url": "https://www.youtube.com/@KwameMensah-l8t",
    "subscribers": 2,
    "views": 1057,
-   "videos": 6,
-   "videos_this_week": 0,
+   "videos": 7,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2949,8 +2949,8 @@
    "url": "https://www.youtube.com/@WanjikuNjeri-e4f",
    "subscribers": 0,
    "views": 371,
-   "videos": 8,
-   "videos_this_week": 1,
+   "videos": 9,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3189,8 +3189,8 @@
    "url": "https://www.youtube.com/@ExpectGreatThings",
    "subscribers": 0,
    "views": 2,
-   "videos": 10,
-   "videos_this_week": 9,
+   "videos": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3249,7 +3249,7 @@
    "url": "https://www.youtube.com/@lovelydiamond-l9e",
    "subscribers": 3,
    "views": 464,
-   "videos": 100,
+   "videos": 101,
    "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
