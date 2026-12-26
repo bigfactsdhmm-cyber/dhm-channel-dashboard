@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-26T12:25:56.594Z   Numbers refreshed: 2026-12-26T12:25:56.454Z   Upload log: 2026-12-21 12:41 Accra
+Generated: 2026-12-26T12:56:11.323Z   Numbers refreshed: 2026-12-26T12:56:11.153Z   Upload log: 2026-12-21 12:41 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 601,325
-  Views: 24,276,794
-  Videos on YouTube: 18,272
-  Videos posted in the last 7 days: 1,486
+  Views: 24,276,795
+  Videos on YouTube: 18,283
+  Videos posted in the last 7 days: 1,493
   Videos scheduled (go-live time still ahead): 74
 
 SECTIONS
   Official YouTube channels: 8 channels, 490,630 subscribers, 18,960,549 views, 25 videos this week
-  Alternative Platforms: 19 channels, 2,315 subscribers, 89,320 views, 1 videos this week
+  Alternative Platforms: 19 channels, 2,315 subscribers, 89,321 views, 1 videos this week
   Fan channels: 227 channels, 52,649 subscribers, 2,106,591 views, 1,186 videos this week
   Men of God channels: 12 channels, 351 subscribers, 120,339 views, 59 videos this week
-  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 68,007 views, 67 videos this week
+  FLOW Prayer Meeting channels: 25 channels, 3,054 subscribers, 68,007 views, 66 videos this week
   Camps channels: 40 channels, 41 subscribers, 12,093 views, 81 videos this week
-  Lovely Diamond channels: 3 channels, 5 subscribers, 734 views, 15 videos this week
+  Lovely Diamond channels: 3 channels, 5 subscribers, 734 views, 16 videos this week
   Christian Gist channels: 11 channels, 50 subscribers, 38,860 views, 6 videos this week
-  People channels: 14 channels, 40 subscribers, 26,484 views, 29 videos this week
+  People channels: 14 channels, 40 subscribers, 26,484 views, 36 videos this week
   Other Languages: 3 channels, 52,190 subscribers, 2,853,817 views, 17 videos this week
 
 TOP 10 BY SUBSCRIBERS
