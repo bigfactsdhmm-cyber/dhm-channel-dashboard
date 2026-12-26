@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T10:55:18.955Z",
- "data_updated": "2026-12-26T10:55:18.821Z",
+ "generated": "2026-12-26T11:25:34.604Z",
+ "data_updated": "2026-12-26T11:25:34.460Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601412,
-  "views": 24271835,
-  "videos": 18247,
-  "videos_this_week": 1457,
+  "views": 24271836,
+  "videos": 18258,
+  "videos_this_week": 1460,
   "videos_scheduled": 74
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5748,
+   "views": 5749,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -346,7 +346,7 @@
    "subscribers": 35,
    "views": 10762,
    "videos": 76,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1400,
-   "videos": 32,
+   "videos": 33,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -609,7 +609,7 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 18,
    "views": 7185,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -645,8 +645,8 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 4,
    "views": 1520,
-   "videos": 24,
-   "videos_this_week": 8,
+   "videos": 25,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -694,7 +694,7 @@
    "subscribers": 31,
    "views": 7685,
    "videos": 40,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -969,7 +969,7 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 222,
    "views": 44485,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -1077,7 +1077,7 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 7,
    "views": 1609,
-   "videos": 41,
+   "videos": 42,
    "videos_this_week": 20,
    "scheduled": 0,
    "ministers": ""
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 97,
    "views": 25943,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 23,
    "scheduled": 0,
    "ministers": ""
@@ -1821,8 +1821,8 @@
    "url": "https://www.youtube.com/@TheVineandBranches-f6s",
    "subscribers": 13,
    "views": 5821,
-   "videos": 56,
-   "videos_this_week": 0,
+   "videos": 57,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1845,8 +1845,8 @@
    "url": "https://www.youtube.com/@TreasuresofWisdom-u5k",
    "subscribers": 10,
    "views": 4116,
-   "videos": 63,
-   "videos_this_week": 0,
+   "videos": 64,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1894,7 +1894,7 @@
    "subscribers": 12,
    "views": 3197,
    "videos": 27,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 12,
    "views": 6203,
-   "videos": 64,
-   "videos_this_week": 2,
+   "videos": 65,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2157,8 +2157,8 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 21,
    "views": 2592,
-   "videos": 34,
-   "videos_this_week": 12,
+   "videos": 35,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2913,8 +2913,8 @@
    "url": "https://www.youtube.com/@TundeAdeyemi-s8g",
    "subscribers": 0,
    "views": 551,
-   "videos": 8,
-   "videos_this_week": 0,
+   "videos": 9,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
