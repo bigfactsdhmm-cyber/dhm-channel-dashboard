@@ -801,7 +801,7 @@
   // every number shown is real. lastStats is set by loadStats.
   const tick = () => {
     const d = lastStats; if (!d?.gain || !d.prevAt) return;
-    const span = Date.parse(d.at) - Date.parse(d.prevAt); if (!(span > 0)) return;
+    const span = Date.parse(d.at) - Date.parse(d.prevAt); if (!(span > 0) || span > 60 * 60e3) return;  // after a long gap show the real total, do not crawl up to it
     // spread from when this page got the reading, so the count keeps moving until the next one arrives
     const left = 1 - Math.min(1, Math.max(0, (Date.now() - d.seen) / Math.max(span, 10 * 60e3)));
     for (const [id, k] of [['tv', 'views'], ['ts', 'subs']]) {
