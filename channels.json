@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T19:32:16.812Z",
- "data_updated": "2026-12-26T19:32:16.674Z",
+ "generated": "2026-12-26T20:02:28.938Z",
+ "data_updated": "2026-12-26T20:02:28.794Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601443,
-  "views": 24291605,
-  "videos": 18452,
-  "videos_this_week": 1541,
+  "views": 24291606,
+  "videos": 18458,
+  "videos_this_week": 1542,
   "videos_scheduled": 74
  },
  "channels": [
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11704,
+   "views": 11705,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -706,7 +706,7 @@
    "subscribers": 16,
    "views": 4136,
    "videos": 37,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 9491,
-   "videos": 122,
+   "videos": 123,
    "videos_this_week": 37,
    "scheduled": 2,
    "ministers": ""
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 7,
    "views": 2556,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -1269,8 +1269,8 @@
    "url": "https://www.youtube.com/@HopeAnchored-d7w",
    "subscribers": 10,
    "views": 4675,
-   "videos": 48,
-   "videos_this_week": 1,
+   "videos": 49,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1462,7 +1462,7 @@
    "subscribers": 20,
    "views": 5918,
    "videos": 27,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 2,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
@@ -1786,7 +1786,7 @@
    "subscribers": 20,
    "views": 8141,
    "videos": 69,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 6,
    "views": 4478,
-   "videos": 30,
-   "videos_this_week": 10,
+   "videos": 31,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 12,
    "views": 6207,
-   "videos": 67,
-   "videos_this_week": 5,
+   "videos": 68,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2817,8 +2817,8 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 5,
    "views": 3789,
-   "videos": 11,
-   "videos_this_week": 3,
+   "videos": 12,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
