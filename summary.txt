@@ -1,6 +1,6 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-26T04:07:51.211Z   Numbers refreshed: 2026-12-26T04:07:51.065Z   Upload log: 2026-12-21 12:41 Accra
+Generated: 2026-12-26T05:16:22.435Z   Numbers refreshed: 2026-12-26T05:16:22.301Z   Upload log: 2026-12-21 12:41 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
