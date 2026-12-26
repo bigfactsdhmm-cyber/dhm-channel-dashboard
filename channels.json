@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T23:04:47.400Z",
- "data_updated": "2026-12-26T23:04:47.263Z",
+ "generated": "2026-12-26T23:35:11.595Z",
+ "data_updated": "2026-12-26T23:35:11.463Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601471,
-  "views": 24300956,
-  "videos": 18502,
-  "videos_this_week": 1589,
+  "views": 24300957,
+  "videos": 18508,
+  "videos_this_week": 1591,
   "videos_scheduled": 74
  },
  "channels": [
@@ -152,7 +152,7 @@
    "name": "Dag Heward-Mills Flow Prayer Meetings",
    "url": "https://odysee.com/@FlowChurchServices",
    "subscribers": 80,
-   "views": 2019,
+   "views": 2020,
    "videos": 203,
    "videos_this_week": 1,
    "scheduled": 0,
@@ -969,7 +969,7 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 222,
    "views": 44502,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 24,
    "scheduled": 2,
    "ministers": ""
@@ -1077,7 +1077,7 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 7,
    "views": 1613,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 23,
    "scheduled": 0,
    "ministers": ""
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 97,
    "views": 26118,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 27,
    "scheduled": 0,
    "ministers": ""
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 20,
    "views": 8468,
-   "videos": 57,
+   "videos": 58,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
@@ -2853,8 +2853,8 @@
    "url": "https://www.youtube.com/@LimJiaHui23",
    "subscribers": 20,
    "views": 12366,
-   "videos": 17,
-   "videos_this_week": 7,
+   "videos": 18,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2961,8 +2961,8 @@
    "url": "https://www.youtube.com/@YawOfori-y1g",
    "subscribers": 1,
    "views": 268,
-   "videos": 13,
-   "videos_this_week": 5,
+   "videos": 14,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
