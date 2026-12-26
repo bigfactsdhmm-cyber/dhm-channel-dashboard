@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T22:34:22.151Z",
- "data_updated": "2026-12-26T22:34:22.012Z",
+ "generated": "2026-12-26T23:04:47.400Z",
+ "data_updated": "2026-12-26T23:04:47.263Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601471,
-  "views": 24300952,
-  "videos": 18499,
-  "videos_this_week": 1588,
+  "views": 24300956,
+  "videos": 18502,
+  "videos_this_week": 1589,
   "videos_scheduled": 74
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5751,
+   "views": 5755,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1617,8 +1617,8 @@
    "url": "https://www.youtube.com/@TheBelieversDesk",
    "subscribers": 26,
    "views": 8662,
-   "videos": 52,
-   "videos_this_week": 14,
+   "videos": 53,
+   "videos_this_week": 15,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1929,8 +1929,8 @@
    "url": "https://www.youtube.com/@WiseMasterBuilder-o3y",
    "subscribers": 12,
    "views": 6214,
-   "videos": 68,
-   "videos_this_week": 6,
+   "videos": 69,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2134,7 +2134,7 @@
    "subscribers": 14400,
    "views": 253427,
    "videos": 389,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2158,7 +2158,7 @@
    "subscribers": 23,
    "views": 3207,
    "videos": 35,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2817,8 +2817,8 @@
    "url": "https://www.youtube.com/@KofiAsante-g2o",
    "subscribers": 5,
    "views": 3789,
-   "videos": 12,
-   "videos_this_week": 4,
+   "videos": 13,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
