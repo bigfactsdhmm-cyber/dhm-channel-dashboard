@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T08:11:02.801Z",
- "data_updated": "2026-12-26T08:11:02.631Z",
+ "generated": "2026-12-26T08:54:14.084Z",
+ "data_updated": "2026-12-26T08:54:13.924Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 601412,
   "views": 24271835,
-  "videos": 18190,
+  "videos": 18191,
   "videos_this_week": 1435,
   "videos_scheduled": 74
  },
@@ -2949,7 +2949,7 @@
    "url": "https://www.youtube.com/@WanjikuNjeri-e4f",
    "subscribers": 0,
    "views": 371,
-   "videos": 7,
+   "videos": 8,
    "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
