@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-26T14:57:37.964Z",
- "data_updated": "2026-12-26T14:57:37.819Z",
+ "generated": "2026-12-26T15:28:01.456Z",
+ "data_updated": "2026-12-26T15:28:01.288Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601325,
   "views": 24276796,
-  "videos": 18346,
-  "videos_this_week": 1509,
+  "videos": 18359,
+  "videos_this_week": 1515,
   "videos_scheduled": 74
  },
  "channels": [
@@ -537,7 +537,7 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 325,
    "views": 73934,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 13432,
-   "videos": 146,
+   "videos": 147,
    "videos_this_week": 30,
    "scheduled": 0,
    "ministers": ""
@@ -609,7 +609,7 @@
    "url": "https://www.youtube.com/@OneMoreChapter-k5s",
    "subscribers": 18,
    "views": 7219,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 22,
    "scheduled": 0,
    "ministers": ""
@@ -1305,7 +1305,7 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5619,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 16,
    "scheduled": 1,
    "ministers": ""
@@ -1317,8 +1317,8 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 8,
    "views": 3740,
-   "videos": 42,
-   "videos_this_week": 10,
+   "videos": 43,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1521,8 +1521,8 @@
    "url": "https://www.youtube.com/@SaltandLightTV-e8t",
    "subscribers": 9,
    "views": 1085,
-   "videos": 40,
-   "videos_this_week": 2,
+   "videos": 41,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1558,7 +1558,7 @@
    "subscribers": 13,
    "views": 5197,
    "videos": 59,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 7324,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 25,
    "scheduled": 1,
    "ministers": ""
@@ -2829,8 +2829,8 @@
    "url": "https://www.youtube.com/@TanWeiMing9",
    "subscribers": 0,
    "views": 193,
-   "videos": 12,
-   "videos_this_week": 2,
+   "videos": 13,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2865,8 +2865,8 @@
    "url": "https://www.youtube.com/@ZawadiMuthoni-d3u",
    "subscribers": 0,
    "views": 259,
-   "videos": 12,
-   "videos_this_week": 4,
+   "videos": 13,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2877,8 +2877,8 @@
    "url": "https://www.youtube.com/@OtienoOchieng-l9n",
    "subscribers": 2,
    "views": 464,
-   "videos": 10,
-   "videos_this_week": 2,
+   "videos": 11,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2901,8 +2901,8 @@
    "url": "https://www.youtube.com/@NgoziEze-p9x",
    "subscribers": 1,
    "views": 905,
-   "videos": 12,
-   "videos_this_week": 4,
+   "videos": 13,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2937,8 +2937,8 @@
    "url": "https://www.youtube.com/@KwameMensah-l8t",
    "subscribers": 2,
    "views": 1058,
-   "videos": 8,
-   "videos_this_week": 2,
+   "videos": 9,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1710,
    "views": 49194,
-   "videos": 86,
+   "videos": 87,
    "videos_this_week": 24,
    "scheduled": 0,
    "ministers": ""
