@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-27T12:38:05.587Z",
- "data_updated": "2026-12-27T12:38:05.407Z",
+ "generated": "2026-12-27T12:43:50.268Z",
+ "data_updated": "2026-12-27T12:43:50.091Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 601606,
   "views": 24329438,
-  "videos": 18577,
+  "videos": 18583,
   "videos_this_week": 1639,
   "videos_scheduled": 74
  },
@@ -537,8 +537,8 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 329,
    "views": 74315,
-   "videos": 41,
-   "videos_this_week": 7,
+   "videos": 42,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1137,8 +1137,8 @@
    "url": "https://www.youtube.com/@FrmtheBackRow-0",
    "subscribers": 1,
    "views": 1319,
-   "videos": 30,
-   "videos_this_week": 13,
+   "videos": 31,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1329,7 +1329,7 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 9,
    "views": 2016,
-   "videos": 37,
+   "videos": 38,
    "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
@@ -1377,8 +1377,8 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 5,
    "views": 4442,
-   "videos": 32,
-   "videos_this_week": 13,
+   "videos": 33,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1581,7 +1581,7 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 20,
    "views": 6425,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 18,
    "scheduled": 2,
    "ministers": ""
@@ -1618,7 +1618,7 @@
    "subscribers": 26,
    "views": 8778,
    "videos": 53,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1990,7 +1990,7 @@
    "subscribers": 26,
    "views": 10346,
    "videos": 40,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2158,7 +2158,7 @@
    "subscribers": 23,
    "views": 3252,
    "videos": 36,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
@@ -3249,7 +3249,7 @@
    "url": "https://www.youtube.com/@lovelydiamond-l9e",
    "subscribers": 3,
    "views": 469,
-   "videos": 101,
+   "videos": 102,
    "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
