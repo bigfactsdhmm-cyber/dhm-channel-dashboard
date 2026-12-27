@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-27T10:16:35.188Z",
- "data_updated": "2026-12-27T10:16:34.989Z",
+ "generated": "2026-12-27T10:48:06.855Z",
+ "data_updated": "2026-12-27T10:48:06.654Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601606,
   "views": 24329437,
-  "videos": 18563,
-  "videos_this_week": 1639,
+  "videos": 18567,
+  "videos_this_week": 1638,
   "videos_scheduled": 74
  },
  "channels": [
@@ -909,7 +909,7 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 24,
    "views": 13482,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -1077,7 +1077,7 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 7,
    "views": 1621,
-   "videos": 46,
+   "videos": 47,
    "videos_this_week": 24,
    "scheduled": 0,
    "ministers": ""
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1170,
    "views": 18274,
-   "videos": 204,
+   "videos": 205,
    "videos_this_week": 16,
    "scheduled": 2,
    "ministers": ""
@@ -2194,7 +2194,7 @@
    "subscribers": 15,
    "views": 2908,
    "videos": 29,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -3369,7 +3369,7 @@
    "url": "https://www.youtube.com/@FLOWmatic-123",
    "subscribers": 31,
    "views": 184,
-   "videos": 13,
+   "videos": 14,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
