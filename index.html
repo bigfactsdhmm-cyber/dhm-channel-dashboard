@@ -333,7 +333,7 @@
   stats.innerHTML = [
     // active = channels with at least one posted or scheduled video, over all channels
     [`${n(allChs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} / ${n(created)}`, 'channels active',
-      `${n(created - allChs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)} with no videos yet`],
+      (k => `${n(k)} ${k === 1 ? 'channel' : 'channels'} with no videos yet`)(created - allChs.filter(c => (c.videos || 0) > 0 || scheduledCount(c) > 0).length)],
     // Subscribers include the followers of the official channels on other platforms (Rumble; Odysee
     // does not publish follower counts).
     [total('subs') + altFollowers, 'total subscribers', altFollowers ? `incl. ${n(altFollowers)} ${altFrom('followers')} followers` : ''],
