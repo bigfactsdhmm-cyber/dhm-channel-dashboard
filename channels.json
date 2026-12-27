@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-27T15:58:51.923Z",
- "data_updated": "2026-12-27T15:58:51.755Z",
+ "generated": "2026-12-27T17:59:57.742Z",
+ "data_updated": "2026-12-27T17:59:57.565Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601717,
   "views": 24335065,
-  "videos": 18599,
-  "videos_this_week": 1637,
+  "videos": 18613,
+  "videos_this_week": 1630,
   "videos_scheduled": 74
  },
  "channels": [
@@ -406,7 +406,7 @@
    "subscribers": 11,
    "views": 3872,
    "videos": 44,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
   },
@@ -418,7 +418,7 @@
    "subscribers": 4,
    "views": 1556,
    "videos": 29,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -442,7 +442,7 @@
    "subscribers": 7770,
    "views": 141930,
    "videos": 136,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -490,7 +490,7 @@
    "subscribers": 11,
    "views": 3961,
    "videos": 31,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1496,
-   "videos": 36,
+   "videos": 38,
    "videos_this_week": 24,
    "scheduled": 2,
    "ministers": ""
@@ -585,8 +585,8 @@
    "url": "https://www.youtube.com/@NextWaveTV-n9z",
    "subscribers": 3,
    "views": 1793,
-   "videos": 30,
-   "videos_this_week": 8,
+   "videos": 31,
+   "videos_this_week": 9,
    "scheduled": 1,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -634,7 +634,7 @@
    "subscribers": 79,
    "views": 32053,
    "videos": 48,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
@@ -694,7 +694,7 @@
    "subscribers": 31,
    "views": 7693,
    "videos": 40,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
@@ -765,7 +765,7 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 9,
    "views": 2947,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -814,7 +814,7 @@
    "subscribers": 19,
    "views": 5702,
    "videos": 41,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -849,7 +849,7 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 9,
    "views": 3527,
-   "videos": 41,
+   "videos": 42,
    "videos_this_week": 16,
    "scheduled": 1,
    "ministers": ""
@@ -886,7 +886,7 @@
    "subscribers": 16,
    "views": 3887,
    "videos": 33,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 7,
    "views": 2612,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 23,
    "scheduled": 2,
    "ministers": ""
@@ -969,7 +969,7 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 222,
    "views": 44513,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
@@ -1077,7 +1077,7 @@
    "url": "https://www.youtube.com/@FaithAfterMidnight-j7w",
    "subscribers": 7,
    "views": 1626,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 25,
    "scheduled": 0,
    "ministers": ""
@@ -1102,7 +1102,7 @@
    "subscribers": 5,
    "views": 2450,
    "videos": 31,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1125,7 +1125,7 @@
    "url": "https://www.youtube.com/@FoundintheMessage",
    "subscribers": 11,
    "views": 5810,
-   "videos": 43,
+   "videos": 44,
    "videos_this_week": 12,
    "scheduled": 1,
    "ministers": ""
@@ -1149,8 +1149,8 @@
    "url": "https://www.youtube.com/@FruitoftheSpiritTV-s1y",
    "subscribers": 17,
    "views": 5893,
-   "videos": 48,
-   "videos_this_week": 10,
+   "videos": 49,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 7951,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 27,
    "scheduled": 1,
    "ministers": ""
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 98,
    "views": 26236,
-   "videos": 65,
+   "videos": 67,
    "videos_this_week": 27,
    "scheduled": 0,
    "ministers": ""
@@ -2049,7 +2049,7 @@
    "url": "https://www.youtube.com/@KruptosMangh",
    "subscribers": 9,
    "views": 1160,
-   "videos": 13,
+   "videos": 14,
    "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
