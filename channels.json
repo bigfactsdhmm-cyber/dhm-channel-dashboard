@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-27T01:37:23.888Z",
- "data_updated": "2026-12-27T01:37:23.723Z",
+ "generated": "2026-12-27T02:10:08.293Z",
+ "data_updated": "2026-12-27T02:10:08.140Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 601590,
-  "views": 24310541,
-  "videos": 18531,
-  "videos_this_week": 1618,
+  "views": 24310542,
+  "videos": 18539,
+  "videos_this_week": 1621,
   "videos_scheduled": 74
  },
  "channels": [
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 255,
-   "views": 2565,
+   "views": 2566,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -369,7 +369,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1160,
    "views": 27239,
-   "videos": 116,
+   "videos": 117,
    "videos_this_week": 27,
    "scheduled": 0,
    "ministers": ""
@@ -393,7 +393,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 15835,
-   "videos": 113,
+   "videos": 114,
    "videos_this_week": 25,
    "scheduled": 0,
    "ministers": ""
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7770,
    "views": 141788,
-   "videos": 135,
-   "videos_this_week": 13,
+   "videos": 136,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 13773,
-   "videos": 148,
+   "videos": 149,
    "videos_this_week": 27,
    "scheduled": 0,
    "ministers": ""
@@ -2001,8 +2001,8 @@
    "url": "https://www.youtube.com/@LeadershipInternational",
    "subscribers": 1230,
    "views": 6301,
-   "videos": 61,
-   "videos_this_week": 7,
+   "videos": 62,
+   "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2085,7 +2085,7 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1170,
    "views": 18219,
-   "videos": 203,
+   "videos": 204,
    "videos_this_week": 15,
    "scheduled": 2,
    "ministers": ""
@@ -2613,8 +2613,8 @@
    "url": "https://www.youtube.com/@BarrenessAndFruitfulness",
    "subscribers": 0,
    "views": 151,
-   "videos": 6,
-   "videos_this_week": 0,
+   "videos": 7,
+   "videos_this_week": 1,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3273,7 +3273,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1710,
    "views": 49327,
-   "videos": 88,
+   "videos": 89,
    "videos_this_week": 24,
    "scheduled": 0,
    "ministers": ""
