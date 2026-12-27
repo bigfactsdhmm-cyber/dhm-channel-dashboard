@@ -341,7 +341,7 @@
     [total('videos'), 'videos live', 'published on YouTube'],
     [total('videos') + allChs.reduce((a, c) => a + scheduledCount(c), 0), 'total videos', 'live + scheduled'],
     [allChs.reduce((a, c) => a + scheduledCount(c), 0), 'videos scheduled', `on ${n(allChs.filter(c => scheduledCount(c)).length)} channels`],
-    [total('week') + (window.PLATFORMS || []).reduce((a, p) => a + (p.week || 0), 0), 'videos this week', 'last 7 days'],
+    [total('week') + (window.PLATFORMS || []).reduce((a, p) => a + (p.week || 0), 0), 'videos posted this week', 'last 7 days'],
   ].map(([v, label, note]) =>
     `<div class="stat"><b${label === 'total views' ? ' id="tv"' : label === 'total subscribers' ? ' id="ts"' : ''}>${typeof v === 'number' ? n(v) : v}</b><span>${label}</span>${note ? `<em>${note}</em>` : ''}</div>`).join('');
   updated.textContent = [

@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-27T15:25:09.659Z",
- "data_updated": "2026-12-27T15:25:09.471Z",
+ "generated": "2026-12-27T15:55:49.079Z",
+ "data_updated": "2026-12-27T15:55:48.876Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 601717,
   "views": 24335065,
-  "videos": 18593,
+  "videos": 18599,
   "videos_this_week": 1637,
   "videos_scheduled": 74
  },
@@ -514,7 +514,7 @@
    "subscribers": 2,
    "views": 2090,
    "videos": 36,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
   },
@@ -801,7 +801,7 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 12,
    "views": 4455,
-   "videos": 59,
+   "videos": 60,
    "videos_this_week": 22,
    "scheduled": 2,
    "ministers": ""
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 100,
    "views": 24962,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 22,
    "scheduled": 2,
    "ministers": ""
@@ -1305,7 +1305,7 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5636,
-   "videos": 68,
+   "videos": 69,
    "videos_this_week": 20,
    "scheduled": 1,
    "ministers": ""
@@ -1329,8 +1329,8 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 9,
    "views": 2020,
-   "videos": 37,
-   "videos_this_week": 10,
+   "videos": 38,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1341,8 +1341,8 @@
    "url": "https://www.youtube.com/@LivingWatersTV-z5l",
    "subscribers": 0,
    "views": 91,
-   "videos": 15,
-   "videos_this_week": 10,
+   "videos": 16,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1581,7 +1581,7 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 21,
    "views": 6441,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 18,
    "scheduled": 2,
    "ministers": ""
@@ -2122,7 +2122,7 @@
    "subscribers": 2240,
    "views": 38471,
    "videos": 147,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
