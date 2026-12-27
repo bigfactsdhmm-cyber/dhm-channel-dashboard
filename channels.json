@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-27T09:28:24.636Z",
- "data_updated": "2026-12-27T09:28:24.430Z",
+ "generated": "2026-12-27T09:46:07.561Z",
+ "data_updated": "2026-12-27T09:46:07.363Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 601606,
   "views": 24329437,
-  "videos": 18561,
-  "videos_this_week": 1638,
+  "videos": 18562,
+  "videos_this_week": 1639,
   "videos_scheduled": 74
  },
  "channels": [
@@ -2157,8 +2157,8 @@
    "url": "https://www.youtube.com/@CatchTheAnointingChannel",
    "subscribers": 23,
    "views": 3252,
-   "videos": 35,
-   "videos_this_week": 12,
+   "videos": 36,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
