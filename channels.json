@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-28T15:54:54.664Z",
- "data_updated": "2026-12-28T15:54:54.532Z",
+ "generated": "2026-12-28T16:24:45.179Z",
+ "data_updated": "2026-12-28T16:24:45.023Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 602789,
   "views": 24388434,
-  "videos": 18701,
-  "videos_this_week": 1601,
+  "videos": 18706,
+  "videos_this_week": 1602,
   "videos_scheduled": 74
  },
  "channels": [
@@ -537,7 +537,7 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 332,
    "views": 74606,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 7,
    "scheduled": 2,
    "ministers": ""
@@ -1773,7 +1773,7 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 9,
    "views": 1694,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 25,
    "scheduled": 1,
    "ministers": ""
@@ -1881,8 +1881,8 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 7,
    "views": 4541,
-   "videos": 30,
-   "videos_this_week": 10,
+   "videos": 31,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1965,7 +1965,7 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 4,
    "views": 1140,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -2697,7 +2697,7 @@
    "url": "https://www.youtube.com/@IComeSeekingFruits",
    "subscribers": 1,
    "views": 1258,
-   "videos": 14,
+   "videos": 15,
    "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
