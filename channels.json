@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-28T12:14:08.828Z",
- "data_updated": "2026-12-28T12:14:08.693Z",
+ "generated": "2026-12-28T12:45:09.904Z",
+ "data_updated": "2026-12-28T12:45:09.764Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 602787,
-  "views": 24379198,
-  "videos": 18677,
-  "videos_this_week": 1598,
+  "views": 24379199,
+  "videos": 18682,
+  "videos_this_week": 1597,
   "videos_scheduled": 74
  },
  "channels": [
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11711,
+   "views": 11712,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -765,7 +765,7 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 11,
    "views": 3200,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -1317,7 +1317,7 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 8,
    "views": 4202,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
@@ -1714,7 +1714,7 @@
    "subscribers": 11,
    "views": 3042,
    "videos": 41,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 5,
    "views": 8579,
-   "videos": 66,
+   "videos": 67,
    "videos_this_week": 26,
    "scheduled": 1,
    "ministers": ""
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 98,
    "views": 26393,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 28,
    "scheduled": 0,
    "ministers": ""
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 22,
    "views": 8692,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 26,
    "scheduled": 2,
    "ministers": ""
