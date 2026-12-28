@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-28T09:10:10.051Z",
- "data_updated": "2026-12-28T09:10:09.911Z",
+ "generated": "2026-12-28T09:40:35.833Z",
+ "data_updated": "2026-12-28T09:40:35.682Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 602759,
   "views": 24376042,
-  "videos": 18681,
+  "videos": 18685,
   "videos_this_week": 1588,
   "videos_scheduled": 74
  },
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2880,
    "views": 14416,
-   "videos": 154,
+   "videos": 155,
    "videos_this_week": 30,
    "scheduled": 0,
    "ministers": ""
@@ -597,8 +597,8 @@
    "url": "https://www.youtube.com/@NotANoviceGh",
    "subscribers": 3,
    "views": 357,
-   "videos": 24,
-   "videos_this_week": 11,
+   "videos": 25,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -886,7 +886,7 @@
    "subscribers": 16,
    "views": 4116,
    "videos": 34,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -1317,7 +1317,7 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 8,
    "views": 4183,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 16,
    "scheduled": 0,
    "ministers": ""
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 22,
    "views": 8677,
-   "videos": 60,
+   "videos": 61,
    "videos_this_week": 27,
    "scheduled": 2,
    "ministers": ""
