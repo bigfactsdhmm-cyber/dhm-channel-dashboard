@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-28T13:17:27.211Z",
- "data_updated": "2026-12-28T13:17:27.071Z",
+ "generated": "2026-12-28T13:47:15.379Z",
+ "data_updated": "2026-12-28T13:47:15.240Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 602787,
   "views": 24379199,
-  "videos": 18685,
+  "videos": 18690,
   "videos_this_week": 1598,
   "videos_scheduled": 74
  },
@@ -281,18 +281,6 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
-   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
-   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
-   "subscribers": 5,
-   "views": 11712,
-   "videos": 142,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
    "name": "Dag Heward-Mills Miracle Wave Conventions",
    "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
    "subscribers": 5,
@@ -334,6 +322,18 @@
    "subscribers": 4,
    "views": 431,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
+   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
+   "subscribers": 5,
+   "views": 11712,
+   "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1511,
-   "videos": 38,
+   "videos": 39,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
@@ -682,7 +682,7 @@
    "subscribers": 6,
    "views": 3597,
    "videos": 52,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 2,
    "ministers": ""
   },
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 8,
    "views": 2825,
-   "videos": 46,
+   "videos": 47,
    "videos_this_week": 24,
    "scheduled": 2,
    "ministers": ""
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 8,
    "views": 3574,
-   "videos": 66,
+   "videos": 67,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -1965,7 +1965,7 @@
    "url": "https://www.youtube.com/@WhenLoveHurts-t2m",
    "subscribers": 4,
    "views": 1130,
-   "videos": 30,
+   "videos": 31,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -2133,8 +2133,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsChurch",
    "subscribers": 14500,
    "views": 257896,
-   "videos": 390,
-   "videos_this_week": 13,
+   "videos": 391,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
