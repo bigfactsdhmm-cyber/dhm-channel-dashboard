@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-28T15:22:44.651Z",
- "data_updated": "2026-12-28T15:22:44.075Z",
+ "generated": "2026-12-28T15:54:54.664Z",
+ "data_updated": "2026-12-28T15:54:54.532Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 602789,
-  "views": 24388432,
-  "videos": 18698,
-  "videos_this_week": 1602,
+  "views": 24388434,
+  "videos": 18701,
+  "videos_this_week": 1601,
   "videos_scheduled": 74
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5790,
+   "views": 5792,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -765,7 +765,7 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 11,
    "views": 3201,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 20,
    "scheduled": 2,
    "ministers": ""
@@ -1161,7 +1161,7 @@
    "url": "https://www.youtube.com/@GatesofPraise-f7i",
    "subscribers": 1,
    "views": 136,
-   "videos": 14,
+   "videos": 15,
    "videos_this_week": 8,
    "scheduled": 0,
    "ministers": ""
@@ -1714,7 +1714,7 @@
    "subscribers": 11,
    "views": 3043,
    "videos": 41,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1761,7 +1761,7 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 98,
    "views": 26418,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 27,
    "scheduled": 0,
    "ministers": ""
