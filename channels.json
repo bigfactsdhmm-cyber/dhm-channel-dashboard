@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-28T08:09:00.794Z",
- "data_updated": "2026-12-28T08:08:59.218Z",
+ "generated": "2026-12-28T08:39:42.997Z",
+ "data_updated": "2026-12-28T08:39:42.832Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 602759,
   "views": 24376042,
-  "videos": 18661,
-  "videos_this_week": 1592,
+  "videos": 18665,
+  "videos_this_week": 1593,
   "videos_scheduled": 74
  },
  "channels": [
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 49,
    "views": 25367,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 25,
    "scheduled": 2,
    "ministers": ""
@@ -897,7 +897,7 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 46,
    "views": 12590,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 16,
    "scheduled": 1,
    "ministers": ""
@@ -1137,7 +1137,7 @@
    "url": "https://www.youtube.com/@FrmtheBackRow-0",
    "subscribers": 1,
    "views": 1350,
-   "videos": 31,
+   "videos": 32,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
@@ -2158,7 +2158,7 @@
    "subscribers": 23,
    "views": 3296,
    "videos": 37,
-   "videos_this_week": 11,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2673,7 +2673,7 @@
    "url": "https://www.youtube.com/@ChooseMeUseMe",
    "subscribers": 0,
    "views": 20,
-   "videos": 12,
+   "videos": 13,
    "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
