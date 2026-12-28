@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-28T09:40:35.833Z",
- "data_updated": "2026-12-28T09:40:35.682Z",
+ "generated": "2026-12-28T10:12:44.407Z",
+ "data_updated": "2026-12-28T10:12:44.247Z",
  "upload_log_updated": "2026-12-21 12:41 Accra",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 602759,
   "views": 24376042,
-  "videos": 18685,
-  "videos_this_week": 1588,
+  "videos": 18688,
+  "videos_this_week": 1589,
   "videos_scheduled": 74
  },
  "channels": [
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 96,
    "views": 41481,
-   "videos": 56,
+   "videos": 57,
    "videos_this_week": 19,
    "scheduled": 2,
    "ministers": ""
@@ -3189,8 +3189,8 @@
    "url": "https://www.youtube.com/@ExpectGreatThings",
    "subscribers": 0,
    "views": 75,
-   "videos": 14,
-   "videos_this_week": 13,
+   "videos": 15,
+   "videos_this_week": 14,
    "scheduled": 0,
    "ministers": ""
   },
@@ -4317,7 +4317,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsXtra",
    "subscribers": 2910,
    "views": 120592,
-   "videos": 89,
+   "videos": 90,
    "videos_this_week": 19,
    "scheduled": 0,
    "ministers": ""
