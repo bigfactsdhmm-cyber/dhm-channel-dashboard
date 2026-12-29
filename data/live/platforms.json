@@ -63,8 +63,7 @@
   "icon": "https://thumbnails.odycdn.com/optimize/s:176:176/quality:85/plain/https://thumbs.odycdn.com/1230442043d11f6c6776c26fbe0bfcc2.webp",
   "videos": 185,
   "followers": 49,
-  "latest": "2026-08-19",
-  "stale": true
+  "latest": "2026-08-19"
  },
  {
   "platform": "Rumble",
@@ -127,16 +126,6 @@
   "followers": 255
  },
  {
-  "platform": "Rumble",
-  "url": "https://rumble.com/c/c-7805020",
-  "videos": 20,
-  "views": 1234,
-  "latest": "2026-09-11",
-  "name": "Dag Heward-Mills Love First Church Services",
-  "icon": "https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg",
-  "followers": 70
- },
- {
   "platform": "BitChute",
   "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
   "name": "Dag Heward-Mills Qodesh",
@@ -146,17 +135,6 @@
   "views": 5824,
   "week": 0,
   "latest": "2025-11-12"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
-  "name": "Dag Heward-Mills Iron Sharpeneth Iron",
-  "icon": "https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg",
-  "followers": 5,
-  "videos": 142,
-  "views": 11715,
-  "week": 0,
-  "latest": "2024-07-03"
  },
  {
   "platform": "BitChute",
@@ -187,7 +165,7 @@
   "icon": "https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg",
   "followers": 5,
   "videos": 10,
-  "views": 261,
+  "views": 262,
   "week": 0,
   "latest": "2024-06-12"
  },
@@ -201,5 +179,28 @@
   "views": 432,
   "week": 0,
   "latest": "2024-06-13"
+ },
+ {
+  "platform": "Rumble",
+  "url": "https://rumble.com/c/c-7805020",
+  "videos": 20,
+  "views": 1234,
+  "latest": "2026-09-11",
+  "name": "Dag Heward-Mills Love First Church Services",
+  "icon": "https://hugh.cdn.rumble.cloud/video/z8/C/H/X/D/CHXDa.baa.1-DagHewardMillsLoveFirst-t4jzd1.jpeg",
+  "followers": 70,
+  "stale": true
+ },
+ {
+  "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
+  "name": "Dag Heward-Mills Iron Sharpeneth Iron",
+  "icon": "https://static-3.bitchute.com/live/channel_images/4MgIaXadefNI/ZKwHUxHAVa1WXIE6ydEmdNXl_large.jpg",
+  "followers": 5,
+  "videos": 142,
+  "views": 11715,
+  "week": 0,
+  "latest": "2024-07-03",
+  "stale": true
  }
 ]

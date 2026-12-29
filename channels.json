@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T13:28:54.878Z",
- "data_updated": "2026-12-29T13:28:54.683Z",
+ "generated": "2026-12-29T14:01:07.466Z",
+ "data_updated": "2026-12-29T14:01:07.286Z",
  "upload_log_updated": "2026-12-29 13:01 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 602982,
-  "views": 24423255,
-  "videos": 18804,
-  "videos_this_week": 1607,
-  "videos_scheduled": 269
+  "views": 24423256,
+  "videos": 18807,
+  "videos_this_week": 1606,
+  "videos_scheduled": 265
  },
  "channels": [
   {
@@ -256,36 +256,12 @@
   },
   {
    "section": "Alternative Platforms",
-   "platform": "Rumble",
-   "name": "Dag Heward-Mills Love First Church Services",
-   "url": "https://rumble.com/c/c-7805020",
-   "subscribers": 70,
-   "views": 1234,
-   "videos": 20,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
    "platform": "BitChute",
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
    "views": 5824,
    "videos": 131,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
-   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
-   "subscribers": 5,
-   "views": 11715,
-   "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -320,7 +296,7 @@
    "name": "Dag Heward-Mills Leaders Services",
    "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
    "subscribers": 5,
-   "views": 261,
+   "views": 262,
    "videos": 10,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -334,6 +310,30 @@
    "subscribers": 4,
    "views": 432,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "Rumble",
+   "name": "Dag Heward-Mills Love First Church Services",
+   "url": "https://rumble.com/c/c-7805020",
+   "subscribers": 70,
+   "views": 1234,
+   "videos": 20,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
+   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
+   "subscribers": 5,
+   "views": 11715,
+   "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -405,9 +405,9 @@
    "url": "https://www.youtube.com/@GlobalSpotlight-r7j",
    "subscribers": 11,
    "views": 3875,
-   "videos": 45,
-   "videos_this_week": 2,
-   "scheduled": 1,
+   "videos": 46,
+   "videos_this_week": 3,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -419,7 +419,7 @@
    "views": 1557,
    "videos": 31,
    "videos_this_week": 2,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1126,7 +1126,7 @@
    "subscribers": 11,
    "views": 6097,
    "videos": 44,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1882,7 +1882,7 @@
    "subscribers": 7,
    "views": 4552,
    "videos": 32,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2015,7 +2015,7 @@
    "views": 15699,
    "videos": 186,
    "videos_this_week": 32,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2073,7 +2073,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4980,
    "views": 91052,
-   "videos": 313,
+   "videos": 314,
    "videos_this_week": 16,
    "scheduled": 5,
    "ministers": ""
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1170,
    "views": 19430,
-   "videos": 206,
+   "videos": 207,
    "videos_this_week": 16,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
