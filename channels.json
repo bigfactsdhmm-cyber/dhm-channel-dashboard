@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T16:29:24.378Z",
- "data_updated": "2026-12-29T16:29:24.201Z",
- "upload_log_updated": "2026-12-29 15:28 GMT",
+ "generated": "2026-12-29T16:41:31.417Z",
+ "data_updated": "2026-12-29T16:41:31.250Z",
+ "upload_log_updated": "2026-12-29 16:31 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603084,
   "views": 24427677,
-  "videos": 18815,
-  "videos_this_week": 1601,
-  "videos_scheduled": 261
+  "videos": 18820,
+  "videos_this_week": 1603,
+  "videos_scheduled": 258
  },
  "channels": [
   {
@@ -281,6 +281,18 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
+   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
+   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
+   "subscribers": 5,
+   "views": 11715,
+   "videos": 142,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
    "name": "Dag Heward-Mills Miracle Wave Conventions",
    "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
    "subscribers": 5,
@@ -322,18 +334,6 @@
    "subscribers": 4,
    "views": 432,
    "videos": 32,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
-   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
-   "subscribers": 5,
-   "views": 11715,
-   "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -429,8 +429,8 @@
    "url": "https://www.youtube.com/@GlobalFaithTV-i2o",
    "subscribers": 29,
    "views": 8526,
-   "videos": 28,
-   "videos_this_week": 1,
+   "videos": 29,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -453,8 +453,8 @@
    "url": "https://www.youtube.com/@GodMe-p1y",
    "subscribers": 17,
    "views": 8851,
-   "videos": 43,
-   "videos_this_week": 6,
+   "videos": 44,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -681,9 +681,9 @@
    "url": "https://www.youtube.com/@StillSpeaking-u5h",
    "subscribers": 6,
    "views": 3600,
-   "videos": 52,
-   "videos_this_week": 4,
-   "scheduled": 2,
+   "videos": 53,
+   "videos_this_week": 5,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -693,9 +693,9 @@
    "url": "https://www.youtube.com/@TheDailyWave-s3x",
    "subscribers": 31,
    "views": 7704,
-   "videos": 40,
-   "videos_this_week": 0,
-   "scheduled": 2,
+   "videos": 41,
+   "videos_this_week": 1,
+   "scheduled": 1,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -2073,7 +2073,7 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4980,
    "views": 91078,
-   "videos": 313,
+   "videos": 314,
    "videos_this_week": 17,
    "scheduled": 4,
    "ministers": ""
@@ -2087,7 +2087,7 @@
    "views": 19509,
    "videos": 206,
    "videos_this_week": 17,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2158,7 +2158,7 @@
    "subscribers": 23,
    "views": 3399,
    "videos": 38,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2206,7 +2206,7 @@
    "subscribers": 4,
    "views": 313,
    "videos": 6,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
