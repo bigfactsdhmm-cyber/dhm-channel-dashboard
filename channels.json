@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T19:15:33.783Z",
- "data_updated": "2026-12-29T19:15:33.596Z",
+ "generated": "2026-12-29T19:33:54.340Z",
+ "data_updated": "2026-12-29T19:33:54.160Z",
  "upload_log_updated": "2026-12-29 16:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 603084,
   "views": 24427677,
-  "videos": 18832,
+  "videos": 18858,
   "videos_this_week": 1598,
-  "videos_scheduled": 244
+  "videos_scheduled": 240
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 390000,
    "views": 16200668,
-   "videos": 2217,
+   "videos": 2219,
    "videos_this_week": 17,
    "scheduled": 0,
    "ministers": ""
@@ -94,7 +94,7 @@
    "subscribers": 14500,
    "views": 115766,
    "videos": 497,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -369,7 +369,7 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1170,
    "views": 28661,
-   "videos": 126,
+   "videos": 127,
    "videos_this_week": 30,
    "scheduled": 3,
    "ministers": ""
@@ -393,7 +393,7 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1280,
    "views": 16871,
-   "videos": 122,
+   "videos": 123,
    "videos_this_week": 26,
    "scheduled": 2,
    "ministers": ""
@@ -513,8 +513,8 @@
    "url": "https://www.youtube.com/@KingdomPulse-j3w",
    "subscribers": 2,
    "views": 2090,
-   "videos": 37,
-   "videos_this_week": 1,
+   "videos": 38,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -537,8 +537,8 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 332,
    "views": 74702,
-   "videos": 43,
-   "videos_this_week": 8,
+   "videos": 44,
+   "videos_this_week": 9,
    "scheduled": 5,
    "ministers": ""
   },
@@ -549,7 +549,7 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2890,
    "views": 14866,
-   "videos": 159,
+   "videos": 160,
    "videos_this_week": 29,
    "scheduled": 2,
    "ministers": ""
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1510,
    "views": 62329,
-   "videos": 92,
+   "videos": 93,
    "videos_this_week": 30,
    "scheduled": 0,
    "ministers": ""
@@ -682,8 +682,8 @@
    "subscribers": 6,
    "views": 3600,
    "videos": 53,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos_this_week": 4,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -695,7 +695,7 @@
    "views": 7704,
    "videos": 41,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -717,8 +717,8 @@
    "url": "https://www.youtube.com/@TheMediaHub-l8m",
    "subscribers": 17,
    "views": 3460,
-   "videos": 24,
-   "videos_this_week": 1,
+   "videos": 25,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
@@ -729,7 +729,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1170,
    "views": 18243,
-   "videos": 100,
+   "videos": 101,
    "videos_this_week": 27,
    "scheduled": 4,
    "ministers": ""
@@ -789,9 +789,9 @@
    "url": "https://www.youtube.com/@TrendSphere-b3r",
    "subscribers": 34,
    "views": 15177,
-   "videos": 24,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 25,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -801,7 +801,7 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 13,
    "views": 4588,
-   "videos": 63,
+   "videos": 64,
    "videos_this_week": 15,
    "scheduled": 4,
    "ministers": ""
@@ -813,8 +813,8 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 19,
    "views": 5737,
-   "videos": 42,
-   "videos_this_week": 1,
+   "videos": 43,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
@@ -873,7 +873,7 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 10176,
-   "videos": 132,
+   "videos": 133,
    "videos_this_week": 35,
    "scheduled": 4,
    "ministers": ""
@@ -909,7 +909,7 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 26,
    "views": 14434,
-   "videos": 57,
+   "videos": 58,
    "videos_this_week": 19,
    "scheduled": 3,
    "ministers": ""
@@ -933,7 +933,7 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 8,
    "views": 2945,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 25,
    "scheduled": 5,
    "ministers": ""
@@ -969,7 +969,7 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 223,
    "views": 45150,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 25,
    "scheduled": 4,
    "ministers": ""
@@ -1463,7 +1463,7 @@
    "views": 6034,
    "videos": 27,
    "videos_this_week": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
@@ -1618,7 +1618,7 @@
    "subscribers": 26,
    "views": 8817,
    "videos": 53,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1714,7 +1714,7 @@
    "subscribers": 11,
    "views": 3048,
    "videos": 41,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 8,
    "views": 3586,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 20,
    "scheduled": 5,
    "ministers": ""
@@ -1966,7 +1966,7 @@
    "subscribers": 4,
    "views": 1213,
    "videos": 31,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 4,
    "ministers": ""
   },
@@ -1989,8 +1989,8 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 27,
    "views": 10377,
-   "videos": 40,
-   "videos_this_week": 3,
+   "videos": 41,
+   "videos_this_week": 4,
    "scheduled": 1,
    "ministers": ""
   },
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 15715,
-   "videos": 188,
+   "videos": 189,
    "videos_this_week": 33,
    "scheduled": 4,
    "ministers": ""
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 22,
    "views": 9316,
-   "videos": 61,
+   "videos": 62,
    "videos_this_week": 26,
    "scheduled": 4,
    "ministers": ""
@@ -2109,7 +2109,7 @@
    "url": "https://www.youtube.com/@TheArtOfMinistry",
    "subscribers": 1320,
    "views": 30906,
-   "videos": 238,
+   "videos": 239,
    "videos_this_week": 26,
    "scheduled": 0,
    "ministers": ""
@@ -2169,7 +2169,7 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1420,
    "views": 31144,
-   "videos": 249,
+   "videos": 250,
    "videos_this_week": 29,
    "scheduled": 0,
    "ministers": ""
@@ -3081,7 +3081,7 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1710,
    "views": 50212,
-   "videos": 97,
+   "videos": 98,
    "videos_this_week": 25,
    "scheduled": 4,
    "ministers": ""
@@ -3213,7 +3213,7 @@
    "url": "https://www.youtube.com/@DagChurchGrowthChannel",
    "subscribers": 1390,
    "views": 24500,
-   "videos": 102,
+   "videos": 103,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -3441,7 +3441,7 @@
    "url": "https://www.youtube.com/@daghewardmillsleadership",
    "subscribers": 1120,
    "views": 6213,
-   "videos": 98,
+   "videos": 99,
    "videos_this_week": 21,
    "scheduled": 0,
    "ministers": ""
@@ -4330,7 +4330,7 @@
    "subscribers": 40700,
    "views": 2353899,
    "videos": 1338,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
