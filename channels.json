@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T15:58:11.697Z",
- "data_updated": "2026-12-29T15:58:11.545Z",
+ "generated": "2026-12-29T16:29:24.378Z",
+ "data_updated": "2026-12-29T16:29:24.201Z",
  "upload_log_updated": "2026-12-29 15:28 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 603084,
   "views": 24427677,
-  "videos": 18813,
-  "videos_this_week": 1600,
-  "videos_scheduled": 266
+  "videos": 18815,
+  "videos_this_week": 1601,
+  "videos_scheduled": 261
  },
  "channels": [
   {
@@ -281,18 +281,6 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
-   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
-   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
-   "subscribers": 5,
-   "views": 11715,
-   "videos": 142,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
    "name": "Dag Heward-Mills Miracle Wave Conventions",
    "url": "https://www.bitchute.com/channel/11UXeAys0iQY/",
    "subscribers": 5,
@@ -334,6 +322,18 @@
    "subscribers": 4,
    "views": 432,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Iron Sharpeneth Iron",
+   "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
+   "subscribers": 5,
+   "views": 11715,
+   "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -431,7 +431,7 @@
    "views": 8526,
    "videos": 28,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -455,7 +455,7 @@
    "views": 8851,
    "videos": 43,
    "videos_this_week": 6,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -813,9 +813,9 @@
    "url": "https://www.youtube.com/@VisionHub-j7b",
    "subscribers": 19,
    "views": 5737,
-   "videos": 41,
-   "videos_this_week": 0,
-   "scheduled": 2,
+   "videos": 42,
+   "videos_this_week": 1,
+   "scheduled": 1,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -1714,7 +1714,7 @@
    "subscribers": 11,
    "views": 3048,
    "videos": 41,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1881,9 +1881,9 @@
    "url": "https://www.youtube.com/@VictoryVoice-p1r",
    "subscribers": 7,
    "views": 4553,
-   "videos": 31,
-   "videos_this_week": 10,
-   "scheduled": 1,
+   "videos": 32,
+   "videos_this_week": 11,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 91078,
    "videos": 313,
    "videos_this_week": 17,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
