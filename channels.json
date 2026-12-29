@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T22:10:27.971Z",
- "data_updated": "2026-12-29T22:10:27.797Z",
- "upload_log_updated": "2026-12-29 16:57 GMT",
+ "generated": "2026-12-29T22:42:42.822Z",
+ "data_updated": "2026-12-29T22:42:42.615Z",
+ "upload_log_updated": "2026-12-29 22:36 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 24428776,
   "videos": 18857,
   "videos_this_week": 1593,
-  "videos_scheduled": 224
+  "videos_scheduled": 232
  },
  "channels": [
   {
@@ -3293,6 +3293,30 @@
   {
    "section": "Fan channels",
    "platform": "YouTube",
+   "name": "Next Chapter Studio",
+   "url": "https://www.youtube.com/@nextchapterstudio-7pd",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 4,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Simply Seen",
+   "url": "https://www.youtube.com/@simplyseen-t7u",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 4,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
    "name": "Faith Pulse",
    "url": "https://www.youtube.com/@FaithPulse-v3u",
    "subscribers": 0,
@@ -3455,30 +3479,6 @@
    "views": 2183,
    "videos": 29,
    "videos_this_week": 1,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "Next Chapter Studio",
-   "url": "https://www.youtube.com/@nextchapterstudio-7pd",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "Simply Seen",
-   "url": "https://www.youtube.com/@simplyseen-t7u",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
