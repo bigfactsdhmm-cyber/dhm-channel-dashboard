@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T16:50:16.768Z",
- "data_updated": "2026-12-29T16:50:16.615Z",
- "upload_log_updated": "2026-12-29 16:31 GMT",
+ "generated": "2026-12-29T16:58:19.863Z",
+ "data_updated": "2026-12-29T16:58:19.706Z",
+ "upload_log_updated": "2026-12-29 16:51 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603084,
   "views": 24427677,
-  "videos": 18821,
-  "videos_this_week": 1603,
-  "videos_scheduled": 257
+  "videos": 18822,
+  "videos_this_week": 1602,
+  "videos_scheduled": 261
  },
  "channels": [
   {
@@ -777,7 +777,7 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 39,
    "views": 5576,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 16,
    "scheduled": 1,
    "ministers": ""
@@ -1126,7 +1126,7 @@
    "subscribers": 11,
    "views": 6100,
    "videos": 44,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3269,6 +3269,30 @@
   {
    "section": "Fan channels",
    "platform": "YouTube",
+   "name": "The Good Find",
+   "url": "https://www.youtube.com/@thegoodfind-y8m",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 3,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Wonder Loop",
+   "url": "https://www.youtube.com/@wonderloop-v7p",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 1,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
    "name": "Faith Pulse",
    "url": "https://www.youtube.com/@FaithPulse-v3u",
    "subscribers": 0,
@@ -3431,30 +3455,6 @@
    "views": 2179,
    "videos": 29,
    "videos_this_week": 1,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "The Good Find",
-   "url": "https://www.youtube.com/@thegoodfind-y8m",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "Wonder Loop",
-   "url": "https://www.youtube.com/@wonderloop-v7p",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
   },
