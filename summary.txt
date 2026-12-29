@@ -1,26 +1,26 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-29T10:46:05.400Z   Numbers refreshed: 2026-12-29T10:46:05.245Z   Upload log: 2026-12-21 12:41 Accra
+Generated: 2026-12-29T12:15:57.646Z   Numbers refreshed: 2026-12-29T12:15:57.465Z   Upload log: 2026-12-21 12:41 Accra
 
 TOTALS
   Channels tracked: 362 (343 on YouTube)
   Subscribers/followers: 602,982
-  Views: 24,423,254
-  Videos on YouTube: 18,792
-  Videos posted in the last 7 days: 1,605
-  Videos scheduled (go-live time still ahead): 61
+  Views: 24,423,255
+  Videos on YouTube: 18,799
+  Videos posted in the last 7 days: 1,607
+  Videos scheduled (go-live time still ahead): 56
 
 SECTIONS
   Official YouTube channels: 8 channels, 491,890 subscribers, 19,037,602 views, 26 videos this week
-  Alternative Platforms: 19 channels, 2,315 subscribers, 89,454 views, 1 videos this week
-  Fan channels: 227 channels, 52,905 subscribers, 2,161,427 views, 1,246 videos this week
-  Men of God channels: 12 channels, 364 subscribers, 123,687 views, 28 videos this week
+  Alternative Platforms: 19 channels, 2,315 subscribers, 89,455 views, 0 videos this week
+  Fan channels: 227 channels, 52,905 subscribers, 2,161,427 views, 1,249 videos this week
+  Men of God channels: 12 channels, 364 subscribers, 123,687 views, 29 videos this week
   FLOW Prayer Meeting channels: 25 channels, 3,066 subscribers, 69,727 views, 70 videos this week
   Camps channels: 40 channels, 50 subscribers, 15,799 views, 105 videos this week
   Lovely Diamond channels: 3 channels, 6 subscribers, 1,648 views, 20 videos this week
   Christian Gist channels: 11 channels, 50 subscribers, 38,968 views, 6 videos this week
   People channels: 14 channels, 46 subscribers, 28,689 views, 90 videos this week
-  Other Languages: 3 channels, 52,290 subscribers, 2,856,253 views, 13 videos this week
+  Other Languages: 3 channels, 52,290 subscribers, 2,856,253 views, 12 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 390,000
