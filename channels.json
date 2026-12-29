@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T21:06:46.862Z",
- "data_updated": "2026-12-29T21:06:46.667Z",
+ "generated": "2026-12-29T21:38:42.603Z",
+ "data_updated": "2026-12-29T21:38:42.400Z",
  "upload_log_updated": "2026-12-29 16:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603118,
-  "views": 24428775,
-  "videos": 18849,
-  "videos_this_week": 1589,
-  "videos_scheduled": 232
+  "views": 24428776,
+  "videos": 18856,
+  "videos_this_week": 1593,
+  "videos_scheduled": 224
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5824,
+   "views": 5825,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -537,9 +537,9 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 332,
    "views": 74747,
-   "videos": 43,
-   "videos_this_week": 9,
-   "scheduled": 5,
+   "videos": 44,
+   "videos_this_week": 10,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -573,9 +573,9 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1526,
-   "videos": 40,
+   "videos": 41,
    "videos_this_week": 22,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -645,9 +645,9 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 5,
    "views": 1857,
-   "videos": 26,
-   "videos_this_week": 5,
-   "scheduled": 1,
+   "videos": 27,
+   "videos_this_week": 6,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -909,9 +909,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 26,
    "views": 14490,
-   "videos": 57,
+   "videos": 58,
    "videos_this_week": 19,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -933,9 +933,9 @@
    "url": "https://www.youtube.com/@AncientPaths-l9s",
    "subscribers": 8,
    "views": 2952,
-   "videos": 47,
+   "videos": 48,
    "videos_this_week": 25,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1461,9 +1461,9 @@
    "url": "https://www.youtube.com/@PrimeSpotlight-z1i",
    "subscribers": 20,
    "views": 6054,
-   "videos": 27,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 28,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
@@ -1811,7 +1811,7 @@
    "views": 3587,
    "videos": 67,
    "videos_this_week": 20,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1989,9 +1989,9 @@
    "url": "https://www.youtube.com/@CarrytheCross-u1v",
    "subscribers": 27,
    "views": 10379,
-   "videos": 40,
-   "videos_this_week": 4,
-   "scheduled": 1,
+   "videos": 41,
+   "videos_this_week": 5,
+   "scheduled": 0,
    "ministers": ""
   },
   {
