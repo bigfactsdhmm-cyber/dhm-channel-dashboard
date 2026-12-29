@@ -41,7 +41,7 @@ if [[ "$STAMP" == "$LAST_STAMP" && $YT_DUE == 0 && $WEEK_CHANGED == 0 ]]; then
 fi
 echo "$(date '+%F %T') run: week changed on $WEEK_CHANGED channels, sheet '$LAST_STAMP' -> '$STAMP', youtube due=$YT_DUE"
 if [[ $YT_DUE == 1 ]]; then SKIP_YT=0; else SKIP_YT=1; fi
-SKIP_YT=$SKIP_YT ~/1000-channels/dashboard-website.sh && {
+SKIP_YT=$SKIP_YT timeout 1800 ~/1000-channels/dashboard-website.sh && {
   [[ -n "$STAMP" ]] && echo "$STAMP" > $S/sheet-stamp
   [[ $YT_DUE == 1 ]] && echo $NOW > $S/yt-time
 }

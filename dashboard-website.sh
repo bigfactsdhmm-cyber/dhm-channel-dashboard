@@ -10,7 +10,7 @@
 set -e
 R=~/1000-channels/repo; N=~/1000-channels/netlify-site; SITE=aea480b1-9d77-4b52-acae-ca71be193e47
 cd $R
-python3 import-log.py | tail -1
+timeout 300 python3 import-log.py | tail -1   # a dropped connection once hung it for 16 h (2026-12-28)
 # YouTube numbers; if the API refuses (e.g. daily quota used up), keep the last numbers and still
 # publish the sheet's channels and schedule.
 if [[ "$SKIP_YT" == 1 ]]; then echo "(YouTube numbers: not due this run)"; else
