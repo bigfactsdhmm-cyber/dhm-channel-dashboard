@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T21:38:42.603Z",
- "data_updated": "2026-12-29T21:38:42.400Z",
+ "generated": "2026-12-29T22:10:27.971Z",
+ "data_updated": "2026-12-29T22:10:27.797Z",
  "upload_log_updated": "2026-12-29 16:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 343,
   "subscribers": 603118,
   "views": 24428776,
-  "videos": 18856,
+  "videos": 18857,
   "videos_this_week": 1593,
   "videos_scheduled": 224
  },
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 8,
    "views": 3587,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 20,
    "scheduled": 4,
    "ministers": ""
