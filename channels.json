@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T17:13:52.092Z",
- "data_updated": "2026-12-29T17:13:51.757Z",
+ "generated": "2026-12-29T17:52:13.822Z",
+ "data_updated": "2026-12-29T17:52:13.453Z",
  "upload_log_updated": "2026-12-29 16:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 603084,
   "views": 24427677,
-  "videos": 18825,
-  "videos_this_week": 1600,
-  "videos_scheduled": 262
+  "videos": 18832,
+  "videos_this_week": 1598,
+  "videos_scheduled": 254
  },
  "channels": [
   {
@@ -442,7 +442,7 @@
    "subscribers": 7770,
    "views": 142328,
    "videos": 136,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -454,7 +454,7 @@
    "subscribers": 17,
    "views": 8851,
    "videos": 44,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -561,9 +561,9 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 96,
    "views": 41498,
-   "videos": 57,
+   "videos": 58,
    "videos_this_week": 20,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -657,9 +657,9 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 613,
    "views": 139472,
-   "videos": 71,
+   "videos": 72,
    "videos_this_week": 14,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -765,9 +765,9 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 12,
    "views": 3402,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 20,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -861,9 +861,9 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 103,
    "views": 25091,
-   "videos": 53,
+   "videos": 54,
    "videos_this_week": 25,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 10176,
-   "videos": 131,
+   "videos": 132,
    "videos_this_week": 35,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1198,7 +1198,7 @@
    "subscribers": 10,
    "views": 2771,
    "videos": 28,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1581,9 +1581,9 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 22,
    "views": 6914,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 18,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1893,9 +1893,9 @@
    "url": "https://www.youtube.com/@ViralHorizon-j9f",
    "subscribers": 12,
    "views": 3224,
-   "videos": 27,
-   "videos_this_week": 1,
-   "scheduled": 1,
+   "videos": 28,
+   "videos_this_week": 2,
+   "scheduled": 0,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 9316,
    "videos": 61,
    "videos_this_week": 26,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
