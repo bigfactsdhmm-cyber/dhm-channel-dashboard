@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T19:46:02.812Z",
- "data_updated": "2026-12-29T19:46:02.587Z",
+ "generated": "2026-12-29T20:03:08.271Z",
+ "data_updated": "2026-12-29T20:03:08.071Z",
  "upload_log_updated": "2026-12-29 16:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 603111,
   "views": 24428774,
-  "videos": 18841,
-  "videos_this_week": 1589,
-  "videos_scheduled": 239
+  "videos": 18844,
+  "videos_this_week": 1590,
+  "videos_scheduled": 235
  },
  "channels": [
   {
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1526,
-   "videos": 39,
+   "videos": 40,
    "videos_this_week": 22,
    "scheduled": 5,
    "ministers": ""
@@ -645,9 +645,9 @@
    "url": "https://www.youtube.com/@PurposeNetwork-u6z",
    "subscribers": 5,
    "views": 1857,
-   "videos": 25,
-   "videos_this_week": 4,
-   "scheduled": 2,
+   "videos": 26,
+   "videos_this_week": 5,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -671,7 +671,7 @@
    "views": 25926,
    "videos": 62,
    "videos_this_week": 24,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -777,9 +777,9 @@
    "url": "https://www.youtube.com/@TheWatchmanDesk",
    "subscribers": 39,
    "views": 5578,
-   "videos": 45,
+   "videos": 46,
    "videos_this_week": 16,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1283,7 +1283,7 @@
    "views": 2773,
    "videos": 28,
    "videos_this_week": 2,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
