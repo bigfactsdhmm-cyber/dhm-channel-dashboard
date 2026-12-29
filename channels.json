@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-29T17:52:13.822Z",
- "data_updated": "2026-12-29T17:52:13.453Z",
+ "generated": "2026-12-29T19:15:33.783Z",
+ "data_updated": "2026-12-29T19:15:33.596Z",
  "upload_log_updated": "2026-12-29 16:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 24427677,
   "videos": 18832,
   "videos_this_week": 1598,
-  "videos_scheduled": 254
+  "videos_scheduled": 244
  },
  "channels": [
   {
@@ -515,7 +515,7 @@
    "views": 2090,
    "videos": 37,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -539,7 +539,7 @@
    "views": 74702,
    "videos": 43,
    "videos_this_week": 8,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -719,7 +719,7 @@
    "views": 3460,
    "videos": 24,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -803,7 +803,7 @@
    "views": 4588,
    "videos": 63,
    "videos_this_week": 15,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -815,7 +815,7 @@
    "views": 5737,
    "videos": 42,
    "videos_this_week": 1,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -911,7 +911,7 @@
    "views": 14434,
    "videos": 57,
    "videos_this_week": 19,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 2945,
    "videos": 47,
    "videos_this_week": 25,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -971,7 +971,7 @@
    "views": 45150,
    "videos": 52,
    "videos_this_week": 25,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -1811,7 +1811,7 @@
    "views": 3586,
    "videos": 67,
    "videos_this_week": 20,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 10377,
    "videos": 40,
    "videos_this_week": 3,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
