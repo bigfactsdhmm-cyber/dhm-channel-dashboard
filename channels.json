@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T16:35:53.228Z",
- "data_updated": "2026-12-30T16:35:53.080Z",
+ "generated": "2026-12-30T17:08:49.804Z",
+ "data_updated": "2026-12-30T17:08:49.613Z",
  "upload_log_updated": "2026-12-30 15:52 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603188,
-  "views": 24466973,
-  "videos": 18953,
-  "videos_this_week": 1597,
-  "videos_scheduled": 179
+  "views": 24466977,
+  "videos": 18960,
+  "videos_this_week": 1599,
+  "videos_scheduled": 172
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 622,
-   "views": 48152,
+   "views": 48153,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 241,
-   "views": 4270,
+   "views": 4271,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5838,
+   "views": 5839,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -284,7 +284,7 @@
    "name": "Dag Heward-Mills Iron Sharpeneth Iron",
    "url": "https://www.bitchute.com/channel/4MgIaXadefNI/",
    "subscribers": 5,
-   "views": 11717,
+   "views": 11718,
    "videos": 142,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -969,9 +969,9 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 222,
    "views": 45358,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 25,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1401,9 +1401,9 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 2094,
-   "videos": 48,
-   "videos_this_week": 8,
-   "scheduled": 3,
+   "videos": 49,
+   "videos_this_week": 9,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 16473,
-   "videos": 191,
+   "videos": 192,
    "videos_this_week": 32,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2073,9 +2073,9 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4980,
    "views": 91211,
-   "videos": 314,
+   "videos": 315,
    "videos_this_week": 16,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1180,
    "views": 19867,
-   "videos": 207,
+   "videos": 208,
    "videos_this_week": 17,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2122,7 +2122,7 @@
    "subscribers": 2240,
    "views": 38676,
    "videos": 148,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2709,9 +2709,9 @@
    "url": "https://www.youtube.com/@AttemptGreatThings",
    "subscribers": 0,
    "views": 61,
-   "videos": 9,
-   "videos_this_week": 8,
-   "scheduled": 3,
+   "videos": 10,
+   "videos_this_week": 9,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3249,9 +3249,9 @@
    "url": "https://www.youtube.com/@littlebigideas-r2e",
    "subscribers": 0,
    "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 4,
+   "videos": 1,
+   "videos_this_week": 1,
+   "scheduled": 3,
    "ministers": ""
   },
   {
