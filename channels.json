@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T01:12:27.016Z",
- "data_updated": "2026-12-30T01:12:26.804Z",
- "upload_log_updated": "2026-12-30 01:05 GMT",
+ "generated": "2026-12-30T01:19:04.083Z",
+ "data_updated": "2026-12-30T01:19:03.876Z",
+ "upload_log_updated": "2026-12-30 01:14 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
@@ -11,7 +11,7 @@
   "views": 24434505,
   "videos": 18855,
   "videos_this_week": 1594,
-  "videos_scheduled": 232
+  "videos_scheduled": 236
  },
  "channels": [
   {
@@ -3317,6 +3317,18 @@
   {
    "section": "Fan channels",
    "platform": "YouTube",
+   "name": "The Daily Spark",
+   "url": "https://www.youtube.com/@thedailyspark-o7b",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 4,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
    "name": "Faith Pulse",
    "url": "https://www.youtube.com/@FaithPulse-v3u",
    "subscribers": 0,
@@ -3487,18 +3499,6 @@
    "platform": "YouTube",
    "name": "Golden Hour Guide",
    "url": "https://www.youtube.com/@goldenhourguide-l5r",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "The Daily Spark",
-   "url": "https://www.youtube.com/@thedailyspark-o7b",
    "subscribers": 0,
    "views": 0,
    "videos": 0,

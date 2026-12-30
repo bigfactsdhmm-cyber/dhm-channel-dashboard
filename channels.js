@@ -8,8 +8,8 @@ window.MONETIZED = {"checked":"2026-12-29T10:20:05.268187+00:00","ids":["UCkzOt9
 window.OFFICE = [{"name":"Lincoln","channels":[{"id":"UCrbjaxAVgr7MDsS75KnDBfg","name":"FLOW Moments","url":"https://www.youtube.com/@flowhqmoments","icon":"https://yt3.googleusercontent.com/ytc/AIdro_nwfT50htsthWKbQG8XZyTVXCJKIY_cr3d_ec0f87HyoTEKTHQKJHAeBtG6dhmYybmTcg=s176-c-k-c0x00ffffff-no-rj","videos":3,"views":33,"subs":5,"week":0,"added":372,"person":"Lincoln"},{"id":"UCQR9kCSgxwXuTYuyYxYGdPQ","name":"FLOW Room","url":"https://www.youtube.com/@flowroomtv","icon":"https://yt3.googleusercontent.com/ytc/AIdro_lglEVmFFvJcGTthjC40ZSDKFEIq_FMcZCu6WFK9q2d4jH4JFUcHxRkgfTb41TbZjELqg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":83,"subs":4,"week":0,"added":373,"person":"Lincoln"},{"id":"UCIYjjKOEiVBAAY7p7AqHq9Q","name":"FLOW Awake","url":"https://www.youtube.com/@flowawake","icon":"https://yt3.googleusercontent.com/mLBrsEvzCc2cKsgba-fe2EGqpzn08T31KAWB0bzZJA2xipAX01URv6n9awn41uQbnreo_Tc2YQ=s176-c-k-c0x00ffffff-no-rj","videos":0,"views":0,"subs":0,"week":0,"added":374,"person":"Lincoln"},{"id":"UCThRgsRMaQStgDXK6mwExcA","name":"FLOW Supernatural","url":"https://www.youtube.com/@flowsupernatural","icon":"https://yt3.googleusercontent.com/5UAsLknaoPmZibfOoRmaX6EFulVIXvd4zGNsZqs_p0hOu0iOnCXVMpUJQhv1QveF3w0cjjEphg=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":46,"subs":25,"week":0,"added":375,"person":"Lincoln"}]},{"name":"Natalie","channels":[{"id":"UCXvEWtSvqwwf9-BQiT0c5qA","name":"Parchment House","url":"https://www.youtube.com/@ParchmentHouse","icon":"https://yt3.googleusercontent.com/1k3m1GGfkVW4FraZd2asxeWFCLnbbIoNPAvJ10nfrf-GHqhmOtlsNw7vdNE6UBnK5fcONsMM=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":0,"week":0,"added":376,"person":"Natalie"},{"id":"UC58R1dVGS-u482W2CNKAoug","name":"Pages in Motion","url":"https://www.youtube.com/@PagesinMotion-r1p","icon":"https://yt3.googleusercontent.com/WnKfeJ9YHu7LnWWCvt3v8tgs15m88vojMwHAMuhe6yZaOVtOEjBDi-g1xgeq7Y1vy8PwfwQqceU=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":1,"week":0,"added":377,"person":"Natalie"},{"id":"UC3TItDHvoWlvHggANgeBC9w","name":"Audiobooks: Prayer","sheet":"Audiobooks – Prayer","url":"https://www.youtube.com/@AudiobooksPrayer","icon":"https://yt3.googleusercontent.com/sdUyxkd7eMoq-_UGegbFquD6sGGZ_P-qFETorZZTiU_2uzfOPj68IgPQVWJn9ceUHwL1ESM5XA=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":1,"subs":1,"week":0,"added":378,"person":"Natalie"},{"id":"UCRyMyDzIrvzyjxgloVVxqog","name":"Audiobooks: Finances","sheet":"Audiobooks – Finances","url":"https://www.youtube.com/@AudiobooksFinances","icon":"https://yt3.googleusercontent.com/z82Pfnq6jWA_hVPNrPbCZRukxi9EW8YnFRepWZXGr3Fkd4zUN_-hI9KdCDuaWddsbIwSkd4l8w=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":379,"person":"Natalie"},{"id":"UCn7sSFBM-x8WSv6iXgppNwg","name":"Audiobooks: The Secrets","sheet":"Audiobooks – The Secrets","url":"https://www.youtube.com/@AudiobooksTheSecrets","icon":"https://yt3.googleusercontent.com/6eody0KmS9mhMgydItyk2_ZkntfNpjq0FAutlP83hiqBdtZBC8_XC58hV6FFJcefYYD4aFUzc18=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":380,"person":"Natalie"},{"id":"UC9ebhjnUqhceFkw0HQtGGkw","name":"Audiobooks: Leadership","sheet":"Audiobooks – Leadership","url":"https://www.youtube.com/@AudiobooksLeadership","icon":"https://yt3.googleusercontent.com/2lgI9HzMq4RhbrCdbuv6JrZMQrxOisr8sj2JPJvqY1Cv17VyfhWkOZo4kkZQZ-O8zxBmQTAf6w=s176-c-k-c0x00ffffff-no-rj","videos":10,"views":23,"subs":2,"week":4,"added":381,"person":"Natalie"},{"id":"UCVGACMqVHC6UM_FNN4HaG6w","name":"Audiobooks: The Call of God","sheet":"Audiobooks – The Call of God","url":"https://www.youtube.com/@AudiobooksTheCallofGod","icon":"https://yt3.googleusercontent.com/h4otQrW8Ok-0lCXpfsjR0lbBggFgYVgA99zLxxIXyDPskhRY8kMaH6W3pJ-bPn7RMG6eqOKI=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":0,"subs":0,"week":0,"added":382,"person":"Natalie"},{"id":"UC7c9B5rG1i-rlBeGt4O6TEg","name":"Ecclesia Today","url":"https://www.youtube.com/@EcclesiaToday-x3w","icon":"https://yt3.googleusercontent.com/qzIqJLgw_9K68cjpwC5qIDYrCCIetAfsrsn02ACtRhKliVG23ESDOXY8oHDu8nRiMmjbGaj8tQ=s176-c-k-c0x00ffffff-no-rj","videos":1,"views":4,"subs":0,"week":0,"added":383,"person":"Natalie"},{"id":"UCFSxEmDPvZ8D4e6ufvqQ5uQ","name":"Little Followers","url":"https://www.youtube.com/@LittleFollowers-d3o","icon":"https://yt3.googleusercontent.com/ZoAHLaLa5HEhXL8Me89XcYNNcRACvLfMWmKpd-Iit20cihC83frHi-P7IhNqlQ_mj25wXOsO0g=s176-c-k-c0x00ffffff-no-rj","videos":2,"views":4,"subs":1,"week":0,"added":384,"person":"Natalie"},{"id":"UCzvFTV8hGpuD4fGNiXnG2hw","name":"BeStillMoments","sheet":"Be Still Moments","url":"https://www.youtube.com/@BeStillMoments-w3k","icon":"https://yt3.googleusercontent.com/DjU3E3MYdeoIeIBM-57FcqgX-bmzXNS0UdJBQsvOSGqeQMAy63pP2DIdFvIneNBoWexZhXmS=s176-c-k-c0x00ffffff-no-rj","videos":7,"views":0,"subs":2,"week":0,"added":385,"person":"Natalie"},"Kingdom Dispatch","Selah Radio","The Poimano Collection","Audiobooks – Strong Christian","Global Faith Report","Gospel Beat News","Virtuous in Ministry","Generals of the Gospel","Faith Milestones","Nations & Faith","Faithful Pens"]},{"name":"Unknown","channels":[{"id":"UCoNiEIBBUzzW4f-bjg1O3dQ","name":"Samantha","url":"https://www.youtube.com/@Samantha-q3e5b","icon":"https://yt3.googleusercontent.com/MnzTndI953zFADkd9uIp3s9aMcVtQ3bzlX0wK8tPxB8CvKwkuEJarWLoWaIgkZMZROtvAVAG1x4=s176-c-k-c0x00ffffff-no-rj","videos":4,"views":267,"subs":0,"week":4,"added":257,"scheduled":["26 Dec 12:15, Short 26 Dec 15:15","27 Dec 10:50, Short 27 Dec 13:50"],"created":"2026-10-24","addedOn":"2026-12-29","person":"Unknown"},{"id":"UC8sWZCmd0-4VC5uidhsAf2w","name":"Bonnie Thomas","url":"https://www.youtube.com/@bonbonthomas","icon":"https://yt3.googleusercontent.com/ytc/AIdro_k_QNIbHileIvKqR4gskCl20HIQ9fbv-3_dFVp-vWmam75VFD69o7xWdiXX4FHY2gUjrQ=s176-c-k-c0x00ffffff-no-rj","videos":18,"views":10,"subs":0,"week":18,"added":258,"scheduled":["26 Dec 12:40, Short 26 Dec 15:40","27 Dec 09:50, Short 27 Dec 12:50","28 Dec 10:50, Short 28 Dec 13:50","30 Dec 11:15, Short 30 Dec 14:15","31 Dec 13:10, Short 31 Dec 16:10","1 Jan 13:10, Short 1 Jan 16:10","2 Jan 13:20, Short 2 Jan 16:20","3 Jan 13:20, Short 3 Jan 16:20","4 Jan 13:20, Short 4 Jan 16:20","5 Jan 13:00, Short 5 Jan 16:00","6 Jan 18:10, Short 6 Jan 21:10","7 Jan 18:10, Short 7 Jan 21:10","8 Jan 13:20, Short 8 Jan 16:20","9 Jan 13:20, Short 9 Jan 16:20","10 Jan 13:20, Short 10 Jan 16:20"],"created":"2025-09-26","addedOn":"2026-12-29","person":"Unknown"},{"id":"UCPrRONBhyUqvAqA8Z_sbRbw","name":"The Mega Word","url":"https://www.youtube.com/@TheMegaWord1","icon":"https://yt3.googleusercontent.com/JdE1toevHsRY8lQFSWDiPndh5O5u99KIgUKmYE5tvECPKYIzRAQDhfVUYIf2QpVtxosc278o_g=s176-c-k-c0x00ffffff-no-rj","videos":329,"views":28463,"subs":449,"week":18,"added":260,"scheduled":["26 Dec 16:10, Short 26 Dec 19:10","27 Dec 08:20, Short 27 Dec 11:20","28 Dec 11:50, Short 28 Dec 14:50","30 Dec 12:15, Short 30 Dec 15:15","31 Dec 13:30, Short 31 Dec 16:30","1 Jan 13:30, Short 1 Jan 16:30","2 Jan 13:40, Short 2 Jan 16:40","3 Jan 13:40, Short 3 Jan 16:40","4 Jan 13:40, Short 4 Jan 16:40","5 Jan 13:40, Short 5 Jan 16:40","6 Jan 19:00, Short 6 Jan 21:30","7 Jan 19:00, Short 7 Jan 21:30","8 Jan 14:00, Short 8 Jan 17:00","9 Jan 14:00, Short 9 Jan 17:00","10 Jan 14:00, Short 10 Jan 17:00"],"created":"2023-09-07","addedOn":"2026-12-29","person":"Unknown"}]}];
 window.CATEGORIES = ["Christian Gist channels","FLOW Prayer Meeting channels","Association channels","Camps channels","People channels","Other Languages","Men of God channels","Lovely Diamond channels"];
 window.HELD = [{"name":"POPE LEO XIV: JUSTICE NEVER SEPARATE FROM TRUTH AS NIGERIA CHURCH HOLDS REVIVAL","why":{"on hold":1}},{"name":"Christians Rendered Homeless in India's Chhattisgarh Tribal Belt","why":{"on hold":1}},{"name":"\"CHRISTIAN PERSECUTION WORSENED IN 55 PERCENT OF COUNTRIES","why":{"on hold":1}},{"name":"BELGIAN INQUIRY PUTS GHANA-ROOTED GO CHURCH UNDER SCRUTINY","why":{"on hold":1}},{"name":"GHANA MARKS ONE YEAR SINCE NANA KONADU RAWLINGS' PASSING","why":{"on hold":1}},{"name":"\"OHIO PASTOR DEFENDS TWO WIVES","why":{"on hold":1}},{"name":"HE OWES HIS HOUSE TO KENNETH HAGIN","why":{"on hold":1}},{"name":" THEN DIED TWO WEEKS LATER\"","why":{"on hold":1}},{"name":"ROD TAYLOR HOLDS CHRISTIAN HERITAGE PARTY NEWS CONFERENCE ON PARLIAMENT HILL","why":{"on hold":1}}];
-window.UPDATED = "2026-12-30T01:12:26.804Z";
-window.LOG_UPDATED = "2026-12-30 01:05 GMT";
+window.UPDATED = "2026-12-30T01:19:03.876Z";
+window.LOG_UPDATED = "2026-12-30 01:14 GMT";
 window.CHANNELS = [
  {
   "id": "UCct7kcuwueH0x4DOnUTNeyA",
@@ -8725,6 +8725,24 @@ window.CHANNELS = [
   "addedOn": "2026-12-05"
  },
  {
+  "id": "UCC-Ch3E8OTY-63ryWYt4vew",
+  "name": "The Daily Spark",
+  "url": "https://www.youtube.com/@thedailyspark-o7b",
+  "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kOIcTa3ML__iCX2nBIn38bzJPiGmc-keigP-VSPVrrBDZs-MNU1B5OlxBkfnxQzKJY3g=s176-c-k-c0x00ffffff-no-rj",
+  "videos": 0,
+  "views": 0,
+  "subs": 0,
+  "week": 0,
+  "added": 286,
+  "scheduled": [
+   "30 Dec 15:50, Short 30 Dec 18:50",
+   "31 Dec 15:50, Short 31 Dec 18:50",
+   "1 Jan 15:50, Short 1 Jan 18:50"
+  ],
+  "created": "2026-12-05",
+  "addedOn": "2026-12-05"
+ },
+ {
   "id": "UChAcCPVwHES8nJf7Kk2p57A",
   "name": "Faith Pulse",
   "url": "https://www.youtube.com/@FaithPulse-v3u",
@@ -8733,7 +8751,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 286,
+  "added": 287,
   "created": "2026-09-17"
  },
  {
@@ -8745,7 +8763,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 287,
+  "added": 288,
   "created": "2026-09-17"
  },
  {
@@ -8757,7 +8775,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 288,
+  "added": 289,
   "created": "2026-09-17"
  },
  {
@@ -8769,7 +8787,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 289,
+  "added": 290,
   "created": "2026-09-17"
  },
  {
@@ -8781,7 +8799,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 290,
+  "added": 291,
   "created": "2026-09-17"
  },
  {
@@ -8793,7 +8811,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 291,
+  "added": 292,
   "created": "2026-09-17"
  },
  {
@@ -8805,7 +8823,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 292,
+  "added": 293,
   "created": "2026-09-17"
  },
  {
@@ -8817,7 +8835,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 293,
+  "added": 294,
   "created": "2026-09-17"
  },
  {
@@ -8829,7 +8847,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 294,
+  "added": 295,
   "created": "2026-09-23"
  },
  {
@@ -8841,7 +8859,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 295,
+  "added": 296,
   "created": "2026-09-17"
  },
  {
@@ -8853,7 +8871,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 296,
+  "added": 297,
   "created": "2026-09-27"
  },
  {
@@ -8865,7 +8883,7 @@ window.CHANNELS = [
   "views": 0,
   "subs": 0,
   "week": 0,
-  "added": 297,
+  "added": 298,
   "created": "2026-09-27"
  },
  {
@@ -8877,7 +8895,7 @@ window.CHANNELS = [
   "views": 6224,
   "subs": 1120,
   "week": 21,
-  "added": 299,
+  "added": 300,
   "created": "2025-04-02"
  },
  {
@@ -8889,7 +8907,7 @@ window.CHANNELS = [
   "views": 34640,
   "subs": 9880,
   "week": 0,
-  "added": 300,
+  "added": 301,
   "created": "2023-08-11"
  },
  {
@@ -8901,7 +8919,7 @@ window.CHANNELS = [
   "views": 2183,
   "subs": 43,
   "week": 1,
-  "added": 301,
+  "added": 302,
   "created": "2021-11-26"
  },
  {
@@ -8909,19 +8927,6 @@ window.CHANNELS = [
   "name": "Golden Hour Guide",
   "url": "https://www.youtube.com/@goldenhourguide-l5r",
   "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kxKcpAmpqAzVRKeqXCsdk805Gr1kk3WYIoMGQ2-1v8z1r3YeMOa9PsH8iPqbDD5joqcA=s176-c-k-c0x00ffffff-no-rj",
-  "videos": 0,
-  "views": 0,
-  "subs": 0,
-  "week": 0,
-  "added": 302,
-  "created": "2026-12-05",
-  "addedOn": "2026-12-05"
- },
- {
-  "id": "UCC-Ch3E8OTY-63ryWYt4vew",
-  "name": "The Daily Spark",
-  "url": "https://www.youtube.com/@thedailyspark-o7b",
-  "icon": "https://yt3.googleusercontent.com/ytc/AIdro_kOIcTa3ML__iCX2nBIn38bzJPiGmc-keigP-VSPVrrBDZs-MNU1B5OlxBkfnxQzKJY3g=s176-c-k-c0x00ffffff-no-rj",
   "videos": 0,
   "views": 0,
   "subs": 0,
