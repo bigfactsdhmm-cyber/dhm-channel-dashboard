@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T11:21:03.019Z",
- "data_updated": "2026-12-30T11:21:02.828Z",
- "upload_log_updated": "2026-12-30 11:08 GMT",
+ "generated": "2026-12-30T11:47:07.225Z",
+ "data_updated": "2026-12-30T11:47:07.040Z",
+ "upload_log_updated": "2026-12-30 11:37 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603172,
   "views": 24462126,
-  "videos": 18903,
-  "videos_this_week": 1594,
-  "videos_scheduled": 208
+  "videos": 18908,
+  "videos_this_week": 1596,
+  "videos_scheduled": 213
  },
  "channels": [
   {
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 18,
    "views": 5793,
-   "videos": 71,
+   "videos": 72,
    "videos_this_week": 21,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3033,9 +3033,9 @@
    "url": "https://www.youtube.com/@FLOWmatic-123",
    "subscribers": 31,
    "views": 196,
-   "videos": 15,
+   "videos": 16,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -3045,8 +3045,8 @@
    "url": "https://www.youtube.com/@ThatMyHouseMayBeFilled",
    "subscribers": 0,
    "views": 348,
-   "videos": 14,
-   "videos_this_week": 13,
+   "videos": 15,
+   "videos_this_week": 14,
    "scheduled": 2,
    "ministers": ""
   },
@@ -3273,8 +3273,8 @@
    "url": "https://www.youtube.com/@thegoodfind-y8m",
    "subscribers": 0,
    "views": 0,
-   "videos": 1,
-   "videos_this_week": 1,
+   "videos": 2,
+   "videos_this_week": 2,
    "scheduled": 1,
    "ministers": ""
   },
@@ -3309,6 +3309,18 @@
    "url": "https://www.youtube.com/@simplyseen-t7u",
    "subscribers": 0,
    "views": 0,
+   "videos": 1,
+   "videos_this_week": 0,
+   "scheduled": 3,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Daily Spark",
+   "url": "https://www.youtube.com/@thedailyspark-o7b",
+   "subscribers": 0,
+   "views": 0,
    "videos": 0,
    "videos_this_week": 0,
    "scheduled": 4,
@@ -3317,8 +3329,20 @@
   {
    "section": "Fan channels",
    "platform": "YouTube",
-   "name": "The Daily Spark",
-   "url": "https://www.youtube.com/@thedailyspark-o7b",
+   "name": "The Happy Edit",
+   "url": "https://www.youtube.com/@thehappyedit-n9u",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 4,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Clever Canvas",
+   "url": "https://www.youtube.com/@clevercanvas-o5b",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
@@ -3509,32 +3533,8 @@
   {
    "section": "Fan channels",
    "platform": "YouTube",
-   "name": "Clever Canvas",
-   "url": "https://www.youtube.com/@clevercanvas-o5b",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
    "name": "New Angle Living",
    "url": "https://www.youtube.com/@newangleliving",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "The Happy Edit",
-   "url": "https://www.youtube.com/@thehappyedit-n9u",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
