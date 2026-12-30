@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T13:52:25.891Z",
- "data_updated": "2026-12-30T13:52:25.755Z",
+ "generated": "2026-12-30T14:01:44.951Z",
+ "data_updated": "2026-12-30T14:01:44.513Z",
  "upload_log_updated": "2026-12-30 13:33 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603172,
-  "views": 24462132,
-  "videos": 18924,
-  "videos_this_week": 1594,
-  "videos_scheduled": 209
+  "views": 24462133,
+  "videos": 18925,
+  "videos_this_week": 1593,
+  "videos_scheduled": 207
  },
  "channels": [
   {
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5836,
+   "views": 5837,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -442,7 +442,7 @@
    "subscribers": 7770,
    "views": 142479,
    "videos": 137,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 2,
    "ministers": ""
   },
@@ -935,7 +935,7 @@
    "views": 2969,
    "videos": 49,
    "videos_this_week": 25,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1401,7 +1401,7 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 2093,
-   "videos": 48,
+   "videos": 49,
    "videos_this_week": 8,
    "scheduled": 3,
    "ministers": ""
@@ -2711,7 +2711,7 @@
    "views": 59,
    "videos": 9,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
