@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T15:58:38.887Z",
- "data_updated": "2026-12-30T15:58:38.727Z",
+ "generated": "2026-12-30T16:06:00.574Z",
+ "data_updated": "2026-12-30T16:06:00.352Z",
  "upload_log_updated": "2026-12-30 15:52 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 603188,
   "views": 24466969,
-  "videos": 18942,
+  "videos": 18943,
   "videos_this_week": 1593,
-  "videos_scheduled": 190
+  "videos_scheduled": 188
  },
  "channels": [
   {
@@ -611,7 +611,7 @@
    "views": 7969,
    "videos": 56,
    "videos_this_week": 19,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1773,9 +1773,9 @@
    "url": "https://www.youtube.com/@TheRedLetterRoom3",
    "subscribers": 9,
    "views": 1967,
-   "videos": 50,
+   "videos": 51,
    "videos_this_week": 23,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
