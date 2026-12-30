@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T13:32:05.842Z",
- "data_updated": "2026-12-30T13:32:05.674Z",
- "upload_log_updated": "2026-12-30 11:55 GMT",
+ "generated": "2026-12-30T13:41:17.415Z",
+ "data_updated": "2026-12-30T13:41:17.093Z",
+ "upload_log_updated": "2026-12-30 13:33 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603172,
   "views": 24462132,
-  "videos": 18919,
-  "videos_this_week": 1594,
-  "videos_scheduled": 204
+  "videos": 18920,
+  "videos_this_week": 1595,
+  "videos_scheduled": 211
  },
  "channels": [
   {
@@ -971,7 +971,7 @@
    "views": 45336,
    "videos": 52,
    "videos_this_week": 25,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -3285,8 +3285,8 @@
    "url": "https://www.youtube.com/@wonderloop-v7p",
    "subscribers": 0,
    "views": 0,
-   "videos": 1,
-   "videos_this_week": 1,
+   "videos": 2,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
   },
@@ -3355,6 +3355,30 @@
    "platform": "YouTube",
    "name": "Modern Day Mix",
    "url": "https://www.youtube.com/@moderndaymix",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 4,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Idea Garden",
+   "url": "https://www.youtube.com/@theideagarden-u2b",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 4,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Better By Friday",
+   "url": "https://www.youtube.com/@betterbyfriday-z7j",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
@@ -3571,30 +3595,6 @@
    "platform": "YouTube",
    "name": "Small World Stories",
    "url": "https://www.youtube.com/@smallworldstories-z3p",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "The Idea Garden",
-   "url": "https://www.youtube.com/@theideagarden-u2b",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "Better By Friday",
-   "url": "https://www.youtube.com/@betterbyfriday-z7j",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
