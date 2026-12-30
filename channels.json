@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T13:41:17.415Z",
- "data_updated": "2026-12-30T13:41:17.093Z",
+ "generated": "2026-12-30T13:52:25.891Z",
+ "data_updated": "2026-12-30T13:52:25.755Z",
  "upload_log_updated": "2026-12-30 13:33 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 603172,
   "views": 24462132,
-  "videos": 18920,
-  "videos_this_week": 1595,
-  "videos_scheduled": 211
+  "videos": 18924,
+  "videos_this_week": 1594,
+  "videos_scheduled": 209
  },
  "channels": [
   {
@@ -561,7 +561,7 @@
    "url": "https://www.youtube.com/@LoveGodsWay-x8i",
    "subscribers": 98,
    "views": 41872,
-   "videos": 58,
+   "videos": 59,
    "videos_this_week": 22,
    "scheduled": 2,
    "ministers": ""
@@ -573,9 +573,9 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1525,
-   "videos": 41,
+   "videos": 42,
    "videos_this_week": 24,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -861,7 +861,7 @@
    "url": "https://www.youtube.com/@youmustbeaWitness",
    "subscribers": 103,
    "views": 25314,
-   "videos": 54,
+   "videos": 55,
    "videos_this_week": 24,
    "scheduled": 1,
    "ministers": ""
@@ -969,7 +969,7 @@
    "url": "https://www.youtube.com/@BeforeYouSayIDo-z6w",
    "subscribers": 222,
    "views": 45336,
-   "videos": 52,
+   "videos": 53,
    "videos_this_week": 25,
    "scheduled": 3,
    "ministers": ""
@@ -1403,7 +1403,7 @@
    "views": 2093,
    "videos": 48,
    "videos_this_week": 8,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2122,7 +2122,7 @@
    "subscribers": 2240,
    "views": 38676,
    "videos": 148,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
