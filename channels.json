@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T12:27:46.652Z",
- "data_updated": "2026-12-30T12:27:45.483Z",
+ "generated": "2026-12-30T12:58:39.210Z",
+ "data_updated": "2026-12-30T12:58:34.221Z",
  "upload_log_updated": "2026-12-30 11:55 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603172,
-  "views": 24462128,
-  "videos": 18910,
+  "views": 24460842,
+  "videos": 18914,
   "videos_this_week": 1595,
-  "videos_scheduled": 215
+  "videos_scheduled": 212
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 390000,
    "views": 16225423,
-   "videos": 2219,
+   "videos": 2220,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
@@ -236,8 +236,8 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 241,
-   "views": 4264,
-   "videos": 273,
+   "views": 2977,
+   "videos": 96,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5835,
+   "views": 5836,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1737,9 +1737,9 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 4,
    "views": 8951,
-   "videos": 67,
+   "videos": 68,
    "videos_this_week": 24,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1761,9 +1761,9 @@
    "url": "https://www.youtube.com/@ThePrayerCorner-w4v",
    "subscribers": 99,
    "views": 26732,
-   "videos": 68,
+   "videos": 69,
    "videos_this_week": 25,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2134,7 +2134,7 @@
    "subscribers": 14500,
    "views": 261461,
    "videos": 391,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3297,9 +3297,9 @@
    "url": "https://www.youtube.com/@nextchapterstudio-7pd",
    "subscribers": 0,
    "views": 0,
-   "videos": 1,
-   "videos_this_week": 1,
-   "scheduled": 3,
+   "videos": 2,
+   "videos_this_week": 2,
+   "scheduled": 2,
    "ministers": ""
   },
   {
