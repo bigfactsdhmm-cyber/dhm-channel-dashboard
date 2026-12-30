@@ -801,9 +801,12 @@
   // every number shown is real. lastStats is set by loadStats.
   const tick = () => {
     const d = lastStats; if (!d?.gain || !d.prevAt) return;
-    const span = Date.parse(d.at) - Date.parse(d.prevAt); if (!(span > 0) || span > 60 * 60e3) return;  // after a long gap show the real total, do not crawl up to it
+    let span = Date.parse(d.at) - Date.parse(d.prevAt); if (!(span > 0)) return;
+    // After a long gap (internet down) count up only the last 15 minutes' worth, so the total starts
+    // close to the real number and still keeps moving (2026-12-30).
+    const part = span > 20 * 60e3 ? 15 * 60e3 / span : 1; span = Math.min(span, 15 * 60e3);
     // spread from when this page got the reading, so the count keeps moving until the next one arrives
-    const left = 1 - Math.min(1, Math.max(0, (Date.now() - d.seen) / Math.max(span, 10 * 60e3)));
+    const left = part * (1 - Math.min(1, Math.max(0, (Date.now() - d.seen) / Math.max(span, 10 * 60e3))));
     for (const [id, k] of [['tv', 'views'], ['ts', 'subs']]) {
       const el = document.getElementById(id); if (!el) continue;
       if (el.dataset.full == null || el.dataset.at !== d.at) { el.dataset.full = String(+el.textContent.replace(/,/g, '') || 0); el.dataset.at = d.at; }
