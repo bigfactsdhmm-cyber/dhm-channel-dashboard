@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T20:06:48.204Z",
- "data_updated": "2026-12-30T20:06:48.017Z",
+ "generated": "2026-12-30T20:19:48.818Z",
+ "data_updated": "2026-12-30T20:19:48.600Z",
  "upload_log_updated": "2026-12-30 15:52 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 362,
   "youtube_channels": 343,
   "subscribers": 603200,
-  "views": 24495944,
-  "videos": 18984,
+  "views": 24495945,
+  "videos": 18985,
   "videos_this_week": 1538,
-  "videos_scheduled": 137
+  "videos_scheduled": 136
  },
  "channels": [
   {
@@ -224,7 +224,7 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 256,
-   "views": 3350,
+   "views": 3351,
    "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -875,7 +875,7 @@
    "views": 10654,
    "videos": 136,
    "videos_this_week": 32,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 16836,
-   "videos": 192,
+   "videos": 193,
    "videos_this_week": 30,
    "scheduled": 2,
    "ministers": ""
