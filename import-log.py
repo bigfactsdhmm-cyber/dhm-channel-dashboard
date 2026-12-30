@@ -116,6 +116,30 @@ if "All channels" in wb.sheetnames:
         seen.setdefault(name, handle.group(1))
         channel_lines.append(f"{key}: https://www.youtube.com/{handle.group(1)}")
 
+# "New Channels" tab (Grok, from 2026-12-30): date, channel name, old name, channel ID, handle, channel
+# URL, Google account, category, status, notes. Only name + link are used (the Gmail column never leaves).
+if "New Channels" in wb.sheetnames:
+    ws = wb["New Channels"]
+    head = [str(x or "").strip().lower() for x in next(ws.iter_rows(max_row=1, values_only=True))]
+    ni = next((i for i, h in enumerate(head) if h == "channel name"), None)
+    ui = next((i for i, h in enumerate(head) if h == "channel url"), None)
+    si = next((i for i, h in enumerate(head) if h == "status"), None)
+    have = " ".join(channel_lines).lower()
+    for r in ws.iter_rows(min_row=2, values_only=True):
+        if ni is None or ui is None or ni >= len(r) or ui >= len(r):
+            break
+        name, link = r[ni], r[ui]
+        if not name or not link or (si is not None and si < len(r) and r[si] in ("Skipped", "Channel removed")):
+            continue
+        name = str(name).strip()
+        handle = re.search(r"youtube\.com/(@[\w.-]+|channel/[\w-]+)", str(link))
+        if not handle or handle.group(1).lower() in have:
+            continue
+        key = name if name not in seen else f"{name} [{handle.group(1)}]"
+        seen.setdefault(name, handle.group(1))
+        channel_lines.append(f"{key}: https://www.youtube.com/{handle.group(1)}")
+        have += " " + handle.group(1).lower()
+
 # Channels that are ours but not on Grok's sheet. Dag Heward-Mills Xtra is a network channel, not an
 # official one (the user, 2026-12-20).
 for name, url in [("Dag Heward-Mills Xtra", "https://www.youtube.com/@DagHeward-MillsXtra")]:
