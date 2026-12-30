@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T17:08:49.804Z",
- "data_updated": "2026-12-30T17:08:49.613Z",
+ "generated": "2026-12-30T17:49:39.030Z",
+ "data_updated": "2026-12-30T17:49:38.833Z",
  "upload_log_updated": "2026-12-30 15:52 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 343,
   "subscribers": 603188,
   "views": 24466977,
-  "videos": 18960,
-  "videos_this_week": 1599,
-  "videos_scheduled": 172
+  "videos": 18965,
+  "videos_this_week": 1600,
+  "videos_scheduled": 164
  },
  "channels": [
   {
@@ -393,9 +393,9 @@
    "url": "https://www.youtube.com/@FirePowerNetwork",
    "subscribers": 1290,
    "views": 17381,
-   "videos": 125,
+   "videos": 126,
    "videos_this_week": 26,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -537,9 +537,9 @@
    "url": "https://www.youtube.com/@KruptosChannel",
    "subscribers": 332,
    "views": 74800,
-   "videos": 44,
-   "videos_this_week": 10,
-   "scheduled": 3,
+   "videos": 45,
+   "videos_this_week": 11,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -659,7 +659,7 @@
    "views": 139625,
    "videos": 72,
    "videos_this_week": 14,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -682,7 +682,7 @@
    "subscribers": 6,
    "views": 4276,
    "videos": 53,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -873,9 +873,9 @@
    "url": "https://www.youtube.com/@WordSignsWonders",
    "subscribers": 1080,
    "views": 10599,
-   "videos": 135,
+   "videos": 136,
    "videos_this_week": 33,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -1161,9 +1161,9 @@
    "url": "https://www.youtube.com/@GatesofPraise-f7i",
    "subscribers": 1,
    "views": 139,
-   "videos": 15,
-   "videos_this_week": 9,
-   "scheduled": 3,
+   "videos": 16,
+   "videos_this_week": 10,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -1714,7 +1714,7 @@
    "subscribers": 11,
    "views": 3052,
    "videos": 41,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 2,
    "ministers": ""
   },
@@ -2697,9 +2697,9 @@
    "url": "https://www.youtube.com/@IComeSeekingFruits",
    "subscribers": 1,
    "views": 1402,
-   "videos": 15,
-   "videos_this_week": 8,
-   "scheduled": 3,
+   "videos": 16,
+   "videos_this_week": 9,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3263,7 +3263,7 @@
    "views": 0,
    "videos": 0,
    "videos_this_week": 0,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -3383,7 +3383,7 @@
    "views": 0,
    "videos": 0,
    "videos_this_week": 0,
-   "scheduled": 4,
+   "scheduled": 3,
    "ministers": ""
   },
   {
