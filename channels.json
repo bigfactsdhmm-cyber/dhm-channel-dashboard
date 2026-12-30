@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-30T12:15:25.144Z",
- "data_updated": "2026-12-30T12:15:24.968Z",
+ "generated": "2026-12-30T12:27:46.652Z",
+ "data_updated": "2026-12-30T12:27:45.483Z",
  "upload_log_updated": "2026-12-30 11:55 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 343,
   "subscribers": 603172,
   "views": 24462128,
-  "videos": 18908,
-  "videos_this_week": 1596,
+  "videos": 18910,
+  "videos_this_week": 1595,
   "videos_scheduled": 215
  },
  "channels": [
@@ -454,7 +454,7 @@
    "subscribers": 17,
    "views": 8930,
    "videos": 44,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1317,7 +1317,7 @@
    "url": "https://www.youtube.com/@LetterstotheChurch-o3l",
    "subscribers": 8,
    "views": 4322,
-   "videos": 49,
+   "videos": 50,
    "videos_this_week": 17,
    "scheduled": 1,
    "ministers": ""
@@ -1978,7 +1978,7 @@
    "subscribers": 4,
    "views": 1144,
    "videos": 34,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -3057,8 +3057,8 @@
    "url": "https://www.youtube.com/@brightsidestories-h8y",
    "subscribers": 0,
    "views": 0,
-   "videos": 1,
-   "videos_this_week": 1,
+   "videos": 2,
+   "videos_this_week": 2,
    "scheduled": 2,
    "ministers": ""
   },
