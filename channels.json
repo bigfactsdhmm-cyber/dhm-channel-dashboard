@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T15:12:10.920Z",
- "data_updated": "2026-12-31T15:12:10.745Z",
+ "generated": "2026-12-31T15:43:15.953Z",
+ "data_updated": "2026-12-31T15:43:15.779Z",
  "upload_log_updated": "2026-12-31 12:33 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 423,
   "subscribers": 603268,
   "views": 24527050,
-  "videos": 19073,
+  "videos": 19079,
   "videos_this_week": 1459,
-  "videos_scheduled": 74
+  "videos_scheduled": 67
  },
  "channels": [
   {
@@ -358,7 +358,7 @@
    "subscribers": 1,
    "views": 509,
    "videos": 29,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1180,
    "views": 31275,
-   "videos": 133,
+   "videos": 134,
    "videos_this_week": 26,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -729,7 +729,7 @@
    "url": "https://www.youtube.com/@TheOvercomersChannel1",
    "subscribers": 1170,
    "views": 19759,
-   "videos": 107,
+   "videos": 108,
    "videos_this_week": 26,
    "scheduled": 1,
    "ministers": ""
@@ -1149,9 +1149,9 @@
    "url": "https://www.youtube.com/@FruitoftheSpiritTV-s1y",
    "subscribers": 17,
    "views": 5919,
-   "videos": 51,
-   "videos_this_week": 10,
-   "scheduled": 2,
+   "videos": 52,
+   "videos_this_week": 11,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1305,9 +1305,9 @@
    "url": "https://www.youtube.com/@KingdomNotes-u8w",
    "subscribers": 21,
    "views": 6853,
-   "videos": 72,
+   "videos": 73,
    "videos_this_week": 18,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1331,7 +1331,7 @@
    "views": 2112,
    "videos": 40,
    "videos_this_week": 10,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1882,7 +1882,7 @@
    "subscribers": 7,
    "views": 4612,
    "videos": 32,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2037,9 +2037,9 @@
    "url": "https://www.youtube.com/@WordAliveDaily-y9l",
    "subscribers": 17,
    "views": 5970,
-   "videos": 66,
-   "videos_this_week": 8,
-   "scheduled": 2,
+   "videos": 67,
+   "videos_this_week": 9,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2074,7 +2074,7 @@
    "subscribers": 4980,
    "views": 91371,
    "videos": 315,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
@@ -3237,9 +3237,9 @@
    "url": "https://www.youtube.com/@freshframe-g2w",
    "subscribers": 0,
    "views": 53,
-   "videos": 2,
-   "videos_this_week": 2,
-   "scheduled": 2,
+   "videos": 3,
+   "videos_this_week": 3,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3371,7 +3371,7 @@
    "views": 44,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
