@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T21:21:49.873Z",
- "data_updated": "2026-12-31T21:21:49.718Z",
+ "generated": "2026-12-31T21:43:17.726Z",
+ "data_updated": "2026-12-31T21:43:17.531Z",
  "upload_log_updated": "2026-12-31 20:30 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 448,
   "subscribers": 603293,
   "views": 24558459,
-  "videos": 19129,
-  "videos_this_week": 1491,
-  "videos_scheduled": 3
+  "videos": 19136,
+  "videos_this_week": 1495,
+  "videos_scheduled": 0
  },
  "channels": [
   {
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 390000,
    "views": 16279894,
-   "videos": 2220,
+   "videos": 2221,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
@@ -1378,7 +1378,7 @@
    "subscribers": 11,
    "views": 6612,
    "videos": 37,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 0,
    "ministers": ""
   },
@@ -2013,9 +2013,9 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 17584,
-   "videos": 196,
+   "videos": 197,
    "videos_this_week": 28,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2073,9 +2073,9 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4980,
    "views": 91416,
-   "videos": 315,
-   "videos_this_week": 13,
-   "scheduled": 1,
+   "videos": 316,
+   "videos_this_week": 14,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1180,
    "views": 20242,
-   "videos": 208,
-   "videos_this_week": 14,
-   "scheduled": 1,
+   "videos": 209,
+   "videos_this_week": 15,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -5589,8 +5589,8 @@
    "url": "https://www.youtube.com/@DagHewardMillsFrançais",
    "subscribers": 40700,
    "views": 2359908,
-   "videos": 1341,
-   "videos_this_week": 6,
+   "videos": 1342,
+   "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
   },
@@ -5601,8 +5601,8 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 5000,
    "views": 169484,
-   "videos": 513,
-   "videos_this_week": 5,
+   "videos": 514,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -5613,8 +5613,8 @@
    "url": "https://www.youtube.com/@dagheward-millsportugues",
    "subscribers": 6610,
    "views": 335009,
-   "videos": 533,
-   "videos_this_week": 8,
+   "videos": 534,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   }
