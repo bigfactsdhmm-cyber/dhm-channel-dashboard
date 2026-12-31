@@ -109,7 +109,7 @@
   "platform": "Rumble",
   "url": "https://rumble.com/c/c-6264812",
   "videos": 273,
-  "views": 4276,
+  "views": 4277,
   "latest": "",
   "name": "Dag Heward-Mills Korle Gonno",
   "icon": "https://hugh.cdn.rumble.cloud/video/z8/S/F/5/x/SF5xa.baa-DagHewardMillsKorleGonno-sdl8hs.jpeg",
@@ -170,6 +170,17 @@
  },
  {
   "platform": "BitChute",
+  "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
+  "name": "Dag Heward-Mills Overcomers Services",
+  "icon": "https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg",
+  "followers": 5,
+  "videos": 11,
+  "views": 189,
+  "week": 0,
+  "latest": "2024-06-12"
+ },
+ {
+  "platform": "BitChute",
   "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
   "name": "Dag Heward-Mills Leaders Services",
   "icon": "https://static-3.bitchute.com/live/channel_images/zVljk4VmyC9q/5yIarKFrx81124BLPs8gcRd5_large.jpg",
@@ -189,17 +200,5 @@
   "views": 432,
   "week": 0,
   "latest": "2024-06-13"
- },
- {
-  "platform": "BitChute",
-  "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
-  "name": "Dag Heward-Mills Overcomers Services",
-  "icon": "https://static-3.bitchute.com/live/channel_images/0PiH10KPVZix/5QTLZOLEF36qmOsWk43S8m7Y_large.jpg",
-  "followers": 5,
-  "videos": 11,
-  "views": 189,
-  "week": 0,
-  "latest": "2024-06-12",
-  "stale": true
  }
 ]

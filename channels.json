@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T00:22:45.603Z",
- "data_updated": "2026-12-31T00:22:45.386Z",
- "upload_log_updated": "2026-12-31 00:10 GMT",
+ "generated": "2026-12-31T00:29:27.082Z",
+ "data_updated": "2026-12-31T00:29:26.889Z",
+ "upload_log_updated": "2026-12-31 00:24 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 442,
   "youtube_channels": 423,
   "subscribers": 603217,
-  "views": 24502198,
+  "views": 24502199,
   "videos": 18996,
-  "videos_this_week": 1484,
+  "videos_this_week": 1480,
   "videos_scheduled": 127
  },
  "channels": [
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 241,
-   "views": 4276,
+   "views": 4277,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -305,6 +305,18 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
+   "name": "Dag Heward-Mills Overcomers Services",
+   "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
+   "subscribers": 5,
+   "views": 189,
+   "videos": 11,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
    "name": "Dag Heward-Mills Leaders Services",
    "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
    "subscribers": 5,
@@ -322,18 +334,6 @@
    "subscribers": 4,
    "views": 432,
    "videos": 32,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
-   "name": "Dag Heward-Mills Overcomers Services",
-   "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
-   "subscribers": 5,
-   "views": 189,
-   "videos": 11,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
@@ -598,7 +598,7 @@
    "subscribers": 6,
    "views": 2461,
    "videos": 26,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -898,7 +898,7 @@
    "subscribers": 46,
    "views": 12669,
    "videos": 54,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1138,7 +1138,7 @@
    "subscribers": 1,
    "views": 1502,
    "videos": 33,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 2,
    "ministers": ""
   },
@@ -3010,7 +3010,7 @@
    "subscribers": 0,
    "views": 123,
    "videos": 16,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 2,
    "ministers": ""
   },
