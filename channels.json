@@ -1,14 +1,14 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T00:15:38.463Z",
- "data_updated": "2026-12-31T00:15:38.271Z",
+ "generated": "2026-12-31T00:22:45.603Z",
+ "data_updated": "2026-12-31T00:22:45.386Z",
  "upload_log_updated": "2026-12-31 00:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 442,
   "youtube_channels": 423,
   "subscribers": 603217,
-  "views": 24502196,
+  "views": 24502198,
   "videos": 18996,
   "videos_this_week": 1484,
   "videos_scheduled": 127
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 241,
-   "views": 4274,
+   "views": 4276,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -305,18 +305,6 @@
   {
    "section": "Alternative Platforms",
    "platform": "BitChute",
-   "name": "Dag Heward-Mills Overcomers Services",
-   "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
-   "subscribers": 5,
-   "views": 189,
-   "videos": 11,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Alternative Platforms",
-   "platform": "BitChute",
    "name": "Dag Heward-Mills Leaders Services",
    "url": "https://www.bitchute.com/channel/zVljk4VmyC9q/",
    "subscribers": 5,
@@ -334,6 +322,18 @@
    "subscribers": 4,
    "views": 432,
    "videos": 32,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Alternative Platforms",
+   "platform": "BitChute",
+   "name": "Dag Heward-Mills Overcomers Services",
+   "url": "https://www.bitchute.com/channel/0PiH10KPVZix/",
+   "subscribers": 5,
+   "views": 189,
+   "videos": 11,
    "videos_this_week": 0,
    "scheduled": 0,
    "ministers": ""
