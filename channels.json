@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T01:04:21.293Z",
- "data_updated": "2026-12-31T01:04:21.114Z",
+ "generated": "2026-12-31T01:10:56.186Z",
+ "data_updated": "2026-12-31T01:10:55.996Z",
  "upload_log_updated": "2026-12-31 00:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 442,
   "youtube_channels": 423,
   "subscribers": 603217,
-  "views": 24502202,
+  "views": 24502204,
   "videos": 18996,
-  "videos_this_week": 1473,
+  "videos_this_week": 1469,
   "videos_scheduled": 127
  },
  "channels": [
@@ -224,7 +224,7 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 256,
-   "views": 3354,
+   "views": 3356,
    "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1150,7 +1150,7 @@
    "subscribers": 17,
    "views": 5919,
    "videos": 51,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1330,7 +1330,7 @@
    "subscribers": 10,
    "views": 2099,
    "videos": 40,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -1342,7 +1342,7 @@
    "subscribers": 0,
    "views": 100,
    "videos": 18,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
@@ -3022,7 +3022,7 @@
    "subscribers": 3,
    "views": 481,
    "videos": 104,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 2,
    "ministers": ""
   },
