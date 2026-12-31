@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T06:50:31.450Z",
- "data_updated": "2026-12-31T06:50:31.273Z",
+ "generated": "2026-12-31T12:51:35.127Z",
+ "data_updated": "2026-12-31T12:51:34.938Z",
  "upload_log_updated": "2026-12-31 01:57 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 24504198,
   "videos": 18996,
   "videos_this_week": 1421,
-  "videos_scheduled": 125
+  "videos_scheduled": 89
  },
  "channels": [
   {
@@ -575,7 +575,7 @@
    "views": 1533,
    "videos": 41,
    "videos_this_week": 20,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -599,7 +599,7 @@
    "views": 2465,
    "videos": 26,
    "videos_this_week": 10,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -875,7 +875,7 @@
    "views": 10730,
    "videos": 137,
    "videos_this_week": 32,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -899,7 +899,7 @@
    "views": 12671,
    "videos": 54,
    "videos_this_week": 12,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 3298,
    "videos": 49,
    "videos_this_week": 22,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -971,7 +971,7 @@
    "views": 45492,
    "videos": 53,
    "videos_this_week": 21,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1079,7 +1079,7 @@
    "views": 2651,
    "videos": 50,
    "videos_this_week": 21,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1139,7 +1139,7 @@
    "views": 1515,
    "videos": 33,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1307,7 +1307,7 @@
    "views": 6814,
    "videos": 72,
    "videos_this_week": 19,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1319,7 +1319,7 @@
    "views": 4485,
    "videos": 50,
    "videos_this_week": 17,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1379,7 +1379,7 @@
    "views": 6458,
    "videos": 36,
    "videos_this_week": 13,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -1763,7 +1763,7 @@
    "views": 27039,
    "videos": 69,
    "videos_this_week": 21,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -1775,7 +1775,7 @@
    "views": 2058,
    "videos": 51,
    "videos_this_week": 19,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 9608,
    "videos": 63,
    "videos_this_week": 23,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2147,7 +2147,7 @@
    "views": 1329,
    "videos": 29,
    "videos_this_week": 14,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -2675,7 +2675,7 @@
    "views": 33,
    "videos": 15,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3011,7 +3011,7 @@
    "views": 130,
    "videos": 16,
    "videos_this_week": 12,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3047,7 +3047,7 @@
    "views": 348,
    "videos": 15,
    "videos_this_week": 11,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3059,7 +3059,7 @@
    "views": 162,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -3071,7 +3071,7 @@
    "views": 31,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3083,7 +3083,7 @@
    "views": 50971,
    "videos": 102,
    "videos_this_week": 24,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -3275,7 +3275,7 @@
    "views": 141,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -3287,7 +3287,7 @@
    "views": 310,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3299,7 +3299,7 @@
    "views": 82,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -3311,7 +3311,7 @@
    "views": 11,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3395,7 +3395,7 @@
    "views": 0,
    "videos": 0,
    "videos_this_week": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
