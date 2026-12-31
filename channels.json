@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T20:32:36.673Z",
- "data_updated": "2026-12-31T20:32:36.495Z",
- "upload_log_updated": "2026-12-31 12:33 GMT",
+ "generated": "2026-12-31T20:39:22.866Z",
+ "data_updated": "2026-12-31T20:39:22.692Z",
+ "upload_log_updated": "2026-12-31 20:30 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 447,
   "youtube_channels": 428,
   "subscribers": 603292,
-  "views": 24555054,
-  "videos": 19132,
-  "videos_this_week": 1491,
+  "views": 24555055,
+  "videos": 19133,
+  "videos_this_week": 1490,
   "videos_scheduled": 6
  },
  "channels": [
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 242,
-   "views": 4287,
+   "views": 4288,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -778,7 +778,7 @@
    "subscribers": 39,
    "views": 5631,
    "videos": 47,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 0,
    "ministers": ""
   },
@@ -1809,7 +1809,7 @@
    "url": "https://www.youtube.com/@The3rdpew3",
    "subscribers": 8,
    "views": 3599,
-   "videos": 70,
+   "videos": 71,
    "videos_this_week": 15,
    "scheduled": 0,
    "ministers": ""
