@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T21:51:52.926Z",
- "data_updated": "2026-12-31T21:51:52.772Z",
+ "generated": "2026-12-31T22:13:30.163Z",
+ "data_updated": "2026-12-31T22:13:29.923Z",
  "upload_log_updated": "2026-12-31 20:30 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 472,
   "youtube_channels": 453,
   "subscribers": 603293,
-  "views": 24558459,
-  "videos": 19136,
-  "videos_this_week": 1495,
+  "views": 24558462,
+  "videos": 19139,
+  "videos_this_week": 1496,
   "videos_scheduled": 0
  },
  "channels": [
@@ -21,7 +21,7 @@
    "url": "https://www.youtube.com/channel/UCmpJUHS40NNiHGCV_K7ya-A",
    "subscribers": 390000,
    "views": 16279894,
-   "videos": 2221,
+   "videos": 2223,
    "videos_this_week": 18,
    "scheduled": 0,
    "ministers": ""
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48163,
+   "views": 48166,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -5673,8 +5673,8 @@
    "url": "https://www.youtube.com/@dagheward-millsportugues",
    "subscribers": 6610,
    "views": 335009,
-   "videos": 534,
-   "videos_this_week": 9,
+   "videos": 535,
+   "videos_this_week": 10,
    "scheduled": 0,
    "ministers": ""
   }
