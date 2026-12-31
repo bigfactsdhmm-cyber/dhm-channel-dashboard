@@ -1,26 +1,26 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2026-12-30T22:58:36.184Z   Numbers refreshed: 2026-12-30T22:58:35.961Z   Upload log: 2026-12-30 15:52 GMT
+Generated: 2026-12-31T00:08:50.856Z   Numbers refreshed: 2026-12-31T00:08:50.648Z   Upload log: 2026-12-30 15:52 GMT
 
 TOTALS
   Channels tracked: 442 (423 on YouTube)
-  Subscribers/followers: 603,216
-  Views: 24,500,015
+  Subscribers/followers: 603,217
+  Views: 24,502,196
   Videos on YouTube: 18,996
-  Videos posted in the last 7 days: 1,483
+  Videos posted in the last 7 days: 1,484
   Videos scheduled (go-live time still ahead): 127
 
 SECTIONS
-  Official YouTube channels: 8 channels, 492,010 subscribers, 19,089,069 views, 23 videos this week
-  Alternative Platforms: 19 channels, 2,322 subscribers, 89,529 views, 0 videos this week
-  Fan channels: 307 channels, 52,990 subscribers, 2,190,779 views, 1,142 videos this week
-  Men of God channels: 12 channels, 374 subscribers, 126,661 views, 42 videos this week
+  Official YouTube channels: 8 channels, 492,010 subscribers, 19,089,301 views, 23 videos this week
+  Alternative Platforms: 19 channels, 2,322 subscribers, 89,535 views, 0 videos this week
+  Fan channels: 307 channels, 52,991 subscribers, 2,192,420 views, 1,143 videos this week
+  Men of God channels: 12 channels, 374 subscribers, 126,851 views, 42 videos this week
   FLOW Prayer Meeting channels: 25 channels, 3,056 subscribers, 70,390 views, 62 videos this week
-  Camps channels: 40 channels, 52 subscribers, 16,436 views, 90 videos this week
+  Camps channels: 40 channels, 52 subscribers, 16,514 views, 90 videos this week
   Lovely Diamond channels: 3 channels, 6 subscribers, 1,662 views, 19 videos this week
-  Christian Gist channels: 11 channels, 50 subscribers, 39,018 views, 0 videos this week
+  Christian Gist channels: 11 channels, 50 subscribers, 39,019 views, 0 videos this week
   People channels: 14 channels, 46 subscribers, 16,143 views, 90 videos this week
-  Other Languages: 3 channels, 52,310 subscribers, 2,860,328 views, 15 videos this week
+  Other Languages: 3 channels, 52,310 subscribers, 2,860,361 views, 15 videos this week
 
 TOP 10 BY SUBSCRIBERS
   1. Dag Heward-Mills (Official YouTube channels): 390,000
@@ -37,14 +37,14 @@ TOP 10 BY SUBSCRIBERS
 TOP 10 BY VIEWS
   1. Dag Heward-Mills (Official YouTube channels): 16,245,204
   2. Dag Heward-Mills En Français (Other Languages): 2,356,995
-  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,870,886
-  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 558,065
-  5. Dag Heward-Mills Português (Other Languages): 334,212
-  6. Dag Heward-Mills Church Channel (Fan channels): 262,205
+  3. Dag Heward-Mills Camps Channel (Official YouTube channels): 1,871,071
+  4. Dag Heward-Mills Conference (GTWC) Channel (Official YouTube channels): 558,085
+  5. Dag Heward-Mills Português (Other Languages): 334,245
+  6. Dag Heward-Mills Church Channel (Fan channels): 262,259
   7. Dag Heward-Mills en Español (Other Languages): 169,121
-  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 161,064
-  9. Glorious Impartation (Fan channels): 142,524
-  10. Quiet Fire (Fan channels): 139,700
+  8. Dag Heward-Mills Nations Channel (Official YouTube channels): 161,081
+  9. Glorious Impartation (Fan channels): 142,528
+  10. Quiet Fire (Fan channels): 139,705
 
 MOST ACTIVE THIS WEEK (videos posted in the last 7 days)
   1. Word Signs Wonders (Fan channels): 32
