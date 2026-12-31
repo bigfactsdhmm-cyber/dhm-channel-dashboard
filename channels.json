@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T00:42:36.913Z",
- "data_updated": "2026-12-31T00:42:36.710Z",
- "upload_log_updated": "2026-12-31 00:34 GMT",
+ "generated": "2026-12-31T00:49:04.430Z",
+ "data_updated": "2026-12-31T00:49:04.222Z",
+ "upload_log_updated": "2026-12-31 00:41 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 442,
   "youtube_channels": 423,
   "subscribers": 603217,
-  "views": 24502199,
+  "views": 24502200,
   "videos": 18996,
-  "videos_this_week": 1478,
+  "videos_this_week": 1477,
   "videos_scheduled": 127
  },
  "channels": [
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5841,
+   "views": 5842,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -850,7 +850,7 @@
    "subscribers": 10,
    "views": 3840,
    "videos": 44,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 2,
    "ministers": ""
   },
