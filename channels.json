@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T15:43:15.953Z",
- "data_updated": "2026-12-31T15:43:15.779Z",
+ "generated": "2026-12-31T15:50:06.818Z",
+ "data_updated": "2026-12-31T15:50:06.634Z",
  "upload_log_updated": "2026-12-31 12:33 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 423,
   "subscribers": 603268,
   "views": 24527050,
-  "videos": 19079,
-  "videos_this_week": 1459,
-  "videos_scheduled": 67
+  "videos": 19080,
+  "videos_this_week": 1460,
+  "videos_scheduled": 64
  },
  "channels": [
   {
@@ -1329,8 +1329,8 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 10,
    "views": 2112,
-   "videos": 40,
-   "videos_this_week": 10,
+   "videos": 41,
+   "videos_this_week": 11,
    "scheduled": 1,
    "ministers": ""
   },
@@ -1343,7 +1343,7 @@
    "views": 104,
    "videos": 18,
    "videos_this_week": 10,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 9622,
    "videos": 63,
    "videos_this_week": 22,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -3323,7 +3323,7 @@
    "views": 96,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
