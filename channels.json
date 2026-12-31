@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T18:54:33.793Z",
- "data_updated": "2026-12-31T18:54:33.582Z",
+ "generated": "2026-12-31T19:01:49.143Z",
+ "data_updated": "2026-12-31T19:01:48.925Z",
  "upload_log_updated": "2026-12-31 12:33 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 423,
   "subscribers": 603285,
   "views": 24555052,
-  "videos": 19100,
-  "videos_this_week": 1482,
-  "videos_scheduled": 21
+  "videos": 19101,
+  "videos_this_week": 1483,
+  "videos_scheduled": 19
  },
  "channels": [
   {
@@ -2015,7 +2015,7 @@
    "views": 17516,
    "videos": 195,
    "videos_this_week": 27,
-   "scheduled": 2,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -3023,7 +3023,7 @@
    "views": 488,
    "videos": 104,
    "videos_this_week": 11,
-   "scheduled": 1,
+   "scheduled": 0,
    "ministers": ""
   },
   {
@@ -3321,8 +3321,8 @@
    "url": "https://www.youtube.com/@thedailyspark-o7b",
    "subscribers": 0,
    "views": 99,
-   "videos": 3,
-   "videos_this_week": 3,
+   "videos": 4,
+   "videos_this_week": 4,
    "scheduled": 0,
    "ministers": ""
   },
