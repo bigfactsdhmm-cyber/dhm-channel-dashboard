@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T19:59:39.291Z",
- "data_updated": "2027-01-01T19:59:39.079Z",
+ "generated": "2027-01-01T20:09:02.044Z",
+ "data_updated": "2027-01-01T20:09:01.938Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 592,
-  "youtube_channels": 573,
+  "channels": 597,
+  "youtube_channels": 578,
   "subscribers": 603383,
   "views": 24620603,
-  "videos": 19285,
-  "videos_this_week": 1447,
-  "videos_scheduled": 7753
+  "videos": 19287,
+  "videos_this_week": 1448,
+  "videos_scheduled": 7751
  },
  "channels": [
   {
@@ -765,8 +765,8 @@
    "url": "https://www.youtube.com/@TheRelationshipRoom-v9b",
    "subscribers": 12,
    "views": 4376,
-   "videos": 57,
-   "videos_this_week": 13,
+   "videos": 58,
+   "videos_this_week": 14,
    "scheduled": 60,
    "ministers": ""
   },
@@ -909,9 +909,9 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 28,
    "views": 15054,
-   "videos": 59,
-   "videos_this_week": 12,
-   "scheduled": 65,
+   "videos": 60,
+   "videos_this_week": 13,
+   "scheduled": 64,
    "ministers": ""
   },
   {
@@ -2146,7 +2146,7 @@
    "subscribers": 0,
    "views": 1632,
    "videos": 30,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 44,
    "ministers": ""
   },
@@ -3455,7 +3455,7 @@
    "views": 158,
    "videos": 3,
    "videos_this_week": 3,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -7075,6 +7075,66 @@
    "platform": "YouTube",
    "name": "Grace Like a Falling Petal",
    "url": "https://www.youtube.com/channel/UCEe3mcFmjZWihl9ok-NFAYw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Harvest Basket of Thanks",
+   "url": "https://www.youtube.com/channel/UCX6fsBwymTUmlOtUHyDZQMQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Mercy Poured Into Our Cups",
+   "url": "https://www.youtube.com/channel/UCccquyU5OchRfcY_eLOcelw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Stories Beside the Still Pond",
+   "url": "https://www.youtube.com/channel/UCPG8juvBnvQmKsVA4gPLicA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Orchard Tale Lantern",
+   "url": "https://www.youtube.com/channel/UCwCscHeSkHV6ULFfvarF-TQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Testimony by the Hearth",
+   "url": "https://www.youtube.com/channel/UCdgOz8QZbM8MdHquyRtmj4w",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
