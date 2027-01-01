@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T17:59:34.956Z",
- "data_updated": "2027-01-01T17:59:34.798Z",
+ "generated": "2027-01-01T18:06:44.383Z",
+ "data_updated": "2027-01-01T18:06:44.230Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 538,
   "subscribers": 603368,
   "views": 24615950,
-  "videos": 19263,
-  "videos_this_week": 1447,
-  "videos_scheduled": 7777
+  "videos": 19264,
+  "videos_this_week": 1445,
+  "videos_scheduled": 7776
  },
  "channels": [
   {
@@ -94,7 +94,7 @@
    "subscribers": 14500,
    "views": 116082,
    "videos": 497,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 0,
    "ministers": ""
   },
@@ -586,7 +586,7 @@
    "subscribers": 3,
    "views": 1853,
    "videos": 31,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 31,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -2169,9 +2169,9 @@
    "url": "https://www.youtube.com/@StirItUp123",
    "subscribers": 1420,
    "views": 31747,
-   "videos": 258,
+   "videos": 259,
    "videos_this_week": 24,
-   "scheduled": 65,
+   "scheduled": 64,
    "ministers": ""
   },
   {
