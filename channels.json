@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T19:51:54.513Z",
- "data_updated": "2027-01-01T19:51:54.382Z",
+ "generated": "2027-01-01T19:59:39.291Z",
+ "data_updated": "2027-01-01T19:59:39.079Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,7 +9,7 @@
   "youtube_channels": 573,
   "subscribers": 603383,
   "views": 24620603,
-  "videos": 19284,
+  "videos": 19285,
   "videos_this_week": 1447,
   "videos_scheduled": 7753
  },
@@ -1882,7 +1882,7 @@
    "subscribers": 7,
    "views": 4614,
    "videos": 32,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 37,
    "ministers": ""
   },
@@ -3249,8 +3249,8 @@
    "url": "https://www.youtube.com/@littlebigideas-r2e",
    "subscribers": 0,
    "views": 96,
-   "videos": 5,
-   "videos_this_week": 5,
+   "videos": 6,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
