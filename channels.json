@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T19:35:33.380Z",
- "data_updated": "2027-01-01T19:35:33.265Z",
+ "generated": "2027-01-01T19:42:35.242Z",
+ "data_updated": "2027-01-01T19:42:35.077Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 568,
   "subscribers": 603383,
   "views": 24620603,
-  "videos": 19280,
-  "videos_this_week": 1447,
-  "videos_scheduled": 7756
+  "videos": 19283,
+  "videos_this_week": 1446,
+  "videos_scheduled": 7754
  },
  "channels": [
   {
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 50,
    "views": 26445,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 19,
    "scheduled": 75,
    "ministers": ""
@@ -790,7 +790,7 @@
    "subscribers": 35,
    "views": 15231,
    "videos": 24,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 27,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -801,7 +801,7 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 15,
    "views": 4737,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 19,
    "scheduled": 82,
    "ministers": ""
@@ -1583,7 +1583,7 @@
    "views": 7600,
    "videos": 56,
    "videos_this_week": 11,
-   "scheduled": 57,
+   "scheduled": 56,
    "ministers": ""
   },
   {
@@ -1666,7 +1666,7 @@
    "subscribers": 32,
    "views": 7292,
    "videos": 51,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 38,
    "ministers": ""
   },
@@ -3251,7 +3251,7 @@
    "views": 96,
    "videos": 5,
    "videos_this_week": 5,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -3357,8 +3357,8 @@
    "url": "https://www.youtube.com/@moderndaymix",
    "subscribers": 0,
    "views": 420,
-   "videos": 5,
-   "videos_this_week": 5,
+   "videos": 6,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
