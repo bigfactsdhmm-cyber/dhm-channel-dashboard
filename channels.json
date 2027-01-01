@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T12:54:22.847Z",
- "data_updated": "2027-01-01T12:54:22.650Z",
+ "generated": "2027-01-01T13:01:03.910Z",
+ "data_updated": "2027-01-01T13:01:03.752Z",
  "upload_log_updated": "2027-01-01 12:49 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 503,
   "subscribers": 603351,
   "views": 24596510,
-  "videos": 19206,
-  "videos_this_week": 1467,
-  "videos_scheduled": 7833
+  "videos": 19208,
+  "videos_this_week": 1465,
+  "videos_scheduled": 7832
  },
  "channels": [
   {
@@ -850,7 +850,7 @@
    "subscribers": 10,
    "views": 3966,
    "videos": 45,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 51,
    "ministers": ""
   },
@@ -1966,7 +1966,7 @@
    "subscribers": 4,
    "views": 1339,
    "videos": 33,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 34,
    "ministers": ""
   },
@@ -2061,7 +2061,7 @@
    "url": "https://www.youtube.com/@listenagain-r4k",
    "subscribers": 24,
    "views": 9702,
-   "videos": 64,
+   "videos": 65,
    "videos_this_week": 21,
    "scheduled": 80,
    "ministers": ""
@@ -2123,7 +2123,7 @@
    "views": 38724,
    "videos": 149,
    "videos_this_week": 8,
-   "scheduled": 51,
+   "scheduled": 50,
    "ministers": ""
   },
   {
@@ -2134,7 +2134,7 @@
    "subscribers": 14500,
    "views": 263474,
    "videos": 391,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 58,
    "ministers": ""
   },
@@ -3297,8 +3297,8 @@
    "url": "https://www.youtube.com/@nextchapterstudio-7pd",
    "subscribers": 2,
    "views": 372,
-   "videos": 5,
-   "videos_this_week": 5,
+   "videos": 6,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
