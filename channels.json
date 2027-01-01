@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T16:41:43.636Z",
- "data_updated": "2027-01-01T16:41:43.467Z",
+ "generated": "2027-01-01T16:51:00.594Z",
+ "data_updated": "2027-01-01T16:51:00.481Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 532,
-  "youtube_channels": 513,
+  "channels": 537,
+  "youtube_channels": 518,
   "subscribers": 603368,
   "views": 24615950,
-  "videos": 19241,
-  "videos_this_week": 1437,
-  "videos_scheduled": 7796
+  "videos": 19243,
+  "videos_this_week": 1436,
+  "videos_scheduled": 7793
  },
  "channels": [
   {
@@ -442,7 +442,7 @@
    "subscribers": 7770,
    "views": 143014,
    "videos": 139,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 60,
    "ministers": ""
   },
@@ -767,7 +767,7 @@
    "views": 4360,
    "videos": 57,
    "videos_this_week": 12,
-   "scheduled": 62,
+   "scheduled": 61,
    "ministers": ""
   },
   {
@@ -790,7 +790,7 @@
    "subscribers": 35,
    "views": 15230,
    "videos": 24,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 27,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
@@ -1581,8 +1581,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 22,
    "views": 7562,
-   "videos": 56,
-   "videos_this_week": 10,
+   "videos": 57,
+   "videos_this_week": 11,
    "scheduled": 57,
    "ministers": ""
   },
@@ -1737,7 +1737,7 @@
    "url": "https://www.youtube.com/@ThePilgrimRadio",
    "subscribers": 7,
    "views": 9787,
-   "videos": 69,
+   "videos": 70,
    "videos_this_week": 17,
    "scheduled": 79,
    "ministers": ""
@@ -2111,7 +2111,7 @@
    "views": 32967,
    "videos": 247,
    "videos_this_week": 23,
-   "scheduled": 72,
+   "scheduled": 71,
    "ministers": ""
   },
   {
@@ -3431,7 +3431,7 @@
    "views": 50,
    "videos": 3,
    "videos_this_week": 3,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -6355,6 +6355,66 @@
    "platform": "YouTube",
    "name": "Gentle Wind of the Spirit",
    "url": "https://www.youtube.com/channel/UC_UBmb27FnsizZFV9jx4prA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Oil for the Inner Lamp",
+   "url": "https://www.youtube.com/channel/UCdcQ5wozIcJ0xlYFl07uIbg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Orchard of Spirit Fruit",
+   "url": "https://www.youtube.com/channel/UCGUmUYMFB8C4naEmvTn6dEw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Rivers of Spirit Renewal",
+   "url": "https://www.youtube.com/channel/UCYQqrNbMogUvZuedpw3zcOg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Dove and the Ember",
+   "url": "https://www.youtube.com/channel/UCy9GcMF9LhZWIHY6YNoOE7A",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Open Bible Courtyard",
+   "url": "https://www.youtube.com/channel/UC6q4UkTO4Y1TAit1NOK28EA",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
