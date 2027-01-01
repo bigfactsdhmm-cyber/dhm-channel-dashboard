@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T21:42:55.148Z",
- "data_updated": "2027-01-01T21:42:55.008Z",
+ "generated": "2027-01-01T22:13:03.957Z",
+ "data_updated": "2027-01-01T22:13:03.789Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 622,
   "youtube_channels": 603,
   "subscribers": 603383,
-  "views": 24620605,
-  "videos": 19300,
-  "videos_this_week": 1451,
+  "views": 24620606,
+  "videos": 19302,
+  "videos_this_week": 1449,
   "videos_scheduled": 7742
  },
  "channels": [
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 72,
-   "views": 1258,
+   "views": 1259,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2013,7 +2013,7 @@
    "url": "https://www.youtube.com/@manyarecalled123",
    "subscribers": 1150,
    "views": 17759,
-   "videos": 200,
+   "videos": 201,
    "videos_this_week": 30,
    "scheduled": 97,
    "ministers": ""
@@ -2073,8 +2073,8 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4980,
    "views": 91565,
-   "videos": 316,
-   "videos_this_week": 13,
+   "videos": 317,
+   "videos_this_week": 14,
    "scheduled": 70,
    "ministers": ""
   },
@@ -7450,7 +7450,7 @@
    "subscribers": 40700,
    "views": 2361983,
    "videos": 1343,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
   },
@@ -7462,7 +7462,7 @@
    "subscribers": 5000,
    "views": 169689,
    "videos": 515,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 0,
    "ministers": ""
   },
@@ -7474,7 +7474,7 @@
    "subscribers": 6620,
    "views": 335351,
    "videos": 535,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 0,
    "ministers": ""
   }
