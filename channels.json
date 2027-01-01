@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T16:14:01.878Z",
- "data_updated": "2027-01-01T16:14:01.755Z",
+ "generated": "2027-01-01T16:29:22.556Z",
+ "data_updated": "2027-01-01T16:29:22.424Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 527,
-  "youtube_channels": 508,
+  "channels": 532,
+  "youtube_channels": 513,
   "subscribers": 603368,
-  "views": 24615947,
-  "videos": 19233,
-  "videos_this_week": 1436,
-  "videos_scheduled": 7804
+  "views": 24615950,
+  "videos": 19235,
+  "videos_this_week": 1437,
+  "videos_scheduled": 7801
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48177,
+   "views": 48178,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 257,
-   "views": 2571,
+   "views": 2573,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -623,7 +623,7 @@
    "views": 63821,
    "videos": 101,
    "videos_this_week": 24,
-   "scheduled": 25,
+   "scheduled": 24,
    "ministers": ""
   },
   {
@@ -671,7 +671,7 @@
    "views": 26443,
    "videos": 65,
    "videos_this_week": 18,
-   "scheduled": 77,
+   "scheduled": 76,
    "ministers": ""
   },
   {
@@ -850,7 +850,7 @@
    "subscribers": 10,
    "views": 3973,
    "videos": 45,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 50,
    "ministers": ""
   },
@@ -2001,8 +2001,8 @@
    "url": "https://www.youtube.com/@LeadershipInternational",
    "subscribers": 1230,
    "views": 6924,
-   "videos": 66,
-   "videos_this_week": 11,
+   "videos": 67,
+   "videos_this_week": 12,
    "scheduled": 24,
    "ministers": ""
   },
@@ -3021,8 +3021,8 @@
    "url": "https://www.youtube.com/@lovelydiamond-l9e",
    "subscribers": 3,
    "views": 498,
-   "videos": 105,
-   "videos_this_week": 10,
+   "videos": 106,
+   "videos_this_week": 11,
    "scheduled": 17,
    "ministers": ""
   },
@@ -3227,7 +3227,7 @@
    "views": 877,
    "videos": 5,
    "videos_this_week": 5,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -6295,6 +6295,66 @@
    "platform": "YouTube",
    "name": "The Quiet Intercession Porch",
    "url": "https://www.youtube.com/channel/UCjCD2652cVxQRVHAWELaDQA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Rainfall of Morning Prayers",
+   "url": "https://www.youtube.com/channel/UClZxO2fNrsm6DOmqZqVtycA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Whispers From the Prayer Garden",
+   "url": "https://www.youtube.com/channel/UCrDciTmAbiwbP_0En2wFaaw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Lamp of Nightly Prayer",
+   "url": "https://www.youtube.com/channel/UCCtrM9n9XuPPqoBkaD9VZ7g",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Upper Room Hearth",
+   "url": "https://www.youtube.com/channel/UCliw75Fr47UkYtinGl6FOjw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Gentle Wind of the Spirit",
+   "url": "https://www.youtube.com/channel/UC_UBmb27FnsizZFV9jx4prA",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
