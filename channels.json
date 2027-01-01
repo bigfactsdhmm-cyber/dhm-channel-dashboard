@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T16:03:12.599Z",
- "data_updated": "2027-01-01T16:03:12.430Z",
+ "generated": "2027-01-01T16:14:01.878Z",
+ "data_updated": "2027-01-01T16:14:01.755Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 522,
-  "youtube_channels": 503,
+  "channels": 527,
+  "youtube_channels": 508,
   "subscribers": 603368,
   "views": 24615947,
-  "videos": 19231,
-  "videos_this_week": 1434,
-  "videos_scheduled": 7806
+  "videos": 19233,
+  "videos_this_week": 1436,
+  "videos_scheduled": 7804
  },
  "channels": [
   {
@@ -2003,7 +2003,7 @@
    "views": 6924,
    "videos": 66,
    "videos_this_week": 11,
-   "scheduled": 25,
+   "scheduled": 24,
    "ministers": ""
   },
   {
@@ -2121,8 +2121,8 @@
    "url": "https://www.youtube.com/@RevivalWatchTV1",
    "subscribers": 2240,
    "views": 38827,
-   "videos": 149,
-   "videos_this_week": 8,
+   "videos": 150,
+   "videos_this_week": 9,
    "scheduled": 49,
    "ministers": ""
   },
@@ -3321,8 +3321,8 @@
    "url": "https://www.youtube.com/@thedailyspark-o7b",
    "subscribers": 0,
    "views": 141,
-   "videos": 5,
-   "videos_this_week": 4,
+   "videos": 6,
+   "videos_this_week": 5,
    "scheduled": 5,
    "ministers": ""
   },
@@ -3347,7 +3347,7 @@
    "views": 217,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -6235,6 +6235,66 @@
    "platform": "YouTube",
    "name": "Firelight Sermon Stories",
    "url": "https://www.youtube.com/channel/UCk_2FjmYWyoPysYrQVdpB9A",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Sunset Prayers in the Garden",
+   "url": "https://www.youtube.com/channel/UCdJiQaLx42OcpObAleHNaJA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Hidden Prayer Meadow",
+   "url": "https://www.youtube.com/channel/UCHPoKXoqZdtmeOC0erX_crw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Hands Lifted at Morning",
+   "url": "https://www.youtube.com/channel/UCicNlGXOuHJidTXxc1_kA_w",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "A Basket of Little Prayers",
+   "url": "https://www.youtube.com/channel/UCWWEw9Qza1tnxr0vgO_SEZw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Quiet Intercession Porch",
+   "url": "https://www.youtube.com/channel/UCjCD2652cVxQRVHAWELaDQA",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
