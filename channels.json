@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T19:15:25.880Z",
- "data_updated": "2027-01-01T19:15:25.730Z",
+ "generated": "2027-01-01T19:25:34.244Z",
+ "data_updated": "2027-01-01T19:25:34.132Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 577,
-  "youtube_channels": 558,
+  "channels": 582,
+  "youtube_channels": 563,
   "subscribers": 603383,
   "views": 24620603,
   "videos": 19280,
   "videos_this_week": 1447,
-  "videos_scheduled": 7759
+  "videos_scheduled": 7758
  },
  "channels": [
   {
@@ -671,7 +671,7 @@
    "views": 26445,
    "videos": 65,
    "videos_this_week": 19,
-   "scheduled": 76,
+   "scheduled": 75,
    "ministers": ""
   },
   {
@@ -6895,6 +6895,66 @@
    "platform": "YouTube",
    "name": "The Shepherd&#39;s Healing Meadow",
    "url": "https://www.youtube.com/channel/UCMMKbBOm_tnLIM57xdIiPVg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Mending Hearts by Scripture",
+   "url": "https://www.youtube.com/channel/UCoon8TB2s1-JEhbNK7rc4kA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Sunlight for a Weary Heart",
+   "url": "https://www.youtube.com/channel/UCEPlU93XvtQEksrmGDqgbCQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Watching for the Morning Star",
+   "url": "https://www.youtube.com/channel/UCroH0ZEUAmmWoBLbtUXFPnw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Bridegroom&#39;s Coming Hour",
+   "url": "https://www.youtube.com/channel/UCYFb9pgw1cnfbN0iJ3ftK3w",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Prophecies by the Evening Lamp",
+   "url": "https://www.youtube.com/channel/UCfcAJayBNn8bXy3PUc7yBZw",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
