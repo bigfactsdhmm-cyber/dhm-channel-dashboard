@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T13:24:32.472Z",
- "data_updated": "2027-01-01T13:24:32.303Z",
+ "generated": "2027-01-01T13:40:10.598Z",
+ "data_updated": "2027-01-01T13:40:10.440Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 503,
   "subscribers": 603351,
   "views": 24596510,
-  "videos": 19210,
-  "videos_this_week": 1449,
-  "videos_scheduled": 7841
+  "videos": 19214,
+  "videos_this_week": 1446,
+  "videos_scheduled": 7838
  },
  "channels": [
   {
@@ -610,7 +610,7 @@
    "subscribers": 22,
    "views": 8033,
    "videos": 57,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 64,
    "ministers": ""
   },
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1520,
    "views": 63776,
-   "videos": 100,
+   "videos": 101,
    "videos_this_week": 23,
    "scheduled": 25,
    "ministers": ""
@@ -766,7 +766,7 @@
    "subscribers": 12,
    "views": 4330,
    "videos": 57,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 62,
    "ministers": ""
   },
@@ -958,7 +958,7 @@
    "subscribers": 7,
    "views": 3561,
    "videos": 37,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 45,
    "ministers": ""
   },
@@ -982,7 +982,7 @@
    "subscribers": 13,
    "views": 4906,
    "videos": 65,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 63,
    "ministers": ""
   },
@@ -1377,9 +1377,9 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 11,
    "views": 6754,
-   "videos": 38,
-   "videos_this_week": 12,
-   "scheduled": 41,
+   "videos": 39,
+   "videos_this_week": 13,
+   "scheduled": 40,
    "ministers": ""
   },
   {
@@ -1714,7 +1714,7 @@
    "subscribers": 12,
    "views": 3320,
    "videos": 42,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 50,
    "ministers": ""
   },
@@ -1739,7 +1739,7 @@
    "views": 9775,
    "videos": 69,
    "videos_this_week": 19,
-   "scheduled": 81,
+   "scheduled": 80,
    "ministers": ""
   },
   {
@@ -1810,7 +1810,7 @@
    "subscribers": 8,
    "views": 3601,
    "videos": 70,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 74,
    "ministers": ""
   },
@@ -2026,7 +2026,7 @@
    "subscribers": 2,
    "views": 990,
    "videos": 8,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 10,
    "ministers": ""
   },
@@ -3009,8 +3009,8 @@
    "url": "https://www.youtube.com/@ExpectGreatThings",
    "subscribers": 0,
    "views": 165,
-   "videos": 18,
-   "videos_this_week": 13,
+   "videos": 19,
+   "videos_this_week": 14,
    "scheduled": 20,
    "ministers": ""
   },
@@ -3226,7 +3226,7 @@
    "subscribers": 1,
    "views": 841,
    "videos": 5,
-   "videos_this_week": 4,
+   "videos_this_week": 5,
    "scheduled": 5,
    "ministers": ""
   },
@@ -3285,9 +3285,9 @@
    "url": "https://www.youtube.com/@wonderloop-v7p",
    "subscribers": 0,
    "views": 525,
-   "videos": 5,
-   "videos_this_week": 5,
-   "scheduled": 5,
+   "videos": 6,
+   "videos_this_week": 6,
+   "scheduled": 4,
    "ministers": ""
   },
   {
