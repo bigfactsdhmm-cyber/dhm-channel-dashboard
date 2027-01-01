@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T13:08:38.264Z",
- "data_updated": "2027-01-01T13:08:38.106Z",
- "upload_log_updated": "2027-01-01 12:49 GMT",
+ "generated": "2027-01-01T13:17:38.406Z",
+ "data_updated": "2027-01-01T13:17:38.242Z",
+ "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 522,
@@ -10,8 +10,8 @@
   "subscribers": 603351,
   "views": 24596510,
   "videos": 19209,
-  "videos_this_week": 1461,
-  "videos_scheduled": 7832
+  "videos_this_week": 1452,
+  "videos_scheduled": 7843
  },
  "channels": [
   {
@@ -455,7 +455,7 @@
    "views": 9076,
    "videos": 44,
    "videos_this_week": 2,
-   "scheduled": 42,
+   "scheduled": 43,
    "ministers": ""
   },
   {
@@ -610,7 +610,7 @@
    "subscribers": 22,
    "views": 8033,
    "videos": 57,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 64,
    "ministers": ""
   },
@@ -683,7 +683,7 @@
    "views": 4405,
    "videos": 53,
    "videos_this_week": 2,
-   "scheduled": 49,
+   "scheduled": 50,
    "ministers": ""
   },
   {
@@ -791,7 +791,7 @@
    "views": 15225,
    "videos": 24,
    "videos_this_week": 5,
-   "scheduled": 25,
+   "scheduled": 27,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -815,7 +815,7 @@
    "views": 5930,
    "videos": 42,
    "videos_this_week": 2,
-   "scheduled": 36,
+   "scheduled": 38,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -850,7 +850,7 @@
    "subscribers": 10,
    "views": 3966,
    "videos": 45,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 51,
    "ministers": ""
   },
@@ -946,7 +946,7 @@
    "subscribers": 6,
    "views": 5166,
    "videos": 50,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 46,
    "ministers": ""
   },
@@ -1127,7 +1127,7 @@
    "views": 6305,
    "videos": 44,
    "videos_this_week": 3,
-   "scheduled": 42,
+   "scheduled": 44,
    "ministers": ""
   },
   {
@@ -1150,7 +1150,7 @@
    "subscribers": 17,
    "views": 5923,
    "videos": 52,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 46,
    "ministers": ""
   },
@@ -1330,7 +1330,7 @@
    "subscribers": 10,
    "views": 2508,
    "videos": 41,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 37,
    "ministers": ""
   },
@@ -1342,7 +1342,7 @@
    "subscribers": 0,
    "views": 111,
    "videos": 19,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 23,
    "ministers": ""
   },
@@ -1883,7 +1883,7 @@
    "views": 4613,
    "videos": 32,
    "videos_this_week": 9,
-   "scheduled": 36,
+   "scheduled": 37,
    "ministers": ""
   },
   {
@@ -1895,7 +1895,7 @@
    "views": 3246,
    "videos": 28,
    "videos_this_week": 2,
-   "scheduled": 28,
+   "scheduled": 30,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 10418,
    "videos": 41,
    "videos_this_week": 2,
-   "scheduled": 42,
+   "scheduled": 43,
    "ministers": ""
   },
   {
@@ -2038,7 +2038,7 @@
    "subscribers": 17,
    "views": 5970,
    "videos": 67,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 67,
    "ministers": ""
   },
@@ -3011,7 +3011,7 @@
    "views": 165,
    "videos": 18,
    "videos_this_week": 13,
-   "scheduled": 21,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -3022,7 +3022,7 @@
    "subscribers": 3,
    "views": 497,
    "videos": 105,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 18,
    "ministers": ""
   },
@@ -3106,7 +3106,7 @@
    "subscribers": 0,
    "views": 0,
    "videos": 4,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 8,
    "ministers": ""
   },
