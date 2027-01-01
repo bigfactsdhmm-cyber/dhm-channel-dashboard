@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T10:04:11.233Z",
- "data_updated": "2027-01-01T10:04:11.052Z",
+ "generated": "2027-01-01T10:27:44.797Z",
+ "data_updated": "2027-01-01T10:27:44.576Z",
  "upload_log_updated": "2027-01-01 02:16 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 522,
   "youtube_channels": 503,
   "subscribers": 603351,
-  "views": 24596497,
-  "videos": 19181,
-  "videos_this_week": 1473,
-  "videos_scheduled": 7827
+  "views": 24596499,
+  "videos": 19185,
+  "videos_this_week": 1472,
+  "videos_scheduled": 7825
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48174,
+   "views": 48175,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 72,
-   "views": 1252,
+   "views": 1253,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -573,9 +573,9 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1539,
-   "videos": 42,
+   "videos": 43,
    "videos_this_week": 20,
-   "scheduled": 59,
+   "scheduled": 58,
    "ministers": ""
   },
   {
@@ -610,7 +610,7 @@
    "subscribers": 22,
    "views": 8033,
    "videos": 57,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 64,
    "ministers": ""
   },
@@ -910,7 +910,7 @@
    "subscribers": 27,
    "views": 14919,
    "videos": 59,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 66,
    "ministers": ""
   },
@@ -3009,9 +3009,9 @@
    "url": "https://www.youtube.com/@ExpectGreatThings",
    "subscribers": 0,
    "views": 165,
-   "videos": 17,
-   "videos_this_week": 13,
-   "scheduled": 22,
+   "videos": 18,
+   "videos_this_week": 14,
+   "scheduled": 21,
    "ministers": ""
   },
   {
@@ -6249,7 +6249,7 @@
    "url": "https://www.youtube.com/@DagHewardMillsFrançais",
    "subscribers": 40700,
    "views": 2361488,
-   "videos": 1342,
+   "videos": 1343,
    "videos_this_week": 7,
    "scheduled": 0,
    "ministers": ""
@@ -6261,7 +6261,7 @@
    "url": "https://www.youtube.com/@DagHeward-MillsenEspañol",
    "subscribers": 5000,
    "views": 169614,
-   "videos": 514,
+   "videos": 515,
    "videos_this_week": 6,
    "scheduled": 0,
    "ministers": ""
