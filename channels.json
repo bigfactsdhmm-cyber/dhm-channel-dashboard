@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T20:59:55.736Z",
- "data_updated": "2027-01-01T20:59:55.625Z",
+ "generated": "2027-01-01T21:15:57.466Z",
+ "data_updated": "2027-01-01T21:15:57.358Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 612,
-  "youtube_channels": 593,
+  "channels": 617,
+  "youtube_channels": 598,
   "subscribers": 603383,
   "views": 24620605,
   "videos": 19298,
-  "videos_this_week": 1452,
-  "videos_scheduled": 7746
+  "videos_this_week": 1451,
+  "videos_scheduled": 7745
  },
  "channels": [
   {
@@ -611,7 +611,7 @@
    "views": 8047,
    "videos": 57,
    "videos_this_week": 12,
-   "scheduled": 63,
+   "scheduled": 62,
    "ministers": ""
   },
   {
@@ -886,7 +886,7 @@
    "subscribers": 18,
    "views": 5608,
    "videos": 36,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 38,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
@@ -7315,6 +7315,66 @@
    "platform": "YouTube",
    "name": "Content in Christ While Single",
    "url": "https://www.youtube.com/channel/UCj-CMQbtRHxbHwm9PXvomYg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Mantle of Humble Elders",
+   "url": "https://www.youtube.com/channel/UCwgRoT5kpfWEK7RQ-oogQwQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Rest for Every Weary Pastor",
+   "url": "https://www.youtube.com/channel/UC7FkR9y7-MSTpyVUK7ctNAw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Sailing With the Gospel Message",
+   "url": "https://www.youtube.com/channel/UC4bUXMEkMyZ8xTs57RAhi_w",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "A Witness for Every Neighbor",
+   "url": "https://www.youtube.com/channel/UC9bBKt3S8-gsuPUzQJFOqLQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Blueprint of God&#39;s Calling",
+   "url": "https://www.youtube.com/channel/UCSbhL5TveDVShZ8dqLnCJlg",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
