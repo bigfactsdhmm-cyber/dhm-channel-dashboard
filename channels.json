@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T12:01:52.036Z",
- "data_updated": "2027-01-01T12:01:51.768Z",
+ "generated": "2027-01-01T12:32:00.432Z",
+ "data_updated": "2027-01-01T12:32:00.231Z",
  "upload_log_updated": "2027-01-01 02:16 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 522,
   "youtube_channels": 503,
   "subscribers": 603351,
-  "views": 24596503,
-  "videos": 19202,
-  "videos_this_week": 1477,
-  "videos_scheduled": 7809
+  "views": 24596510,
+  "videos": 19205,
+  "videos_this_week": 1471,
+  "videos_scheduled": 7805
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48176,
+   "views": 48177,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -224,7 +224,7 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 257,
-   "views": 3374,
+   "views": 3375,
    "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 242,
-   "views": 4292,
+   "views": 4294,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 257,
-   "views": 2568,
+   "views": 2571,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -443,7 +443,7 @@
    "views": 142946,
    "videos": 138,
    "videos_this_week": 8,
-   "scheduled": 62,
+   "scheduled": 61,
    "ministers": ""
   },
   {
@@ -549,9 +549,9 @@
    "url": "https://www.youtube.com/@LetItFlow1",
    "subscribers": 2890,
    "views": 15511,
-   "videos": 168,
+   "videos": 169,
    "videos_this_week": 27,
-   "scheduled": 53,
+   "scheduled": 52,
    "ministers": ""
   },
   {
@@ -597,9 +597,9 @@
    "url": "https://www.youtube.com/@NotANoviceGh",
    "subscribers": 7,
    "views": 2544,
-   "videos": 27,
+   "videos": 28,
    "videos_this_week": 12,
-   "scheduled": 29,
+   "scheduled": 28,
    "ministers": ""
   },
   {
@@ -778,7 +778,7 @@
    "subscribers": 39,
    "views": 5635,
    "videos": 47,
-   "videos_this_week": 11,
+   "videos_this_week": 10,
    "scheduled": 56,
    "ministers": ""
   },
@@ -898,7 +898,7 @@
    "subscribers": 46,
    "views": 12688,
    "videos": 56,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 54,
    "ministers": ""
   },
@@ -1378,7 +1378,7 @@
    "subscribers": 11,
    "views": 6754,
    "videos": 38,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 41,
    "ministers": ""
   },
@@ -1582,7 +1582,7 @@
    "subscribers": 22,
    "views": 7505,
    "videos": 56,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 58,
    "ministers": ""
   },
@@ -2026,7 +2026,7 @@
    "subscribers": 2,
    "views": 990,
    "videos": 8,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 10,
    "ministers": ""
   },
@@ -2146,7 +2146,7 @@
    "subscribers": 0,
    "views": 1348,
    "videos": 30,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 42,
    "ministers": ""
   },
@@ -3010,7 +3010,7 @@
    "subscribers": 0,
    "views": 165,
    "videos": 18,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 21,
    "ministers": ""
   },
@@ -3057,9 +3057,9 @@
    "url": "https://www.youtube.com/@brightsidestories-h8y",
    "subscribers": 1,
    "views": 330,
-   "videos": 5,
-   "videos_this_week": 5,
-   "scheduled": 5,
+   "videos": 6,
+   "videos_this_week": 6,
+   "scheduled": 4,
    "ministers": ""
   },
   {
