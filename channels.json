@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T10:27:44.797Z",
- "data_updated": "2027-01-01T10:27:44.576Z",
+ "generated": "2027-01-01T11:00:11.709Z",
+ "data_updated": "2027-01-01T11:00:11.520Z",
  "upload_log_updated": "2027-01-01 02:16 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 522,
   "youtube_channels": 503,
   "subscribers": 603351,
-  "views": 24596499,
-  "videos": 19185,
-  "videos_this_week": 1472,
-  "videos_scheduled": 7825
+  "views": 24596503,
+  "videos": 19190,
+  "videos_this_week": 1474,
+  "videos_scheduled": 7817
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48175,
+   "views": 48176,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -224,7 +224,7 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 257,
-   "views": 3372,
+   "views": 3374,
    "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -236,7 +236,7 @@
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
    "subscribers": 242,
-   "views": 4291,
+   "views": 4292,
    "videos": 273,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -369,9 +369,9 @@
    "url": "https://www.youtube.com/@EvangelismByFire123",
    "subscribers": 1170,
    "views": 32048,
-   "videos": 136,
+   "videos": 137,
    "videos_this_week": 28,
-   "scheduled": 70,
+   "scheduled": 69,
    "ministers": ""
   },
   {
@@ -897,9 +897,9 @@
    "url": "https://www.youtube.com/@AVoiceintheCrowd123",
    "subscribers": 46,
    "views": 12688,
-   "videos": 55,
-   "videos_this_week": 13,
-   "scheduled": 55,
+   "videos": 56,
+   "videos_this_week": 14,
+   "scheduled": 54,
    "ministers": ""
   },
   {
@@ -1139,7 +1139,7 @@
    "views": 1545,
    "videos": 34,
    "videos_this_week": 12,
-   "scheduled": 36,
+   "scheduled": 35,
    "ministers": ""
   },
   {
@@ -1377,9 +1377,9 @@
    "url": "https://www.youtube.com/@ModelMarriage-k2k",
    "subscribers": 11,
    "views": 6754,
-   "videos": 37,
-   "videos_this_week": 12,
-   "scheduled": 42,
+   "videos": 38,
+   "videos_this_week": 13,
+   "scheduled": 41,
    "ministers": ""
   },
   {
@@ -1775,7 +1775,7 @@
    "views": 2232,
    "videos": 52,
    "videos_this_week": 19,
-   "scheduled": 68,
+   "scheduled": 67,
    "ministers": ""
   },
   {
@@ -2866,7 +2866,7 @@
    "subscribers": 0,
    "views": 261,
    "videos": 16,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 22,
    "ministers": ""
   },
@@ -3081,9 +3081,9 @@
    "url": "https://www.youtube.com/@Called2MinistryDHMM",
    "subscribers": 1720,
    "views": 51647,
-   "videos": 107,
+   "videos": 108,
    "videos_this_week": 27,
-   "scheduled": 9,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -3285,9 +3285,9 @@
    "url": "https://www.youtube.com/@wonderloop-v7p",
    "subscribers": 0,
    "views": 525,
-   "videos": 4,
-   "videos_this_week": 4,
-   "scheduled": 6,
+   "videos": 5,
+   "videos_this_week": 5,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -3407,7 +3407,7 @@
    "views": 74,
    "videos": 3,
    "videos_this_week": 3,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
