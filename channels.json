@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T17:14:41.643Z",
- "data_updated": "2027-01-01T17:14:41.521Z",
+ "generated": "2027-01-01T17:26:00.535Z",
+ "data_updated": "2027-01-01T17:26:00.384Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 528,
   "subscribers": 603368,
   "views": 24615950,
-  "videos": 19249,
-  "videos_this_week": 1438,
-  "videos_scheduled": 7788
+  "videos": 19254,
+  "videos_this_week": 1443,
+  "videos_scheduled": 7785
  },
  "channels": [
   {
@@ -909,8 +909,8 @@
    "url": "https://www.youtube.com/@AftertheService-h7h",
    "subscribers": 27,
    "views": 14997,
-   "videos": 59,
-   "videos_this_week": 11,
+   "videos": 60,
+   "videos_this_week": 12,
    "scheduled": 65,
    "ministers": ""
   },
@@ -1713,9 +1713,9 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 12,
    "views": 3320,
-   "videos": 42,
-   "videos_this_week": 3,
-   "scheduled": 50,
+   "videos": 43,
+   "videos_this_week": 4,
+   "scheduled": 49,
    "ministers": ""
   },
   {
@@ -2709,9 +2709,9 @@
    "url": "https://www.youtube.com/@AttemptGreatThings",
    "subscribers": 0,
    "views": 70,
-   "videos": 11,
-   "videos_this_week": 7,
-   "scheduled": 14,
+   "videos": 12,
+   "videos_this_week": 8,
+   "scheduled": 13,
    "ministers": ""
   },
   {
@@ -3441,8 +3441,8 @@
    "url": "https://www.youtube.com/@newangleliving",
    "subscribers": 0,
    "views": 109,
-   "videos": 2,
-   "videos_this_week": 2,
+   "videos": 3,
+   "videos_this_week": 3,
    "scheduled": 5,
    "ministers": ""
   },
@@ -3465,9 +3465,9 @@
    "url": "https://www.youtube.com/@goldenhourguide-l5r",
    "subscribers": 0,
    "views": 0,
-   "videos": 1,
-   "videos_this_week": 1,
-   "scheduled": 5,
+   "videos": 2,
+   "videos_this_week": 2,
+   "scheduled": 4,
    "ministers": ""
   },
   {
