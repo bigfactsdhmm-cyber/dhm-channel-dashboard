@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T16:29:22.556Z",
- "data_updated": "2027-01-01T16:29:22.424Z",
+ "generated": "2027-01-01T16:41:43.636Z",
+ "data_updated": "2027-01-01T16:41:43.467Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 513,
   "subscribers": 603368,
   "views": 24615950,
-  "videos": 19235,
+  "videos": 19241,
   "videos_this_week": 1437,
-  "videos_scheduled": 7801
+  "videos_scheduled": 7796
  },
  "channels": [
   {
@@ -621,7 +621,7 @@
    "url": "https://www.youtube.com/@Psalm23Network",
    "subscribers": 1520,
    "views": 63821,
-   "videos": 101,
+   "videos": 102,
    "videos_this_week": 24,
    "scheduled": 24,
    "ministers": ""
@@ -669,7 +669,7 @@
    "url": "https://www.youtube.com/@SaintandStories",
    "subscribers": 50,
    "views": 26443,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 18,
    "scheduled": 76,
    "ministers": ""
@@ -766,7 +766,7 @@
    "subscribers": 12,
    "views": 4360,
    "videos": 57,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 62,
    "ministers": ""
   },
@@ -801,9 +801,9 @@
    "url": "https://www.youtube.com/@UnseenThings321",
    "subscribers": 15,
    "views": 4731,
-   "videos": 65,
+   "videos": 66,
    "videos_this_week": 19,
-   "scheduled": 84,
+   "scheduled": 83,
    "ministers": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "subscribers": 35,
    "views": 10217,
    "videos": 76,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 74,
    "ministers": ""
   },
@@ -1583,7 +1583,7 @@
    "views": 7562,
    "videos": 56,
    "videos_this_week": 10,
-   "scheduled": 58,
+   "scheduled": 57,
    "ministers": ""
   },
   {
@@ -1666,7 +1666,7 @@
    "subscribers": 32,
    "views": 7290,
    "videos": 51,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 38,
    "ministers": ""
   },
@@ -1739,7 +1739,7 @@
    "views": 9787,
    "videos": 69,
    "videos_this_week": 17,
-   "scheduled": 80,
+   "scheduled": 79,
    "ministers": ""
   },
   {
@@ -3225,8 +3225,8 @@
    "url": "https://www.youtube.com/@everydaywonders-w5b",
    "subscribers": 1,
    "views": 877,
-   "videos": 5,
-   "videos_this_week": 5,
+   "videos": 6,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
@@ -3251,7 +3251,7 @@
    "views": 96,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -3345,8 +3345,8 @@
    "url": "https://www.youtube.com/@clevercanvas-o5b",
    "subscribers": 0,
    "views": 217,
-   "videos": 4,
-   "videos_this_week": 4,
+   "videos": 5,
+   "videos_this_week": 5,
    "scheduled": 5,
    "ministers": ""
   },
@@ -3357,9 +3357,9 @@
    "url": "https://www.youtube.com/@moderndaymix",
    "subscribers": 0,
    "views": 422,
-   "videos": 4,
-   "videos_this_week": 4,
-   "scheduled": 6,
+   "videos": 5,
+   "videos_this_week": 5,
+   "scheduled": 5,
    "ministers": ""
   },
   {
