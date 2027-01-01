@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T12:32:00.432Z",
- "data_updated": "2027-01-01T12:32:00.231Z",
- "upload_log_updated": "2027-01-01 02:16 GMT",
+ "generated": "2027-01-01T12:40:47.458Z",
+ "data_updated": "2027-01-01T12:40:47.277Z",
+ "upload_log_updated": "2027-01-01 12:36 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 522,
   "youtube_channels": 503,
   "subscribers": 603351,
   "views": 24596510,
-  "videos": 19205,
-  "videos_this_week": 1471,
-  "videos_scheduled": 7805
+  "videos": 19206,
+  "videos_this_week": 1469,
+  "videos_scheduled": 7824
  },
  "channels": [
   {
@@ -441,8 +441,8 @@
    "url": "https://www.youtube.com/@GloriousImpartation",
    "subscribers": 7770,
    "views": 142946,
-   "videos": 138,
-   "videos_this_week": 8,
+   "videos": 139,
+   "videos_this_week": 9,
    "scheduled": 61,
    "ministers": ""
   },
@@ -1138,7 +1138,7 @@
    "subscribers": 1,
    "views": 1545,
    "videos": 35,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 35,
    "ministers": ""
   },
@@ -2674,7 +2674,7 @@
    "subscribers": 0,
    "views": 61,
    "videos": 17,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 24,
    "ministers": ""
   },
@@ -3046,7 +3046,7 @@
    "subscribers": 0,
    "views": 348,
    "videos": 17,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 23,
    "ministers": ""
   },
@@ -3299,7 +3299,7 @@
    "views": 372,
    "videos": 5,
    "videos_this_week": 5,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -3455,6 +3455,54 @@
    "views": 156,
    "videos": 2,
    "videos_this_week": 2,
+   "scheduled": 6,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Golden Hour Guide",
+   "url": "https://www.youtube.com/@goldenhourguide-l5r",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 6,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Thoughtful Take",
+   "url": "https://www.youtube.com/@thethoughtfultake",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 2,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "One More Thing Studio",
+   "url": "https://www.youtube.com/@onemorethingstudio-g5s",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 6,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Bright Edit",
+   "url": "https://www.youtube.com/@thebrightedit",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
    "scheduled": 6,
    "ministers": ""
   },
@@ -3629,56 +3677,8 @@
   {
    "section": "Fan channels",
    "platform": "YouTube",
-   "name": "Golden Hour Guide",
-   "url": "https://www.youtube.com/@goldenhourguide-l5r",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
    "name": "The Story Shelf",
    "url": "https://www.youtube.com/@thestoryshelf-e8c",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "One More Thing Studio",
-   "url": "https://www.youtube.com/@onemorethingstudio-g5s",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "The Bright Edit",
-   "url": "https://www.youtube.com/@thebrightedit",
-   "subscribers": 0,
-   "views": 0,
-   "videos": 0,
-   "videos_this_week": 0,
-   "scheduled": 0,
-   "ministers": ""
-  },
-  {
-   "section": "Fan channels",
-   "platform": "YouTube",
-   "name": "The Thoughtful Take",
-   "url": "https://www.youtube.com/@thethoughtfultake",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
