@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T18:43:42.791Z",
- "data_updated": "2027-01-01T18:43:42.675Z",
+ "generated": "2027-01-01T18:51:29.936Z",
+ "data_updated": "2027-01-01T18:51:29.777Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 553,
   "subscribers": 603368,
   "views": 24615951,
-  "videos": 19272,
-  "videos_this_week": 1449,
-  "videos_scheduled": 7766
+  "videos": 19275,
+  "videos_this_week": 1450,
+  "videos_scheduled": 7763
  },
  "channels": [
   {
@@ -646,7 +646,7 @@
    "subscribers": 5,
    "views": 1872,
    "videos": 26,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 25,
    "ministers": ""
   },
@@ -1329,8 +1329,8 @@
    "url": "https://www.youtube.com/@LightoftheNations-z3q",
    "subscribers": 10,
    "views": 2524,
-   "videos": 41,
-   "videos_this_week": 11,
+   "videos": 42,
+   "videos_this_week": 12,
    "scheduled": 35,
    "ministers": ""
   },
@@ -1343,7 +1343,7 @@
    "views": 115,
    "videos": 19,
    "videos_this_week": 11,
-   "scheduled": 22,
+   "scheduled": 21,
    "ministers": ""
   },
   {
@@ -1930,7 +1930,7 @@
    "subscribers": 13,
    "views": 6279,
    "videos": 69,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 66,
    "ministers": ""
   },
@@ -2085,9 +2085,9 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1180,
    "views": 20406,
-   "videos": 209,
-   "videos_this_week": 13,
-   "scheduled": 72,
+   "videos": 210,
+   "videos_this_week": 14,
+   "scheduled": 71,
    "ministers": ""
   },
   {
@@ -3323,7 +3323,7 @@
    "views": 141,
    "videos": 6,
    "videos_this_week": 5,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -3369,8 +3369,8 @@
    "url": "https://www.youtube.com/@theideagarden-u2b",
    "subscribers": 0,
    "views": 134,
-   "videos": 5,
-   "videos_this_week": 5,
+   "videos": 6,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
