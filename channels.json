@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T19:42:35.242Z",
- "data_updated": "2027-01-01T19:42:35.077Z",
+ "generated": "2027-01-01T19:51:54.513Z",
+ "data_updated": "2027-01-01T19:51:54.382Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 587,
-  "youtube_channels": 568,
+  "channels": 592,
+  "youtube_channels": 573,
   "subscribers": 603383,
   "views": 24620603,
-  "videos": 19283,
-  "videos_this_week": 1446,
-  "videos_scheduled": 7754
+  "videos": 19284,
+  "videos_this_week": 1447,
+  "videos_scheduled": 7753
  },
  "channels": [
   {
@@ -767,7 +767,7 @@
    "views": 4376,
    "videos": 57,
    "videos_this_week": 13,
-   "scheduled": 61,
+   "scheduled": 60,
    "ministers": ""
   },
   {
@@ -1581,8 +1581,8 @@
    "url": "https://www.youtube.com/@SundayWasntEnough",
    "subscribers": 23,
    "views": 7600,
-   "videos": 56,
-   "videos_this_week": 11,
+   "videos": 57,
+   "videos_this_week": 12,
    "scheduled": 56,
    "ministers": ""
   },
@@ -7015,6 +7015,66 @@
    "platform": "YouTube",
    "name": "Pure Paths in the Morning",
    "url": "https://www.youtube.com/channel/UCZU-Vuyc6ECHSBxFiGxjThg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Fortress of Faithful Prayer",
+   "url": "https://www.youtube.com/channel/UCYl6P8byNSaqSuv2TxMKnnw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Chains Broken by His Light",
+   "url": "https://www.youtube.com/channel/UCDU6Cp_9mzp9d-fE83ijnSA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "A Heart Set Like a Shield",
+   "url": "https://www.youtube.com/channel/UCEYRzabic4YYsaYjC6Kbk9w",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Basket of Shared Blessings",
+   "url": "https://www.youtube.com/channel/UCLfEw-QZ17GvE7Qj91hbXeA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Grace Like a Falling Petal",
+   "url": "https://www.youtube.com/channel/UCEe3mcFmjZWihl9ok-NFAYw",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
