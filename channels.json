@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T18:30:08.658Z",
- "data_updated": "2027-01-01T18:30:08.537Z",
+ "generated": "2027-01-01T18:43:42.791Z",
+ "data_updated": "2027-01-01T18:43:42.675Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 567,
-  "youtube_channels": 548,
+  "channels": 572,
+  "youtube_channels": 553,
   "subscribers": 603368,
   "views": 24615951,
-  "videos": 19270,
-  "videos_this_week": 1448,
-  "videos_scheduled": 7768
+  "videos": 19272,
+  "videos_this_week": 1449,
+  "videos_scheduled": 7766
  },
  "channels": [
   {
@@ -1149,8 +1149,8 @@
    "url": "https://www.youtube.com/@FruitoftheSpiritTV-s1y",
    "subscribers": 17,
    "views": 5925,
-   "videos": 52,
-   "videos_this_week": 11,
+   "videos": 53,
+   "videos_this_week": 12,
    "scheduled": 44,
    "ministers": ""
   },
@@ -1162,7 +1162,7 @@
    "subscribers": 1,
    "views": 141,
    "videos": 18,
-   "videos_this_week": 9,
+   "videos_this_week": 8,
    "scheduled": 18,
    "ministers": ""
   },
@@ -1331,7 +1331,7 @@
    "views": 2524,
    "videos": 41,
    "videos_this_week": 11,
-   "scheduled": 36,
+   "scheduled": 35,
    "ministers": ""
   },
   {
@@ -2073,8 +2073,8 @@
    "url": "https://www.youtube.com/@PastorsandLeaders",
    "subscribers": 4980,
    "views": 91542,
-   "videos": 316,
-   "videos_this_week": 12,
+   "videos": 317,
+   "videos_this_week": 13,
    "scheduled": 71,
    "ministers": ""
   },
@@ -3371,7 +3371,7 @@
    "views": 134,
    "videos": 5,
    "videos_this_week": 5,
-   "scheduled": 5,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -6775,6 +6775,66 @@
    "platform": "YouTube",
    "name": "Letters From the Harvest Road",
    "url": "https://www.youtube.com/channel/UClddAaEntiOWABJYB6PIhtQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Compass of His Calling",
+   "url": "https://www.youtube.com/channel/UCO_4nOwFSo-ua8rvKyb0CPA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Faith Over the Next Hill",
+   "url": "https://www.youtube.com/channel/UCm7Nrp8U3M4aU8Dfz5SC0Bw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Purpose Potter&#39;s Wheel",
+   "url": "https://www.youtube.com/channel/UC7k0N9Emq3Ia5nBqQo2pjxA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Starlight Promises of Faith",
+   "url": "https://www.youtube.com/channel/UCilQDSqFZqmTxPL1yz_UtiA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Meadow of Daily Purpose",
+   "url": "https://www.youtube.com/channel/UChGdK8d61CUr29W1NGVzEpg",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
