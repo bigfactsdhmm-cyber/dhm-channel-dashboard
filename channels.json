@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T17:26:00.535Z",
- "data_updated": "2027-01-01T17:26:00.384Z",
+ "generated": "2027-01-01T17:35:18.612Z",
+ "data_updated": "2027-01-01T17:35:18.493Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 547,
-  "youtube_channels": 528,
+  "channels": 552,
+  "youtube_channels": 533,
   "subscribers": 603368,
   "views": 24615950,
-  "videos": 19254,
-  "videos_this_week": 1443,
-  "videos_scheduled": 7785
+  "videos": 19255,
+  "videos_this_week": 1442,
+  "videos_scheduled": 7783
  },
  "channels": [
   {
@@ -1163,7 +1163,7 @@
    "views": 141,
    "videos": 17,
    "videos_this_week": 8,
-   "scheduled": 19,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -1401,8 +1401,8 @@
    "url": "https://www.youtube.com/@MountCarmelFire",
    "subscribers": 8,
    "views": 2131,
-   "videos": 50,
-   "videos_this_week": 7,
+   "videos": 51,
+   "videos_this_week": 8,
    "scheduled": 41,
    "ministers": ""
   },
@@ -1702,7 +1702,7 @@
    "subscribers": 63,
    "views": 21325,
    "videos": 42,
-   "videos_this_week": 2,
+   "videos_this_week": 1,
    "scheduled": 32,
    "ministers": ""
   },
@@ -1811,7 +1811,7 @@
    "views": 3601,
    "videos": 70,
    "videos_this_week": 12,
-   "scheduled": 74,
+   "scheduled": 73,
    "ministers": ""
   },
   {
@@ -2086,7 +2086,7 @@
    "subscribers": 1180,
    "views": 20406,
    "videos": 209,
-   "videos_this_week": 14,
+   "videos_this_week": 13,
    "scheduled": 72,
    "ministers": ""
   },
@@ -6535,6 +6535,66 @@
    "platform": "YouTube",
    "name": "Beneath the Same Grace Roof",
    "url": "https://www.youtube.com/channel/UCiC6fwiDeA0ruPhJHp89lbQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Love by the Cottage Fire",
+   "url": "https://www.youtube.com/channel/UCvIYMSvwyhYIRpvLLXZQnZQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Family Hymn Table",
+   "url": "https://www.youtube.com/channel/UC89KWU1pUW5YlY5VNCouowQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Vows Along the Garden Path",
+   "url": "https://www.youtube.com/channel/UCvBtgWyYtZGB1DC9P41QS-A",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Single in His Hands",
+   "url": "https://www.youtube.com/channel/UClnhS0yWS-Uwm003dppiNeA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Young Branches in the Vine",
+   "url": "https://www.youtube.com/channel/UCvxaqFe3deowkpa8XqZ4HMQ",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
