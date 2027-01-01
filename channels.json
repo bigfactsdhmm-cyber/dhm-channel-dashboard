@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T13:17:38.406Z",
- "data_updated": "2027-01-01T13:17:38.242Z",
+ "generated": "2027-01-01T13:24:32.472Z",
+ "data_updated": "2027-01-01T13:24:32.303Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 503,
   "subscribers": 603351,
   "views": 24596510,
-  "videos": 19209,
-  "videos_this_week": 1452,
-  "videos_scheduled": 7843
+  "videos": 19210,
+  "videos_this_week": 1449,
+  "videos_scheduled": 7841
  },
  "channels": [
   {
@@ -623,7 +623,7 @@
    "views": 63776,
    "videos": 100,
    "videos_this_week": 23,
-   "scheduled": 26,
+   "scheduled": 25,
    "ministers": ""
   },
   {
@@ -766,7 +766,7 @@
    "subscribers": 12,
    "views": 4330,
    "videos": 57,
-   "videos_this_week": 15,
+   "videos_this_week": 14,
    "scheduled": 62,
    "ministers": ""
   },
@@ -910,7 +910,7 @@
    "subscribers": 27,
    "views": 14919,
    "videos": 59,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 66,
    "ministers": ""
   },
@@ -1582,7 +1582,7 @@
    "subscribers": 22,
    "views": 7505,
    "videos": 56,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 58,
    "ministers": ""
   },
@@ -3225,9 +3225,9 @@
    "url": "https://www.youtube.com/@everydaywonders-w5b",
    "subscribers": 1,
    "views": 841,
-   "videos": 4,
+   "videos": 5,
    "videos_this_week": 4,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
