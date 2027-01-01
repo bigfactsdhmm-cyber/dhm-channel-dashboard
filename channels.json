@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T21:35:11.034Z",
- "data_updated": "2027-01-01T21:35:10.927Z",
+ "generated": "2027-01-01T21:42:55.148Z",
+ "data_updated": "2027-01-01T21:42:55.008Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 603,
   "subscribers": 603383,
   "views": 24620605,
-  "videos": 19299,
-  "videos_this_week": 1452,
+  "videos": 19300,
+  "videos_this_week": 1451,
   "videos_scheduled": 7742
  },
  "channels": [
@@ -1930,7 +1930,7 @@
    "subscribers": 13,
    "views": 6279,
    "videos": 69,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 66,
    "ministers": ""
   },
@@ -1942,7 +1942,7 @@
    "subscribers": 9,
    "views": 2496,
    "videos": 22,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 21,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
@@ -2085,8 +2085,8 @@
    "url": "https://www.youtube.com/@HolyHill100",
    "subscribers": 1180,
    "views": 20419,
-   "videos": 209,
-   "videos_this_week": 14,
+   "videos": 210,
+   "videos_this_week": 15,
    "scheduled": 70,
    "ministers": ""
   },
