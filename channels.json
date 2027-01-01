@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2026-12-31T23:20:28.153Z",
- "data_updated": "2026-12-31T23:20:27.766Z",
+ "generated": "2027-01-01T03:14:01.796Z",
+ "data_updated": "2027-01-01T03:14:01.617Z",
  "upload_log_updated": "2026-12-31 20:30 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -11,7 +11,7 @@
   "views": 24558462,
   "videos": 19139,
   "videos_this_week": 1496,
-  "videos_scheduled": 0
+  "videos_scheduled": 7776
  },
  "channels": [
   {
@@ -347,7 +347,7 @@
    "views": 10802,
    "videos": 77,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 69,
    "ministers": ""
   },
   {
@@ -359,7 +359,7 @@
    "views": 509,
    "videos": 29,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 31,
    "ministers": ""
   },
   {
@@ -371,7 +371,7 @@
    "views": 31571,
    "videos": 135,
    "videos_this_week": 27,
-   "scheduled": 0,
+   "scheduled": 69,
    "ministers": ""
   },
   {
@@ -383,7 +383,7 @@
    "views": 8350,
    "videos": 51,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": ""
   },
   {
@@ -395,7 +395,7 @@
    "views": 18112,
    "videos": 130,
    "videos_this_week": 24,
-   "scheduled": 0,
+   "scheduled": 32,
    "ministers": ""
   },
   {
@@ -407,7 +407,7 @@
    "views": 3880,
    "videos": 45,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 46,
    "ministers": ""
   },
   {
@@ -419,7 +419,7 @@
    "views": 1651,
    "videos": 31,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 30,
    "ministers": ""
   },
   {
@@ -431,7 +431,7 @@
    "views": 8530,
    "videos": 28,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 27,
    "ministers": ""
   },
   {
@@ -443,7 +443,7 @@
    "views": 142647,
    "videos": 138,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 62,
    "ministers": ""
   },
   {
@@ -455,7 +455,7 @@
    "views": 9050,
    "videos": 44,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 42,
    "ministers": ""
   },
   {
@@ -467,7 +467,7 @@
    "views": 5679,
    "videos": 44,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 37,
    "ministers": ""
   },
   {
@@ -479,7 +479,7 @@
    "views": 40388,
    "videos": 29,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 31,
    "ministers": ""
   },
   {
@@ -491,7 +491,7 @@
    "views": 3971,
    "videos": 31,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 33,
    "ministers": ""
   },
   {
@@ -503,7 +503,7 @@
    "views": 42460,
    "videos": 89,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 79,
    "ministers": ""
   },
   {
@@ -515,7 +515,7 @@
    "views": 2312,
    "videos": 37,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 36,
    "ministers": ""
   },
   {
@@ -527,7 +527,7 @@
    "views": 2800,
    "videos": 31,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 32,
    "ministers": ""
   },
   {
@@ -539,7 +539,7 @@
    "views": 75339,
    "videos": 46,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 37,
    "ministers": ""
   },
   {
@@ -551,7 +551,7 @@
    "views": 15360,
    "videos": 167,
    "videos_this_week": 27,
-   "scheduled": 0,
+   "scheduled": 51,
    "ministers": ""
   },
   {
@@ -563,7 +563,7 @@
    "views": 42423,
    "videos": 60,
    "videos_this_week": 20,
-   "scheduled": 0,
+   "scheduled": 64,
    "ministers": ""
   },
   {
@@ -575,7 +575,7 @@
    "views": 1538,
    "videos": 42,
    "videos_this_week": 20,
-   "scheduled": 0,
+   "scheduled": 58,
    "ministers": ""
   },
   {
@@ -587,7 +587,7 @@
    "views": 1853,
    "videos": 31,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 31,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
   {
@@ -599,7 +599,7 @@
    "views": 2519,
    "videos": 27,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 30,
    "ministers": ""
   },
   {
@@ -611,7 +611,7 @@
    "views": 8012,
    "videos": 57,
    "videos_this_week": 15,
-   "scheduled": 0,
+   "scheduled": 64,
    "ministers": ""
   },
   {
@@ -623,7 +623,7 @@
    "views": 63533,
    "videos": 99,
    "videos_this_week": 25,
-   "scheduled": 0,
+   "scheduled": 24,
    "ministers": ""
   },
   {
@@ -635,7 +635,7 @@
    "views": 32600,
    "videos": 49,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 46,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -647,7 +647,7 @@
    "views": 1866,
    "videos": 26,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 25,
    "ministers": ""
   },
   {
@@ -659,7 +659,7 @@
    "views": 139816,
    "videos": 74,
    "videos_this_week": 14,
-   "scheduled": 0,
+   "scheduled": 73,
    "ministers": ""
   },
   {
@@ -671,7 +671,7 @@
    "views": 26341,
    "videos": 65,
    "videos_this_week": 22,
-   "scheduled": 0,
+   "scheduled": 77,
    "ministers": ""
   },
   {
@@ -683,7 +683,7 @@
    "views": 4399,
    "videos": 53,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 49,
    "ministers": ""
   },
   {
@@ -695,7 +695,7 @@
    "views": 7722,
    "videos": 41,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 40,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -707,7 +707,7 @@
    "views": 4172,
    "videos": 37,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 35,
    "ministers": ""
   },
   {
@@ -719,7 +719,7 @@
    "views": 3488,
    "videos": 25,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 29,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -731,7 +731,7 @@
    "views": 20106,
    "videos": 109,
    "videos_this_week": 28,
-   "scheduled": 0,
+   "scheduled": 41,
    "ministers": ""
   },
   {
@@ -743,7 +743,7 @@
    "views": 1616,
    "videos": 22,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 22,
    "ministers": ""
   },
   {
@@ -755,7 +755,7 @@
    "views": 2623,
    "videos": 33,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 24,
    "ministers": ""
   },
   {
@@ -767,7 +767,7 @@
    "views": 3804,
    "videos": 57,
    "videos_this_week": 16,
-   "scheduled": 0,
+   "scheduled": 62,
    "ministers": ""
   },
   {
@@ -779,7 +779,7 @@
    "views": 5631,
    "videos": 47,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 56,
    "ministers": ""
   },
   {
@@ -791,7 +791,7 @@
    "views": 15212,
    "videos": 24,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 25,
    "ministers": "Johnson Suleman + Uebert Angel (prophetic ministry and deliverance)"
   },
   {
@@ -803,7 +803,7 @@
    "views": 4693,
    "videos": 65,
    "videos_this_week": 22,
-   "scheduled": 0,
+   "scheduled": 82,
    "ministers": ""
   },
   {
@@ -815,7 +815,7 @@
    "views": 5845,
    "videos": 42,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 36,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
@@ -827,7 +827,7 @@
    "views": 8242,
    "videos": 63,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 52,
    "ministers": ""
   },
   {
@@ -839,7 +839,7 @@
    "views": 202,
    "videos": 16,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 17,
    "ministers": ""
   },
   {
@@ -851,7 +851,7 @@
    "views": 3934,
    "videos": 45,
    "videos_this_week": 13,
-   "scheduled": 0,
+   "scheduled": 51,
    "ministers": ""
   },
   {
@@ -863,7 +863,7 @@
    "views": 25486,
    "videos": 55,
    "videos_this_week": 20,
-   "scheduled": 0,
+   "scheduled": 68,
    "ministers": ""
   },
   {
@@ -875,7 +875,7 @@
    "views": 10972,
    "videos": 141,
    "videos_this_week": 32,
-   "scheduled": 0,
+   "scheduled": 70,
    "ministers": ""
   },
   {
@@ -887,7 +887,7 @@
    "views": 5498,
    "videos": 36,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": "Joshua Selman (deep teaching, pursuit of God)"
   },
   {
@@ -899,7 +899,7 @@
    "views": 12677,
    "videos": 55,
    "videos_this_week": 14,
-   "scheduled": 0,
+   "scheduled": 55,
    "ministers": ""
   },
   {
@@ -911,7 +911,7 @@
    "views": 14732,
    "videos": 59,
    "videos_this_week": 15,
-   "scheduled": 0,
+   "scheduled": 66,
    "ministers": ""
   },
   {
@@ -923,7 +923,7 @@
    "views": 63382,
    "videos": 45,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 39,
    "ministers": ""
   },
   {
@@ -935,7 +935,7 @@
    "views": 3336,
    "videos": 50,
    "videos_this_week": 22,
-   "scheduled": 0,
+   "scheduled": 64,
    "ministers": ""
   },
   {
@@ -947,7 +947,7 @@
    "views": 5162,
    "videos": 50,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 46,
    "ministers": ""
   },
   {
@@ -959,7 +959,7 @@
    "views": 3561,
    "videos": 37,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 45,
    "ministers": ""
   },
   {
@@ -971,7 +971,7 @@
    "views": 45787,
    "videos": 54,
    "videos_this_week": 21,
-   "scheduled": 0,
+   "scheduled": 67,
    "ministers": ""
   },
   {
@@ -983,7 +983,7 @@
    "views": 4905,
    "videos": 65,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 63,
    "ministers": ""
   },
   {
@@ -995,7 +995,7 @@
    "views": 2173,
    "videos": 25,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 28,
    "ministers": ""
   },
   {
@@ -1007,7 +1007,7 @@
    "views": 6090,
    "videos": 51,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 45,
    "ministers": ""
   },
   {
@@ -1019,7 +1019,7 @@
    "views": 8251,
    "videos": 62,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 51,
    "ministers": ""
   },
   {
@@ -1031,7 +1031,7 @@
    "views": 3206,
    "videos": 44,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 35,
    "ministers": ""
   },
   {
@@ -1043,7 +1043,7 @@
    "views": 10216,
    "videos": 76,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 74,
    "ministers": ""
   },
   {
@@ -1055,7 +1055,7 @@
    "views": 62882,
    "videos": 71,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 61,
    "ministers": ""
   },
   {
@@ -1067,7 +1067,7 @@
    "views": 3245,
    "videos": 42,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 31,
    "ministers": ""
   },
   {
@@ -1079,7 +1079,7 @@
    "views": 2671,
    "videos": 51,
    "videos_this_week": 21,
-   "scheduled": 0,
+   "scheduled": 64,
    "ministers": ""
   },
   {
@@ -1091,7 +1091,7 @@
    "views": 1890,
    "videos": 22,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 22,
    "ministers": ""
   },
   {
@@ -1103,7 +1103,7 @@
    "views": 2531,
    "videos": 33,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 32,
    "ministers": ""
   },
   {
@@ -1115,7 +1115,7 @@
    "views": 49433,
    "videos": 74,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 69,
    "ministers": ""
   },
   {
@@ -1127,7 +1127,7 @@
    "views": 6263,
    "videos": 44,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 42,
    "ministers": ""
   },
   {
@@ -1139,7 +1139,7 @@
    "views": 1531,
    "videos": 34,
    "videos_this_week": 13,
-   "scheduled": 0,
+   "scheduled": 36,
    "ministers": ""
   },
   {
@@ -1151,7 +1151,7 @@
    "views": 5920,
    "videos": 52,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 46,
    "ministers": ""
   },
   {
@@ -1163,7 +1163,7 @@
    "views": 139,
    "videos": 17,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -1175,7 +1175,7 @@
    "views": 3615,
    "videos": 27,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -1187,7 +1187,7 @@
    "views": 6044,
    "videos": 50,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 44,
    "ministers": ""
   },
   {
@@ -1199,7 +1199,7 @@
    "views": 2771,
    "videos": 28,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 32,
    "ministers": ""
   },
   {
@@ -1211,7 +1211,7 @@
    "views": 1598,
    "videos": 18,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 19,
    "ministers": ""
   },
   {
@@ -1223,7 +1223,7 @@
    "views": 1433,
    "videos": 38,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 35,
    "ministers": ""
   },
   {
@@ -1235,7 +1235,7 @@
    "views": 4435,
    "videos": 73,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 63,
    "ministers": ""
   },
   {
@@ -1247,7 +1247,7 @@
    "views": 657,
    "videos": 16,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 14,
    "ministers": ""
   },
   {
@@ -1259,7 +1259,7 @@
    "views": 3458,
    "videos": 35,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 24,
    "ministers": ""
   },
   {
@@ -1271,7 +1271,7 @@
    "views": 4739,
    "videos": 48,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 45,
    "ministers": ""
   },
   {
@@ -1283,7 +1283,7 @@
    "views": 3197,
    "videos": 28,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 27,
    "ministers": "Jerry Eze (prayer, breakthrough, morning declarations)"
   },
   {
@@ -1295,7 +1295,7 @@
    "views": 12734,
    "videos": 80,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 71,
    "ministers": ""
   },
   {
@@ -1307,7 +1307,7 @@
    "views": 6922,
    "videos": 73,
    "videos_this_week": 19,
-   "scheduled": 0,
+   "scheduled": 84,
    "ministers": ""
   },
   {
@@ -1319,7 +1319,7 @@
    "views": 4497,
    "videos": 50,
    "videos_this_week": 17,
-   "scheduled": 0,
+   "scheduled": 57,
    "ministers": ""
   },
   {
@@ -1331,7 +1331,7 @@
    "views": 2124,
    "videos": 41,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 37,
    "ministers": ""
   },
   {
@@ -1343,7 +1343,7 @@
    "views": 106,
    "videos": 19,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 23,
    "ministers": ""
   },
   {
@@ -1355,7 +1355,7 @@
    "views": 2619,
    "videos": 52,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 44,
    "ministers": ""
   },
   {
@@ -1367,7 +1367,7 @@
    "views": 63616,
    "videos": 38,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 28,
    "ministers": ""
   },
   {
@@ -1379,7 +1379,7 @@
    "views": 6612,
    "videos": 37,
    "videos_this_week": 13,
-   "scheduled": 0,
+   "scheduled": 42,
    "ministers": ""
   },
   {
@@ -1391,7 +1391,7 @@
    "views": 222,
    "videos": 18,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 14,
    "ministers": ""
   },
   {
@@ -1403,7 +1403,7 @@
    "views": 2101,
    "videos": 50,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 43,
    "ministers": ""
   },
   {
@@ -1415,7 +1415,7 @@
    "views": 6601,
    "videos": 66,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 67,
    "ministers": ""
   },
   {
@@ -1427,7 +1427,7 @@
    "views": 3983,
    "videos": 47,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 40,
    "ministers": ""
   },
   {
@@ -1439,7 +1439,7 @@
    "views": 1149,
    "videos": 14,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -1451,7 +1451,7 @@
    "views": 4281,
    "videos": 54,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": ""
   },
   {
@@ -1463,7 +1463,7 @@
    "views": 6460,
    "videos": 28,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 27,
    "ministers": "E.A. Adeboye (holiness, grace, generational faith)"
   },
   {
@@ -1475,7 +1475,7 @@
    "views": 2434,
    "videos": 51,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": ""
   },
   {
@@ -1487,7 +1487,7 @@
    "views": 19012,
    "videos": 63,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 49,
    "ministers": ""
   },
   {
@@ -1499,7 +1499,7 @@
    "views": 31009,
    "videos": 62,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 44,
    "ministers": ""
   },
   {
@@ -1511,7 +1511,7 @@
    "views": 7612,
    "videos": 70,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 61,
    "ministers": ""
   },
   {
@@ -1523,7 +1523,7 @@
    "views": 1091,
    "videos": 43,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 48,
    "ministers": ""
   },
   {
@@ -1535,7 +1535,7 @@
    "views": 3434,
    "videos": 38,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": ""
   },
   {
@@ -1547,7 +1547,7 @@
    "views": 2574,
    "videos": 44,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 30,
    "ministers": ""
   },
   {
@@ -1559,7 +1559,7 @@
    "views": 5212,
    "videos": 59,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 49,
    "ministers": ""
   },
   {
@@ -1571,7 +1571,7 @@
    "views": 371,
    "videos": 27,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 16,
    "ministers": ""
   },
   {
@@ -1583,7 +1583,7 @@
    "views": 7436,
    "videos": 56,
    "videos_this_week": 14,
-   "scheduled": 0,
+   "scheduled": 58,
    "ministers": ""
   },
   {
@@ -1595,7 +1595,7 @@
    "views": 1677,
    "videos": 27,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 25,
    "ministers": ""
   },
   {
@@ -1607,7 +1607,7 @@
    "views": 1693,
    "videos": 29,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 19,
    "ministers": ""
   },
   {
@@ -1619,7 +1619,7 @@
    "views": 8955,
    "videos": 53,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 56,
    "ministers": ""
   },
   {
@@ -1631,7 +1631,7 @@
    "views": 9364,
    "videos": 73,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 65,
    "ministers": ""
   },
   {
@@ -1643,7 +1643,7 @@
    "views": 3630,
    "videos": 37,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 29,
    "ministers": ""
   },
   {
@@ -1655,7 +1655,7 @@
    "views": 759,
    "videos": 33,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 28,
    "ministers": ""
   },
   {
@@ -1667,7 +1667,7 @@
    "views": 7289,
    "videos": 51,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": ""
   },
   {
@@ -1679,7 +1679,7 @@
    "views": 2126,
    "videos": 30,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -1691,7 +1691,7 @@
    "views": 7582,
    "videos": 39,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 32,
    "ministers": ""
   },
   {
@@ -1703,7 +1703,7 @@
    "views": 21300,
    "videos": 42,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 32,
    "ministers": ""
   },
   {
@@ -1715,7 +1715,7 @@
    "views": 3314,
    "videos": 42,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 50,
    "ministers": ""
   },
   {
@@ -1727,7 +1727,7 @@
    "views": 9318,
    "videos": 58,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 53,
    "ministers": ""
   },
   {
@@ -1739,7 +1739,7 @@
    "views": 9631,
    "videos": 69,
    "videos_this_week": 20,
-   "scheduled": 0,
+   "scheduled": 81,
    "ministers": ""
   },
   {
@@ -1751,7 +1751,7 @@
    "views": 5874,
    "videos": 42,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": ""
   },
   {
@@ -1763,7 +1763,7 @@
    "views": 27146,
    "videos": 70,
    "videos_this_week": 21,
-   "scheduled": 0,
+   "scheduled": 86,
    "ministers": ""
   },
   {
@@ -1775,7 +1775,7 @@
    "views": 2222,
    "videos": 52,
    "videos_this_week": 19,
-   "scheduled": 0,
+   "scheduled": 67,
    "ministers": ""
   },
   {
@@ -1787,7 +1787,7 @@
    "views": 8167,
    "videos": 70,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 67,
    "ministers": ""
   },
   {
@@ -1799,7 +1799,7 @@
    "views": 10858,
    "videos": 77,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 72,
    "ministers": ""
   },
   {
@@ -1811,7 +1811,7 @@
    "views": 3599,
    "videos": 70,
    "videos_this_week": 16,
-   "scheduled": 0,
+   "scheduled": 74,
    "ministers": ""
   },
   {
@@ -1823,7 +1823,7 @@
    "views": 5846,
    "videos": 61,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 62,
    "ministers": ""
   },
   {
@@ -1835,7 +1835,7 @@
    "views": 3552,
    "videos": 38,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 33,
    "ministers": ""
   },
   {
@@ -1847,7 +1847,7 @@
    "views": 4150,
    "videos": 68,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 63,
    "ministers": ""
   },
   {
@@ -1859,7 +1859,7 @@
    "views": 14180,
    "videos": 28,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -1871,7 +1871,7 @@
    "views": 1567,
    "videos": 33,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 28,
    "ministers": ""
   },
   {
@@ -1883,7 +1883,7 @@
    "views": 4612,
    "videos": 32,
    "videos_this_week": 9,
-   "scheduled": 0,
+   "scheduled": 36,
    "ministers": ""
   },
   {
@@ -1895,7 +1895,7 @@
    "views": 3241,
    "videos": 28,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 28,
    "ministers": "Kingsley Okonkwo (marriage, relationships, singleness)"
   },
   {
@@ -1907,7 +1907,7 @@
    "views": 15406,
    "videos": 24,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -1919,7 +1919,7 @@
    "views": 637,
    "videos": 36,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 30,
    "ministers": ""
   },
   {
@@ -1931,7 +1931,7 @@
    "views": 6276,
    "videos": 69,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 66,
    "ministers": ""
   },
   {
@@ -1943,7 +1943,7 @@
    "views": 2493,
    "videos": 22,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 21,
    "ministers": "Femi Lazarus (teaching for a younger church)"
   },
   {
@@ -1955,7 +1955,7 @@
    "views": 2581,
    "videos": 20,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -1967,7 +1967,7 @@
    "views": 1290,
    "videos": 33,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 34,
    "ministers": ""
   },
   {
@@ -1979,7 +1979,7 @@
    "views": 1146,
    "videos": 34,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 31,
    "ministers": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "views": 10414,
    "videos": 41,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 41,
    "ministers": ""
   },
   {
@@ -2003,7 +2003,7 @@
    "views": 6832,
    "videos": 66,
    "videos_this_week": 11,
-   "scheduled": 0,
+   "scheduled": 23,
    "ministers": ""
   },
   {
@@ -2015,7 +2015,7 @@
    "views": 17584,
    "videos": 197,
    "videos_this_week": 28,
-   "scheduled": 0,
+   "scheduled": 97,
    "ministers": ""
   },
   {
@@ -2027,7 +2027,7 @@
    "views": 989,
    "videos": 8,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 10,
    "ministers": ""
   },
   {
@@ -2039,7 +2039,7 @@
    "views": 5970,
    "videos": 67,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 67,
    "ministers": ""
   },
   {
@@ -2051,7 +2051,7 @@
    "views": 1793,
    "videos": 14,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -2063,7 +2063,7 @@
    "views": 9658,
    "videos": 64,
    "videos_this_week": 23,
-   "scheduled": 0,
+   "scheduled": 81,
    "ministers": ""
   },
   {
@@ -2075,7 +2075,7 @@
    "views": 91416,
    "videos": 316,
    "videos_this_week": 14,
-   "scheduled": 0,
+   "scheduled": 72,
    "ministers": ""
   },
   {
@@ -2087,7 +2087,7 @@
    "views": 20242,
    "videos": 209,
    "videos_this_week": 15,
-   "scheduled": 0,
+   "scheduled": 72,
    "ministers": ""
   },
   {
@@ -2099,7 +2099,7 @@
    "views": 265,
    "videos": 9,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -2111,7 +2111,7 @@
    "views": 32672,
    "videos": 245,
    "videos_this_week": 22,
-   "scheduled": 0,
+   "scheduled": 71,
    "ministers": ""
   },
   {
@@ -2123,7 +2123,7 @@
    "views": 38705,
    "videos": 149,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 51,
    "ministers": ""
   },
   {
@@ -2135,7 +2135,7 @@
    "views": 263097,
    "videos": 391,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 58,
    "ministers": ""
   },
   {
@@ -2147,7 +2147,7 @@
    "views": 1341,
    "videos": 30,
    "videos_this_week": 14,
-   "scheduled": 0,
+   "scheduled": 42,
    "ministers": ""
   },
   {
@@ -2159,7 +2159,7 @@
    "views": 3437,
    "videos": 38,
    "videos_this_week": 9,
-   "scheduled": 0,
+   "scheduled": 38,
    "ministers": ""
   },
   {
@@ -2171,7 +2171,7 @@
    "views": 31617,
    "videos": 256,
    "videos_this_week": 23,
-   "scheduled": 0,
+   "scheduled": 64,
    "ministers": ""
   },
   {
@@ -2183,7 +2183,7 @@
    "views": 178,
    "videos": 9,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 21,
    "ministers": ""
   },
   {
@@ -2195,7 +2195,7 @@
    "views": 3064,
    "videos": 30,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 25,
    "ministers": ""
   },
   {
@@ -2207,7 +2207,7 @@
    "views": 315,
    "videos": 6,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -2219,7 +2219,7 @@
    "views": 36347,
    "videos": 41,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -2231,7 +2231,7 @@
    "views": 586,
    "videos": 30,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -2243,7 +2243,7 @@
    "views": 374,
    "videos": 27,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -2255,7 +2255,7 @@
    "views": 2314,
    "videos": 31,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 14,
    "ministers": ""
   },
   {
@@ -2267,7 +2267,7 @@
    "views": 1699,
    "videos": 31,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -2279,7 +2279,7 @@
    "views": 102,
    "videos": 29,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 12,
    "ministers": ""
   },
   {
@@ -2291,7 +2291,7 @@
    "views": 232,
    "videos": 21,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 11,
    "ministers": ""
   },
   {
@@ -2303,7 +2303,7 @@
    "views": 875,
    "videos": 32,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -2315,7 +2315,7 @@
    "views": 173,
    "videos": 19,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 11,
    "ministers": ""
   },
   {
@@ -2327,7 +2327,7 @@
    "views": 278,
    "videos": 13,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 11,
    "ministers": ""
   },
   {
@@ -2339,7 +2339,7 @@
    "views": 39,
    "videos": 10,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -2351,7 +2351,7 @@
    "views": 147,
    "videos": 13,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 10,
    "ministers": ""
   },
   {
@@ -2363,7 +2363,7 @@
    "views": 87,
    "videos": 10,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 9,
    "ministers": ""
   },
   {
@@ -2375,7 +2375,7 @@
    "views": 635,
    "videos": 32,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 16,
    "ministers": ""
   },
   {
@@ -2387,7 +2387,7 @@
    "views": 328,
    "videos": 21,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 13,
    "ministers": ""
   },
   {
@@ -2399,7 +2399,7 @@
    "views": 128,
    "videos": 20,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 11,
    "ministers": ""
   },
   {
@@ -2411,7 +2411,7 @@
    "views": 507,
    "videos": 29,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 14,
    "ministers": ""
   },
   {
@@ -2423,7 +2423,7 @@
    "views": 498,
    "videos": 21,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 11,
    "ministers": ""
   },
   {
@@ -2447,7 +2447,7 @@
    "views": 192,
    "videos": 68,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 30,
    "ministers": ""
   },
   {
@@ -2459,7 +2459,7 @@
    "views": 68,
    "videos": 2,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2471,7 +2471,7 @@
    "views": 22,
    "videos": 3,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2483,7 +2483,7 @@
    "views": 416,
    "videos": 5,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2495,7 +2495,7 @@
    "views": 124,
    "videos": 2,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2507,7 +2507,7 @@
    "views": 647,
    "videos": 2,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2519,7 +2519,7 @@
    "views": 47,
    "videos": 3,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2531,7 +2531,7 @@
    "views": 38,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2543,7 +2543,7 @@
    "views": 340,
    "videos": 3,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2555,7 +2555,7 @@
    "views": 94,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2567,7 +2567,7 @@
    "views": 303,
    "videos": 6,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2579,7 +2579,7 @@
    "views": 177,
    "videos": 5,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2591,7 +2591,7 @@
    "views": 155,
    "videos": 3,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2603,7 +2603,7 @@
    "views": 254,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2615,7 +2615,7 @@
    "views": 151,
    "videos": 7,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -2627,7 +2627,7 @@
    "views": 52,
    "videos": 2,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -2639,7 +2639,7 @@
    "views": 11,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2651,7 +2651,7 @@
    "views": 159,
    "videos": 5,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2663,7 +2663,7 @@
    "views": 37,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2675,7 +2675,7 @@
    "views": 46,
    "videos": 16,
    "videos_this_week": 13,
-   "scheduled": 0,
+   "scheduled": 25,
    "ministers": ""
   },
   {
@@ -2687,7 +2687,7 @@
    "views": 59,
    "videos": 3,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2699,7 +2699,7 @@
    "views": 1831,
    "videos": 17,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 21,
    "ministers": ""
   },
   {
@@ -2711,7 +2711,7 @@
    "views": 66,
    "videos": 11,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 15,
    "ministers": ""
   },
   {
@@ -2723,7 +2723,7 @@
    "views": 54,
    "videos": 3,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2735,7 +2735,7 @@
    "views": 17,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2747,7 +2747,7 @@
    "views": 358,
    "videos": 4,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2759,7 +2759,7 @@
    "views": 1,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2771,7 +2771,7 @@
    "views": 29,
    "videos": 1,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "ministers": ""
   },
   {
@@ -2783,7 +2783,7 @@
    "views": 19,
    "videos": 3,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 3,
    "ministers": ""
   },
   {
@@ -2795,7 +2795,7 @@
    "views": 1543,
    "videos": 6,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -2807,7 +2807,7 @@
    "views": 1131,
    "videos": 17,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 22,
    "ministers": ""
   },
   {
@@ -2819,7 +2819,7 @@
    "views": 3789,
    "videos": 13,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -2831,7 +2831,7 @@
    "views": 194,
    "videos": 16,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 21,
    "ministers": ""
   },
   {
@@ -2843,7 +2843,7 @@
    "views": 1369,
    "videos": 18,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 24,
    "ministers": ""
   },
   {
@@ -2855,7 +2855,7 @@
    "views": 983,
    "videos": 18,
    "videos_this_week": 9,
-   "scheduled": 0,
+   "scheduled": 26,
    "ministers": ""
   },
   {
@@ -2867,7 +2867,7 @@
    "views": 261,
    "videos": 16,
    "videos_this_week": 8,
-   "scheduled": 0,
+   "scheduled": 22,
    "ministers": ""
   },
   {
@@ -2879,7 +2879,7 @@
    "views": 467,
    "videos": 14,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -2891,7 +2891,7 @@
    "views": 3290,
    "videos": 17,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 22,
    "ministers": ""
   },
   {
@@ -2903,7 +2903,7 @@
    "views": 915,
    "videos": 15,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -2915,7 +2915,7 @@
    "views": 553,
    "videos": 13,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -2927,7 +2927,7 @@
    "views": 1157,
    "videos": 13,
    "videos_this_week": 5,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -2939,7 +2939,7 @@
    "views": 1063,
    "videos": 12,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -2951,7 +2951,7 @@
    "views": 712,
    "videos": 13,
    "videos_this_week": 7,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -2963,7 +2963,7 @@
    "views": 268,
    "videos": 14,
    "videos_this_week": 6,
-   "scheduled": 0,
+   "scheduled": 20,
    "ministers": ""
   },
   {
@@ -2975,7 +2975,7 @@
    "views": 1647,
    "videos": 11,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -2987,7 +2987,7 @@
    "views": 67,
    "videos": 5,
    "videos_this_week": 0,
-   "scheduled": 0,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -2999,7 +2999,7 @@
    "views": 132111,
    "videos": 108,
    "videos_this_week": 32,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3011,7 +3011,7 @@
    "views": 154,
    "videos": 17,
    "videos_this_week": 14,
-   "scheduled": 0,
+   "scheduled": 22,
    "ministers": ""
   },
   {
@@ -3023,7 +3023,7 @@
    "views": 488,
    "videos": 105,
    "videos_this_week": 12,
-   "scheduled": 0,
+   "scheduled": 18,
    "ministers": ""
   },
   {
@@ -3035,7 +3035,7 @@
    "views": 205,
    "videos": 17,
    "videos_this_week": 10,
-   "scheduled": 0,
+   "scheduled": 10,
    "ministers": ""
   },
   {
@@ -3047,7 +3047,7 @@
    "views": 348,
    "videos": 16,
    "videos_this_week": 13,
-   "scheduled": 0,
+   "scheduled": 24,
    "ministers": ""
   },
   {
@@ -3059,7 +3059,7 @@
    "views": 290,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3071,7 +3071,7 @@
    "views": 100,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3083,7 +3083,7 @@
    "views": 51350,
    "videos": 106,
    "videos_this_week": 26,
-   "scheduled": 0,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -3095,7 +3095,7 @@
    "views": 1714,
    "videos": 16,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3107,7 +3107,7 @@
    "views": 0,
    "videos": 4,
    "videos_this_week": 3,
-   "scheduled": 0,
+   "scheduled": 8,
    "ministers": ""
   },
   {
@@ -3119,7 +3119,7 @@
    "views": 0,
    "videos": 2,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -3131,7 +3131,7 @@
    "views": 0,
    "videos": 1,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3143,7 +3143,7 @@
    "views": 0,
    "videos": 1,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3155,7 +3155,7 @@
    "views": 0,
    "videos": 1,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3167,7 +3167,7 @@
    "views": 0,
    "videos": 1,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3179,7 +3179,7 @@
    "views": 0,
    "videos": 1,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3191,7 +3191,7 @@
    "views": 0,
    "videos": 1,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3203,7 +3203,7 @@
    "views": 0,
    "videos": 1,
    "videos_this_week": 1,
-   "scheduled": 0,
+   "scheduled": 2,
    "ministers": ""
   },
   {
@@ -3215,7 +3215,7 @@
    "views": 25077,
    "videos": 109,
    "videos_this_week": 21,
-   "scheduled": 0,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -3227,7 +3227,7 @@
    "views": 362,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3239,7 +3239,7 @@
    "views": 53,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3251,7 +3251,7 @@
    "views": 37,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3263,7 +3263,7 @@
    "views": 521,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3275,7 +3275,7 @@
    "views": 277,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3287,7 +3287,7 @@
    "views": 511,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3299,7 +3299,7 @@
    "views": 304,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3311,7 +3311,7 @@
    "views": 92,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3323,7 +3323,7 @@
    "views": 135,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3335,7 +3335,7 @@
    "views": 75,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3347,7 +3347,7 @@
    "views": 59,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3359,7 +3359,7 @@
    "views": 235,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3371,7 +3371,7 @@
    "views": 92,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3383,7 +3383,7 @@
    "views": 15,
    "videos": 4,
    "videos_this_week": 4,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3395,7 +3395,7 @@
    "views": 3,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -3407,7 +3407,7 @@
    "views": 39,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3419,7 +3419,7 @@
    "views": 36,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3431,7 +3431,7 @@
    "views": 46,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3443,7 +3443,7 @@
    "views": 15,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3455,7 +3455,7 @@
    "views": 12,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 0,
+   "scheduled": 6,
    "ministers": ""
   },
   {
