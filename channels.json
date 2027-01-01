@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T17:52:30.858Z",
- "data_updated": "2027-01-01T17:52:30.736Z",
+ "generated": "2027-01-01T17:59:34.956Z",
+ "data_updated": "2027-01-01T17:59:34.798Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,8 +9,8 @@
   "youtube_channels": 538,
   "subscribers": 603368,
   "views": 24615950,
-  "videos": 19259,
-  "videos_this_week": 1444,
+  "videos": 19263,
+  "videos_this_week": 1447,
   "videos_scheduled": 7777
  },
  "channels": [
@@ -657,8 +657,8 @@
    "url": "https://www.youtube.com/@QuietFire123",
    "subscribers": 616,
    "views": 139956,
-   "videos": 74,
-   "videos_this_week": 13,
+   "videos": 75,
+   "videos_this_week": 14,
    "scheduled": 72,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 109,
    "views": 49445,
    "videos": 74,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 69,
    "ministers": ""
   },
@@ -2697,8 +2697,8 @@
    "url": "https://www.youtube.com/@IComeSeekingFruits",
    "subscribers": 3,
    "views": 2134,
-   "videos": 17,
-   "videos_this_week": 7,
+   "videos": 18,
+   "videos_this_week": 8,
    "scheduled": 19,
    "ministers": ""
   },
@@ -3261,8 +3261,8 @@
    "url": "https://www.youtube.com/@openroadjournal-u5p",
    "subscribers": 1,
    "views": 662,
-   "videos": 4,
-   "videos_this_week": 4,
+   "videos": 5,
+   "videos_this_week": 5,
    "scheduled": 5,
    "ministers": ""
   },
@@ -3333,8 +3333,8 @@
    "url": "https://www.youtube.com/@thehappyedit-n9u",
    "subscribers": 0,
    "views": 213,
-   "videos": 4,
-   "videos_this_week": 5,
+   "videos": 5,
+   "videos_this_week": 6,
    "scheduled": 4,
    "ministers": ""
   },
