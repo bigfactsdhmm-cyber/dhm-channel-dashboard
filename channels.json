@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T17:02:37.876Z",
- "data_updated": "2027-01-01T17:02:37.746Z",
+ "generated": "2027-01-01T17:14:41.643Z",
+ "data_updated": "2027-01-01T17:14:41.521Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 542,
-  "youtube_channels": 523,
+  "channels": 547,
+  "youtube_channels": 528,
   "subscribers": 603368,
   "views": 24615950,
-  "videos": 19247,
-  "videos_this_week": 1437,
-  "videos_scheduled": 7790
+  "videos": 19249,
+  "videos_this_week": 1438,
+  "videos_scheduled": 7788
  },
  "channels": [
   {
@@ -849,8 +849,8 @@
    "url": "https://www.youtube.com/@WhyAreYouNotAMissionary",
    "subscribers": 10,
    "views": 3973,
-   "videos": 45,
-   "videos_this_week": 10,
+   "videos": 46,
+   "videos_this_week": 11,
    "scheduled": 49,
    "ministers": ""
   },
@@ -1403,7 +1403,7 @@
    "views": 2131,
    "videos": 50,
    "videos_this_week": 7,
-   "scheduled": 42,
+   "scheduled": 41,
    "ministers": ""
   },
   {
@@ -2146,7 +2146,7 @@
    "subscribers": 0,
    "views": 1350,
    "videos": 30,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 44,
    "ministers": ""
   },
@@ -3443,7 +3443,7 @@
    "views": 109,
    "videos": 2,
    "videos_this_week": 2,
-   "scheduled": 6,
+   "scheduled": 5,
    "ministers": ""
   },
   {
@@ -3453,8 +3453,8 @@
    "url": "https://www.youtube.com/@smallworldstories-z3p",
    "subscribers": 0,
    "views": 158,
-   "videos": 2,
-   "videos_this_week": 2,
+   "videos": 3,
+   "videos_this_week": 3,
    "scheduled": 5,
    "ministers": ""
   },
@@ -6475,6 +6475,66 @@
    "platform": "YouTube",
    "name": "The Daily Bread Verse Study",
    "url": "https://www.youtube.com/channel/UCFzyR2DnW33w852VY2Rerqw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Threads of Biblical Truth",
+   "url": "https://www.youtube.com/channel/UCu6aF0NqF6vXxMyLKNtS_ag",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Scripture Teaching Table",
+   "url": "https://www.youtube.com/channel/UCZUUSfbtANBN4q4GhLjH-zQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Two Hearts at One Table",
+   "url": "https://www.youtube.com/channel/UC4d8iiUA7Phc5JOkKkWrCvw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Family Olive Branches",
+   "url": "https://www.youtube.com/channel/UCyBy7UeTQmGVgdE-Xkvr3nw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Beneath the Same Grace Roof",
+   "url": "https://www.youtube.com/channel/UCiC6fwiDeA0ruPhJHp89lbQ",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
