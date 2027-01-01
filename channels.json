@@ -1,7 +1,7 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T20:09:02.044Z",
- "data_updated": "2027-01-01T20:09:01.938Z",
+ "generated": "2027-01-01T20:16:11.290Z",
+ "data_updated": "2027-01-01T20:16:11.148Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
@@ -9,9 +9,9 @@
   "youtube_channels": 578,
   "subscribers": 603383,
   "views": 24620603,
-  "videos": 19287,
-  "videos_this_week": 1448,
-  "videos_scheduled": 7751
+  "videos": 19289,
+  "videos_this_week": 1450,
+  "videos_scheduled": 7749
  },
  "channels": [
   {
@@ -1715,7 +1715,7 @@
    "views": 3321,
    "videos": 42,
    "videos_this_week": 4,
-   "scheduled": 49,
+   "scheduled": 48,
    "ministers": ""
   },
   {
@@ -3441,9 +3441,9 @@
    "url": "https://www.youtube.com/@newangleliving",
    "subscribers": 0,
    "views": 109,
-   "videos": 3,
-   "videos_this_week": 3,
-   "scheduled": 5,
+   "videos": 4,
+   "videos_this_week": 4,
+   "scheduled": 4,
    "ministers": ""
   },
   {
@@ -3453,8 +3453,8 @@
    "url": "https://www.youtube.com/@smallworldstories-z3p",
    "subscribers": 0,
    "views": 158,
-   "videos": 3,
-   "videos_this_week": 3,
+   "videos": 4,
+   "videos_this_week": 4,
    "scheduled": 4,
    "ministers": ""
   },
