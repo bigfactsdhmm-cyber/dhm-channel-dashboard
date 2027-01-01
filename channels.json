@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-01T20:25:54.982Z",
- "data_updated": "2027-01-01T20:25:54.765Z",
+ "generated": "2027-01-01T20:33:55.714Z",
+ "data_updated": "2027-01-01T20:33:55.553Z",
  "upload_log_updated": "2027-01-01 13:11 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 602,
   "youtube_channels": 583,
   "subscribers": 603383,
-  "views": 24620603,
-  "videos": 19289,
+  "views": 24620605,
+  "videos": 19290,
   "videos_this_week": 1450,
-  "videos_scheduled": 7749
+  "videos_scheduled": 7748
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 72,
-   "views": 1257,
+   "views": 1258,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5854,
+   "views": 5855,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1702,7 +1702,7 @@
    "subscribers": 63,
    "views": 21341,
    "videos": 42,
-   "videos_this_week": 1,
+   "videos_this_week": 0,
    "scheduled": 32,
    "ministers": ""
   },
@@ -1713,8 +1713,8 @@
    "url": "https://www.youtube.com/@TheMessageFoundMe",
    "subscribers": 12,
    "views": 3321,
-   "videos": 42,
-   "videos_this_week": 4,
+   "videos": 43,
+   "videos_this_week": 5,
    "scheduled": 48,
    "ministers": ""
   },
@@ -1811,7 +1811,7 @@
    "views": 3602,
    "videos": 70,
    "videos_this_week": 13,
-   "scheduled": 73,
+   "scheduled": 72,
    "ministers": ""
   },
   {
