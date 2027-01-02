@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T10:44:49.875Z",
- "data_updated": "2027-01-02T10:44:49.724Z",
+ "generated": "2027-01-02T11:04:32.957Z",
+ "data_updated": "2027-01-02T11:04:32.795Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 712,
   "youtube_channels": 693,
   "subscribers": 603420,
-  "views": 24641689,
-  "videos": 19330,
-  "videos_this_week": 1423,
-  "videos_scheduled": 7778
+  "views": 24641690,
+  "videos": 19332,
+  "videos_this_week": 1415,
+  "videos_scheduled": 7773
  },
  "channels": [
   {
@@ -116,7 +116,7 @@
    "name": "Pastors Conferences - Dag Heward-Mills",
    "url": "https://odysee.com/@daghewardmillspastorsconferences",
    "subscribers": 89,
-   "views": 1300,
+   "views": 1301,
    "videos": 332,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -610,7 +610,7 @@
    "subscribers": 22,
    "views": 8091,
    "videos": 58,
-   "videos_this_week": 12,
+   "videos_this_week": 11,
    "scheduled": 62,
    "ministers": ""
   },
@@ -899,7 +899,7 @@
    "views": 12699,
    "videos": 56,
    "videos_this_week": 14,
-   "scheduled": 53,
+   "scheduled": 52,
    "ministers": ""
   },
   {
@@ -959,7 +959,7 @@
    "views": 3562,
    "videos": 38,
    "videos_this_week": 5,
-   "scheduled": 44,
+   "scheduled": 43,
    "ministers": ""
   },
   {
@@ -993,9 +993,9 @@
    "url": "https://www.youtube.com/@ChosenGeneration-w2x",
    "subscribers": 11,
    "views": 2174,
-   "videos": 25,
-   "videos_this_week": 2,
-   "scheduled": 28,
+   "videos": 26,
+   "videos_this_week": 3,
+   "scheduled": 27,
    "ministers": ""
   },
   {
@@ -1078,7 +1078,7 @@
    "subscribers": 12,
    "views": 2946,
    "videos": 51,
-   "videos_this_week": 16,
+   "videos_this_week": 14,
    "scheduled": 66,
    "ministers": ""
   },
@@ -1786,7 +1786,7 @@
    "subscribers": 22,
    "views": 8173,
    "videos": 70,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 67,
    "ministers": ""
   },
@@ -1798,7 +1798,7 @@
    "subscribers": 44,
    "views": 10868,
    "videos": 77,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 72,
    "ministers": ""
   },
@@ -1822,7 +1822,7 @@
    "subscribers": 14,
    "views": 5852,
    "videos": 61,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 62,
    "ministers": ""
   },
@@ -1846,7 +1846,7 @@
    "subscribers": 10,
    "views": 4157,
    "videos": 68,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 63,
    "ministers": ""
   },
@@ -1930,7 +1930,7 @@
    "subscribers": 13,
    "views": 6279,
    "videos": 69,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 66,
    "ministers": ""
   },
@@ -2158,7 +2158,7 @@
    "subscribers": 24,
    "views": 3447,
    "videos": 38,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 38,
    "ministers": ""
   },
@@ -2866,7 +2866,7 @@
    "subscribers": 0,
    "views": 261,
    "videos": 16,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 22,
    "ministers": ""
   },
@@ -3105,9 +3105,9 @@
    "url": "https://www.youtube.com/@BalmofGilead-o6t",
    "subscribers": 0,
    "views": 0,
-   "videos": 5,
-   "videos_this_week": 2,
-   "scheduled": 7,
+   "videos": 6,
+   "videos_this_week": 3,
+   "scheduled": 6,
    "ministers": ""
   },
   {
@@ -3407,7 +3407,7 @@
    "views": 99,
    "videos": 5,
    "videos_this_week": 5,
-   "scheduled": 3,
+   "scheduled": 2,
    "ministers": ""
   },
   {
