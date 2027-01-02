@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T08:55:27.222Z",
- "data_updated": "2027-01-02T08:55:27.094Z",
+ "generated": "2027-01-02T09:06:42.544Z",
+ "data_updated": "2027-01-02T09:06:42.434Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 697,
-  "youtube_channels": 678,
+  "channels": 702,
+  "youtube_channels": 683,
   "subscribers": 603413,
   "views": 24641666,
   "videos": 19310,
-  "videos_this_week": 1451,
-  "videos_scheduled": 7786
+  "videos_this_week": 1449,
+  "videos_scheduled": 7785
  },
  "channels": [
   {
@@ -778,7 +778,7 @@
    "subscribers": 39,
    "views": 5636,
    "videos": 47,
-   "videos_this_week": 8,
+   "videos_this_week": 7,
    "scheduled": 60,
    "ministers": ""
   },
@@ -1763,7 +1763,7 @@
    "views": 27468,
    "videos": 71,
    "videos_this_week": 19,
-   "scheduled": 85,
+   "scheduled": 84,
    "ministers": ""
   },
   {
@@ -2146,7 +2146,7 @@
    "subscribers": 0,
    "views": 1995,
    "videos": 30,
-   "videos_this_week": 10,
+   "videos_this_week": 9,
    "scheduled": 46,
    "ministers": ""
   },
@@ -8335,6 +8335,66 @@
    "platform": "YouTube",
    "name": "The Honeycomb of Wise Words",
    "url": "https://www.youtube.com/channel/UCfK_oX0eW1zQZd1evHAuzLA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Memories of God&#39;s Goodness",
+   "url": "https://www.youtube.com/channel/UClQZeIvmjH6HaA2WMpT_UFg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "A Storyteller&#39;s Pilgrim Coat",
+   "url": "https://www.youtube.com/channel/UCNE8tcr8y1M2ziX-UHVrWNg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Wise Answers From the Hilltop",
+   "url": "https://www.youtube.com/channel/UCgUYY-1bwbkYup-1-VeKdRQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Final Chapter Unfolds",
+   "url": "https://www.youtube.com/channel/UCdhZ-PAxBufIyrGVUXbiXDQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Rainbow Over a Sorrowing Field",
+   "url": "https://www.youtube.com/channel/UC6BHqKVQtjsztMnCEwqnyMA",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
