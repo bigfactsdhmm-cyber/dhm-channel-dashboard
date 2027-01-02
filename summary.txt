@@ -1,25 +1,25 @@
 DAG HEWARD-MILLS YOUTUBE CHANNEL NETWORK - DASHBOARD SUMMARY
 Source: https://youtube.flowlive.org   (full data: https://youtube.flowlive.org/channels.json , spreadsheet: https://youtube.flowlive.org/channels.csv)
-Generated: 2027-01-02T10:15:56.615Z   Numbers refreshed: 2027-01-02T10:15:56.475Z   Upload log: 2027-01-02 05:10 GMT
+Generated: 2027-01-02T10:36:16.526Z   Numbers refreshed: 2027-01-02T10:36:16.376Z   Upload log: 2027-01-02 05:10 GMT
 
 TOTALS
   Channels tracked: 712 (693 on YouTube)
-  Subscribers/followers: 603,413
+  Subscribers/followers: 603,420
   Views: 24,641,689
-  Videos on YouTube: 19,326
-  Videos posted in the last 7 days: 1,430
-  Videos scheduled (go-live time still ahead): 7,780
+  Videos on YouTube: 19,329
+  Videos posted in the last 7 days: 1,424
+  Videos scheduled (go-live time still ahead): 7,778
 
 SECTIONS
   Official YouTube channels: 8 channels, 492,070 subscribers, 19,168,726 views, 18 videos this week
-  Alternative Platforms: 19 channels, 2,329 subscribers, 89,707 views, 0 videos this week
-  Fan channels: 577 channels, 53,087 subscribers, 2,239,528 views, 1,129 videos this week
+  Alternative Platforms: 19 channels, 2,336 subscribers, 89,707 views, 0 videos this week
+  Fan channels: 577 channels, 53,087 subscribers, 2,239,528 views, 1,126 videos this week
   Men of God channels: 12 channels, 382 subscribers, 129,398 views, 30 videos this week
   FLOW Prayer Meeting channels: 25 channels, 3,068 subscribers, 71,521 views, 66 videos this week
   Camps channels: 40 channels, 55 subscribers, 18,326 views, 82 videos this week
   Lovely Diamond channels: 3 channels, 6 subscribers, 1,684 views, 15 videos this week
   Christian Gist channels: 11 channels, 50 subscribers, 39,063 views, 0 videos this week
-  People channels: 14 channels, 46 subscribers, 16,158 views, 70 videos this week
+  People channels: 14 channels, 46 subscribers, 16,158 views, 67 videos this week
   Other Languages: 3 channels, 52,320 subscribers, 2,867,578 views, 20 videos this week
 
 TOP 10 BY SUBSCRIBERS

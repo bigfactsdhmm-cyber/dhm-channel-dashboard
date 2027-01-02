@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T10:15:56.615Z",
- "data_updated": "2027-01-02T10:15:56.475Z",
+ "generated": "2027-01-02T10:36:16.526Z",
+ "data_updated": "2027-01-02T10:36:16.376Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 712,
   "youtube_channels": 693,
-  "subscribers": 603413,
+  "subscribers": 603420,
   "views": 24641689,
-  "videos": 19326,
-  "videos_this_week": 1430,
-  "videos_scheduled": 7780
+  "videos": 19329,
+  "videos_this_week": 1424,
+  "videos_scheduled": 7778
  },
  "channels": [
   {
@@ -187,7 +187,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills",
    "url": "https://rumble.com/c/DagHewardMills",
-   "subscribers": 208,
+   "subscribers": 209,
    "views": 64,
    "videos": 1,
    "videos_this_week": 0,
@@ -199,7 +199,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
-   "subscribers": 623,
+   "subscribers": 624,
    "views": 48194,
    "videos": 127,
    "videos_this_week": 0,
@@ -211,7 +211,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Shepherds' Services",
    "url": "https://rumble.com/c/c-6116724",
-   "subscribers": 276,
+   "subscribers": 277,
    "views": 1884,
    "videos": 8,
    "videos_this_week": 0,
@@ -223,7 +223,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
-   "subscribers": 257,
+   "subscribers": 258,
    "views": 3379,
    "videos": 125,
    "videos_this_week": 0,
@@ -235,7 +235,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Korle Gonno",
    "url": "https://rumble.com/c/c-6264812",
-   "subscribers": 242,
+   "subscribers": 243,
    "views": 4300,
    "videos": 273,
    "videos_this_week": 0,
@@ -247,7 +247,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
-   "subscribers": 257,
+   "subscribers": 258,
    "views": 2577,
    "videos": 29,
    "videos_this_week": 0,
@@ -259,7 +259,7 @@
    "platform": "Rumble",
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
-   "subscribers": 72,
+   "subscribers": 73,
    "views": 1269,
    "videos": 20,
    "videos_this_week": 0,
@@ -502,7 +502,7 @@
    "subscribers": 72,
    "views": 42628,
    "videos": 89,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 79,
    "ministers": ""
   },
@@ -573,7 +573,7 @@
    "url": "https://www.youtube.com/@MarriageThatLasts",
    "subscribers": 3,
    "views": 1649,
-   "videos": 44,
+   "videos": 45,
    "videos_this_week": 18,
    "scheduled": 56,
    "ministers": ""
@@ -597,8 +597,8 @@
    "url": "https://www.youtube.com/@NotANoviceGh",
    "subscribers": 8,
    "views": 3190,
-   "videos": 28,
-   "videos_this_week": 10,
+   "videos": 29,
+   "videos_this_week": 11,
    "scheduled": 27,
    "ministers": ""
   },
@@ -945,9 +945,9 @@
    "url": "https://www.youtube.com/@AriseandShine-p2r",
    "subscribers": 6,
    "views": 5171,
-   "videos": 51,
-   "videos_this_week": 2,
-   "scheduled": 45,
+   "videos": 52,
+   "videos_this_week": 3,
+   "scheduled": 44,
    "ministers": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "subscribers": 35,
    "views": 10220,
    "videos": 76,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 74,
    "ministers": ""
   },
@@ -1114,7 +1114,7 @@
    "subscribers": 109,
    "views": 49455,
    "videos": 74,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 69,
    "ministers": ""
   },
@@ -1294,7 +1294,7 @@
    "subscribers": 41,
    "views": 12749,
    "videos": 80,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 71,
    "ministers": ""
   },
@@ -2050,7 +2050,7 @@
    "subscribers": 12,
    "views": 1796,
    "videos": 14,
-   "videos_this_week": 3,
+   "videos_this_week": 2,
    "scheduled": 15,
    "ministers": ""
   },
@@ -2842,7 +2842,7 @@
    "subscribers": 3,
    "views": 1369,
    "videos": 18,
-   "videos_this_week": 7,
+   "videos_this_week": 5,
    "scheduled": 24,
    "ministers": ""
   },
@@ -2854,7 +2854,7 @@
    "subscribers": 22,
    "views": 986,
    "videos": 18,
-   "videos_this_week": 7,
+   "videos_this_week": 6,
    "scheduled": 26,
    "ministers": ""
   },
@@ -3011,7 +3011,7 @@
    "views": 227,
    "videos": 18,
    "videos_this_week": 12,
-   "scheduled": 20,
+   "scheduled": 19,
    "ministers": ""
   },
   {
