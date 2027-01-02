@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T07:19:12.685Z",
- "data_updated": "2027-01-02T07:19:12.569Z",
+ "generated": "2027-01-02T07:31:44.287Z",
+ "data_updated": "2027-01-02T07:31:44.181Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 662,
-  "youtube_channels": 643,
+  "channels": 667,
+  "youtube_channels": 648,
   "subscribers": 603413,
   "views": 24641666,
   "videos": 19302,
   "videos_this_week": 1450,
-  "videos_scheduled": 7793
+  "videos_scheduled": 7792
  },
  "channels": [
   {
@@ -947,7 +947,7 @@
    "views": 5171,
    "videos": 50,
    "videos_this_week": 1,
-   "scheduled": 46,
+   "scheduled": 45,
    "ministers": ""
   },
   {
@@ -7915,6 +7915,66 @@
    "platform": "YouTube",
    "name": "Mentors in the Church Hall",
    "url": "https://www.youtube.com/channel/UCYZxomzuwSoKQ4KTJLh5Q3w",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Gospel Seeds Among the Dunes",
+   "url": "https://www.youtube.com/channel/UCjLkEfPnSQBeSjKmOKVzIGw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Carrying Hope to the Market",
+   "url": "https://www.youtube.com/channel/UCdhaK2ZO2zQg9gbBVZgIOlw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Mission Boat at Sunrise",
+   "url": "https://www.youtube.com/channel/UC8jCTk1rggFIuwR8AJ3AnSw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Bread Shared on Busy Streets",
+   "url": "https://www.youtube.com/channel/UCSSZKeFB_kOJTUY0c4wNqpg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Every Island Hears the Gospel",
+   "url": "https://www.youtube.com/channel/UCmw2pgl93N-aah9kLBL0cdQ",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
