@@ -1,8 +1,8 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T05:12:27.697Z",
- "data_updated": "2027-01-02T05:12:27.505Z",
- "upload_log_updated": "2027-01-02 01:30 GMT",
+ "generated": "2027-01-02T05:19:46.911Z",
+ "data_updated": "2027-01-02T05:19:46.739Z",
+ "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 622,
@@ -11,7 +11,7 @@
   "views": 24632934,
   "videos": 19302,
   "videos_this_week": 1453,
-  "videos_scheduled": 7790
+  "videos_scheduled": 7797
  },
  "channels": [
   {
@@ -635,7 +635,7 @@
    "views": 32679,
    "videos": 49,
    "videos_this_week": 2,
-   "scheduled": 46,
+   "scheduled": 48,
    "ministers": "Chris Oyakhilome + Poju Oyemade (the Word, wisdom, city-church teaching)"
   },
   {
@@ -695,7 +695,7 @@
    "views": 7725,
    "videos": 41,
    "videos_this_week": 2,
-   "scheduled": 40,
+   "scheduled": 42,
    "ministers": "Grace Lubega + Robert Kayanja (East Africa — revival, healing, devotion)"
   },
   {
@@ -719,7 +719,7 @@
    "views": 3497,
    "videos": 25,
    "videos_this_week": 2,
-   "scheduled": 29,
+   "scheduled": 30,
    "ministers": "Paul Enenche (destiny, purpose, practical holiness)"
   },
   {
@@ -815,7 +815,7 @@
    "views": 5988,
    "videos": 42,
    "videos_this_week": 2,
-   "scheduled": 38,
+   "scheduled": 40,
    "ministers": "David Oyedepo + Oyedepo Jr (faith, prosperity, kingdom advancement)"
   },
   {
