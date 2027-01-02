@@ -1,16 +1,16 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T09:47:37.790Z",
- "data_updated": "2027-01-02T09:47:37.640Z",
+ "generated": "2027-01-02T10:08:13.294Z",
+ "data_updated": "2027-01-02T10:08:13.146Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 712,
   "youtube_channels": 693,
   "subscribers": 603413,
-  "views": 24641684,
+  "views": 24641689,
   "videos": 19326,
-  "videos_this_week": 1439,
+  "videos_this_week": 1431,
   "videos_scheduled": 7782
  },
  "channels": [
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48192,
+   "views": 48194,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -224,7 +224,7 @@
    "name": "Dag Heward-Mills Tuesday Services",
    "url": "https://rumble.com/c/daghewardmillstuesdayservices",
    "subscribers": 257,
-   "views": 3377,
+   "views": 3379,
    "videos": 125,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -248,7 +248,7 @@
    "name": "Dag Heward-Mills Wisdom Impartation Services",
    "url": "https://rumble.com/c/c-6257904",
    "subscribers": 257,
-   "views": 2576,
+   "views": 2577,
    "videos": 29,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -2134,7 +2134,7 @@
    "subscribers": 14500,
    "views": 263864,
    "videos": 391,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 58,
    "ministers": ""
   },
@@ -2806,7 +2806,7 @@
    "subscribers": 1,
    "views": 1131,
    "videos": 17,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 22,
    "ministers": ""
   },
@@ -2818,7 +2818,7 @@
    "subscribers": 5,
    "views": 3789,
    "videos": 13,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 18,
    "ministers": ""
   },
@@ -2830,7 +2830,7 @@
    "subscribers": 0,
    "views": 194,
    "videos": 16,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 21,
    "ministers": ""
   },
@@ -2878,7 +2878,7 @@
    "subscribers": 2,
    "views": 467,
    "videos": 14,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 20,
    "ministers": ""
   },
@@ -2902,7 +2902,7 @@
    "subscribers": 2,
    "views": 917,
    "videos": 15,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 20,
    "ministers": ""
   },
@@ -2962,7 +2962,7 @@
    "subscribers": 1,
    "views": 268,
    "videos": 14,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 20,
    "ministers": ""
   },
@@ -3010,7 +3010,7 @@
    "subscribers": 0,
    "views": 227,
    "videos": 18,
-   "videos_this_week": 13,
+   "videos_this_week": 12,
    "scheduled": 20,
    "ministers": ""
   },
