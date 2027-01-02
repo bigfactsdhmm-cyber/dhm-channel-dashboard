@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T06:12:34.252Z",
- "data_updated": "2027-01-02T06:12:34.127Z",
+ "generated": "2027-01-02T06:20:43.014Z",
+ "data_updated": "2027-01-02T06:20:42.830Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
   "channels": 642,
   "youtube_channels": 623,
   "subscribers": 603401,
-  "views": 24632942,
+  "views": 24632943,
   "videos": 19302,
   "videos_this_week": 1453,
-  "videos_scheduled": 7796
+  "videos_scheduled": 7795
  },
  "channels": [
   {
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 72,
-   "views": 1266,
+   "views": 1267,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -923,7 +923,7 @@
    "views": 63382,
    "videos": 45,
    "videos_this_week": 1,
-   "scheduled": 39,
+   "scheduled": 38,
    "ministers": ""
   },
   {
