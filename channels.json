@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T07:41:08.133Z",
- "data_updated": "2027-01-02T07:41:08.025Z",
+ "generated": "2027-01-02T07:59:23.318Z",
+ "data_updated": "2027-01-02T07:59:23.201Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 672,
-  "youtube_channels": 653,
+  "channels": 677,
+  "youtube_channels": 658,
   "subscribers": 603413,
   "views": 24641666,
   "videos": 19302,
   "videos_this_week": 1450,
-  "videos_scheduled": 7792
+  "videos_scheduled": 7791
  },
  "channels": [
   {
@@ -3107,7 +3107,7 @@
    "views": 0,
    "videos": 4,
    "videos_this_week": 1,
-   "scheduled": 8,
+   "scheduled": 7,
    "ministers": ""
   },
   {
@@ -8035,6 +8035,66 @@
    "platform": "YouTube",
    "name": "Anchored Beyond the Harbor",
    "url": "https://www.youtube.com/channel/UCeqz79hFqv79FmX3ffYidUw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Each Day a New Assignment",
+   "url": "https://www.youtube.com/channel/UC3ZsiT7ZXyPNdTI4NYlbKtQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Warm Tea for Heavy Hearts",
+   "url": "https://www.youtube.com/channel/UCCoeC8vqLopkK_PTtoPbUlg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Mend in Every Torn Net",
+   "url": "https://www.youtube.com/channel/UCbV4Gewz5K_sshfV4JlfJ5Q",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "A Bench for Grieving Souls",
+   "url": "https://www.youtube.com/channel/UCaR1TDB5HIiwc05b54HU5vQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Linen for the Tired Traveler",
+   "url": "https://www.youtube.com/channel/UCvSt1gf__ALIzHMSe_-IpyQ",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
