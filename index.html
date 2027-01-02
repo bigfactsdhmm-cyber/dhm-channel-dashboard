@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0a1030">
+<meta name="theme-color" content="#2a0710">
 <title>Channels</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -30,9 +30,9 @@
     font: 400 16px/1.45 -apple-system, "SF Pro Text", var(--helvetica);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
-    background: #060a1f;
+    background: #14040a;
   }
-  /* New Year 2027: deep night-blue sky, slowly drifting aurora light, twinkling stars (replaced the
+  /* Red theme 2027: deep crimson night, slowly drifting red, rose and amber light, twinkling stars (replaced the
      Christmas theme 2027-01-02). Only transform and opacity are animated, each on its own GPU layer:
      no blur filter anywhere (backdrop-filter made the page lag in Dec 2026), so scrolling stays smooth.
      Paint order of these fixed layers: html::before (sky) < body::before (aurora) < body::after (stars)
@@ -42,23 +42,23 @@
   }
   html::before {
     inset: 0;
-    background: linear-gradient(175deg, #0a1030 0%, #060a1f 55%, #0d0822 100%);
+    background: linear-gradient(175deg, #2a0710 0%, #14040a 55%, #1f0612 100%);
   }
   body::before {
     inset: -25%; will-change: transform;
     background:
-      radial-gradient(38% 26% at 28% 30%, rgba(20,200,170,.34), transparent 70%),
-      radial-gradient(34% 24% at 62% 24%, rgba(80,120,255,.32), transparent 70%),
-      radial-gradient(30% 22% at 80% 40%, rgba(150,80,255,.30), transparent 70%),
-      radial-gradient(40% 24% at 45% 78%, rgba(40,90,220,.22), transparent 70%),
-      radial-gradient(30% 20% at 15% 70%, rgba(200,70,200,.16), transparent 70%);
+      radial-gradient(38% 26% at 28% 30%, rgba(230,40,60,.38), transparent 70%),
+      radial-gradient(34% 24% at 62% 24%, rgba(255,110,60,.30), transparent 70%),
+      radial-gradient(30% 22% at 80% 40%, rgba(200,30,110,.32), transparent 70%),
+      radial-gradient(40% 24% at 45% 78%, rgba(160,20,40,.30), transparent 70%),
+      radial-gradient(30% 20% at 15% 70%, rgba(255,150,90,.16), transparent 70%);
     animation: aurora 38s ease-in-out infinite alternate;
   }
   body::after {
     inset: 0; will-change: opacity;
     background:
       radial-gradient(circle at 20% 30%, rgba(255,255,255,.9) 1px, transparent 1.8px) 0 0 / 180px 180px,
-      radial-gradient(circle at 70% 60%, rgba(200,220,255,.8) 1px, transparent 1.8px) 0 0 / 240px 240px,
+      radial-gradient(circle at 70% 60%, rgba(255,215,200,.8) 1px, transparent 1.8px) 0 0 / 240px 240px,
       radial-gradient(circle at 45% 85%, rgba(255,255,255,.7) 1.2px, transparent 2px) 0 0 / 310px 310px,
       radial-gradient(circle at 88% 15%, rgba(255,240,210,.85) 1.4px, transparent 2.2px) 0 0 / 370px 370px;
     animation: twinkle 4.5s ease-in-out infinite alternate;
@@ -67,7 +67,7 @@
     left: 0; right: 0; top: 0; height: calc(100vh + 500px); will-change: transform;
     background:
       radial-gradient(circle at 30% 40%, rgba(255,255,255,.55) .8px, transparent 1.5px) 0 0 / 250px 250px,
-      radial-gradient(circle at 75% 80%, rgba(190,210,255,.5) .8px, transparent 1.5px) 0 0 / 250px 250px,
+      radial-gradient(circle at 75% 80%, rgba(255,200,190,.5) .8px, transparent 1.5px) 0 0 / 250px 250px,
       radial-gradient(circle at 55% 10%, rgba(255,255,255,.6) 1.6px, transparent 2.6px) 0 0 / 500px 500px;
     animation: drift 90s linear infinite;
   }
@@ -237,7 +237,7 @@
     grid-column: 1 / -1; position: sticky; top: 0; z-index: 2;
     margin: 14px calc(-1 * var(--gap)) 0; padding: 12px var(--gap);
     font: 700 clamp(18px, 1.8vw, 24px)/1.2 var(--helvetica); letter-spacing: -.01em;
-    background: rgba(9,14,40,.95);
+    background: rgba(36,8,14,.95);
     border-bottom: 1px solid var(--edge);
   }
   .group:first-child { margin-top: 0; }
