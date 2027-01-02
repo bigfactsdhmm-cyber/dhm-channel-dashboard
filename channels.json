@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T05:59:11.866Z",
- "data_updated": "2027-01-02T05:59:11.747Z",
+ "generated": "2027-01-02T06:12:34.252Z",
+ "data_updated": "2027-01-02T06:12:34.127Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 637,
-  "youtube_channels": 618,
+  "channels": 642,
+  "youtube_channels": 623,
   "subscribers": 603401,
-  "views": 24632935,
+  "views": 24632942,
   "videos": 19302,
   "videos_this_week": 1453,
-  "videos_scheduled": 7797
+  "videos_scheduled": 7796
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48182,
+   "views": 48184,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -260,7 +260,7 @@
    "name": "Dag Heward-Mills Love First Church Services",
    "url": "https://rumble.com/c/c-7805020",
    "subscribers": 72,
-   "views": 1261,
+   "views": 1266,
    "videos": 20,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -1763,7 +1763,7 @@
    "views": 27462,
    "videos": 71,
    "videos_this_week": 18,
-   "scheduled": 86,
+   "scheduled": 85,
    "ministers": ""
   },
   {
@@ -7615,6 +7615,66 @@
    "platform": "YouTube",
    "name": "The Woven Pages of Truth",
    "url": "https://www.youtube.com/channel/UCVH8dDsQb8cHQoAbXJuc9Ew",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Unrolling the Bible Map",
+   "url": "https://www.youtube.com/channel/UCxT7w_bh_Pan__-wlDhndCA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "A Ladder Through Scripture",
+   "url": "https://www.youtube.com/channel/UCQXS0DoS615tAZfQBVv0q9Q",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Foxgloves and Bible Questions",
+   "url": "https://www.youtube.com/channel/UCc6PPkVX_9h2eS5m0OVB3-Q",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "A Bookmark for Every Scripture",
+   "url": "https://www.youtube.com/channel/UCx5ZLS8weTpmzii5kJa4vwA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Opening Windows Into Scripture",
+   "url": "https://www.youtube.com/channel/UCaTQQ_MSdoElEG9Pm0KEp4A",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
