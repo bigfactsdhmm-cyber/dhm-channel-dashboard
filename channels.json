@@ -1,17 +1,17 @@
 {
  "source": "https://youtube.flowlive.org",
- "generated": "2027-01-02T09:29:55.307Z",
- "data_updated": "2027-01-02T09:29:55.147Z",
+ "generated": "2027-01-02T09:40:17.250Z",
+ "data_updated": "2027-01-02T09:40:17.135Z",
  "upload_log_updated": "2027-01-02 05:10 GMT",
  "notes": "YouTube numbers are exact lifetime figures from the YouTube Data API (views = max(channel total, sum of video views)). Alternative Platforms: Rumble, Odysee and BitChute subscribers = followers. \"scheduled\" = videos with a go-live time still ahead when this file was made.",
  "totals": {
-  "channels": 707,
-  "youtube_channels": 688,
+  "channels": 712,
+  "youtube_channels": 693,
   "subscribers": 603413,
-  "views": 24641667,
-  "videos": 19324,
-  "videos_this_week": 1444,
-  "videos_scheduled": 7783
+  "views": 24641673,
+  "videos": 19325,
+  "videos_this_week": 1442,
+  "videos_scheduled": 7782
  },
  "channels": [
   {
@@ -200,7 +200,7 @@
    "name": "Dag Heward-Mills Conventions",
    "url": "https://rumble.com/c/c-6260523",
    "subscribers": 623,
-   "views": 48190,
+   "views": 48191,
    "videos": 127,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -272,7 +272,7 @@
    "name": "Dag Heward-Mills Qodesh",
    "url": "https://www.bitchute.com/channel/Mg7id7fz3eCF/",
    "subscribers": 5,
-   "views": 5855,
+   "views": 5860,
    "videos": 131,
    "videos_this_week": 0,
    "scheduled": 0,
@@ -502,7 +502,7 @@
    "subscribers": 72,
    "views": 42628,
    "videos": 89,
-   "videos_this_week": 6,
+   "videos_this_week": 5,
    "scheduled": 79,
    "ministers": ""
   },
@@ -586,7 +586,7 @@
    "subscribers": 3,
    "views": 1857,
    "videos": 31,
-   "videos_this_week": 4,
+   "videos_this_week": 3,
    "scheduled": 31,
    "ministers": "Arome Osayi + Nathaniel Bassey (encounter, worship, the deeper life)"
   },
@@ -921,8 +921,8 @@
    "url": "https://www.youtube.com/@AmbassadorsforChrist-e8v",
    "subscribers": 135,
    "views": 63382,
-   "videos": 45,
-   "videos_this_week": 2,
+   "videos": 46,
+   "videos_this_week": 3,
    "scheduled": 37,
    "ministers": ""
   },
@@ -971,7 +971,7 @@
    "views": 46149,
    "videos": 55,
    "videos_this_week": 19,
-   "scheduled": 66,
+   "scheduled": 65,
    "ministers": ""
   },
   {
@@ -2926,7 +2926,7 @@
    "subscribers": 1,
    "views": 1157,
    "videos": 13,
-   "videos_this_week": 5,
+   "videos_this_week": 4,
    "scheduled": 18,
    "ministers": ""
   },
@@ -8455,6 +8455,66 @@
    "platform": "YouTube",
    "name": "Mysteries in Plain Scripture",
    "url": "https://www.youtube.com/channel/UCGHEu_skymlBMklMw3sgjQg",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Verse Keeper&#39;s Notebook",
+   "url": "https://www.youtube.com/channel/UC3mvS9uY08qfVHYPmnhW28Q",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Grandparents&#39; Faith Album",
+   "url": "https://www.youtube.com/channel/UC802YtuTXducoJIf-0h3vTA",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Laughter Under Our Rooftop",
+   "url": "https://www.youtube.com/channel/UCeAL0Ih47JZjJciN8aXjeZQ",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "Youth Voices on the Ridge",
+   "url": "https://www.youtube.com/channel/UCBNAM-xnldT8oT0Y_sxwxEw",
+   "subscribers": 0,
+   "views": 0,
+   "videos": 0,
+   "videos_this_week": 0,
+   "scheduled": 0,
+   "ministers": ""
+  },
+  {
+   "section": "Fan channels",
+   "platform": "YouTube",
+   "name": "The Springtime of Young Choices",
+   "url": "https://www.youtube.com/channel/UCM7ejQiYr8Fy6pUPpgYB5tQ",
    "subscribers": 0,
    "views": 0,
    "videos": 0,
