@@ -582,9 +582,15 @@
       // Newest first by the date the channel was added to the dashboard; channels that were already
       // here when tracking began (19 Nov 2026) go by the date they joined YouTube.
       const when = c => c.addedOn || c.created || '';
-      const list = everyone().filter(when).sort((a, b) => when(b).localeCompare(when(a)) || a.name.localeCompare(b.name)).slice(0, 50)
-        .map(c => ({ ...c, note: c.addedOn ? `Added ${day(c.addedOn)}` : `Joined YouTube ${day(c.created)}`, noteClass: c.addedOn ? 'ok' : '' }));
-      return head('Newest channels · latest 50', list.length, 'by the date added to the dashboard, or joined YouTube') + list.map(tile).join('');
+      // Every channel with no videos yet is listed (the user, 2027-01-02), then the latest 50 with videos.
+      const mark = c => ({ ...c, note: c.addedOn ? `Added ${day(c.addedOn)}` : c.created ? `Joined YouTube ${day(c.created)}` : '', noteClass: c.addedOn ? 'ok' : '' });
+      const order = (a, b) => when(b).localeCompare(when(a)) || a.name.localeCompare(b.name);
+      const empty = c => !((c.videos || 0) > 0 || scheduledCount(c) > 0);
+      const all = everyone().filter(c => !c.official);
+      const none = all.filter(empty).sort(order).map(mark);
+      const rest = all.filter(c => !empty(c) && when(c)).sort(order).slice(0, 50).map(mark);
+      return head('No videos yet', none.length, 'every channel still waiting for its first video, newest first') + none.map(tile).join('')
+        + head('Newest channels with videos · latest 50', rest.length, 'by the date added to the dashboard, or joined YouTube') + rest.map(tile).join('');
     },
     [LIVE]: () => {
       // data/live-now.json, refreshed every few minutes by live-check.py on the office Mac and read
